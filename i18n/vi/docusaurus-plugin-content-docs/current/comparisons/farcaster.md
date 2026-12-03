@@ -9,7 +9,9 @@ description: Farcaster, với tài khoản onchain, phí thuê lưu trữ và m�
 blockchain. Tài khoản, khóa ứng dụng và khoản thanh toán lưu trữ nằm trong các hợp đồng trên OP
 Mainnet, một layer 2 của Ethereum. Bài đăng, gọi là cast, cùng với lượt theo dõi và lượt bày tỏ cảm
 xúc, là những thông điệp có chữ ký được lưu trữ bởi [Snapchain](https://snapchain.farcaster.xyz/), một
-mạng giống blockchain đã thay thế mạng Hub trước đây của Farcaster vào năm 2025.
+mạng giống blockchain đã thay thế mạng Hub trước đây của Farcaster vào năm 2025. Vào tháng 10 năm
+2026, Neynar đã [chuyển giao](https://farcaster.xyz/rish/0x5d479754) client Farcaster, các kho mã
+giao thức và các sản phẩm liên quan cho Network School.
 
 ## Farcaster hoạt động như thế nào
 
@@ -30,19 +32,18 @@ mạng giống blockchain đã thay thế mạng Hub trước đây của Farcas
   dữ liệu giao thức, nhưng siêu dữ liệu kênh, lượt theo dõi kênh và việc kiểm duyệt
   [được lưu trong client](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Đọc dữ liệu.** Ứng dụng đọc dữ liệu qua một nút Snapchain do họ tự chạy hoặc qua một nhà cung cấp
-  dịch vụ được quản lý, thường là Neynar.
+  dịch vụ được quản lý, chẳng hạn như Neynar.
 
 ## Khác biệt ở đâu
 
 ### Blockchain và validator
 
 Farcaster phụ thuộc vào OP Mainnet cho tài khoản và thanh toán, và vào Snapchain, một mạng giống
-blockchain, để sắp thứ tự toàn bộ dữ liệu xã hội. Tập validator của Snapchain cần được cấp phép.
+blockchain, để sắp thứ tự toàn bộ dữ liệu xã hội. Tập validator của Snapchain cần được cấp phép:
+validator là các khóa đáng tin cậy được liệt kê trong một hợp đồng registry cấu hình trên Ethereum.
 Whitepaper của nó cho rằng việc kiểm duyệt (censorship) trở nên khó khăn với khoảng mười validator
-phân bố toàn cầu; vào tháng 10 năm 2026,
-[danh sách validator](https://snapchain.farcaster.xyz/validators) của nó nhỏ hơn thế, và phần lớn khóa
-thuộc về Neynar, công ty đã
-[mua lại Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster) vào tháng 1 năm 2026.
+phân bố toàn cầu; vào tháng 12 năm 2026,
+[tập validator](https://snapchain.farcaster.xyz/validators) của nó có bảy validator.
 Bitsocial không có chuỗi, validator hay cơ chế đồng thuận.
 
 ### Trả tiền để đăng bài

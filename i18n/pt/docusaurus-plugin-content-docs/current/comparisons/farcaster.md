@@ -9,7 +9,9 @@ O [Farcaster](https://docs.farcaster.xyz/) mantém a identidade em um blockchain
 fora dele. Contas, chaves de app e pagamentos de armazenamento ficam em contratos na OP Mainnet, uma
 layer 2 do Ethereum. Os posts, chamados de casts, junto com follows e reações, são mensagens
 assinadas armazenadas pela [Snapchain](https://snapchain.farcaster.xyz/), uma rede parecida com um
-blockchain que substituiu a antiga rede de Hubs do Farcaster em 2025.
+blockchain que substituiu a antiga rede de Hubs do Farcaster em 2025. Em outubro de 2026, a Neynar
+[transferiu](https://farcaster.xyz/rish/0x5d479754) o cliente Farcaster, os repositórios do
+protocolo e os produtos relacionados para a Network School.
 
 ## Como o Farcaster funciona
 
@@ -30,7 +32,7 @@ blockchain que substituiu a antiga rede de Hubs do Farcaster em 2025.
   são dados do protocolo, mas os metadados do canal, os follows e a moderação
   [ficam armazenados no cliente](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Leitura.** Os apps leem por meio de um nó Snapchain que eles mesmos rodam ou de um provedor
-  gerenciado, geralmente a Neynar.
+  gerenciado, como a Neynar.
 
 ## Onde eles diferem
 
@@ -38,11 +40,11 @@ blockchain que substituiu a antiga rede de Hubs do Farcaster em 2025.
 
 O Farcaster depende da OP Mainnet para contas e pagamentos, e da Snapchain, uma rede parecida com um
 blockchain, para ordenar todos os dados sociais. O conjunto de validadores da Snapchain é
-permissionado. Seu whitepaper diz que a censura fica difícil com cerca de dez validadores
-distribuídos globalmente; em outubro de 2026, a
-[lista de validadores](https://snapchain.farcaster.xyz/validators) era menor, e a maioria das chaves
-pertencia à Neynar, que [adquiriu o Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster)
-em janeiro de 2026. O Bitsocial não tem cadeia, validadores nem consenso.
+permissionado: os validadores são chaves confiáveis listadas em um contrato de registro de
+configuração no Ethereum. Seu whitepaper diz que a censura fica difícil com cerca de dez validadores
+distribuídos globalmente; em dezembro de 2026, o
+[conjunto de validadores](https://snapchain.farcaster.xyz/validators) tinha sete. O Bitsocial não
+tem cadeia, validadores nem consenso.
 
 ### Pagar para publicar
 

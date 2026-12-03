@@ -10,6 +10,8 @@ Daten außerhalb davon. Konten, App-Schlüssel und Speicherzahlungen liegen in C
 Mainnet, einem Ethereum-Layer-2. Beiträge, sogenannte Casts, sowie Follows und Reaktionen sind
 signierte Nachrichten, die von [Snapchain](https://snapchain.farcaster.xyz/) gespeichert werden,
 einem blockchainähnlichen Netzwerk, das 2025 das frühere Hub-Netzwerk von Farcaster abgelöst hat.
+Im Oktober 2026 hat Neynar den Farcaster-Client, die Protokoll-Repositorys und zugehörige Produkte
+an Network School [übertragen](https://farcaster.xyz/rish/0x5d479754).
 
 ## Wie Farcaster funktioniert
 
@@ -31,7 +33,7 @@ einem blockchainähnlichen Netzwerk, das 2025 das frühere Hub-Netzwerk von Farc
   einem Channel sind Protokolldaten, aber Channel-Metadaten, Follows und Moderation werden
   [im Client gespeichert](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Lesen.** Apps lesen über einen selbst betriebenen Snapchain-Node oder einen verwalteten
-  Anbieter, meist Neynar.
+  Anbieter wie Neynar.
 
 ## Wo sie sich unterscheiden
 
@@ -39,12 +41,11 @@ einem blockchainähnlichen Netzwerk, das 2025 das frühere Hub-Netzwerk von Farc
 
 Farcaster ist für Konten und Zahlungen auf OP Mainnet angewiesen und für die Ordnung aller sozialen
 Daten auf Snapchain, ein blockchainähnliches Netzwerk. Die Validatorenmenge von Snapchain ist
-zugangsbeschränkt. Laut dem Whitepaper von Snapchain wird Zensur mit etwa zehn global verteilten
-Validatoren schwierig; im Oktober 2026 war die
-[Validatorenliste](https://snapchain.farcaster.xyz/validators) kleiner, und die meisten Schlüssel
-gehörten Neynar, das im Januar 2026
-[Farcaster übernommen hat](https://neynar.com/blog/neynar-is-acquiring-farcaster). Bitsocial hat
-weder Chain noch Validatoren oder Konsens.
+zugangsbeschränkt: Validatoren sind vertrauenswürdige Schlüssel, die in einem
+Config-Registry-Contract auf Ethereum eingetragen sind. Laut dem Whitepaper von Snapchain wird
+Zensur mit etwa zehn global verteilten Validatoren schwierig; im Dezember 2026 umfasste die
+[Validatorenmenge](https://snapchain.farcaster.xyz/validators) sieben. Bitsocial hat weder Chain
+noch Validatoren oder Konsens.
 
 ### Bezahlen fürs Posten
 

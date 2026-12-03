@@ -9,7 +9,9 @@ description: Jak Farcaster, z kontami onchain, czynszem za przechowywanie danych
 nim. Konta, klucze aplikacji i opłaty za przechowywanie znajdują się w kontraktach na OP Mainnet,
 sieci warstwy 2 Ethereum. Posty, nazywane castami, a także obserwacje i reakcje to podpisane
 wiadomości przechowywane przez [Snapchain](https://snapchain.farcaster.xyz/), sieć przypominającą
-blockchain, która w 2025 roku zastąpiła wcześniejszą sieć Hubów Farcastera.
+blockchain, która w 2025 roku zastąpiła wcześniejszą sieć Hubów Farcastera. W październiku 2026 roku
+firma Neynar [przekazała](https://farcaster.xyz/rish/0x5d479754) Network School klienta Farcaster,
+repozytoria protokołu i powiązane produkty.
 
 ## Jak działa Farcaster
 
@@ -30,7 +32,7 @@ blockchain, która w 2025 roku zastąpiła wcześniejszą sieć Hubów Farcaster
   danymi protokołu, ale metadane kanałów, obserwacje i moderacja są
   [przechowywane w kliencie](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Odczyt.** Aplikacje czytają dane przez węzeł Snapchain, który same uruchamiają, albo przez
-  zarządzanego dostawcę, zwykle Neynar.
+  zarządzanego dostawcę, takiego jak Neynar.
 
 ## Czym się różnią
 
@@ -38,12 +40,11 @@ blockchain, która w 2025 roku zastąpiła wcześniejszą sieć Hubów Farcaster
 
 Farcaster zależy od OP Mainnet w kwestii kont i płatności oraz od Snapchain, sieci przypominającej
 blockchain, w kwestii porządkowania wszystkich danych społecznościowych. Zestaw walidatorów
-Snapchain jest zamknięty (permissioned). Według jego whitepapera cenzura staje się trudna przy około
-dziesięciu walidatorach rozproszonych po świecie; w październiku 2026 roku
-[lista walidatorów](https://snapchain.farcaster.xyz/validators) była krótsza, a większość kluczy
-należała do firmy Neynar, która
-[przejęła Farcastera](https://neynar.com/blog/neynar-is-acquiring-farcaster) w styczniu 2026 roku.
-Bitsocial nie ma łańcucha, walidatorów ani konsensusu.
+Snapchain jest zamknięty (permissioned): walidatorzy to zaufane klucze wpisane do kontraktu rejestru
+konfiguracji na Ethereum. Według jego whitepapera cenzura staje się trudna przy około dziesięciu
+walidatorach rozproszonych po świecie; w grudniu 2026 roku w
+[zestawie walidatorów](https://snapchain.farcaster.xyz/validators) było ich siedmiu. Bitsocial nie
+ma łańcucha, walidatorów ani konsensusu.
 
 ### Płacenie za publikowanie
 

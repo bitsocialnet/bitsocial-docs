@@ -9,7 +9,9 @@ description: Zincir üstü hesapları, depolama kirası ve Snapchain doğrulayı
 dışında tutar. Hesaplar, uygulama anahtarları ve depolama ödemeleri, bir Ethereum katman 2 ağı olan
 OP Mainnet'teki sözleşmelerde bulunur. Cast adı verilen gönderiler, takipler ve tepkilerle birlikte,
 Farcaster'ın önceki Hub ağının yerini 2025'te alan blok zinciri benzeri bir ağ olan
-[Snapchain](https://snapchain.farcaster.xyz/) tarafından depolanan imzalı mesajlardır.
+[Snapchain](https://snapchain.farcaster.xyz/) tarafından depolanan imzalı mesajlardır. Ekim 2026'da
+Neynar, Farcaster istemcisini, protokol depolarını ve ilgili ürünleri Network School'a
+[devretti](https://farcaster.xyz/rish/0x5d479754).
 
 ## Farcaster nasıl çalışır
 
@@ -30,19 +32,19 @@ Farcaster'ın önceki Hub ağının yerini 2025'te alan blok zinciri benzeri bir
 - **Kanallar.** Konu kanalları, Farcaster istemcisinin deneysel bir özelliğidir. Bir kanaldaki
   cast'ler protokol verisidir, ama kanal meta verileri, takipleri ve moderasyonu
   [istemcide saklanır](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
-- **Okuma.** Uygulamalar verileri kendi çalıştırdıkları bir Snapchain düğümü ya da genellikle Neynar
-  olan yönetilen bir sağlayıcı üzerinden okur.
+- **Okuma.** Uygulamalar verileri kendi çalıştırdıkları bir Snapchain düğümü ya da Neynar gibi
+  yönetilen bir sağlayıcı üzerinden okur.
 
 ## Nerede ayrışırlar
 
 ### Blok zincirleri ve doğrulayıcılar
 
 Farcaster hesaplar ve ödemeler için OP Mainnet'e, tüm sosyal verilerin sıralanması için de blok
-zinciri benzeri bir ağ olan Snapchain'e bağlıdır. Snapchain'in doğrulayıcı kümesi izne tabidir. Teknik
-incelemesi, dünyaya dağılmış yaklaşık on doğrulayıcıyla sansürün zorlaşacağını söyler; Ekim 2026'da
-[doğrulayıcı listesi](https://snapchain.farcaster.xyz/validators) bundan küçüktü ve anahtarların çoğu,
-Ocak 2026'da [Farcaster'ı satın alan](https://neynar.com/blog/neynar-is-acquiring-farcaster) Neynar'a
-aitti. Bitsocial'ın zinciri, doğrulayıcıları veya uzlaşısı yoktur.
+zinciri benzeri bir ağ olan Snapchain'e bağlıdır. Snapchain'in doğrulayıcı kümesi izne tabidir:
+doğrulayıcılar, Ethereum üzerindeki bir yapılandırma kayıt sözleşmesinde listelenen güvenilir
+anahtarlardır. Teknik incelemesi, dünyaya dağılmış yaklaşık on doğrulayıcıyla sansürün zorlaşacağını
+söyler; Aralık 2026'da [doğrulayıcı kümesinde](https://snapchain.farcaster.xyz/validators) yedi
+doğrulayıcı vardı. Bitsocial'ın zinciri, doğrulayıcıları veya uzlaşısı yoktur.
 
 ### Gönderi paylaşmak için ödeme yapmak
 

@@ -9,7 +9,9 @@ description: Hur Farcaster, med onchain-konton, lagringshyra och validatornätve
 utanför. Konton, appnycklar och lagringsbetalningar finns i kontrakt på OP Mainnet, ett lager 2 för
 Ethereum. Inlägg, så kallade casts, samt följningar och reaktioner är signerade meddelanden som
 lagras av [Snapchain](https://snapchain.farcaster.xyz/), ett blockkedjeliknande nätverk som 2025
-ersatte Farcasters tidigare Hub-nätverk.
+ersatte Farcasters tidigare Hub-nätverk. I oktober 2026
+[överförde](https://farcaster.xyz/rish/0x5d479754) Neynar Farcaster-klienten, protokollets
+repositorier och relaterade produkter till Network School.
 
 ## Hur Farcaster fungerar
 
@@ -29,7 +31,7 @@ ersatte Farcasters tidigare Hub-nätverk.
   protokolldata, men kanalmetadata, följningar och moderering
   [lagras i klienten](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Läsning.** Appar läser via en Snapchain-nod som de själva driver eller via en hanterad
-  leverantör, oftast Neynar.
+  leverantör, till exempel Neynar.
 
 ## Där de skiljer sig åt
 
@@ -37,11 +39,11 @@ ersatte Farcasters tidigare Hub-nätverk.
 
 Farcaster är beroende av OP Mainnet för konton och betalningar, och av Snapchain, ett
 blockkedjeliknande nätverk, för att ordna all social data. Snapchains uppsättning validatorer är
-tillståndsbaserad (permissioned). Enligt dess whitepaper blir censur svår med omkring tio globalt
-distribuerade validatorer; i oktober 2026 var dess
-[validatorlista](https://snapchain.farcaster.xyz/validators) kortare än så, och de flesta nycklarna
-tillhörde Neynar, som [förvärvade Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster)
-i januari 2026. Bitsocial har varken kedja, validatorer eller konsensus.
+tillståndsbaserad (permissioned): validatorerna är betrodda nycklar som listas i ett
+registerkontrakt för konfiguration på Ethereum. Enligt dess whitepaper blir censur svår med omkring
+tio globalt distribuerade validatorer; i december 2026 hade dess
+[validatoruppsättning](https://snapchain.farcaster.xyz/validators) sju. Bitsocial har varken kedja,
+validatorer eller konsensus.
 
 ### Att betala för att publicera
 

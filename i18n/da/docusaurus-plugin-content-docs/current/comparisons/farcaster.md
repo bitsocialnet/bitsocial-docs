@@ -9,7 +9,9 @@ description: Hvordan Farcaster, med onchain-konti, lagerleje og Snapchains valid
 for den. Konti, appnøgler og betalinger for lagerplads ligger i kontrakter på OP Mainnet, et
 Ethereum-layer 2. Indlæg, kaldet casts, samt follows og reaktioner er signerede beskeder, som lagres
 af [Snapchain](https://snapchain.farcaster.xyz/), et blockchain-lignende netværk, der i 2025 afløste
-Farcasters tidligere Hub-netværk.
+Farcasters tidligere Hub-netværk. I oktober 2026
+[overdrog](https://farcaster.xyz/rish/0x5d479754) Neynar Farcaster-klienten, protokol-repositories
+og relaterede produkter til Network School.
 
 ## Sådan fungerer Farcaster
 
@@ -30,18 +32,18 @@ Farcasters tidligere Hub-netværk.
   protokoldata, men kanalens metadata, follows og moderering
   [gemmes i klienten](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Læsning.** Apps læser via en Snapchain-node, de selv driver, eller via en administreret udbyder,
-  som regel Neynar.
+  for eksempel Neynar.
 
 ## Hvor de adskiller sig
 
 ### Blockchains og validatorer
 
 Farcaster er afhængig af OP Mainnet til konti og betalinger og af Snapchain, et blockchain-lignende
-netværk, til at ordne alle sociale data. Snapchains validatorsæt er tilladelsesbaseret. Ifølge
-whitepaperet bliver censur vanskelig med omkring ti globalt fordelte validatorer; i oktober 2026 var
-[validatorlisten](https://snapchain.farcaster.xyz/validators) mindre, og de fleste nøgler tilhørte
-Neynar, som [købte Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster) i januar 2026.
-Bitsocial har hverken kæde, validatorer eller konsensus.
+netværk, til at ordne alle sociale data. Snapchains validatorsæt er tilladelsesbaseret:
+validatorerne er betroede nøgler, der står i en config registry-kontrakt på Ethereum. Ifølge
+whitepaperet bliver censur vanskelig med omkring ti globalt fordelte validatorer; i december 2026
+havde [validatorsættet](https://snapchain.farcaster.xyz/validators) syv. Bitsocial har hverken
+kæde, validatorer eller konsensus.
 
 ### At betale for at poste
 

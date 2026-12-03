@@ -9,7 +9,9 @@ description: Miten Farcaster ketjuun tallennettuine tileineen, tallennustilan vu
 ulkopuolella. Tilit, sovellusavaimet ja tallennusmaksut ovat sopimuksissa OP Mainnetissä, joka on
 Ethereumin layer 2 -verkko. Julkaisut eli castit sekä seuraamiset ja reaktiot ovat allekirjoitettuja
 viestejä, joita tallentaa [Snapchain](https://snapchain.farcaster.xyz/), lohkoketjun kaltainen
-verkko, joka korvasi vuonna 2025 Farcasterin aiemman Hub-verkon.
+verkko, joka korvasi vuonna 2025 Farcasterin aiemman Hub-verkon. Lokakuussa 2026 Neynar
+[siirsi](https://farcaster.xyz/rish/0x5d479754) Farcaster-asiakasohjelman, protokollan repositoriot
+ja niihin liittyvät tuotteet Network Schoolille.
 
 ## Miten Farcaster toimii
 
@@ -31,7 +33,7 @@ verkko, joka korvasi vuonna 2025 Farcasterin aiemman Hub-verkon.
   protokolladataa, mutta kanavien metatiedot, seuraamiset ja moderointi
   [tallennetaan asiakkaaseen](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Lukeminen.** Sovellukset lukevat dataa itse ajamansa Snapchain-solmun tai hallinnoidun
-  palveluntarjoajan, yleensä Neynarin, kautta.
+  palveluntarjoajan, kuten Neynarin, kautta.
 
 ## Missä ne eroavat
 
@@ -39,12 +41,11 @@ verkko, joka korvasi vuonna 2025 Farcasterin aiemman Hub-verkon.
 
 Farcaster on riippuvainen OP Mainnetistä tilien ja maksujen osalta ja lohkoketjun kaltaisesta
 Snapchainista kaiken sosiaalisen datan järjestämisessä. Snapchainin validaattorijoukko on
-luvanvarainen. Snapchainin whitepaperin mukaan sensuroinnista tulee vaikeaa, kun validaattoreita on
-noin kymmenen eri puolilla maailmaa; lokakuussa 2026 sen
-[validaattorilista](https://snapchain.farcaster.xyz/validators) oli tätä pienempi, ja useimmat
-avaimet kuuluivat Neynarille, joka
-[osti Farcasterin](https://neynar.com/blog/neynar-is-acquiring-farcaster) tammikuussa 2026.
-Bitsocialilla ei ole ketjua, validaattoreita eikä konsensusta.
+luvanvarainen: validaattorit ovat luotettuja avaimia, jotka on lueteltu Ethereumissa olevassa
+konfiguraatiorekisterisopimuksessa. Snapchainin whitepaperin mukaan sensuroinnista tulee vaikeaa,
+kun validaattoreita on noin kymmenen eri puolilla maailmaa; joulukuussa 2026 sen
+[validaattorijoukossa](https://snapchain.farcaster.xyz/validators) oli seitsemän. Bitsocialilla ei
+ole ketjua, validaattoreita eikä konsensusta.
 
 ### Maksaminen julkaisemisesta
 

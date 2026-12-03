@@ -9,7 +9,9 @@ description: Cum se compară Farcaster, cu conturi onchain, chirie pentru stocar
 afara lui. Conturile, cheile de aplicație și plățile pentru stocare se află în contracte pe OP
 Mainnet, un layer 2 al Ethereum. Postările, numite casturi, împreună cu urmăririle și reacțiile, sunt
 mesaje semnate stocate de [Snapchain](https://snapchain.farcaster.xyz/), o rețea asemănătoare unui
-blockchain care a înlocuit în 2025 vechea rețea de Huburi a Farcaster.
+blockchain care a înlocuit în 2025 vechea rețea de Huburi a Farcaster. În octombrie 2026, Neynar
+[a transferat](https://farcaster.xyz/rish/0x5d479754) clientul Farcaster, depozitele protocolului și
+produsele conexe către Network School.
 
 ## Cum funcționează Farcaster
 
@@ -31,7 +33,7 @@ blockchain care a înlocuit în 2025 vechea rețea de Huburi a Farcaster.
   canal sunt date de protocol, dar metadatele canalului, urmăririle și moderarea sunt
   [stocate în client](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Citire.** Aplicațiile citesc printr-un nod Snapchain pe care îl rulează singure sau printr-un
-  furnizor administrat, de obicei Neynar.
+  furnizor administrat, cum ar fi Neynar.
 
 ## Unde diferă
 
@@ -39,12 +41,11 @@ blockchain care a înlocuit în 2025 vechea rețea de Huburi a Farcaster.
 
 Farcaster depinde de OP Mainnet pentru conturi și plăți, și de Snapchain, o rețea asemănătoare unui
 blockchain, pentru ordonarea tuturor datelor sociale. Setul de validatori Snapchain este
-permisionat. Whitepaperul său spune că cenzura devine dificilă la aproximativ zece validatori
-distribuiți global; în octombrie 2026,
-[lista de validatori](https://snapchain.farcaster.xyz/validators) era mai scurtă, iar majoritatea
-cheilor aparțineau Neynar, care a
-[achiziționat Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster) în ianuarie 2026.
-Bitsocial nu are lanț, validatori sau consens.
+permisionat: validatorii sunt chei de încredere listate într-un contract de registru de configurare
+pe Ethereum. Whitepaperul său spune că cenzura devine dificilă la aproximativ zece validatori
+distribuiți global; în decembrie 2026,
+[setul său de validatori](https://snapchain.farcaster.xyz/validators) avea șapte. Bitsocial nu are
+lanț, validatori sau consens.
 
 ### Plata pentru postare
 

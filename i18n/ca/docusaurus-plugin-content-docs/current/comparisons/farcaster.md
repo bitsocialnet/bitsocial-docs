@@ -10,7 +10,9 @@ socials fora. Els comptes, les claus d'aplicació i els pagaments d'emmagatzemat
 contractes d'OP Mainnet, una capa 2 d'Ethereum. Les publicacions, anomenades casts, juntament amb
 els seguiments i les reaccions, són missatges signats que emmagatzema
 [Snapchain](https://snapchain.farcaster.xyz/), una xarxa semblant a una cadena de blocs que el 2025
-va substituir l'antiga xarxa de Hubs de Farcaster.
+va substituir l'antiga xarxa de Hubs de Farcaster. L'octubre de 2026, Neynar
+[va transferir](https://farcaster.xyz/rish/0x5d479754) el client de Farcaster, els repositoris del
+protocol i els productes relacionats a Network School.
 
 ## Com funciona Farcaster
 
@@ -33,7 +35,7 @@ va substituir l'antiga xarxa de Hubs de Farcaster.
   d'un canal són dades del protocol, però les metadades, els seguiments i la moderació del canal
   [s'emmagatzemen al client](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Lectura.** Les aplicacions llegeixen a través d'un node de Snapchain propi o d'un proveïdor
-  gestionat, normalment Neynar.
+  gestionat, com ara Neynar.
 
 ## On es diferencien
 
@@ -41,12 +43,11 @@ va substituir l'antiga xarxa de Hubs de Farcaster.
 
 Farcaster depèn d'OP Mainnet per als comptes i els pagaments, i de Snapchain, una xarxa semblant a
 una cadena de blocs, per ordenar totes les dades socials. El conjunt de validadors de Snapchain és
-permissionat. El seu llibre blanc diu que la censura esdevé difícil amb uns deu validadors
-distribuïts globalment; l'octubre de 2026 la seva
-[llista de validadors](https://snapchain.farcaster.xyz/validators) era més petita, i la majoria de
-claus pertanyien a Neynar, que va
-[adquirir Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster) el gener de 2026.
-Bitsocial no té cadena, ni validadors, ni consens.
+permissionat: els validadors són claus de confiança que figuren en un contracte de registre de
+configuració a Ethereum. El seu llibre blanc diu que la censura esdevé difícil amb uns deu
+validadors distribuïts globalment; el desembre de 2026 el seu
+[conjunt de validadors](https://snapchain.farcaster.xyz/validators) en tenia set. Bitsocial no té
+cadena, ni validadors, ni consens.
 
 ### Pagar per publicar
 

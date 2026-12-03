@@ -9,7 +9,9 @@ description: Si krahasohet Farcaster, me llogari onchain, qira ruajtjeje dhe rrj
 jashtë tij. Llogaritë, çelësat e aplikacioneve dhe pagesat për ruajtjen ndodhen në kontrata në OP
 Mainnet, një layer 2 i Ethereum. Postimet, të quajtura cast, bashkë me ndjekjet dhe reagimet, janë
 mesazhe të nënshkruara që i ruan [Snapchain](https://snapchain.farcaster.xyz/), një rrjet i ngjashëm
-me blockchain që në vitin 2025 zëvendësoi rrjetin e mëparshëm Hub të Farcaster.
+me blockchain që në vitin 2025 zëvendësoi rrjetin e mëparshëm Hub të Farcaster. Në tetor 2026,
+Neynar [ia transferoi](https://farcaster.xyz/rish/0x5d479754) Network School klientin Farcaster,
+repozitorët e protokollit dhe produktet përkatëse.
 
 ## Si funksionon Farcaster
 
@@ -31,7 +33,7 @@ me blockchain që në vitin 2025 zëvendësoi rrjetin e mëparshëm Hub të Farc
   kanal janë të dhëna të protokollit, por meta të dhënat e kanaleve, ndjekjet dhe moderimi
   [ruhen në klient](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Leximi.** Aplikacionet lexojnë përmes një nyjeje Snapchain që e drejtojnë vetë ose përmes një
-  ofruesi të menaxhuar, zakonisht Neynar.
+  ofruesi të menaxhuar, si Neynar.
 
 ## Ku ndryshojnë
 
@@ -39,12 +41,11 @@ me blockchain që në vitin 2025 zëvendësoi rrjetin e mëparshëm Hub të Farc
 
 Farcaster varet nga OP Mainnet për llogaritë dhe pagesat, dhe nga Snapchain, një rrjet i ngjashëm me
 blockchain, për renditjen e të gjitha të dhënave sociale. Grupi i validatorëve të Snapchain është me
-leje (permissioned). Whitepaper-i i tij thotë se censura bëhet e vështirë me rreth dhjetë validatorë
-të shpërndarë globalisht; në tetor 2026
-[lista e validatorëve](https://snapchain.farcaster.xyz/validators) ishte më e vogël, dhe shumica e
-çelësave i përkisnin Neynar, e cila
-[bleu Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster) në janar 2026. Bitsocial nuk
-ka zinxhir, validatorë apo konsensus.
+leje (permissioned): validatorët janë çelësa të besuar të listuar në një kontratë regjistri
+konfigurimi në Ethereum. Whitepaper-i i tij thotë se censura bëhet e vështirë me rreth dhjetë
+validatorë të shpërndarë globalisht; në dhjetor 2026
+[grupi i tij i validatorëve](https://snapchain.farcaster.xyz/validators) kishte shtatë. Bitsocial
+nuk ka zinxhir, validatorë apo konsensus.
 
 ### Të paguash për të postuar
 

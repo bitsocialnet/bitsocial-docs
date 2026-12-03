@@ -10,7 +10,9 @@ sociales fuera de ella. Las cuentas, las claves de aplicación y los pagos de al
 contratos en OP Mainnet, una capa 2 de Ethereum. Las publicaciones, llamadas casts, junto con los
 seguimientos y las reacciones, son mensajes firmados que almacena
 [Snapchain](https://snapchain.farcaster.xyz/), una red similar a una blockchain que en 2025
-sustituyó a la anterior red de Hubs de Farcaster.
+sustituyó a la anterior red de Hubs de Farcaster. En octubre de 2026, Neynar
+[transfirió](https://farcaster.xyz/rish/0x5d479754) el cliente de Farcaster, los repositorios del
+protocolo y los productos relacionados a Network School.
 
 ## Cómo funciona Farcaster
 
@@ -35,7 +37,7 @@ sustituyó a la anterior red de Hubs de Farcaster.
   los canales
   [se almacenan en el cliente](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Lectura.** Las aplicaciones leen a través de un nodo de Snapchain propio o de un proveedor
-  gestionado, normalmente Neynar.
+  gestionado, como Neynar.
 
 ## En qué se diferencian
 
@@ -43,12 +45,11 @@ sustituyó a la anterior red de Hubs de Farcaster.
 
 Farcaster depende de OP Mainnet para las cuentas y los pagos, y de Snapchain, una red similar a una
 blockchain, para ordenar todos los datos sociales. El conjunto de validadores de Snapchain es de
-acceso restringido. Su libro blanco dice que la censura se vuelve difícil con unos diez validadores
-distribuidos por todo el mundo; en octubre de 2026 su
-[lista de validadores](https://snapchain.farcaster.xyz/validators) era menor, y la mayoría de las
-claves pertenecían a Neynar, que
-[adquirió Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster) en enero de 2026.
-Bitsocial no tiene cadena, validadores ni consenso.
+acceso restringido: los validadores son claves de confianza que figuran en un contrato de registro
+de configuración en Ethereum. Su libro blanco dice que la censura se vuelve difícil con unos diez
+validadores distribuidos por todo el mundo; en diciembre de 2026 su
+[conjunto de validadores](https://snapchain.farcaster.xyz/validators) tenía siete. Bitsocial no
+tiene cadena, validadores ni consenso.
 
 ### Pagar por publicar
 

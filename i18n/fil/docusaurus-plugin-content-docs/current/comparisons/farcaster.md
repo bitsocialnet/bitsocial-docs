@@ -10,6 +10,8 @@ social data sa labas nito. Nasa mga contract sa OP Mainnet, isang layer 2 ng Eth
 account, app key at bayad sa imbakan. Ang mga post, na tinatawag na cast, kasama ang mga follow at
 reaksyon, ay mga pirmadong mensaheng iniimbak ng [Snapchain](https://snapchain.farcaster.xyz/),
 isang network na kahawig ng blockchain na pumalit noong 2025 sa dating Hub network ng Farcaster.
+Noong Oktubre 2026, [inilipat](https://farcaster.xyz/rish/0x5d479754) ng Neynar ang Farcaster client,
+ang mga repository ng protocol at ang mga kaugnay na produkto sa Network School.
 
 ## Paano gumagana ang Farcaster
 
@@ -32,7 +34,7 @@ isang network na kahawig ng blockchain na pumalit noong 2025 sa dating Hub netwo
   Protocol data ang mga cast sa isang channel, ngunit ang metadata, mga follow at pagmo-moderate ng
   channel ay [nakaimbak sa client](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Pagbabasa.** Nagbabasa ang mga app sa pamamagitan ng isang Snapchain node na sila mismo ang
-  nagpapatakbo o ng isang managed provider, karaniwan ang Neynar.
+  nagpapatakbo o ng isang managed provider tulad ng Neynar.
 
 ## Saan sila nagkakaiba
 
@@ -40,12 +42,11 @@ isang network na kahawig ng blockchain na pumalit noong 2025 sa dating Hub netwo
 
 Nakadepende ang Farcaster sa OP Mainnet para sa mga account at bayad, at sa Snapchain, isang network
 na kahawig ng blockchain, para sa pagsasaayos ng lahat ng social data. Permissioned ang hanay ng mga
-validator ng Snapchain. Sinasabi ng whitepaper nito na nagiging mahirap ang censorship kapag may
-humigit-kumulang sampung validator na nakakalat sa buong mundo; noong Oktubre 2026, mas maliit doon
-ang [listahan ng mga validator](https://snapchain.farcaster.xyz/validators) nito, at karamihan sa
-mga key ay pag-aari ng Neynar, na
-[bumili sa Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster) noong Enero 2026.
-Walang chain, validator o consensus ang Bitsocial.
+validator ng Snapchain: ang mga validator ay mga pinagkakatiwalaang key na nakalista sa isang config
+registry contract sa Ethereum. Sinasabi ng whitepaper nito na nagiging mahirap ang censorship kapag
+may humigit-kumulang sampung validator na nakakalat sa buong mundo; noong Disyembre 2026, pito ang
+[hanay ng mga validator](https://snapchain.farcaster.xyz/validators) nito. Walang chain, validator o
+consensus ang Bitsocial.
 
 ### Pagbabayad para makapag-post
 

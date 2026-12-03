@@ -9,7 +9,9 @@ description: Hvordan Farcaster, med onchain-kontoer, lagringsleie og validatorne
 utenfor. Kontoer, appnøkler og lagringsbetalinger ligger i kontrakter på OP Mainnet, et lag
 2-nettverk for Ethereum. Innlegg, kalt casts, sammen med følginger og reaksjoner, er signerte
 meldinger som lagres av [Snapchain](https://snapchain.farcaster.xyz/), et blokkjedelignende nettverk
-som i 2025 erstattet Farcasters tidligere Hub-nettverk.
+som i 2025 erstattet Farcasters tidligere Hub-nettverk. I oktober 2026
+[overførte](https://farcaster.xyz/rish/0x5d479754) Neynar Farcaster-klienten, protokollrepositoriene
+og relaterte produkter til Network School.
 
 ## Hvordan Farcaster fungerer
 
@@ -29,7 +31,7 @@ som i 2025 erstattet Farcasters tidligere Hub-nettverk.
   protokolldata, men kanalmetadata, følginger og moderering
   [lagres i klienten](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Lesing.** Apper leser via en Snapchain-node de kjører selv, eller via en administrert
-  leverandør, vanligvis Neynar.
+  leverandør som Neynar.
 
 ## Hvor de skiller seg
 
@@ -37,10 +39,9 @@ som i 2025 erstattet Farcasters tidligere Hub-nettverk.
 
 Farcaster er avhengig av OP Mainnet for kontoer og betalinger, og av Snapchain, et
 blokkjedelignende nettverk, for å ordne alle sosiale data. Snapchains validatorsett er lukket
-(permissioned). Whitepaperen sier at sensur blir vanskelig med rundt ti globalt distribuerte
-validatorer; i oktober 2026 var [validatorlisten](https://snapchain.farcaster.xyz/validators)
-kortere, og de fleste nøklene tilhørte Neynar, som
-[kjøpte Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster) i januar 2026. Bitsocial
+(permissioned): validatorene er betrodde nøkler oppført i en konfigurasjonsregisterkontrakt på
+Ethereum. Whitepaperen sier at sensur blir vanskelig med rundt ti globalt distribuerte validatorer;
+i desember 2026 hadde [validatorsettet](https://snapchain.farcaster.xyz/validators) sju. Bitsocial
 har verken kjede, validatorer eller konsensus.
 
 ### Betale for å publisere

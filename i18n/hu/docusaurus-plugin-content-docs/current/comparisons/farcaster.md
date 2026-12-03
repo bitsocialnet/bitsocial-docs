@@ -10,7 +10,9 @@ azon kívül tárolja. A fiókok, az alkalmazáskulcsok és a tárhelyért jár�
 élnek az OP Mainneten, amely egy Ethereum 2. rétegbeli hálózat. A castoknak nevezett bejegyzéseket,
 valamint a követéseket és a reakciókat aláírt üzenetekként a
 [Snapchain](https://snapchain.farcaster.xyz/) tárolja; ez egy blokkláncszerű hálózat, amely 2025-ben
-váltotta fel a Farcaster korábbi Hub-hálózatát.
+váltotta fel a Farcaster korábbi Hub-hálózatát. 2026 októberében a Neynar
+[átadta](https://farcaster.xyz/rish/0x5d479754) a Farcaster-klienst, a protokoll repozitóriumait és
+a kapcsolódó termékeket a Network Schoolnak.
 
 ## Hogyan működik a Farcaster
 
@@ -32,7 +34,7 @@ váltotta fel a Farcaster korábbi Hub-hálózatát.
   közzétett castok protokolladatok, a csatornák metaadatait, követéseit és moderálását azonban
   [a kliens tárolja](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Olvasás.** Az alkalmazások egy saját üzemeltetésű Snapchain-csomóponton vagy egy menedzselt
-  szolgáltatón, általában a Neynaron keresztül olvasnak.
+  szolgáltatón, például a Neynaron keresztül olvasnak.
 
 ## Miben különböznek
 
@@ -40,12 +42,11 @@ váltotta fel a Farcaster korábbi Hub-hálózatát.
 
 A Farcaster a fiókok és a fizetések tekintetében az OP Mainnettől, az összes közösségi adat sorba
 rendezése tekintetében pedig a Snapchaintől, egy blokkláncszerű hálózattól függ. A Snapchain
-validátorköre engedélyhez kötött. A fehér könyve szerint a cenzúra nagyjából tíz, földrajzilag
-elosztott validátorral válik nehézzé; 2026 októberében a
-[validátorlistája](https://snapchain.farcaster.xyz/validators) ennél rövidebb volt, és a kulcsok
-többsége a Neynaré volt, amely 2026 januárjában
-[felvásárolta a Farcastert](https://neynar.com/blog/neynar-is-acquiring-farcaster). A Bitsocialban
-nincs lánc, nincsenek validátorok, és nincs konszenzus.
+validátorköre engedélyhez kötött: a validátorok megbízható kulcsok, amelyek egy Ethereumon lévő
+konfigurációs regiszterszerződésben szerepelnek. A fehér könyve szerint a cenzúra nagyjából tíz,
+földrajzilag elosztott validátorral válik nehézzé; 2026 decemberében a
+[validátorköre](https://snapchain.farcaster.xyz/validators) hét tagból állt. A Bitsocialban nincs
+lánc, nincsenek validátorok, és nincs konszenzus.
 
 ### Fizetés a közzétételért
 

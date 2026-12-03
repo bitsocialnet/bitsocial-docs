@@ -9,7 +9,9 @@ description: Perbandingan Farcaster, dengan akun onchain, sewa penyimpanan, dan 
 luarnya. Akun, kunci aplikasi, dan pembayaran penyimpanan berada di kontrak di OP Mainnet, sebuah
 layer 2 Ethereum. Postingan, yang disebut cast, beserta follow dan reaksi, adalah pesan bertanda
 tangan yang disimpan oleh [Snapchain](https://snapchain.farcaster.xyz/), jaringan mirip blockchain
-yang pada 2025 menggantikan jaringan Hub Farcaster sebelumnya.
+yang pada 2025 menggantikan jaringan Hub Farcaster sebelumnya. Pada Oktober 2026 Neynar
+[mengalihkan](https://farcaster.xyz/rish/0x5d479754) klien Farcaster, repositori protokol, dan
+produk terkait kepada Network School.
 
 ## Cara kerja Farcaster
 
@@ -31,19 +33,18 @@ yang pada 2025 menggantikan jaringan Hub Farcaster sebelumnya.
   adalah data protokol, tetapi metadata kanal, follow, dan moderasinya
   [disimpan di klien](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Membaca.** Aplikasi membaca melalui node Snapchain yang mereka jalankan sendiri atau melalui
-  penyedia terkelola, biasanya Neynar.
+  penyedia terkelola seperti Neynar.
 
 ## Letak perbedaannya
 
 ### Blockchain dan validator
 
 Farcaster bergantung pada OP Mainnet untuk akun dan pembayaran, serta pada Snapchain, jaringan mirip
-blockchain, untuk mengurutkan semua data sosial. Set validator Snapchain bersifat permissioned.
+blockchain, untuk mengurutkan semua data sosial. Set validator Snapchain bersifat permissioned:
+validator adalah kunci tepercaya yang tercantum di kontrak registri konfigurasi di Ethereum.
 Whitepaper-nya menyatakan bahwa sensor menjadi sulit dengan sekitar sepuluh validator yang tersebar
-secara global; pada Oktober 2026 [daftar validatornya](https://snapchain.farcaster.xyz/validators)
-lebih sedikit dari itu, dan sebagian besar kuncinya milik Neynar, yang
-[mengakuisisi Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster) pada Januari 2026.
-Bitsocial tidak punya rantai, validator, maupun konsensus.
+secara global; pada Desember 2026 [set validatornya](https://snapchain.farcaster.xyz/validators)
+beranggotakan tujuh. Bitsocial tidak punya rantai, validator, maupun konsensus.
 
 ### Membayar untuk memposting
 

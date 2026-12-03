@@ -9,7 +9,9 @@ description: Jak si Farcaster s účty na blockchainu, nájmem úložiště a s�
 Účty, aplikační klíče a platby za úložiště žijí v kontraktech na OP Mainnet, vrstvě 2 Etherea.
 Příspěvky, kterým se říká casty, spolu se sledováními a reakcemi jsou podepsané zprávy, které ukládá
 [Snapchain](https://snapchain.farcaster.xyz/), síť podobná blockchainu, jež v roce 2025 nahradila
-dřívější síť Hubů Farcasteru.
+dřívější síť Hubů Farcasteru. V říjnu 2026 firma Neynar
+[předala](https://farcaster.xyz/rish/0x5d479754) klienta Farcaster, repozitáře protokolu a
+související produkty organizaci Network School.
 
 ## Jak Farcaster funguje
 
@@ -30,19 +32,18 @@ dřívější síť Hubů Farcasteru.
   data protokolu, ale metadata kanálu, jeho sledování a moderování jsou
   [uložena v klientovi](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Čtení.** Aplikace čtou přes uzel Snapchain, který provozují samy, nebo přes spravovaného
-  poskytovatele, obvykle Neynar.
+  poskytovatele, například Neynar.
 
 ## V čem se liší
 
 ### Blockchainy a validátoři
 
 Farcaster závisí na OP Mainnet kvůli účtům a platbám a na Snapchainu, síti podobné blockchainu,
-kvůli řazení všech sociálních dat. Do sady validátorů Snapchainu se lze dostat jen se svolením. Jeho
+kvůli řazení všech sociálních dat. Do sady validátorů Snapchainu se lze dostat jen se svolením:
+validátoři jsou důvěryhodné klíče uvedené v kontraktu konfiguračního registru na Ethereu. Jeho
 whitepaper uvádí, že cenzura se stává obtížnou zhruba při deseti globálně rozmístěných validátorech;
-v říjnu 2026 byl jeho [seznam validátorů](https://snapchain.farcaster.xyz/validators) menší a
-většina klíčů patřila firmě Neynar, která
-[Farcaster koupila](https://neynar.com/blog/neynar-is-acquiring-farcaster) v lednu 2026. Bitsocial
-nemá žádný řetězec, validátory ani konsensus.
+v prosinci 2026 měla jeho [sada validátorů](https://snapchain.farcaster.xyz/validators) sedm členů.
+Bitsocial nemá žádný řetězec, validátory ani konsensus.
 
 ### Placení za publikování
 

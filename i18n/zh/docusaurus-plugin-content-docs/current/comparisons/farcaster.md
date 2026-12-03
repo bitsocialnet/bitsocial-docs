@@ -5,7 +5,7 @@ description: 拥有链上账号、存储租金和 Snapchain 验证者网络的 F
 
 # Bitsocial 与 Farcaster
 
-[Farcaster](https://docs.farcaster.xyz/) 把身份放在区块链上，把社交数据放在链下。账号、应用密钥和存储付款存放在 OP Mainnet 的合约中，OP Mainnet 是一条 Ethereum 二层网络。帖子（称为 cast）以及关注和回应，都是由 [Snapchain](https://snapchain.farcaster.xyz/) 存储的签名消息；Snapchain 是一个类区块链网络，于 2025 年取代了 Farcaster 早先的 Hub 网络。
+[Farcaster](https://docs.farcaster.xyz/) 把身份放在区块链上，把社交数据放在链下。账号、应用密钥和存储付款存放在 OP Mainnet 的合约中，OP Mainnet 是一条 Ethereum 二层网络。帖子（称为 cast）以及关注和回应，都是由 [Snapchain](https://snapchain.farcaster.xyz/) 存储的签名消息；Snapchain 是一个类区块链网络，于 2025 年取代了 Farcaster 早先的 Hub 网络。2026 年 10 月，Neynar 将 Farcaster 客户端、协议代码仓库及相关产品[移交](https://farcaster.xyz/rish/0x5d479754)给了 Network School。
 
 ## Farcaster 的工作原理
 
@@ -14,13 +14,13 @@ description: 拥有链上账号、存储租金和 Snapchain 验证者网络的 F
 - **Snapchain。** 验证者通过 Tendermint 式共识把消息排序成区块，每个全节点都保存整个网络的数据。据[节点指南](https://snapchain.farcaster.xyz/getting-started)，节点需要约 16 GB 内存和 2 TB 存储。
 - **名称。** 默认用户名称为 fname，免费，由 Farcaster 自己的名称服务器发放，该服务器[可以收回它们](https://docs.farcaster.xyz/learn/what-is-farcaster/usernames)。用户也可以改用在 Ethereum 上注册的 `.eth` 名称。
 - **频道。** 主题频道是 Farcaster 客户端的一项实验性功能。频道中的 cast 属于协议数据，但频道元数据、关注和审核都[存储在客户端中](https://docs.farcaster.xyz/learn/what-is-farcaster/channels)。
-- **读取。** 应用通过自己运行的 Snapchain 节点或托管服务商读取数据，通常是 Neynar。
+- **读取。** 应用通过自己运行的 Snapchain 节点或 Neynar 等托管服务商读取数据。
 
 ## 两者的区别
 
 ### 区块链与验证者
 
-Farcaster 的账号和付款依赖 OP Mainnet，所有社交数据的排序则依赖类区块链网络 Snapchain。Snapchain 的验证者集合是许可制的。其白皮书称，大约有十个分布在全球的验证者时，审查就会变得困难；2026 年 10 月，它的[验证者列表](https://snapchain.farcaster.xyz/validators)规模比这更小，而且多数密钥属于 Neynar，后者在 2026 年 1 月[收购了 Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster)。Bitsocial 没有链、验证者或共识。
+Farcaster 的账号和付款依赖 OP Mainnet，所有社交数据的排序则依赖类区块链网络 Snapchain。Snapchain 的验证者集合是许可制的：验证者是列在 Ethereum 上一个配置注册表合约中的受信任密钥。其白皮书称，大约有十个分布在全球的验证者时，审查就会变得困难；2026 年 12 月，它的[验证者集合](https://snapchain.farcaster.xyz/validators)有七个验证者。Bitsocial 没有链、验证者或共识。
 
 ### 为发帖付费
 

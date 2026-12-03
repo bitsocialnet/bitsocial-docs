@@ -9,7 +9,9 @@ description: Hoe Farcaster, met onchain accounts, opslaghuur en het validatornet
 Accounts, app-sleutels en opslagbetalingen staan in contracten op OP Mainnet, een layer 2 van
 Ethereum. Posts, casts genoemd, en ook follows en reacties zijn ondertekende berichten die worden
 opgeslagen door [Snapchain](https://snapchain.farcaster.xyz/), een blockchainachtig netwerk dat in
-2025 het eerdere Hub-netwerk van Farcaster verving.
+2025 het eerdere Hub-netwerk van Farcaster verving. In oktober 2026
+[droeg](https://farcaster.xyz/rish/0x5d479754) Neynar de Farcaster-client, de protocolrepository's
+en gerelateerde producten over aan Network School.
 
 ## Hoe Farcaster werkt
 
@@ -30,7 +32,7 @@ opgeslagen door [Snapchain](https://snapchain.farcaster.xyz/), een blockchainach
   kanaal zijn protocoldata, maar kanaalmetadata, follows en moderatie worden
   [in de client opgeslagen](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
 - **Lezen.** Apps lezen via een Snapchain-node die ze zelf draaien of via een beheerde provider,
-  meestal Neynar.
+  zoals Neynar.
 
 ## Waar ze verschillen
 
@@ -38,12 +40,10 @@ opgeslagen door [Snapchain](https://snapchain.farcaster.xyz/), een blockchainach
 
 Farcaster is afhankelijk van OP Mainnet voor accounts en betalingen, en van Snapchain, een
 blockchainachtig netwerk, voor het ordenen van alle sociale data. De validatorset van Snapchain is
-besloten (permissioned). Volgens de whitepaper wordt censuur moeilijk bij ongeveer tien wereldwijd
-verspreide validators; in oktober 2026 was de
-[validatorlijst](https://snapchain.farcaster.xyz/validators) kleiner, en de meeste sleutels waren van
-Neynar, dat Farcaster in januari 2026
-[overnam](https://neynar.com/blog/neynar-is-acquiring-farcaster). Bitsocial heeft geen chain,
-validators of consensus.
+besloten (permissioned): validators zijn vertrouwde sleutels die in een config-registercontract op
+Ethereum staan. Volgens de whitepaper wordt censuur moeilijk bij ongeveer tien wereldwijd verspreide
+validators; in december 2026 telde de [validatorset](https://snapchain.farcaster.xyz/validators) er
+zeven. Bitsocial heeft geen chain, validators of consensus.
 
 ### Betalen om te posten
 

@@ -9,7 +9,9 @@ description: How Farcaster, with onchain accounts, storage rent and the Snapchai
 Accounts, app keys and storage payments live in contracts on OP Mainnet, an Ethereum layer 2. Posts,
 called casts, along with follows and reactions, are signed messages stored by
 [Snapchain](https://snapchain.farcaster.xyz/), a blockchain-like network that replaced Farcaster's
-earlier Hub network in 2025.
+earlier Hub network in 2025. In October 2026 Neynar
+[transferred](https://farcaster.xyz/rish/0x5d479754) the Farcaster client, protocol repositories and
+related products to Network School.
 
 ## How Farcaster works
 
@@ -28,17 +30,18 @@ earlier Hub network in 2025.
 - **Channels.** Topic channels are an experimental feature of the Farcaster client. Casts in a
   channel are protocol data, but channel metadata, follows and moderation are
   [stored in the client](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
-- **Reading.** Apps read through a Snapchain node they run or a managed provider, usually Neynar.
+- **Reading.** Apps read through a Snapchain node they run or a managed provider such as Neynar.
 
 ## Where they differ
 
 ### Blockchains and validators
 
 Farcaster depends on OP Mainnet for accounts and payments, and on Snapchain, a blockchain-like
-network, for ordering all social data. Snapchain's validator set is permissioned. Its whitepaper says
-censorship becomes hard with about ten globally distributed validators; in October 2026 its
-[validator list](https://snapchain.farcaster.xyz/validators) was smaller, and most keys belonged to
-Neynar, which [acquired Farcaster](https://neynar.com/blog/neynar-is-acquiring-farcaster) in January 2026. Bitsocial has no chain, validators or consensus.
+network, for ordering all social data. Snapchain's validator set is permissioned: validators are trusted
+keys listed in a config registry contract on Ethereum. Its whitepaper says censorship becomes hard
+with about ten globally distributed validators; in December 2026 its
+[validator set](https://snapchain.farcaster.xyz/validators) had seven. Bitsocial has no chain,
+validators or consensus.
 
 ### Paying to post
 

@@ -9,7 +9,9 @@ description: 온체인 계정, 스토리지 임대료, Snapchain 검증자 네�
 둡니다. 계정, 앱 키, 스토리지 결제는 이더리움 레이어 2인 OP Mainnet의 컨트랙트에 있습니다.
 캐스트(cast)라고 부르는 게시물은 팔로우, 반응과 함께 서명된 메시지이며,
 [Snapchain](https://snapchain.farcaster.xyz/)이 저장합니다. Snapchain은 블록체인과 비슷한
-네트워크로, 2025년에 Farcaster의 기존 Hub 네트워크를 대체했습니다.
+네트워크로, 2025년에 Farcaster의 기존 Hub 네트워크를 대체했습니다. 2026년 10월 Neynar는 Farcaster
+클라이언트, 프로토콜 저장소, 관련 제품을 Network School에
+[이전](https://farcaster.xyz/rish/0x5d479754)했습니다.
 
 ## Farcaster의 동작 방식
 
@@ -28,19 +30,17 @@ description: 온체인 계정, 스토리지 임대료, Snapchain 검증자 네�
 - **채널.** 주제별 채널은 Farcaster 클라이언트의 실험적 기능입니다. 채널 안의 캐스트는 프로토콜
   데이터이지만, 채널 메타데이터, 팔로우, 모더레이션은
   [클라이언트에 저장됩니다](https://docs.farcaster.xyz/learn/what-is-farcaster/channels).
-- **읽기.** 앱은 직접 운영하는 Snapchain 노드나 관리형 공급자(보통 Neynar)를 통해 데이터를 읽습니다.
+- **읽기.** 앱은 직접 운영하는 Snapchain 노드나 Neynar 같은 관리형 공급자를 통해 데이터를 읽습니다.
 
 ## 차이점
 
 ### 블록체인과 검증자
 
 Farcaster는 계정과 결제를 OP Mainnet에, 모든 소셜 데이터의 순서 결정을 블록체인과 비슷한 네트워크인
-Snapchain에 의존합니다. Snapchain의 검증자 집합은 허가형입니다. 백서는 전 세계에 분산된 검증자가
-10개 정도 있으면 검열이 어려워진다고 하지만, 2026년 10월 기준
-[검증자 목록](https://snapchain.farcaster.xyz/validators)은 그보다 적었고 키 대부분은 Neynar의
-것이었습니다. Neynar는 2026년 1월
-[Farcaster를 인수](https://neynar.com/blog/neynar-is-acquiring-farcaster)했습니다. Bitsocial에는
-체인도, 검증자도, 합의도 없습니다.
+Snapchain에 의존합니다. Snapchain의 검증자 집합은 허가형으로, 검증자는 이더리움의 설정 레지스트리
+컨트랙트에 등록된 신뢰받는 키입니다. 백서는 전 세계에 분산된 검증자가 10개 정도 있으면 검열이
+어려워진다고 하지만, 2026년 12월 기준 [검증자 집합](https://snapchain.farcaster.xyz/validators)은
+7개였습니다. Bitsocial에는 체인도, 검증자도, 합의도 없습니다.
 
 ### 게시하려면 돈을 내야 한다
 

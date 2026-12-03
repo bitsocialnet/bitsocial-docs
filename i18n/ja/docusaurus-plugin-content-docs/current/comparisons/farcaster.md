@@ -5,7 +5,7 @@ description: オンチェーンのアカウント、ストレージ賃料、Snap
 
 # Bitsocial と Farcaster
 
-[Farcaster](https://docs.farcaster.xyz/) は、アイデンティティをブロックチェーン上に置き、ソーシャルデータはその外に置きます。アカウント、アプリキー、ストレージの支払いは、Ethereum のレイヤー 2 である OP Mainnet 上のコントラクトにあります。キャストと呼ばれる投稿は、フォローやリアクションと同様に署名付きのメッセージで、[Snapchain](https://snapchain.farcaster.xyz/) に保存されます。Snapchain はブロックチェーンに似たネットワークで、2025 年に Farcaster の以前の Hub ネットワークに取って代わりました。
+[Farcaster](https://docs.farcaster.xyz/) は、アイデンティティをブロックチェーン上に置き、ソーシャルデータはその外に置きます。アカウント、アプリキー、ストレージの支払いは、Ethereum のレイヤー 2 である OP Mainnet 上のコントラクトにあります。キャストと呼ばれる投稿は、フォローやリアクションと同様に署名付きのメッセージで、[Snapchain](https://snapchain.farcaster.xyz/) に保存されます。Snapchain はブロックチェーンに似たネットワークで、2025 年に Farcaster の以前の Hub ネットワークに取って代わりました。2026 年 10 月、Neynar は Farcaster クライアント、プロトコルのリポジトリ、関連プロダクトを Network School に [移管](https://farcaster.xyz/rish/0x5d479754) しました。
 
 ## Farcaster の仕組み
 
@@ -14,13 +14,13 @@ description: オンチェーンのアカウント、ストレージ賃料、Snap
 - **Snapchain。** バリデーターは Tendermint 型のコンセンサスでメッセージをブロックに並べ、すべてのフルノードがネットワーク全体のデータを保持します。[ノードガイド](https://snapchain.farcaster.xyz/getting-started) によれば、ノードには約 16 GB の RAM と 2 TB のストレージが必要です。
 - **名前。** fname と呼ばれるデフォルトのユーザー名は無料で、Farcaster 自身のネームサーバーが発行し、そのサーバーは [fname を取り消せます](https://docs.farcaster.xyz/learn/what-is-farcaster/usernames)。代わりに、Ethereum 上で登録した `.eth` 名を使うこともできます。
 - **チャンネル。** トピック別のチャンネルは、Farcaster クライアントの実験的な機能です。チャンネル内のキャストはプロトコルのデータですが、チャンネルのメタデータ、フォロー、モデレーションは [クライアントに保存されます](https://docs.farcaster.xyz/learn/what-is-farcaster/channels)。
-- **読み取り。** アプリは、自分で運用する Snapchain ノードか、マネージドプロバイダー (通常は Neynar) を通じて読み取ります。
+- **読み取り。** アプリは、自分で運用する Snapchain ノードか、Neynar などのマネージドプロバイダーを通じて読み取ります。
 
 ## どこが違うのか
 
 ### ブロックチェーンとバリデーター
 
-Farcaster は、アカウントと支払いを OP Mainnet に、すべてのソーシャルデータの順序付けをブロックチェーンに似たネットワークである Snapchain に依存しています。Snapchain のバリデーターセットは許可制です。ホワイトペーパーは、世界中に分散した約 10 のバリデーターがあれば検閲は難しくなると述べていますが、2026 年 10 月の時点で [バリデーター一覧](https://snapchain.farcaster.xyz/validators) はそれより少なく、鍵の大半は Neynar のものでした。Neynar は 2026 年 1 月に [Farcaster を買収](https://neynar.com/blog/neynar-is-acquiring-farcaster) しています。Bitsocial には、チェーンもバリデーターもコンセンサスもありません。
+Farcaster は、アカウントと支払いを OP Mainnet に、すべてのソーシャルデータの順序付けをブロックチェーンに似たネットワークである Snapchain に依存しています。Snapchain のバリデーターセットは許可制で、バリデーターは Ethereum 上の設定レジストリコントラクトに登録された信頼済みの鍵です。ホワイトペーパーは、世界中に分散した約 10 のバリデーターがあれば検閲は難しくなると述べていますが、2026 年 12 月の時点で [バリデーターセット](https://snapchain.farcaster.xyz/validators) は 7 つでした。Bitsocial には、チェーンもバリデーターもコンセンサスもありません。
 
 ### 投稿にお金を払う
 
