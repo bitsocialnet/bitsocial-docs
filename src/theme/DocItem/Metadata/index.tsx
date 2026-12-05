@@ -15,8 +15,9 @@ type JsonLdValue =
 
 const publisher = {
   "@type": "Organization",
-  name: "Bitsocial Forge, Inc.",
-  url: "https://bitsocialforge.com/",
+  "@id": "https://bitsocial.net/#organization",
+  name: "Bitsocial",
+  url: "https://bitsocial.net/",
   sameAs: ["https://github.com/bitsocialnet"],
 };
 

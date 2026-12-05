@@ -60,7 +60,7 @@
     "description": "The label of footer link with label=GitHub linking to https://github.com/bitsocialnet/bitsocial-docs"
   },
   "copyright": {
-    "message": "Децентрализация всех социальных сетей · © 2026 Bitsocial Forge, Inc.",
+    "message": "Децентрализация всех социальных сетей · © 2026 Bitsocial contributors",
     "description": "The footer copyright"
   }
 }

@@ -190,7 +190,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Decentralize All Social Media · © ${new Date().getFullYear()} Bitsocial Forge, Inc.`,
+      copyright: `Decentralize All Social Media · © ${new Date().getFullYear()} Bitsocial contributors`,
     },
     prism: {
       theme: prismThemes.github,
