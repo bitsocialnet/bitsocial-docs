@@ -84,6 +84,6 @@ alltid, och dess modereringsverktyg finns i varje app.
 | Communityer            | Lemmy-communityer som ligger på en enda instans                                              | Förstklassiga objekt vars nod accepterar eller avvisar inlägg                    |
 | Spamskydd              | Spärrar vid registrering, frekvensbegränsningar, rapporter och moderering                    | Varje communitys utmaning innan ett inlägg accepteras                            |
 | Moderering             | Serveradministratörer och community-moderatorer, lokalt på varje server                      | Communityägare modererar sin community; appar väljer vad de visar                |
-| Namn                   | Handles av typen `@user@domain` och `!community@domain`                                      | `.bso`- och `.eth`-namn som löses upp till nycklar                               |
+| Namn                   | Handles av typen `@user@domain` och `!community@domain`                                      | `.bso`-namn som löses upp till nycklar                                           |
 | Webbläsare             | Klient till användarens egen server                                                          | Peer-to-peer-nod i en vanlig webbläsarflik                                       |
 | Viktigaste avvägningen | Tillförlitlig historik och mogen moderering, men identitet och communityer tillhör en server | Ingen server eller domän behövs, men gammalt innehåll garanteras inte för alltid |

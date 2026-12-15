@@ -92,6 +92,6 @@ konsumenthårdvara.
 | Communityer            | Inga för offentliga inlägg ännu (tillkännagivna 2026)                                  | Förstklassiga objekt vars nod accepterar eller avvisar inlägg           |
 | Spamskydd              | Frekvensbegränsningar på servrar, automatisk upptäckt, etiketter, svarskontroller      | Varje communitys utmaning innan ett inlägg accepteras                   |
 | Moderering             | Kombinerbara etiketteringstjänster; Bluesky-appen tillämpar alltid Blueskys moderering | Communityägare modererar sin community; appar väljer vad de visar       |
-| Namn                   | DNS-handles som verifieras mot DID:en                                                  | `.bso`- och `.eth`-namn som löses upp till nycklar                      |
+| Namn                   | DNS-handles som verifieras mot DID:en                                                  | `.bso`-namn som löses upp till nycklar                                  |
 | Webbläsare             | HTTP-klient till en PDS och en AppView                                                 | Peer-to-peer-nod i en vanlig webbläsarflik                              |
 | Viktigaste avvägningen | Fullständiga globala trådar och sökning, men aggregeringen kräver tunga servrar        | Inget tungt globalt index, men ingen fullständig vy över hela nätverket |

@@ -79,6 +79,6 @@ in each app.
 | Communities         | Lemmy communities hosted on one instance                                                | First-class objects whose node accepts or rejects posts               |
 | Spam control        | Signup gates, rate limits, reports and moderation                                       | Each community's challenge before a post is accepted                  |
 | Moderation          | Server admins and community moderators, local to each server                            | Community owners moderate their community; apps choose what they show |
-| Names               | `@user@domain` and `!community@domain` handles                                          | `.bso` and `.eth` names that resolve to keys                          |
+| Names               | `@user@domain` and `!community@domain` handles                                          | `.bso` names that resolve to keys                                     |
 | Browser             | Client of the user's own server                                                         | Peer-to-peer node inside a normal browser tab                         |
 | Main tradeoff       | Reliable history and mature moderation, but identity and communities belong to a server | No server or domain needed, but old content is not guaranteed forever |

@@ -97,6 +97,6 @@ Varje inlägg är fortfarande signerat och innehållsadresserat; det som variera
 | Communityer            | Reläbaserade grupper (NIP-29)                                                                        | Förstklassiga objekt vars nod accepterar eller avvisar inlägg        |
 | Spamskydd              | Varje reläs policy: proof-of-work, autentisering, betalning, tillåtelselistor, frekvensbegränsningar | Varje communitys utmaning innan ett inlägg accepteras                |
 | Moderering             | Reläpolicyer, ignoreringslistor i klienter, etiketter och rapporter                                  | Communityägare modererar sin community; appar väljer vad de visar    |
-| Namn                   | Valfria `name@domain`-identifierare som kontrolleras över HTTPS                                      | `.bso`- och `.eth`-namn som löses upp till nycklar                   |
+| Namn                   | Valfria `name@domain`-identifierare som kontrolleras över HTTPS                                      | `.bso`-namn som löses upp till nycklar                               |
 | Webbläsare             | WebSocket-klient till reläer                                                                         | Peer-to-peer-nod i en vanlig webbläsarflik                           |
 | Viktigaste avvägningen | Portabel identitet och bred replikering, men tillgänglighet och policy beror på reläer               | Mindre reläberoende, men gammalt innehåll garanteras inte för alltid |

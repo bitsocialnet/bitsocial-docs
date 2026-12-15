@@ -111,7 +111,7 @@ Azimuth'u yöneten sözleşmeyi yükseltebilir. Aynı 256 galaksi eş keşfini v
 üstlenir; böylece sabit bir kimlik kümesi hem yönetişimi hem de ağın yönlendirmesinin bir kısmını
 taşır.
 
-Bitsocial kimlikleri kayıt gerektirmeyen anahtar çiftleridir. `.bso` ve `.eth` adları, bu
+Bitsocial kimlikleri kayıt gerektirmeyen anahtar çiftleridir. `.bso` adları, bu
 anahtarlara çözümlenen isteğe bağlı takma adlardır. Eş keşfi yalnızca sağlayıcı adreslerini döndüren
 HTTP yönlendiricileri üzerinden yapılır; herkes bir yönlendirici çalıştırabilir ve istemciler
 yapılandırmalarını değiştirerek yönlendirici değiştirebilir.

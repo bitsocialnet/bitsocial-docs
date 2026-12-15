@@ -96,6 +96,6 @@ maquinari de consum.
 | Comunitats                | Encara cap per a publicacions públiques (anunciades el 2026)                             | Objectes de primera classe el node dels quals accepta o rebutja publicacions             |
 | Control de l'spam         | Límits de freqüència als servidors, detecció automàtica, etiquetes, control de respostes | El repte de cada comunitat abans d'acceptar una publicació                               |
 | Moderació                 | Etiquetadors combinables; l'aplicació de Bluesky sempre aplica la moderació de Bluesky   | Els propietaris de cada comunitat la moderen; les aplicacions trien què mostren          |
-| Noms                      | Identificadors DNS verificats amb el DID                                                 | Noms `.bso` i `.eth` que es resolen en claus                                             |
+| Noms                      | Identificadors DNS verificats amb el DID                                                 | Noms `.bso` que es resolen en claus                                                      |
 | Navegador                 | Client HTTP d'un PDS i d'una AppView                                                     | Node peer-to-peer dins d'una pestanya normal del navegador                               |
 | Contrapartida principal   | Fils i cerca globals complets, però l'agregació requereix servidors potents              | Cap índex global pesant, però tampoc cap visió completa de tota la xarxa                 |

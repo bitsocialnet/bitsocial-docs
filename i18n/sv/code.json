@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Löser .bso-domännamn till publika nycklar via ENS TXT-poster, med cachning för Node och webbläsare.",
+    "message": "Läser textposten ”bitsocial” i .bso-registret för att hitta den publika nyckeln för ett namn.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

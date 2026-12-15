@@ -84,6 +84,6 @@ modereringsverktøyene ligger i hver enkelt app.
 | Fellesskap                   | Lemmy-fellesskap som ligger på én instans                                               | Førsteklasses objekter der noden godtar eller avviser innlegg                         |
 | Spamkontroll                 | Terskler ved registrering, frekvensgrenser, rapporteringer og moderering                | Hvert fellesskaps utfordring før et innlegg godtas                                    |
 | Moderering                   | Serveradministratorer og fellesskapsmoderatorer, lokalt for hver server                 | Fellesskapseiere modererer sitt fellesskap; apper velger hva de viser                 |
-| Navn                         | Handles på formen `@user@domain` og `!community@domain`                                 | `.bso`- og `.eth`-navn som peker til nøkler                                           |
+| Navn                         | Handles på formen `@user@domain` og `!community@domain`                                 | `.bso`-navn som peker til nøkler                                                      |
 | Nettleser                    | Klient for brukerens egen server                                                        | Peer-to-peer-node i en vanlig nettleserfane                                           |
 | Viktigste avveining          | Pålitelig historikk og moden moderering, men identitet og fellesskap tilhører en server | Ingen server eller domene nødvendig, men gammelt innhold er ikke garantert for alltid |

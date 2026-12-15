@@ -91,6 +91,6 @@ almindelig forbrugerhardware.
 | Fællesskaber         | Endnu ingen for offentlige indlæg (annonceret i 2026)                          | Førsteklasses objekter, hvis node accepterer eller afviser indlæg                 |
 | Spamkontrol          | Hastighedsgrænser på servere, automatisk detektion, etiketter, svarkontrol     | Hvert fællesskabs udfordring, før et indlæg accepteres                            |
 | Moderering           | Labelere, der kan kombineres; Bluesky-appen anvender altid Blueskys moderering | Fællesskabsejere modererer deres eget fællesskab; apps vælger, hvad de viser      |
-| Navne                | DNS-handles verificeret mod DID'en                                             | `.bso`- og `.eth`-navne, der oversættes til nøgler                                |
+| Navne                | DNS-handles verificeret mod DID'en                                             | `.bso`-navne, der oversættes til nøgler                                           |
 | Browser              | HTTP-klient til en PDS og en AppView                                           | Peer-to-peer-node i en almindelig browserfane                                     |
 | Vigtigste afvejning  | Komplette globale tråde og søgning, men aggregeringen kræver tunge servere     | Intet tungt globalt indeks, men heller intet komplet overblik over hele netværket |

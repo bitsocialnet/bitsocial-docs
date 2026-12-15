@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "नोड आणि ब्राउझरसाठी कॅशिंगसह, ENS TXT रेकॉर्डद्वारे सार्वजनिक की मध्ये .bso डोमेन नावांचे निराकरण करते.",
+    "message": "एखाद्या नावाची सार्वजनिक की शोधण्यासाठी .bso रजिस्ट्रीतील त्या नावाचा “bitsocial” मजकूर रेकॉर्ड वाचते.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

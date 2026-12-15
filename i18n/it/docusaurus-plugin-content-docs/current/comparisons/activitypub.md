@@ -85,6 +85,6 @@ app.
 | Comunità               | Comunità di Lemmy ospitate su un'unica istanza                                              | Oggetti di prima classe il cui nodo accetta o rifiuta i post                            |
 | Controllo dello spam   | Filtri all'iscrizione, limiti di frequenza, segnalazioni e moderazione                      | La sfida di ciascuna comunità prima che un post venga accettato                         |
 | Moderazione            | Amministratori dei server e moderatori delle comunità, locali a ciascun server              | I proprietari moderano la propria comunità; le app scelgono cosa mostrare               |
-| Nomi                   | Handle `@user@domain` e `!community@domain`                                                 | Nomi `.bso` e `.eth` che si risolvono in chiavi                                         |
+| Nomi                   | Handle `@user@domain` e `!community@domain`                                                 | Nomi `.bso` che si risolvono in chiavi                                                  |
 | Browser                | Client del server dell'utente                                                               | Nodo peer-to-peer dentro una normale scheda del browser                                 |
 | Compromesso principale | Cronologia affidabile e moderazione matura, ma identità e comunità appartengono a un server | Nessun server o dominio necessario, ma i vecchi contenuti non sono garantiti per sempre |

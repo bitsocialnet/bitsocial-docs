@@ -112,7 +112,7 @@ gestiscono anche la scoperta dei peer e l'inoltro, quindi un insieme fisso di id
 governance sia una parte dell'instradamento della rete.
 
 Le identità Bitsocial sono coppie di chiavi che non richiedono alcuna registrazione. I nomi `.bso`
-e `.eth` sono alias facoltativi che si risolvono in esse. La scoperta dei peer passa per router
+sono alias facoltativi che si risolvono in esse. La scoperta dei peer passa per router
 HTTP che restituiscono solo indirizzi dei fornitori; chiunque può gestirne uno, e i client possono
 cambiare router modificando la propria configurazione.
 

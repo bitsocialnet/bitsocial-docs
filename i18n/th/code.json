@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "แก้ไขชื่อโดเมน .bso ให้เป็นคีย์สาธารณะผ่านบันทึก ENS TXT พร้อมแคชสำหรับโหนดและเบราว์เซอร์",
+    "message": "อ่านระเบียนข้อความ “bitsocial” ในทะเบียน .bso เพื่อค้นหากุญแจสาธารณะที่เชื่อมโยงกับชื่อ",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

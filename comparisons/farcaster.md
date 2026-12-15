@@ -79,6 +79,6 @@ peer-to-peer node inside the tab. See [Browser Peer-to-Peer](/browser-p2p/).
 | Communities         | Experimental channels managed by the Farcaster client                     | First-class objects whose node accepts or rejects posts                            |
 | Spam control        | Storage rent and rate limits, plus app-level spam labels                  | Each community's challenge before a post is accepted                               |
 | Moderation          | Channel hosts in the client, app filters, validator-level censorship risk | Community owners moderate their community; apps choose what they show              |
-| Names               | Free fnames revocable by Farcaster, or `.eth` names                       | `.bso` and `.eth` names that resolve to keys                                       |
+| Names               | Free fnames revocable by Farcaster, or `.eth` names                       | `.bso` names that resolve to keys                                                  |
 | Browser             | HTTP client of a node or provider                                         | Peer-to-peer node inside a normal browser tab                                      |
 | Main tradeoff       | One consistent global dataset, but rent, chains and a small validator set | No fees or chains, but no global dataset and old content is not guaranteed forever |

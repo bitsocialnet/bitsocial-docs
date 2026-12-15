@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "ノードとブラウザーのキャッシュを使用して、ENS TXT レコードを介して .bso ドメイン名を公開キーに解決します。",
+    "message": ".bso レジストリの「bitsocial」テキストレコードを読み取り、名前に対応する公開鍵を取得します。",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

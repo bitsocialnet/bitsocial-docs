@@ -113,8 +113,8 @@ Ethereum veröffentlicht, und der Galactic Senate kann den Contract upgraden, de
 Dieselben 256 Galaxien übernehmen auch Peer-Discovery und Weiterleitung, sodass eine feste Menge von
 Identitäten sowohl die Governance als auch einen Teil des Routings im Netzwerk trägt.
 
-Bitsocial-Identitäten sind Schlüsselpaare, die keine Registrierung brauchen. `.bso`- und
-`.eth`-Namen sind optionale Aliasse, die zu ihnen auflösen. Die Peer-Discovery läuft über
+Bitsocial-Identitäten sind Schlüsselpaare, die keine Registrierung brauchen.
+`.bso`-Namen sind optionale Aliasse, die zu ihnen auflösen. Die Peer-Discovery läuft über
 HTTP-Router, die nur Provider-Adressen zurückgeben; jeder kann einen betreiben, und Clients können
 den Router wechseln, indem sie ihre Konfiguration ändern.
 

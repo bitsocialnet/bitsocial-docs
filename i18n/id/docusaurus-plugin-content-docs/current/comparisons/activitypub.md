@@ -87,6 +87,6 @@ selamanya, dan alat moderasinya ada di masing-masing aplikasi.
 | Komunitas                    | Komunitas Lemmy yang ditampung di satu instance                                   | Objek kelas satu yang node-nya menerima atau menolak postingan                      |
 | Pengendalian spam            | Penyaringan pendaftaran, batas laju, laporan, dan moderasi                        | Tantangan masing-masing komunitas sebelum sebuah postingan diterima                 |
 | Moderasi                     | Admin server dan moderator komunitas, lokal di setiap server                      | Pemilik komunitas memoderasi komunitasnya; aplikasi memilih apa yang ditampilkan    |
-| Nama                         | Handle `@user@domain` dan `!community@domain`                                     | Nama `.bso` dan `.eth` yang diresolusi menjadi kunci                                |
+| Nama                         | Handle `@user@domain` dan `!community@domain`                                     | Nama `.bso` yang diresolusi menjadi kunci                                           |
 | Browser                      | Klien bagi server milik pengguna                                                  | Node peer-to-peer di dalam tab browser biasa                                        |
 | Konsekuensi utama            | Riwayat andal dan moderasi matang, tetapi identitas dan komunitas dimiliki server | Tidak perlu server atau domain, tetapi konten lama tidak dijamin tersedia selamanya |

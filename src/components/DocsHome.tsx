@@ -285,7 +285,7 @@ const infrastructureCards = [
     ),
     body: tr(
       "docs.home.infrastructure.card.bso.body",
-      "Resolves .bso domain names to public keys via ENS TXT records, with caching for Node and browser.",
+      "Reads the “bitsocial” text record in the .bso registry to find the public key for a name.",
       "Infrastructure card description for BSO Resolver.",
     ),
   },

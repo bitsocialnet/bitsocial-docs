@@ -90,6 +90,6 @@ běží na běžném spotřebitelském hardwaru.
 | Komunity                   | Pro veřejné příspěvky zatím žádné (oznámeny v roce 2026)                             | Plnohodnotné objekty, jejichž uzel přijímá nebo odmítá příspěvky       |
 | Ochrana proti spamu        | Limity frekvence na serverech, automatická detekce, štítky, kontrola odpovědí        | Výzva dané komunity, než je příspěvek přijat                           |
 | Moderování                 | Kombinovatelné označovací služby; aplikace Bluesky vždy uplatňuje moderování Bluesky | Vlastníci komunit moderují svou komunitu; aplikace si volí, co zobrazí |
-| Jména                      | DNS handly ověřované vůči DID                                                        | Jména `.bso` a `.eth`, která se překládají na klíče                    |
+| Jména                      | DNS handly ověřované vůči DID                                                        | Jména `.bso`, která se překládají na klíče                             |
 | Prohlížeč                  | HTTP klient PDS a AppView                                                            | Peer-to-peer uzel v běžné záložce prohlížeče                           |
 | Hlavní kompromis           | Úplná globální vlákna a vyhledávání, ale agregace vyžaduje výkonné servery           | Žádný těžký globální index, ale ani úplný pohled na celou síť          |

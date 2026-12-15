@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "通过 ENS TXT 记录将 .bso 域名解析为公钥，并为节点和浏览器提供缓存。",
+    "message": "读取 .bso 注册表中的“bitsocial”文本记录，查找名称对应的公钥。",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

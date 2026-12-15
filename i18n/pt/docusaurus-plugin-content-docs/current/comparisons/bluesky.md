@@ -93,6 +93,6 @@ de comunidade roda em hardware doméstico.
 | Comunidades             | Nenhuma para posts públicos ainda (anunciadas em 2026)                                | Objetos de primeira classe cujo nó aceita ou rejeita posts                        |
 | Controle de spam        | Limites de taxa nos servidores, detecção automatizada, rótulos, controle de respostas | O desafio de cada comunidade antes de um post ser aceito                          |
 | Moderação               | Rotuladores empilháveis; o app Bluesky sempre aplica a moderação do Bluesky           | Donos de comunidades moderam a própria comunidade; os apps escolhem o que mostram |
-| Nomes                   | Handles DNS verificados em relação ao DID                                             | Nomes `.bso` e `.eth` que resolvem para chaves                                    |
+| Nomes                   | Handles DNS verificados em relação ao DID                                             | Nomes `.bso` que resolvem para chaves                                             |
 | Navegador               | Cliente HTTP de um PDS e de um AppView                                                | Nó peer-to-peer dentro de uma aba comum do navegador                              |
 | Contrapartida principal | Threads e busca globais completas, mas a agregação exige servidores pesados           | Sem índice global pesado, mas também sem uma visão completa de toda a rede        |

@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Przekształca nazwy domen .bso w klucze publiczne za pośrednictwem rekordów ENS TXT, z buforowaniem dla węzła i przeglądarki.",
+    "message": "Odczytuje rekord tekstowy „bitsocial” w rejestrze .bso, aby znaleźć klucz publiczny przypisany do nazwy.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

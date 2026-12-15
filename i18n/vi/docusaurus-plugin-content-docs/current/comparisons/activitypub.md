@@ -85,6 +85,6 @@ và công cụ kiểm duyệt của nó nằm trong từng ứng dụng.
 | Cộng đồng                     | Cộng đồng Lemmy được lưu trữ trên một instance                                                     | Đối tượng hạng nhất có nút tự chấp nhận hoặc từ chối bài đăng                   |
 | Kiểm soát spam                | Rào cản khi đăng ký, giới hạn tốc độ, báo cáo và kiểm duyệt                                        | Thử thách của từng cộng đồng trước khi bài đăng được chấp nhận                  |
 | Kiểm duyệt                    | Quản trị viên máy chủ và người kiểm duyệt cộng đồng, cục bộ ở từng máy chủ                         | Chủ cộng đồng kiểm duyệt cộng đồng của mình; ứng dụng tự chọn nội dung hiển thị |
-| Tên                           | Handle `@user@domain` và `!community@domain`                                                       | Tên `.bso` và `.eth` phân giải ra khóa                                          |
+| Tên                           | Handle `@user@domain` và `!community@domain`                                                       | Tên `.bso` phân giải ra khóa                                                    |
 | Trình duyệt                   | Client của máy chủ riêng của người dùng                                                            | Nút ngang hàng ngay trong một tab trình duyệt bình thường                       |
 | Đánh đổi chính                | Lịch sử đáng tin cậy và kiểm duyệt trưởng thành, nhưng danh tính và cộng đồng thuộc về một máy chủ | Không cần máy chủ hay tên miền, nhưng nội dung cũ không được bảo đảm mãi mãi    |

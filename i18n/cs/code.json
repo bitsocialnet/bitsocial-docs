@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Překládá názvy domén .bso na veřejné klíče prostřednictvím záznamů ENS TXT s ukládáním do mezipaměti pro uzel a prohlížeč.",
+    "message": "Ve jmenném registru .bso čte textový záznam „bitsocial“ a získá z něj veřejný klíč daného jména.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

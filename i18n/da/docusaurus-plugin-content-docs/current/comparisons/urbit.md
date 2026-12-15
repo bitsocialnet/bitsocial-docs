@@ -106,7 +106,7 @@ Senate kan opgradere den kontrakt, der styrer Azimuth. De samme 256 galakser st�
 peer-opdagelse og videresendelse, så et fast sæt identiteter bærer både styringen og en del af
 netværkets routing.
 
-Bitsocial-identiteter er nøglepar, der ikke kræver nogen registrering. `.bso`- og `.eth`-navne er
+Bitsocial-identiteter er nøglepar, der ikke kræver nogen registrering. `.bso`-navne er
 valgfrie aliasser, der oversættes til dem. Peer-opdagelse går gennem HTTP-routere, som kun
 returnerer udbyderadresser; alle kan køre en, og klienter kan skifte router ved at ændre deres
 konfiguration.

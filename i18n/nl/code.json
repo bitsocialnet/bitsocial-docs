@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Zet .bso-domeinnamen om in publieke sleutels via ENS TXT-records, met caching voor Node en browser.",
+    "message": "Leest het tekstrecord ‘bitsocial’ in het .bso-register om de publieke sleutel bij een naam te vinden.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

@@ -88,6 +88,6 @@ på forbrukermaskinvare.
 | Fellesskap                   | Ingen for offentlige innlegg ennå (kunngjort i 2026)                        | Førsteklasses objekter der noden godtar eller avviser innlegg                     |
 | Spamkontroll                 | Frekvensgrenser på servere, automatisk deteksjon, merkelapper, svarkontroll | Hvert fellesskaps utfordring før et innlegg godtas                                |
 | Moderering                   | Stablebare labelere; Bluesky-appen bruker alltid Blueskys moderering        | Fellesskapseiere modererer sitt fellesskap; apper velger hva de viser             |
-| Navn                         | DNS-handles verifisert mot DID-en                                           | `.bso`- og `.eth`-navn som peker til nøkler                                       |
+| Navn                         | DNS-handles verifisert mot DID-en                                           | `.bso`-navn som peker til nøkler                                                  |
 | Nettleser                    | HTTP-klient for en PDS og en AppView                                        | Peer-to-peer-node i en vanlig nettleserfane                                       |
 | Viktigste avveining          | Komplette globale tråder og søk, men aggregeringen krever tunge servere     | Ingen tung global indeks, men heller ingen komplett oversikt over hele nettverket |

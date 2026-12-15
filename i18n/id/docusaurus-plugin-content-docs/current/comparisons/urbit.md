@@ -110,7 +110,7 @@ bisa meningkatkan kontrak yang mengatur Azimuth. 256 galaksi yang sama juga mena
 dan penerusan paket, sehingga satu set identitas yang tetap memikul tata kelola sekaligus sebagian
 routing jaringan.
 
-Identitas Bitsocial adalah pasangan kunci yang tidak memerlukan pendaftaran. Nama `.bso` dan `.eth`
+Identitas Bitsocial adalah pasangan kunci yang tidak memerlukan pendaftaran. Nama `.bso`
 adalah alias opsional yang diresolusi menjadi pasangan kunci tersebut. Penemuan peer berjalan
 melalui router HTTP yang hanya mengembalikan alamat penyedia; siapa pun bisa menjalankannya, dan
 klien bisa berganti router dengan mengubah konfigurasinya.

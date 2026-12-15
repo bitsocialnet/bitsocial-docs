@@ -95,6 +95,6 @@ Bitsocial uchovává nejnovější stav komunity a nezaručuje, že starý obsah
 | Komunity                   | Skupiny hostované na relayích (NIP-29)                                                          | Plnohodnotné objekty, jejichž uzel přijímá nebo odmítá příspěvky       |
 | Ochrana proti spamu        | Pravidla každé relaye: proof-of-work, autentizace, platba, seznamy povolených, limity frekvence | Výzva dané komunity, než je příspěvek přijat                           |
 | Moderování                 | Pravidla relayí, seznamy ztlumených účtů v klientech, štítky a nahlášení                        | Vlastníci komunit moderují svou komunitu; aplikace si volí, co zobrazí |
-| Jména                      | Volitelné identifikátory `name@domain` ověřované přes HTTPS                                     | Jména `.bso` a `.eth`, která se překládají na klíče                    |
+| Jména                      | Volitelné identifikátory `name@domain` ověřované přes HTTPS                                     | Jména `.bso`, která se překládají na klíče                             |
 | Prohlížeč                  | WebSocket klient relayí                                                                         | Peer-to-peer uzel v běžné záložce prohlížeče                           |
 | Hlavní kompromis           | Přenositelná identita a široká replikace, ale dostupnost a pravidla závislé na relayích         | Menší závislost na relayích, ale starý obsah není zaručen navždy       |

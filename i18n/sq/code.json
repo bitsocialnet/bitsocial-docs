@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Zgjidh emrat e domeneve .bso te çelësat publikë nëpërmjet të dhënave ENS TXT, me caching për Node dhe shfletues.",
+    "message": "Lexon regjistrimin tekstual «bitsocial» në regjistrin .bso për të gjetur çelësin publik që i përket një emri.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

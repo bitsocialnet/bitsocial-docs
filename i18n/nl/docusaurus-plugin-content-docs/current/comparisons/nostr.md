@@ -98,6 +98,6 @@ hoe lang ze blijven bestaan](/content-persistence/).
 | Communities            | Groepen die op relays worden gehost (NIP-29)                                                      | Volwaardige objecten waarvan de node posts accepteert of weigert               |
 | Spambestrijding        | Het beleid van elke relay: proof-of-work, authenticatie, betaling, allowlists, rate limits        | De challenge van elke community voordat een post wordt geaccepteerd            |
 | Moderatie              | Relaybeleid, mutelijsten in clients, labels en meldingen                                          | Community-eigenaren modereren hun community; apps kiezen wat ze tonen          |
-| Namen                  | Optionele identifiers in de vorm `name@domain`, gecontroleerd via HTTPS                           | `.bso`- en `.eth`-namen die naar sleutels verwijzen                            |
+| Namen                  | Optionele identifiers in de vorm `name@domain`, gecontroleerd via HTTPS                           | `.bso`-namen die naar sleutels verwijzen                                       |
 | Browser                | WebSocket-client van relays                                                                       | Peer-to-peer-node in een gewoon browsertabblad                                 |
 | Belangrijkste afweging | Overdraagbare identiteit en brede replicatie, maar beschikbaarheid en beleid hangen af van relays | Minder afhankelijk van relays, maar oude inhoud is niet voor altijd verzekerd  |

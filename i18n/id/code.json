@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Menyelesaikan nama domain .bso menjadi kunci publik melalui data TXT ENS, dengan cache untuk Node dan browser.",
+    "message": "Membaca rekaman teks “bitsocial” di registri .bso untuk menemukan kunci publik yang terkait dengan suatu nama.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Phân giải tên miền .bso thành khóa công khai thông qua bản ghi ENS TXT, với bộ nhớ đệm cho Nút và trình duyệt.",
+    "message": "Đọc bản ghi văn bản “bitsocial” trong sổ đăng ký .bso để tìm khóa công khai tương ứng với một tên.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

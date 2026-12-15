@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Rezolvă numele de domenii .bso în chei publice prin înregistrările ENS TXT, cu stocare în cache pentru Node și browser.",
+    "message": "Citește înregistrarea de tip text „bitsocial” din registrul .bso pentru a găsi cheia publică asociată unui nume.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

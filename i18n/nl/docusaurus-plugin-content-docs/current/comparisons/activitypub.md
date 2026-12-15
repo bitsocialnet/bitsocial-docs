@@ -86,6 +86,6 @@ niet voor altijd, en de moderatietools zitten in elke afzonderlijke app.
 | Communities            | Lemmy-communities die op één instance worden gehost                                                  | Volwaardige objecten waarvan de node posts accepteert of weigert               |
 | Spambestrijding        | Drempels bij aanmelding, rate limits, meldingen en moderatie                                         | De challenge van elke community voordat een post wordt geaccepteerd            |
 | Moderatie              | Serverbeheerders en communitymoderators, lokaal per server                                           | Community-eigenaren modereren hun community; apps kiezen wat ze tonen          |
-| Namen                  | Handles in de vorm `@user@domain` en `!community@domain`                                             | `.bso`- en `.eth`-namen die naar sleutels verwijzen                            |
+| Namen                  | Handles in de vorm `@user@domain` en `!community@domain`                                             | `.bso`-namen die naar sleutels verwijzen                                       |
 | Browser                | Client van de eigen server van de gebruiker                                                          | Peer-to-peer-node in een gewoon browsertabblad                                 |
 | Belangrijkste afweging | Betrouwbare geschiedenis en volwassen moderatie, maar identiteit en communities horen bij een server | Geen server of domein nodig, maar oude inhoud is niet voor altijd verzekerd    |

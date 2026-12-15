@@ -95,6 +95,6 @@ komunitas berjalan di perangkat keras konsumen.
 | Komunitas                    | Belum ada untuk postingan publik (diumumkan pada 2026)                          | Objek kelas satu yang node-nya menerima atau menolak postingan                   |
 | Pengendalian spam            | Batas laju server, deteksi otomatis, label, kontrol balasan                     | Tantangan masing-masing komunitas sebelum sebuah postingan diterima              |
 | Moderasi                     | Labeler yang bisa ditumpuk; aplikasi Bluesky selalu menerapkan moderasi Bluesky | Pemilik komunitas memoderasi komunitasnya; aplikasi memilih apa yang ditampilkan |
-| Nama                         | Handle DNS yang diverifikasi terhadap DID                                       | Nama `.bso` dan `.eth` yang diresolusi menjadi kunci                             |
+| Nama                         | Handle DNS yang diverifikasi terhadap DID                                       | Nama `.bso` yang diresolusi menjadi kunci                                        |
 | Browser                      | Klien HTTP bagi PDS dan AppView                                                 | Node peer-to-peer di dalam tab browser biasa                                     |
 | Konsekuensi utama            | Utas dan pencarian global yang lengkap, tetapi agregasinya butuh server berat   | Tanpa indeks global yang berat, tetapi tanpa tampilan lengkap seluruh jaringan   |

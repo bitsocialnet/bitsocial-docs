@@ -82,6 +82,6 @@ moderační nástroje jsou v jednotlivých aplikacích.
 | Komunity                   | Komunity v Lemmy hostované na jedné instanci                                    | Plnohodnotné objekty, jejichž uzel přijímá nebo odmítá příspěvky       |
 | Ochrana proti spamu        | Hlídání registrací, limity frekvence, nahlášení a moderování                    | Výzva dané komunity, než je příspěvek přijat                           |
 | Moderování                 | Administrátoři serverů a moderátoři komunit, místně na každém serveru           | Vlastníci komunit moderují svou komunitu; aplikace si volí, co zobrazí |
-| Jména                      | Handly `@user@domain` a `!community@domain`                                     | Jména `.bso` a `.eth`, která se překládají na klíče                    |
+| Jména                      | Handly `@user@domain` a `!community@domain`                                     | Jména `.bso`, která se překládají na klíče                             |
 | Prohlížeč                  | Klient vlastního serveru uživatele                                              | Peer-to-peer uzel v běžné záložce prohlížeče                           |
 | Hlavní kompromis           | Spolehlivá historie a vyzrálé moderování, ale identita a komunity patří serveru | Není potřeba server ani doména, ale starý obsah není zaručen navždy    |

@@ -83,6 +83,6 @@ evigt, og dets modereringsværktøjer ligger i de enkelte apps.
 | Fællesskaber         | Lemmy-fællesskaber hostet på én instans                                                  | Førsteklasses objekter, hvis node accepterer eller afviser indlæg                     |
 | Spamkontrol          | Begrænsning af tilmeldinger, hastighedsgrænser, anmeldelser og moderering                | Hvert fællesskabs udfordring, før et indlæg accepteres                                |
 | Moderering           | Serveradministratorer og fællesskabsmoderatorer, lokalt på hver server                   | Fællesskabsejere modererer deres eget fællesskab; apps vælger, hvad de viser          |
-| Navne                | `@user@domain`- og `!community@domain`-handles                                           | `.bso`- og `.eth`-navne, der oversættes til nøgler                                    |
+| Navne                | `@user@domain`- og `!community@domain`-handles                                           | `.bso`-navne, der oversættes til nøgler                                               |
 | Browser              | Klient til brugerens egen server                                                         | Peer-to-peer-node i en almindelig browserfane                                         |
 | Vigtigste afvejning  | Pålidelig historik og moden moderering, men identitet og fællesskaber tilhører en server | Ingen server eller domæne nødvendig, men gammelt indhold er ikke garanteret for evigt |

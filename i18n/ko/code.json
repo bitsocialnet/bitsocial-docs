@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "노드 및 브라우저에 대한 캐싱을 사용하여 ENS TXT 레코드를 통해 .bso 도메인 이름을 공개 키로 확인합니다.",
+    "message": ".bso 레지스트리에서 ‘bitsocial’ 텍스트 레코드를 읽어 이름에 해당하는 공개 키를 찾습니다.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

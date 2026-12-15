@@ -95,6 +95,6 @@ replikoida, ja yhteisösolmu toimii kuluttajalaitteistolla.
 | Yhteisöt                | Julkisille julkaisuille ei vielä yhtään (julkistettu 2026)                                  | Ensiluokkaiset objektit, joiden solmu hyväksyy tai hylkää julkaisut                   |
 | Roskapostin torjunta    | Palvelinten nopeusrajoitukset, automaattinen tunnistus, merkinnät, vastausten rajaus        | Kunkin yhteisön haaste ennen kuin julkaisu hyväksytään                                |
 | Moderointi              | Yhdisteltävät merkintäpalvelut; Bluesky-sovellus soveltaa aina Blueskyn moderointia         | Yhteisöjen omistajat moderoivat yhteisöään; sovellukset valitsevat, mitä ne näyttävät |
-| Nimet                   | DNS-käyttäjätunnukset, jotka varmennetaan DID:tä vasten                                     | `.bso`- ja `.eth`-nimet, jotka ratkeavat avaimiksi                                    |
+| Nimet                   | DNS-käyttäjätunnukset, jotka varmennetaan DID:tä vasten                                     | `.bso`-nimet, jotka ratkeavat avaimiksi                                               |
 | Selain                  | PDS:n ja AppView'n HTTP-asiakas                                                             | Vertaisverkkosolmu tavallisessa selainvälilehdessä                                    |
 | Tärkein kompromissi     | Täydelliset globaalit keskusteluketjut ja haku, mutta kokoaminen vaatii raskaita palvelimia | Ei raskasta globaalia indeksiä, mutta ei myöskään täydellistä koko verkon näkymää     |

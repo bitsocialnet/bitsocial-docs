@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Επιλύει τα ονόματα τομέα .bso σε δημόσια κλειδιά μέσω εγγραφών ENS TXT, με προσωρινή αποθήκευση για Node και πρόγραμμα περιήγησης.",
+    "message": "Διαβάζει την εγγραφή κειμένου «bitsocial» στο μητρώο .bso για να βρει το δημόσιο κλειδί που αντιστοιχεί σε ένα όνομα.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

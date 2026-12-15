@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "నోడ్ మరియు బ్రౌజర్ కోసం కాషింగ్‌తో .bso డొమైన్ పేర్లను ENS TXT రికార్డ్‌ల ద్వారా పబ్లిక్ కీలకు పరిష్కరిస్తుంది.",
+    "message": "ఒక పేరుకు సంబంధించిన పబ్లిక్ కీని కనుగొనడానికి .bso రిజిస్ట్రీలోని ఆ పేరు యొక్క “bitsocial” టెక్స్ట్ రికార్డును చదువుతుంది.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

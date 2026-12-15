@@ -96,6 +96,6 @@ de varer](/content-persistence/).
 | Fellesskap                   | Relébaserte grupper (NIP-29)                                                                   | Førsteklasses objekter der noden godtar eller avviser innlegg                  |
 | Spamkontroll                 | Hvert relés policy: proof-of-work, autentisering, betaling, tillatelseslister, frekvensgrenser | Hvert fellesskaps utfordring før et innlegg godtas                             |
 | Moderering                   | Relépolicyer, lister over dempede kontoer i klienter, merkelapper og rapporteringer            | Fellesskapseiere modererer sitt fellesskap; apper velger hva de viser          |
-| Navn                         | Valgfrie identifikatorer på formen `name@domain`, kontrollert over HTTPS                       | `.bso`- og `.eth`-navn som peker til nøkler                                    |
+| Navn                         | Valgfrie identifikatorer på formen `name@domain`, kontrollert over HTTPS                       | `.bso`-navn som peker til nøkler                                               |
 | Nettleser                    | WebSocket-klient for reléer                                                                    | Peer-to-peer-node i en vanlig nettleserfane                                    |
 | Viktigste avveining          | Flyttbar identitet og bred replikering, men tilgjengelighet og regler avhenger av reléene      | Mindre avhengighet av reléer, men gammelt innhold er ikke garantert for alltid |

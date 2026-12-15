@@ -97,6 +97,6 @@ permanecem](/content-persistence/).
 | Comunidades             | Grupos hospedados em relays (NIP-29)                                                                     | Objetos de primeira classe cujo nó aceita ou rejeita posts                        |
 | Controle de spam        | Política de cada relay: prova de trabalho, autenticação, pagamento, listas de permissão, limites de taxa | O desafio de cada comunidade antes de um post ser aceito                          |
 | Moderação               | Políticas dos relays, listas de silenciamento nos clientes, rótulos e denúncias                          | Donos de comunidades moderam a própria comunidade; os apps escolhem o que mostram |
-| Nomes                   | Identificadores opcionais no formato `name@domain`, verificados via HTTPS                                | Nomes `.bso` e `.eth` que resolvem para chaves                                    |
+| Nomes                   | Identificadores opcionais no formato `name@domain`, verificados via HTTPS                                | Nomes `.bso` que resolvem para chaves                                             |
 | Navegador               | Cliente WebSocket de relays                                                                              | Nó peer-to-peer dentro de uma aba comum do navegador                              |
 | Contrapartida principal | Identidade portátil e ampla replicação, mas disponibilidade e política dependentes dos relays            | Menos dependência de relays, mas o conteúdo antigo não é garantido para sempre    |

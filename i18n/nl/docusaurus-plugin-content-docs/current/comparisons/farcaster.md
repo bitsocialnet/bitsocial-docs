@@ -81,6 +81,6 @@ peer-to-peer-node in het tabblad draaien. Zie [Peer-to-peer in de browser](/brow
 | Communities            | Experimentele kanalen die door de Farcaster-client worden beheerd              | Volwaardige objecten waarvan de node posts accepteert of weigert                              |
 | Spambestrijding        | Opslaghuur en rate limits, plus spamlabels op appniveau                        | De challenge van elke community voordat een post wordt geaccepteerd                           |
 | Moderatie              | Kanaalhosts in de client, appfilters, risico op censuur op validatorniveau     | Community-eigenaren modereren hun community; apps kiezen wat ze tonen                         |
-| Namen                  | Gratis fnames die Farcaster kan intrekken, of `.eth`-namen                     | `.bso`- en `.eth`-namen die naar sleutels verwijzen                                           |
+| Namen                  | Gratis fnames die Farcaster kan intrekken, of `.eth`-namen                     | `.bso`-namen die naar sleutels verwijzen                                                      |
 | Browser                | HTTP-client van een node of provider                                           | Peer-to-peer-node in een gewoon browsertabblad                                                |
 | Belangrijkste afweging | Eén consistente globale dataset, maar huur, chains en een kleine validatorset  | Geen kosten of chains, maar geen globale dataset en oude inhoud is niet voor altijd verzekerd |

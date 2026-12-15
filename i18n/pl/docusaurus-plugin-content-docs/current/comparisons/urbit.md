@@ -111,7 +111,7 @@ zaktualizować kontrakt, który zarządza Azimuth. Te same 256 galaktyk zajmuje 
 peerów i przekazywaniem pakietów, więc stały zbiór tożsamości odpowiada zarówno za zarządzanie, jak
 i za część routingu w sieci.
 
-Tożsamości Bitsocial to pary kluczy, które nie wymagają rejestracji. Nazwy `.bso` i `.eth` są
+Tożsamości Bitsocial to pary kluczy, które nie wymagają rejestracji. Nazwy `.bso` są
 opcjonalnymi aliasami, które na nie wskazują. Wykrywanie peerów odbywa się przez routery HTTP, które
 zwracają jedynie adresy dostawców; każdy może uruchomić taki router, a klienci mogą przejść na inny
 router, zmieniając swoją konfigurację.

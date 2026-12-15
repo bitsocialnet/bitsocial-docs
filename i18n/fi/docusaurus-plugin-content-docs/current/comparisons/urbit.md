@@ -111,7 +111,7 @@ erinä, ja Galactic Senate voi päivittää sopimuksen, joka hallitsee Azimuthia
 hoitavat myös vertaisten löytämisen ja liikenteen välittämisen, joten kiinteä identiteettijoukko
 kantaa sekä hallinnon että osan verkon reitityksestä.
 
-Bitsocial-identiteetit ovat avainpareja, jotka eivät vaadi rekisteröintiä. `.bso`- ja `.eth`-nimet
+Bitsocial-identiteetit ovat avainpareja, jotka eivät vaadi rekisteröintiä. `.bso`-nimet
 ovat valinnaisia aliaksia, jotka ratkeavat näiksi avainpareiksi. Vertaisten löytäminen kulkee
 HTTP-reitittimien kautta, jotka palauttavat vain tarjoajien osoitteet; kuka tahansa voi ajaa
 sellaista, ja asiakkaat voivat vaihtaa reititintä muuttamalla asetuksiaan.

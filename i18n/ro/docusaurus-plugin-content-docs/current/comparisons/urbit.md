@@ -109,7 +109,7 @@ Galactic Senate poate actualiza contractul care guvernează Azimuth. Aceleași 2
 și de descoperirea peerilor și de retransmitere, așa că un set fix de identități poartă atât
 guvernanța, cât și o parte din rutarea rețelei.
 
-Identitățile Bitsocial sunt perechi de chei care nu necesită înregistrare. Numele `.bso` și `.eth`
+Identitățile Bitsocial sunt perechi de chei care nu necesită înregistrare. Numele `.bso`
 sunt aliasuri opționale care se rezolvă în ele. Descoperirea peerilor trece prin routere HTTP care
 returnează doar adresele furnizorilor; oricine poate rula un astfel de router, iar clienții pot
 schimba routerul modificându-și configurația.

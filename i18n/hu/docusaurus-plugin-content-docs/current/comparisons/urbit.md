@@ -113,7 +113,7 @@ Ethereumon, a Galactic Senate pedig frissítheti az Azimuthot irányító szerz�
 galaxis végzi a társak megtalálását és a forgalom továbbítását is, így egy rögzített identitáskör
 hordozza egyszerre az irányítást és a hálózati útválasztás egy részét.
 
-A Bitsocial-identitások regisztrációt nem igénylő kulcspárok. A `.bso` és `.eth` nevek opcionális
+A Bitsocial-identitások regisztrációt nem igénylő kulcspárok. A `.bso` nevek opcionális
 álnevek, amelyek ezekre oldódnak fel. A társak megtalálása HTTP-útválasztókon keresztül történik,
 amelyek csak szolgáltatói címeket adnak vissza; bárki futtathat ilyet, és a kliensek a
 konfigurációjuk módosításával válthatnak útválasztót.

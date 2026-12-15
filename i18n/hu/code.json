@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "A .bso tartományneveket nyilvános kulcsokká oldja fel ENS TXT rekordokon keresztül, gyorsítótárazással a csomóponthoz és a böngészőhöz.",
+    "message": "A .bso névregiszter „bitsocial” szöveges rekordjából olvassa ki a névhez tartozó nyilvános kulcsot.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

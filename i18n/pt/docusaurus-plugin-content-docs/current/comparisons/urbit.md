@@ -108,7 +108,7 @@ Galactic Senate pode atualizar o contrato que governa o Azimuth. As mesmas 256 g
 cuidam da descoberta de peers e da retransmissão, então um conjunto fixo de identidades carrega
 tanto a governança quanto parte do roteamento da rede.
 
-As identidades do Bitsocial são pares de chaves que não exigem registro. Os nomes `.bso` e `.eth`
+As identidades do Bitsocial são pares de chaves que não exigem registro. Os nomes `.bso`
 são apelidos opcionais que resolvem para elas. A descoberta de peers passa por roteadores HTTP que
 só retornam endereços de provedores; qualquer pessoa pode rodar um, e os clientes podem trocar de
 roteador mudando sua configuração.
