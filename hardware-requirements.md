@@ -100,8 +100,9 @@ Pi 5.
 ## Operating system
 
 - 64-bit Linux, macOS or Windows. On a Raspberry Pi, use the 64-bit Raspberry Pi OS.
-- `bitsocial-cli` installs with npm and needs Node.js 22.19 or later. Its Docker image is published
-  for `linux/amd64` and `linux/arm64`. See [Bitsocial CLI](/developer-tools/cli/).
+- To install `bitsocial-cli` with npm, use [a supported Node.js version](https://github.com/bitsocialnet/bitsocial-cli#readme)
+  (22.23.5 or later in 22.x, 24.22.3 or later in 24.x, or 26.13.1 and above).
+  The Docker image supports `linux/amd64` and `linux/arm64`. See [Bitsocial CLI](/developer-tools/cli/).
 
 ## Profiles and desktop apps
 
