@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Düğüm ve tarayıcı için önbelleğe alma ile .bso alan adlarını ENS TXT kayıtları aracılığıyla genel anahtarlara dönüştürür.",
+    "message": "Bir ada karşılık gelen açık anahtarı bulmak için .bso kayıt defterindeki “bitsocial” metin kaydını okur.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

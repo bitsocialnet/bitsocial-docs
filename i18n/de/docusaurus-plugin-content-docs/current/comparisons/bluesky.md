@@ -95,6 +95,6 @@ Community-Node läuft auf Consumer-Hardware.
 | Communities            | Für öffentliche Beiträge noch keine (2026 angekündigt)                              | Vollwertige Objekte, deren Node Beiträge annimmt oder ablehnt                      |
 | Spam-Abwehr            | Server-Ratenlimits, automatische Erkennung, Labels, Antwortkontrollen               | Die Challenge der jeweiligen Community, bevor ein Beitrag angenommen wird          |
 | Moderation             | Kombinierbare Labeler; die Bluesky-App wendet immer Blueskys Moderation an          | Community-Eigentümer moderieren ihre Community; Apps entscheiden, was sie anzeigen |
-| Namen                  | DNS-Handles, gegen die DID verifiziert                                              | `.bso`- und `.eth`-Namen, die zu Schlüsseln auflösen                               |
+| Namen                  | DNS-Handles, gegen die DID verifiziert                                              | `.bso`-Namen, die zu Schlüsseln auflösen                                           |
 | Browser                | HTTP-Client eines PDS und eines AppView                                             | Peer-to-Peer-Node in einem normalen Browser-Tab                                    |
 | Wichtigster Kompromiss | Vollständige globale Threads und Suche, aber die Aggregation braucht schwere Server | Kein schwerer globaler Index, aber keine vollständige netzwerkweite Sicht          |

@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "نوڈ اور براؤزر کے لیے کیشنگ کے ساتھ، ENS TXT ریکارڈز کے ذریعے .bso ڈومین ناموں کو عوامی کلیدوں میں حل کرتا ہے۔",
+    "message": "کسی نام کی عوامی کلید تلاش کرنے کے لیے ‎.bso رجسٹری میں اس نام کا «bitsocial» ٹیکسٹ ریکارڈ پڑھتا ہے۔",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

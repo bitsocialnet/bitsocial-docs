@@ -94,6 +94,6 @@ consumentenhardware.
 | Communities            | Nog geen voor openbare posts (aangekondigd in 2026)                             | Volwaardige objecten waarvan de node posts accepteert of weigert                |
 | Spambestrijding        | Rate limits op servers, automatische detectie, labels, controle over reacties   | De challenge van elke community voordat een post wordt geaccepteerd             |
 | Moderatie              | Stapelbare labelers; de Bluesky-app past altijd de moderatie van Bluesky toe    | Community-eigenaren modereren hun community; apps kiezen wat ze tonen           |
-| Namen                  | DNS-handles die tegen de DID worden geverifieerd                                | `.bso`- en `.eth`-namen die naar sleutels verwijzen                             |
+| Namen                  | DNS-handles die tegen de DID worden geverifieerd                                | `.bso`-namen die naar sleutels verwijzen                                        |
 | Browser                | HTTP-client van een PDS en een AppView                                          | Peer-to-peer-node in een gewoon browsertabblad                                  |
 | Belangrijkste afweging | Volledige globale threads en zoekfunctie, maar aggregatie vereist zware servers | Geen zware globale index, maar ook geen volledig overzicht van het hele netwerk |

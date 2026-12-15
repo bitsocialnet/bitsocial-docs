@@ -100,6 +100,6 @@ află postările și cât timp rămân disponibile](/content-persistence/).
 | Comunități             | Grupuri găzduite pe relee (NIP-29)                                                                | Obiecte de prim rang, al căror nod acceptă sau respinge postări                      |
 | Controlul spamului     | Politica fiecărui releu: proof-of-work, autentificare, plată, liste de permisiuni, limite de rată | Provocarea fiecărei comunități, înainte ca o postare să fie acceptată                |
 | Moderare               | Politicile releelor, liste de conturi ignorate în clienți, etichete și raportări                  | Proprietarii comunităților își moderează comunitatea; aplicațiile aleg ce afișează   |
-| Nume                   | Identificatori opționali de forma `name@domain`, verificați prin HTTPS                            | Nume `.bso` și `.eth` care se rezolvă în chei                                        |
+| Nume                   | Identificatori opționali de forma `name@domain`, verificați prin HTTPS                            | Nume `.bso` care se rezolvă în chei                                                  |
 | Browser                | Client WebSocket al releelor                                                                      | Nod peer-to-peer într-o filă obișnuită de browser                                    |
 | Compromisul principal  | Identitate portabilă și replicare largă, dar disponibilitate și politici dependente de relee      | Dependență mai mică de relee, dar conținutul vechi nu este garantat pentru totdeauna |

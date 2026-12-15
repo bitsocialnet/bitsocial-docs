@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "नोड और ब्राउज़र के लिए कैशिंग के साथ, ENS TXT रिकॉर्ड के माध्यम से .bso डोमेन नामों को सार्वजनिक कुंजी में हल करता है।",
+    "message": "किसी नाम की सार्वजनिक कुंजी खोजने के लिए .bso रजिस्ट्री में उस नाम का “bitsocial” टेक्स्ट रिकॉर्ड पढ़ता है।",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

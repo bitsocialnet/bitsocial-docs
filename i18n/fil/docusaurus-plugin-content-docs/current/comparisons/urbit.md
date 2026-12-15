@@ -122,7 +122,7 @@ sa pag-relay, kaya iisang nakapirming hanay ng mga identity ang nagdadala kapwa 
 bahagi ng routing ng network.
 
 Mga keypair na hindi kailangang irehistro ang mga identity sa Bitsocial. Ang mga pangalang `.bso`
-at `.eth` ay mga opsyonal na alias na nireresolba sa mga ito. Dumadaan ang paghahanap ng mga peer
+ay mga opsyonal na alias na nireresolba sa mga ito. Dumadaan ang paghahanap ng mga peer
 sa mga HTTP router na nagbabalik lamang ng mga address ng provider; maaaring magpatakbo ng isa ang
 sinuman, at maaaring magpalit ng router ang mga kliyente sa pamamagitan ng pagbabago ng kanilang
 configuration.

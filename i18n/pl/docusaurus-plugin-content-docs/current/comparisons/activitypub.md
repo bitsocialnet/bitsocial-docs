@@ -86,6 +86,6 @@ narzędzia moderacyjne znajdują się w poszczególnych aplikacjach.
 | Społeczności             | Społeczności Lemmy hostowane na jednej instancji                                         | Pełnoprawne obiekty, których węzeł przyjmuje lub odrzuca posty                        |
 | Ochrona przed spamem     | Bariery przy rejestracji, limity częstotliwości, zgłoszenia i moderacja                  | Wyzwanie danej społeczności przed przyjęciem posta                                    |
 | Moderacja                | Administratorzy serwerów i moderatorzy społeczności, lokalnie na każdym serwerze         | Właściciele społeczności moderują swoją społeczność; aplikacje wybierają, co pokazują |
-| Nazwy                    | Handle `@user@domain` i `!community@domain`                                              | Nazwy `.bso` i `.eth` wskazujące na klucze                                            |
+| Nazwy                    | Handle `@user@domain` i `!community@domain`                                              | Nazwy `.bso` wskazujące na klucze                                                     |
 | Przeglądarka             | Klient serwera użytkownika                                                               | Węzeł peer-to-peer w zwykłej karcie przeglądarki                                      |
 | Główny kompromis         | Niezawodna historia i dojrzała moderacja, ale tożsamość i społeczności należą do serwera | Nie trzeba serwera ani domeny, ale stare treści nie są gwarantowane na zawsze         |

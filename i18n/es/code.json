@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Resuelve nombres de dominio .bso en claves públicas a través de registros TXT de ENS, con almacenamiento en caché para Node y navegador.",
+    "message": "Lee el registro de texto «bitsocial» en el registro de nombres .bso para obtener la clave pública asociada a un nombre.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

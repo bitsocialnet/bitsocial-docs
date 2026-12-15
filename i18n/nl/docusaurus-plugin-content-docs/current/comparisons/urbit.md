@@ -109,7 +109,7 @@ en de Galactic Senate kan het contract upgraden dat Azimuth bestuurt. Dezelfde 2
 zorgen ook voor het vinden van peers en het doorsturen van pakketten, zodat een vaste groep
 identiteiten zowel de governance als een deel van de routering van het netwerk draagt.
 
-Bitsocial-identiteiten zijn sleutelparen waarvoor geen registratie nodig is. `.bso`- en `.eth`-namen
+Bitsocial-identiteiten zijn sleutelparen waarvoor geen registratie nodig is. `.bso`-namen
 zijn optionele aliassen die ernaar verwijzen. Peers worden gevonden via HTTP-routers die alleen
 adressen van aanbieders teruggeven; iedereen kan zo'n router draaien, en clients kunnen van router
 wisselen door hun configuratie aan te passen.

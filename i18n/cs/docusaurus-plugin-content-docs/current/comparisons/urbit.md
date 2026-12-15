@@ -103,7 +103,7 @@ klíče na vrstvě 1, transakce vrstvy 2 se publikují na Ethereum v dávkách a
 upgradovat kontrakt, který Azimuth řídí. Stejných 256 galaxií se navíc stará o vyhledávání peerů a
 přeposílání, takže pevná sada identit nese jak správu, tak část směrování v síti.
 
-Identity v Bitsocialu jsou páry klíčů, které nepotřebují žádnou registraci. Jména `.bso` a `.eth`
+Identity v Bitsocialu jsou páry klíčů, které nepotřebují žádnou registraci. Jména `.bso`
 jsou volitelné aliasy, které se na ně překládají. Vyhledávání peerů probíhá přes HTTP routery, které
 vracejí jen adresy poskytovatelů; provozovat router může kdokoli a klienti mohou router vyměnit
 změnou své konfigurace.

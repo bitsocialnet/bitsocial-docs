@@ -563,7 +563,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "নোড এবং ব্রাউজারের জন্য ক্যাশিং সহ ENS TXT রেকর্ডের মাধ্যমে পাবলিক কীগুলিতে .bso ডোমেন নামগুলি সমাধান করে৷",
+    "message": "কোনো নামের পাবলিক কী খুঁজতে .bso রেজিস্ট্রিতে সেই নামের “bitsocial” টেক্সট রেকর্ড পড়ে।",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

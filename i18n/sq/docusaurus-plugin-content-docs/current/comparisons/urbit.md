@@ -113,7 +113,7 @@ Senate mund ta përmirësojë kontratën që qeveris Azimuth-in. Të njëjtat 25
 gjithashtu me zbulimin e homologëve dhe përcjelljen e paketave, kështu që një grup i fiksuar
 identitetesh mbart si qeverisjen, ashtu edhe një pjesë të rrugëzimit të rrjetit.
 
-Identitetet e Bitsocial janë çifte çelësash që nuk kërkojnë regjistrim. Emrat `.bso` dhe `.eth` janë
+Identitetet e Bitsocial janë çifte çelësash që nuk kërkojnë regjistrim. Emrat `.bso` janë
 pseudonime opsionale që zgjidhen në to. Zbulimi i homologëve kalon përmes ruterëve HTTP që kthejnë
 vetëm adresat e ofruesve; kushdo mund të mbajë një ruter të tillë, dhe klientët mund të ndërrojnë
 ruter duke ndryshuar konfigurimin e tyre.

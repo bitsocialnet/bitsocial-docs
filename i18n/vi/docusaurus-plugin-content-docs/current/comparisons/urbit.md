@@ -106,7 +106,7 @@ mạng ở layer 1, các giao dịch layer 2 được đăng lên Ethereum theo 
 cấp hợp đồng chi phối Azimuth. Chính 256 thiên hà đó cũng đảm nhận việc khám phá peer và chuyển
 tiếp, nên một tập danh tính cố định gánh cả việc quản trị lẫn một phần định tuyến của mạng.
 
-Danh tính Bitsocial là các cặp khóa không cần đăng ký. Tên `.bso` và `.eth` là các bí danh tùy chọn
+Danh tính Bitsocial là các cặp khóa không cần đăng ký. Tên `.bso` là các bí danh tùy chọn
 phân giải ra các khóa đó. Việc khám phá peer đi qua các router HTTP chỉ trả về địa chỉ của nhà cung
 cấp; ai cũng có thể chạy một router, và client có thể đổi router bằng cách thay đổi cấu hình.
 

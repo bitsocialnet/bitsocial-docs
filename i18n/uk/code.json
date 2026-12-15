@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Перетворює доменні імена .bso у відкриті ключі за допомогою записів ENS TXT із кешуванням для Node і браузера.",
+    "message": "Читає текстовий запис «bitsocial» у реєстрі .bso, щоб знайти відкритий ключ, пов’язаний з іменем.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

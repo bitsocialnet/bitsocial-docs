@@ -84,6 +84,6 @@ storage. Bitsocial has no global index to replicate, and a community node runs o
 | Communities         | None for public posts yet (announced in 2026)                           | First-class objects whose node accepts or rejects posts               |
 | Spam control        | Server rate limits, automated detection, labels, reply controls         | Each community's challenge before a post is accepted                  |
 | Moderation          | Stackable labelers; the Bluesky app always applies Bluesky's moderation | Community owners moderate their community; apps choose what they show |
-| Names               | DNS handles verified against the DID                                    | `.bso` and `.eth` names that resolve to keys                          |
+| Names               | DNS handles verified against the DID                                    | `.bso` names that resolve to keys                                     |
 | Browser             | HTTP client of a PDS and an AppView                                     | Peer-to-peer node inside a normal browser tab                         |
 | Main tradeoff       | Complete global threads and search, but aggregation needs heavy servers | No heavy global index, but no complete network-wide view              |

@@ -96,6 +96,6 @@ Bitsocial bevarer fællesskabets seneste tilstand og garanterer ikke gammelt ind
 | Fællesskaber         | Relæhostede grupper (NIP-29)                                                                        | Førsteklasses objekter, hvis node accepterer eller afviser indlæg            |
 | Spamkontrol          | Hvert relæs politik: proof-of-work, autentificering, betaling, tilladelseslister, hastighedsgrænser | Hvert fællesskabs udfordring, før et indlæg accepteres                       |
 | Moderering           | Relæpolitikker, mute-lister i klienter, etiketter og anmeldelser                                    | Fællesskabsejere modererer deres eget fællesskab; apps vælger, hvad de viser |
-| Navne                | Valgfrie `name@domain`-identifikatorer kontrolleret over HTTPS                                      | `.bso`- og `.eth`-navne, der oversættes til nøgler                           |
+| Navne                | Valgfrie `name@domain`-identifikatorer kontrolleret over HTTPS                                      | `.bso`-navne, der oversættes til nøgler                                      |
 | Browser              | WebSocket-klient til relæer                                                                         | Peer-to-peer-node i en almindelig browserfane                                |
 | Vigtigste afvejning  | Flytbar identitet og bred replikering, men relæafhængig tilgængelighed og politik                   | Mindre relæafhængighed, men gammelt indhold er ikke garanteret for evigt     |

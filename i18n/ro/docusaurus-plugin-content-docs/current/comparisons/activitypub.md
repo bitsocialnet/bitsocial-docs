@@ -86,6 +86,6 @@ vechi pentru totdeauna, iar instrumentele sale de moderare se află în fiecare 
 | Comunități             | Comunități Lemmy găzduite pe o singură instanță                                        | Obiecte de prim rang, al căror nod acceptă sau respinge postări                           |
 | Controlul spamului     | Bariere la înregistrare, limite de rată, raportări și moderare                         | Provocarea fiecărei comunități, înainte ca o postare să fie acceptată                     |
 | Moderare               | Administratorii serverelor și moderatorii comunităților, local pe fiecare server       | Proprietarii comunităților își moderează comunitatea; aplicațiile aleg ce afișează        |
-| Nume                   | Handle-uri `@user@domain` și `!community@domain`                                       | Nume `.bso` și `.eth` care se rezolvă în chei                                             |
+| Nume                   | Handle-uri `@user@domain` și `!community@domain`                                       | Nume `.bso` care se rezolvă în chei                                                       |
 | Browser                | Client al serverului propriu al utilizatorului                                         | Nod peer-to-peer într-o filă obișnuită de browser                                         |
 | Compromisul principal  | Istoric fiabil și moderare matură, dar identitatea și comunitățile aparțin unui server | Nu e nevoie de server sau domeniu, dar conținutul vechi nu este garantat pentru totdeauna |

@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "نام دامنه .bso را به کلیدهای عمومی از طریق سوابق ENS TXT، با کش برای Node و مرورگر حل می کند.",
+    "message": "برای یافتن کلید عمومی یک نام، رکورد متنی «bitsocial» آن را از رجیستری ‎.bso می‌خواند.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

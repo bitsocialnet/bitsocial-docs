@@ -113,8 +113,8 @@ Galactic Senate puede actualizar el contrato que gobierna Azimuth. Esas mismas 2
 se encargan del descubrimiento de pares y de la retransmisión, de modo que un conjunto fijo de
 identidades sostiene tanto la gobernanza como parte del enrutamiento de la red.
 
-Las identidades de Bitsocial son pares de claves que no necesitan registro. Los nombres `.bso` y
-`.eth` son alias opcionales que se resuelven en ellas. El descubrimiento de pares pasa por
+Las identidades de Bitsocial son pares de claves que no necesitan registro. Los nombres `.bso`
+son alias opcionales que se resuelven en ellas. El descubrimiento de pares pasa por
 enrutadores HTTP que solo devuelven direcciones de proveedores; cualquiera puede ejecutar uno, y los
 clientes pueden cambiar de enrutador modificando su configuración.
 

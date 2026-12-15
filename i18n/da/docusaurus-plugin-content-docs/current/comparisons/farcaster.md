@@ -81,6 +81,6 @@ køre en peer-to-peer-node i fanen. Se [Peer-to-peer i browseren](/browser-p2p/)
 | Fællesskaber         | Eksperimentelle kanaler styret af Farcaster-klienten                    | Førsteklasses objekter, hvis node accepterer eller afviser indlæg                                     |
 | Spamkontrol          | Lagerleje og hastighedsgrænser plus spametiketter på appniveau          | Hvert fællesskabs udfordring, før et indlæg accepteres                                                |
 | Moderering           | Kanalværter i klienten, appfiltre, censurrisiko på validatorniveau      | Fællesskabsejere modererer deres eget fællesskab; apps vælger, hvad de viser                          |
-| Navne                | Gratis fnames, som Farcaster kan tilbagekalde, eller `.eth`-navne       | `.bso`- og `.eth`-navne, der oversættes til nøgler                                                    |
+| Navne                | Gratis fnames, som Farcaster kan tilbagekalde, eller `.eth`-navne       | `.bso`-navne, der oversættes til nøgler                                                               |
 | Browser              | HTTP-klient til en node eller udbyder                                   | Peer-to-peer-node i en almindelig browserfane                                                         |
 | Vigtigste afvejning  | Ét konsistent globalt datasæt, men leje, kæder og et lille validatorsæt | Ingen gebyrer eller kæder, men intet globalt datasæt, og gammelt indhold er ikke garanteret for evigt |

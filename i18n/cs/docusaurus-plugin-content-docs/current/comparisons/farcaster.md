@@ -81,6 +81,6 @@ může provozovat peer-to-peer uzel přímo v záložce. Viz [Peer-to-Peer v pro
 | Komunity                   | Experimentální kanály spravované klientem Farcaster                                | Plnohodnotné objekty, jejichž uzel přijímá nebo odmítá příspěvky                             |
 | Ochrana proti spamu        | Nájem úložiště a limity frekvence, plus spamové štítky na úrovni aplikací          | Výzva dané komunity, než je příspěvek přijat                                                 |
 | Moderování                 | Hostitelé kanálů v klientovi, filtry aplikací, riziko cenzury na úrovni validátorů | Vlastníci komunit moderují svou komunitu; aplikace si volí, co zobrazí                       |
-| Jména                      | Bezplatná fnames, která může Farcaster odebrat, nebo jména `.eth`                  | Jména `.bso` a `.eth`, která se překládají na klíče                                          |
+| Jména                      | Bezplatná fnames, která může Farcaster odebrat, nebo jména `.eth`                  | Jména `.bso`, která se překládají na klíče                                                   |
 | Prohlížeč                  | HTTP klient uzlu nebo poskytovatele                                                | Peer-to-peer uzel v běžné záložce prohlížeče                                                 |
 | Hlavní kompromis           | Jedna konzistentní globální datová sada, ale nájem, řetězce a malá sada validátorů | Žádné poplatky ani řetězce, ale chybí globální datová sada a starý obsah není zaručen navždy |

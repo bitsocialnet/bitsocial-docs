@@ -100,7 +100,7 @@ upgrade the contract that governs Azimuth. The same 256 galaxies
 also handle peer discovery and relaying, so a fixed set of identities carries both governance and
 part of the network's routing.
 
-Bitsocial identities are keypairs that need no registration. `.bso` and `.eth` names are optional
+Bitsocial identities are keypairs that need no registration. `.bso` names are optional
 aliases that resolve to them. Peer discovery goes through HTTP routers that only return provider
 addresses; anyone can run one, and clients can switch routers by changing their configuration.
 

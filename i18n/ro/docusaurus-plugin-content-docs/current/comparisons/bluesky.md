@@ -94,6 +94,6 @@ rulează pe hardware de consum.
 | Comunități             | Deocamdată niciuna pentru postările publice (anunțate în 2026)                         | Obiecte de prim rang, al căror nod acceptă sau respinge postări                    |
 | Controlul spamului     | Limite de rată pe servere, detecție automată, etichete, controlul răspunsurilor        | Provocarea fiecărei comunități, înainte ca o postare să fie acceptată              |
 | Moderare               | Labeleri combinabili; aplicația Bluesky aplică întotdeauna moderarea Bluesky           | Proprietarii comunităților își moderează comunitatea; aplicațiile aleg ce afișează |
-| Nume                   | Handle-uri DNS verificate în raport cu DID-ul                                          | Nume `.bso` și `.eth` care se rezolvă în chei                                      |
+| Nume                   | Handle-uri DNS verificate în raport cu DID-ul                                          | Nume `.bso` care se rezolvă în chei                                                |
 | Browser                | Client HTTP al unui PDS și al unui AppView                                             | Nod peer-to-peer într-o filă obișnuită de browser                                  |
 | Compromisul principal  | Fire de discuție și căutare globale complete, dar agregarea necesită servere puternice | Fără un index global greu, dar și fără o vedere completă a întregii rețele         |

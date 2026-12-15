@@ -563,7 +563,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "يحول أسماء النطاقات ‎.bso إلى مفاتيح عامة عبر سجلات ENS TXT، مع التخزين المؤقت للعقدة والمتصفح.",
+    "message": "يقرأ السجل النصي «bitsocial» في سجلّ أسماء ‎.bso للعثور على المفتاح العام المرتبط بالاسم.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

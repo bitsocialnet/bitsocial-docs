@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Ratkaisee .bso-verkkotunnusten nimet julkisiksi avaimille ENS TXT -tietueiden kautta sekä välimuistin solmulle ja selaimelle.",
+    "message": "Hakee nimen julkisen avaimen lukemalla sen ”bitsocial”-tekstitietueen .bso-rekisteristä.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

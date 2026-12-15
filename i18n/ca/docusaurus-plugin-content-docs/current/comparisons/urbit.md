@@ -113,8 +113,8 @@ Galactic Senate pot actualitzar el contracte que governa Azimuth. Aquestes matei
 també s'encarreguen del descobriment d'iguals i de la retransmissió, de manera que un conjunt fix
 d'identitats sosté alhora la governança i part de l'encaminament de la xarxa.
 
-Les identitats de Bitsocial són parells de claus que no necessiten registre. Els noms `.bso` i
-`.eth` són àlies opcionals que s'hi resolen. El descobriment d'iguals passa per encaminadors HTTP
+Les identitats de Bitsocial són parells de claus que no necessiten registre. Els noms `.bso`
+són àlies opcionals que s'hi resolen. El descobriment d'iguals passa per encaminadors HTTP
 que només retornen adreces de proveïdors; qualsevol en pot executar un, i els clients poden canviar
 d'encaminador modificant la seva configuració.
 

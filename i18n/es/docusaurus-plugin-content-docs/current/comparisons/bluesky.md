@@ -96,6 +96,6 @@ en hardware de consumo.
 | Comunidades                   | Ninguna para publicaciones públicas todavía (anunciadas en 2026)                                | Objetos de primera clase cuyo nodo acepta o rechaza publicaciones             |
 | Control del spam              | Límites de frecuencia en los servidores, detección automática, etiquetas, control de respuestas | El desafío de cada comunidad antes de aceptar una publicación                 |
 | Moderación                    | Etiquetadores combinables; la aplicación de Bluesky siempre aplica la moderación de Bluesky     | Los propietarios moderan su comunidad; las aplicaciones eligen qué muestran   |
-| Nombres                       | Handles DNS verificados con el DID                                                              | Nombres `.bso` y `.eth` que se resuelven en claves                            |
+| Nombres                       | Handles DNS verificados con el DID                                                              | Nombres `.bso` que se resuelven en claves                                     |
 | Navegador                     | Cliente HTTP de un PDS y un AppView                                                             | Nodo peer-to-peer dentro de una pestaña normal del navegador                  |
 | Contrapartida principal       | Hilos y búsqueda globales completos, pero la agregación exige servidores pesados                | Sin un índice global pesado, pero sin una vista completa de toda la red       |

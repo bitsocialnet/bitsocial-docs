@@ -107,7 +107,7 @@ Senate kan uppgradera kontraktet som styr Azimuth. Samma 256 galaxer sköter ock
 peers och vidarebefordringen av paket, så en fast uppsättning identiteter bär både styrningen och en
 del av nätverkets routning.
 
-Bitsocial-identiteter är nyckelpar som inte behöver registreras. `.bso`- och `.eth`-namn är valfria
+Bitsocial-identiteter är nyckelpar som inte behöver registreras. `.bso`-namn är valfria
 alias som löses upp till dem. Upptäckten av peers går via HTTP-routrar som bara returnerar
 leverantörsadresser; vem som helst kan driva en, och klienter kan byta router genom att ändra sin
 konfiguration.

@@ -92,6 +92,6 @@ działa na sprzęcie konsumenckim.
 | Społeczności             | Na razie brak dla publicznych postów (zapowiedziane w 2026 roku)                           | Pełnoprawne obiekty, których węzeł przyjmuje lub odrzuca posty                        |
 | Ochrona przed spamem     | Limity częstotliwości na serwerach, automatyczne wykrywanie, etykiety, kontrola odpowiedzi | Wyzwanie danej społeczności przed przyjęciem posta                                    |
 | Moderacja                | Łączone labelery; aplikacja Bluesky zawsze stosuje moderację Bluesky                       | Właściciele społeczności moderują swoją społeczność; aplikacje wybierają, co pokazują |
-| Nazwy                    | Handle DNS weryfikowane względem DID                                                       | Nazwy `.bso` i `.eth` wskazujące na klucze                                            |
+| Nazwy                    | Handle DNS weryfikowane względem DID                                                       | Nazwy `.bso` wskazujące na klucze                                                     |
 | Przeglądarka             | Klient HTTP serwera PDS i AppView                                                          | Węzeł peer-to-peer w zwykłej karcie przeglądarki                                      |
 | Główny kompromis         | Kompletne globalne wątki i wyszukiwanie, ale agregacja wymaga ciężkich serwerów            | Brak ciężkiego globalnego indeksu, ale też brak pełnego widoku całej sieci            |

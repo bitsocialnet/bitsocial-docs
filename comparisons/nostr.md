@@ -93,6 +93,6 @@ archives. See [Where Posts Live and How Long They Last](/content-persistence/).
 | Communities         | Relay-hosted groups (NIP-29)                                                         | First-class objects whose node accepts or rejects posts               |
 | Spam control        | Each relay's policy: proof of work, authentication, payment, allowlists, rate limits | Each community's challenge before a post is accepted                  |
 | Moderation          | Relay policies, client mute lists, labels and reports                                | Community owners moderate their community; apps choose what they show |
-| Names               | Optional `name@domain` identifiers checked over HTTPS                                | `.bso` and `.eth` names that resolve to keys                          |
+| Names               | Optional `name@domain` identifiers checked over HTTPS                                | `.bso` names that resolve to keys                                     |
 | Browser             | WebSocket client of relays                                                           | Peer-to-peer node inside a normal browser tab                         |
 | Main tradeoff       | Portable identity and wide replication, but relay-dependent availability and policy  | Less relay dependence, but old content is not guaranteed forever      |

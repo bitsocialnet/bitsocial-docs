@@ -563,7 +563,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Resol els noms de domini .bso a claus públiques mitjançant registres ENS TXT, amb memòria cau per al node i el navegador.",
+    "message": "Llegeix el registre de text «bitsocial» al registre de noms .bso per trobar la clau pública associada a un nom.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

@@ -97,6 +97,6 @@ funksionon në pajisje të zakonshme konsumatori.
 | Komunitetet          | Ende asnjë për postimet publike (të njoftuara në 2026)                                       | Objekte të klasit të parë, nyja e të cilave i pranon ose i refuzon postimet               |
 | Kontrolli i spamit   | Kufizime shpejtësie në serverë, zbulim i automatizuar, etiketa, kontroll i përgjigjeve       | Sfida e secilit komunitet përpara se një postim të pranohet                               |
 | Moderimi             | Shërbime etiketimi të kombinueshme; aplikacioni Bluesky zbaton gjithmonë moderimin e Bluesky | Pronarët e komuniteteve moderojnë komunitetin e tyre; aplikacionet zgjedhin çfarë shfaqin |
-| Emrat                | Emra përdoruesish DNS të verifikuar kundrejt DID-it                                          | Emra `.bso` dhe `.eth` që zgjidhen në çelësa                                              |
+| Emrat                | Emra përdoruesish DNS të verifikuar kundrejt DID-it                                          | Emra `.bso` që zgjidhen në çelësa                                                         |
 | Shfletuesi           | Klient HTTP i një PDS-je dhe i një AppView-i                                                 | Nyje peer-to-peer brenda një skede të zakonshme shfletuesi                                |
 | Kompromisi kryesor   | Fije dhe kërkim globalë të plotë, por grumbullimi kërkon serverë të rëndë                    | Pa indeks global të rëndë, por edhe pa pamje të plotë të të gjithë rrjetit                |

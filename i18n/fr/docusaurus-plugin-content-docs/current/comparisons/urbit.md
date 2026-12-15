@@ -116,7 +116,7 @@ lots, et le Galactic Senate peut mettre à niveau le contrat qui régit Azimuth.
 porte donc à la fois la gouvernance et une partie du routage du réseau.
 
 Les identités Bitsocial sont des paires de clés qui ne nécessitent aucun enregistrement. Les noms
-`.bso` et `.eth` sont des alias facultatifs qui se résolvent vers elles. La découverte des pairs
+`.bso` sont des alias facultatifs qui se résolvent vers elles. La découverte des pairs
 passe par des routeurs HTTP qui ne renvoient que des adresses de fournisseurs ; n'importe qui peut
 en faire tourner un, et les clients peuvent changer de routeur en modifiant leur configuration.
 

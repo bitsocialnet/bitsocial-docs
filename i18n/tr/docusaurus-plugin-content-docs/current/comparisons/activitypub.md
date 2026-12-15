@@ -86,6 +86,6 @@ araçları her uygulamanın içinde yer alır.
 | Topluluklar                | Tek bir örnekte barındırılan Lemmy toplulukları                                     | Gönderileri kendi düğümü kabul eden veya reddeden birinci sınıf nesneler                     |
 | Spam denetimi              | Kayıt kapıları, hız sınırları, şikâyetler ve moderasyon                             | Bir gönderi kabul edilmeden önce her topluluğun kendi sınaması                               |
 | Moderasyon                 | Her sunucuya yerel olan sunucu yöneticileri ve topluluk moderatörleri               | Topluluk sahipleri kendi topluluklarını modere eder; uygulamalar neyi göstereceklerini seçer |
-| Adlar                      | `@user@domain` ve `!community@domain` kullanıcı adları                              | Anahtarlara çözümlenen `.bso` ve `.eth` adları                                               |
+| Adlar                      | `@user@domain` ve `!community@domain` kullanıcı adları                              | Anahtarlara çözümlenen `.bso` adları                                                         |
 | Tarayıcı                   | Kullanıcının kendi sunucusunun istemcisi                                            | Sıradan bir tarayıcı sekmesinde çalışan eşler arası düğüm                                    |
 | Ana ödünleşim              | Güvenilir geçmiş ve olgun moderasyon, ama kimlik ve topluluklar bir sunucuya aittir | Sunucu veya alan adı gerekmez, ama eski içerik sonsuza dek garanti değil                     |

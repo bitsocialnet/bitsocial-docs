@@ -571,7 +571,7 @@
     "description": "Infrastructure card title for BSO Resolver."
   },
   "docs.home.infrastructure.card.bso.body": {
-    "message": "Niresolba ang mga .bso domain name sa mga pampublikong key sa pamamagitan ng mga tala ng ENS TXT, na may pag-cache para sa Node at browser.",
+    "message": "Binabasa ang text record na “bitsocial” sa rehistro ng .bso para mahanap ang pampublikong key ng isang pangalan.",
     "description": "Infrastructure card description for BSO Resolver."
   },
   "docs.home.infrastructure.card.telegram.eyebrow": {

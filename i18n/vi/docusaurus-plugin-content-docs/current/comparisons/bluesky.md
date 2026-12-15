@@ -93,6 +93,6 @@ cho 16 TB dung lượng lưu trữ. Bitsocial không có chỉ mục toàn cục
 | Cộng đồng                     | Chưa có cho bài đăng công khai (đã công bố năm 2026)                                  | Đối tượng hạng nhất có nút tự chấp nhận hoặc từ chối bài đăng                    |
 | Kiểm soát spam                | Giới hạn tốc độ trên máy chủ, phát hiện tự động, nhãn, kiểm soát trả lời              | Thử thách của từng cộng đồng trước khi bài đăng được chấp nhận                   |
 | Kiểm duyệt                    | Dịch vụ gắn nhãn xếp chồng được; ứng dụng Bluesky luôn áp dụng kiểm duyệt của Bluesky | Chủ cộng đồng kiểm duyệt cộng đồng của mình; ứng dụng tự chọn nội dung hiển thị  |
-| Tên                           | Handle DNS được xác minh đối chiếu với DID                                            | Tên `.bso` và `.eth` phân giải ra khóa                                           |
+| Tên                           | Handle DNS được xác minh đối chiếu với DID                                            | Tên `.bso` phân giải ra khóa                                                     |
 | Trình duyệt                   | Client HTTP của một PDS và một AppView                                                | Nút ngang hàng ngay trong một tab trình duyệt bình thường                        |
 | Đánh đổi chính                | Chuỗi thảo luận và tìm kiếm toàn cục đầy đủ, nhưng việc tổng hợp cần máy chủ lớn      | Không có chỉ mục toàn cục nặng nề, nhưng cũng không có góc nhìn đầy đủ toàn mạng |
