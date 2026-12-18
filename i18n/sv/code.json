@@ -378,18 +378,6 @@
     "message": "Taggar",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Fas 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Fas 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Fas 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Bildtavla",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Hur nycklar, värddelegering och utbytbar infrastruktur passar ihop utan att förvandla tjänsteleverantörer till vårdnadshavare.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "Tillståndslös offentlig RPC",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Ett förslag till Bitsocial RPC-infrastruktur för flera användare med isolerade användare, omfångade behörigheter och varaktigt ägande.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Bitsocialt nätverk",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "Appchain-lagret föreslog att driva delad likviditet, decentraliserade domäner och hållbara incitament över appar.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Decentralisera alla sociala medier",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "Sluttillståndet: många offentliga RPC:er, konkurrerande appar, bärbara identiteter och valfria fodermarknader istället för captive-plattformar.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "En decentraliserad imageboard där vem som helst kan skapa och äga brädor, och flera brädor tävlar om varje katalogplats.",

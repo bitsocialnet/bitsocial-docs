@@ -378,18 +378,6 @@
     "message": "标签",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "第二阶段",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "第四阶段",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "第五阶段",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "图片板",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "如何在不将服务提供商转变为托管人的情况下将密钥、托管委托和可替换基础设施结合在一起。",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "无需许可的公共 RPC",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "多用户 Bitsocial RPC 基础设施的提案，具有独立的用户、范围权限和持久所有权。",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "比特社交网络",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "应用程序链层旨在为应用程序之间的共享流动性、去中心化域和持久激励提供动力。",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "去中心化所有社交媒体",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "最终状态：许多公共 RPC、竞争应用程序、可移植身份和可选的源市场而不是专属平台。",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "一个去中心化的图像板，任何人都可以创建和拥有板，并且多个板竞争每个目录槽。",

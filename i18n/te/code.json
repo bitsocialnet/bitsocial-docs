@@ -378,18 +378,6 @@
     "message": "ట్యాగ్‌లు",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "దశ 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "దశ 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "దశ 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "ఇమేజ్‌బోర్డ్",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "సర్వీస్ ప్రొవైడర్లను సంరక్షకులుగా మార్చకుండా కీలు, హోస్టింగ్ డెలిగేషన్ మరియు రీప్లేస్ చేయగల మౌలిక సదుపాయాలు ఎలా సరిపోతాయి.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "అనుమతి లేని పబ్లిక్ RPC",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "వివిక్త వినియోగదారులు, స్కోప్డ్ అనుమతులు మరియు మన్నికైన యాజమాన్యంతో బహుళ-వినియోగదారు Bitsocial RPC మౌలిక సదుపాయాల కోసం ప్రతిపాదన.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "బిట్సోషల్ నెట్‌వర్క్",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "యాప్‌చైన్ లేయర్ యాప్‌లలో భాగస్వామ్య ద్రవ్యత, వికేంద్రీకృత డొమైన్‌లు మరియు మన్నికైన ప్రోత్సాహకాలను అందించడానికి ప్రతిపాదించింది.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "అన్ని సోషల్ మీడియాలను వికేంద్రీకరించండి",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "ముగింపు స్థితి: అనేక పబ్లిక్ RPCలు, పోటీ యాప్‌లు, పోర్టబుల్ గుర్తింపులు మరియు క్యాప్టివ్ ప్లాట్‌ఫారమ్‌లకు బదులుగా ఐచ్ఛిక ఫీడ్ మార్కెట్‌లు.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "ప్రతి డైరెక్టరీ స్లాట్‌కు ఎవరైనా బోర్డ్‌లను సృష్టించగల మరియు స్వంతం చేసుకునే వికేంద్రీకృత ఇమేజ్‌బోర్డ్ మరియు బహుళ బోర్డులు పోటీపడతాయి.",

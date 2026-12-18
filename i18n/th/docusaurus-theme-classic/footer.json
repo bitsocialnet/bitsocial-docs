@@ -47,10 +47,6 @@
     "message": "ตอบสนองฮุคส์",
     "description": "The label of footer link with label=React Hooks linking to /developer-tools/react-hooks/"
   },
-  "link.item.label.CLI": {
-    "message": "คลีไอ",
-    "description": "The label of footer link with label=CLI linking to /developer-tools/cli/"
-  },
   "link.item.label.Main site": {
     "message": "เว็บไซต์หลัก",
     "description": "The label of footer link with label=Main site linking to https://bitsocial.net"

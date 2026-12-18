@@ -378,18 +378,6 @@
     "message": "Ετικέτες",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Φάση 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Φάση 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Φάση 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Πίνακας εικόνων",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Πώς ταιριάζουν τα κλειδιά, η αντιπροσωπεία φιλοξενίας και η αντικαταστάσιμη υποδομή χωρίς να μετατρέπονται οι πάροχοι υπηρεσιών σε θεματοφύλακες.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "Δημόσιο RPC χωρίς άδεια",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Μια πρόταση για υποδομή Bitsocial RPC πολλών χρηστών με απομονωμένους χρήστες, άδειες εμβέλειας και διαρκή ιδιοκτησία.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Bitsocial Chain",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "Το επίπεδο της αλυσίδας εφαρμογών προτάθηκε για την τροφοδοσία κοινής ρευστότητας, αποκεντρωμένων τομέων και διαρκών κινήτρων σε όλες τις εφαρμογές.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Αποκέντρωση όλων των μέσων κοινωνικής δικτύωσης",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "Η τελική κατάσταση: πολλά δημόσια RPC, ανταγωνιστικές εφαρμογές, φορητές ταυτότητες και προαιρετικές αγορές τροφοδοσίας αντί για δέσμιες πλατφόρμες.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "Ένας αποκεντρωμένος πίνακας εικόνας όπου ο καθένας μπορεί να δημιουργήσει και να κατέχει πίνακες και πολλοί πίνακες ανταγωνίζονται για κάθε υποδοχή καταλόγου.",

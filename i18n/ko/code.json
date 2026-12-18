@@ -378,18 +378,6 @@
     "message": "태그",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "2단계",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "4단계",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "5단계",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "이미지보드",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "서비스 제공업체를 관리인으로 전환하지 않고도 키, 호스팅 위임 및 교체 가능한 인프라가 어떻게 조화를 이루는지 알아보세요.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "무허가 공개 RPC",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "격리된 사용자, 범위가 지정된 권한 및 지속적인 소유권을 갖춘 다중 사용자 Bitsocial RPC 인프라에 대한 제안입니다.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "비트소셜 네트워크",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "앱체인 레이어는 앱 전반에 걸쳐 공유된 유동성, 분산된 도메인 및 지속적인 인센티브를 강화할 것을 제안했습니다.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "모든 소셜 미디어를 분산화하세요",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "최종 상태: 종속 플랫폼 대신 많은 공개 RPC, 경쟁 앱, 휴대용 ID 및 선택적 피드 시장이 있습니다.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "누구나 보드를 만들고 소유할 수 있으며, 여러 보드가 각 디렉토리 슬롯을 두고 경쟁하는 분산형 이미지보드입니다.",

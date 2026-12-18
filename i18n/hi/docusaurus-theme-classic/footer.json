@@ -47,10 +47,6 @@
     "message": "प्रतिक्रिया हुक",
     "description": "The label of footer link with label=React Hooks linking to /developer-tools/react-hooks/"
   },
-  "link.item.label.CLI": {
-    "message": "सीएलआई",
-    "description": "The label of footer link with label=CLI linking to /developer-tools/cli/"
-  },
   "link.item.label.Main site": {
     "message": "मुख्य साइट",
     "description": "The label of footer link with label=Main site linking to https://bitsocial.net"

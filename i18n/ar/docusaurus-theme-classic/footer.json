@@ -47,10 +47,6 @@
     "message": "رد فعل السنانير",
     "description": "The label of footer link with label=React Hooks linking to /developer-tools/react-hooks/"
   },
-  "link.item.label.CLI": {
-    "message": "سطر الأوامر",
-    "description": "The label of footer link with label=CLI linking to /developer-tools/cli/"
-  },
   "link.item.label.Main site": {
     "message": "الموقع الرئيسي",
     "description": "The label of footer link with label=Main site linking to https://bitsocial.net"

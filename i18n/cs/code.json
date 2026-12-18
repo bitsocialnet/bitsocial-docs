@@ -378,18 +378,6 @@
     "message": "Tagy",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Fáze 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Fáze 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Fáze 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Imageboard",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Jak klíče, delegování hostingu a vyměnitelná infrastruktura do sebe zapadají, aniž by se poskytovatelé služeb stali správci.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "Veřejné RPC bez povolení",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Návrh pro víceuživatelskou infrastrukturu Bitsocial RPC s izolovanými uživateli, omezenými oprávněními a trvalým vlastnictvím.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Bitsociální síť",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "Vrstva appchain navrhla, aby poháněla sdílenou likviditu, decentralizované domény a trvalé pobídky napříč aplikacemi.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Decentralizovat všechna sociální média",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "Koncový stav: mnoho veřejných RPC, konkurenční aplikace, přenosné identity a volitelné trhy se zdroji namísto kaptivních platforem.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "Decentralizovaný imageboard, kde může kdokoli vytvářet a vlastnit nástěnky a více nástěnek soutěží o každý adresářový slot.",

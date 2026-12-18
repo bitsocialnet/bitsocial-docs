@@ -378,18 +378,6 @@
     "message": "टैग",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "चरण 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "चरण 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "चरण 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "इमेजबोर्ड",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "सेवा प्रदाताओं को संरक्षक में बदले बिना चाबियाँ, होस्टिंग प्रतिनिधिमंडल और प्रतिस्थापन योग्य बुनियादी ढांचे एक साथ कैसे फिट होते हैं।",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "अनुमति रहित सार्वजनिक आरपीसी",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "पृथक उपयोगकर्ताओं, दायरे वाली अनुमतियों और टिकाऊ स्वामित्व के साथ बहु-उपयोगकर्ता बिटसोशल आरपीसी बुनियादी ढांचे के लिए एक प्रस्ताव।",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "बिटसोशल नेटवर्क",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "ऐपचेन परत ने सभी ऐप्स में साझा तरलता, विकेंद्रीकृत डोमेन और टिकाऊ प्रोत्साहन प्रदान करने का प्रस्ताव रखा।",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "सभी सोशल मीडिया का विकेंद्रीकरण करें",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "अंतिम स्थिति: कैप्टिव प्लेटफ़ॉर्म के बजाय कई सार्वजनिक आरपीसी, प्रतिस्पर्धी ऐप्स, पोर्टेबल पहचान और वैकल्पिक फ़ीड बाज़ार।",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "एक विकेन्द्रीकृत इमेजबोर्ड जहां कोई भी बोर्ड बना सकता है और उसका मालिक हो सकता है, और प्रत्येक निर्देशिका स्लॉट के लिए कई बोर्ड प्रतिस्पर्धा करते हैं।",

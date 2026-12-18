@@ -378,18 +378,6 @@
     "message": "Címkék",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "2. fázis",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "4. fázis",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "5. fázis",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Képtábla",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Hogyan illeszkednek egymáshoz a kulcsok, a tárhely-delegálás és a cserélhető infrastruktúra anélkül, hogy a szolgáltatókat letétkezelőkké változtatnák.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "Engedély nélküli nyilvános RPC",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Javaslat többfelhasználós Bitsocial RPC infrastruktúrára elszigetelt felhasználókkal, hatókörű engedélyekkel és tartós tulajdonjoggal.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Bitsocial Chain",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "Az alkalmazáslánc-réteg a megosztott likviditás, a decentralizált tartományok és az alkalmazások közötti tartós ösztönzők támogatását javasolta.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Decentralizálja az összes közösségi médiát",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "A végállapot: sok nyilvános RPC, versengő alkalmazások, hordozható identitások és opcionális feed-piacok a kötött platformok helyett.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "Egy decentralizált képtábla, ahol bárki létrehozhat és birtokolhat táblákat, és több tábla verseng az egyes könyvtárhelyekért.",

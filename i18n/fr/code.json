@@ -378,18 +378,6 @@
     "message": "Rechercher des documents",
     "description": "Label for the fallback navbar docs search link."
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Phase 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Phase 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Phase 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Tableau d'images",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Comment les clés, la délégation d'hébergement et l'infrastructure remplaçable s'articulent sans transformer les fournisseurs de services en dépositaires.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "RPC public sans autorisation",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Une proposition d'infrastructure Bitsocial RPC multi-utilisateurs avec des utilisateurs isolés, des autorisations étendues et une propriété durable.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Réseau social Bit",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "La couche Appchain proposée pour alimenter une liquidité partagée, des domaines décentralisés et des incitations durables entre les applications.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Décentraliser tous les médias sociaux",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "L’état final : de nombreux RPC publics, des applications concurrentes, des identités portables et des marchés de flux facultatifs au lieu de plates-formes captives.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "Un tableau d'images décentralisé où n'importe qui peut créer et posséder des tableaux, et plusieurs tableaux sont en compétition pour chaque emplacement de répertoire.",

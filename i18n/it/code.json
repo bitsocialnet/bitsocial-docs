@@ -414,42 +414,6 @@
     "message": "Come chiavi, delega dell'hosting e infrastruttura sostituibile si combinano senza trasformare i fornitori di servizi in custodi.",
     "description": "Description for the identity and ownership card on the docs home page."
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Fase 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "RPC pubblico senza autorizzazione",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Una proposta per un'infrastruttura RPC Bitsocial multiutente con utenti isolati, permessi circoscritti e proprietà durevole.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Fase 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Bitsocial Chain",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "Il layer appchain proposto per alimentare liquidità condivisa, domini decentralizzati e incentivi durevoli tra le app.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Fase 5",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Decentralizzare tutti i social media",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "Lo stato finale: molti RPC pubblici, app concorrenti, identità portabili e mercati dei feed opzionali invece di piattaforme chiuse.",
-    "description": "Roadmap card description for the decentralize all social media page."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Tavola delle immagini",
     "description": "Apps card eyebrow for 5chan."

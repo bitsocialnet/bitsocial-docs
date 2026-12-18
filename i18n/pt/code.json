@@ -378,18 +378,6 @@
     "message": "Etiquetas",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Fase 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Fase 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Fase 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Quadro de imagens",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Como chaves, delegação de hospedagem e infraestrutura substituível se encaixam sem transformar provedores de serviços em custodiantes.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "RPC público sem permissão",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Uma proposta para infraestrutura Bitsocial RPC multiusuário com usuários isolados, permissões com escopo definido e propriedade durável.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Rede Bitsocial",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "A camada appchain propôs potencializar a liquidez compartilhada, domínios descentralizados e incentivos duráveis entre aplicativos.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Descentralize todas as mídias sociais",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "O estado final: muitos RPCs públicos, aplicativos concorrentes, identidades portáteis e mercados de feeds opcionais em vez de plataformas cativas.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "Um imageboard descentralizado onde qualquer pessoa pode criar e possuir painéis, e vários painéis competem por cada slot de diretório.",

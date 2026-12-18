@@ -378,18 +378,6 @@
     "message": "Tag",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Fase 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Fase 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Fase 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "papan gambar",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Bagaimana kunci, delegasi hosting, dan infrastruktur yang dapat diganti saling menyatu tanpa menjadikan penyedia layanan sebagai pemelihara.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "RPC publik tanpa izin",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Proposal untuk infrastruktur RPC Bitsocial multi-pengguna dengan pengguna terisolasi, izin terbatas, dan kepemilikan yang tahan lama.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Jaringan Bitsosial",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "Lapisan rantai aplikasi diusulkan untuk mendukung likuiditas bersama, domain terdesentralisasi, dan insentif yang tahan lama di seluruh aplikasi.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Desentralisasi semua media sosial",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "Keadaan akhir: banyak RPC publik, aplikasi pesaing, identitas portabel, dan pasar feed opsional, bukan platform captive.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "Papan gambar terdesentralisasi tempat siapa pun dapat membuat dan memiliki papan, dan banyak papan bersaing untuk setiap slot direktori.",

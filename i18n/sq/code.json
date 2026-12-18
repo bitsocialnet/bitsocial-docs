@@ -378,18 +378,6 @@
     "message": "Etiketat",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Faza 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Faza 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Faza 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Tabela e imazheve",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Si përshtaten çelësat, delegacioni pritës dhe infrastruktura e zëvendësueshme pa i kthyer ofruesit e shërbimeve në kujdestarë.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "RPC publike pa leje",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Një propozim për infrastrukturën RPC Bitsocial me shumë përdorues me përdorues të izoluar, leje me shtrirje dhe pronësi të qëndrueshme.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Rrjeti bitsocial",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "Shtresa e zinxhirit të aplikacioneve propozoi për të fuqizuar likuiditetin e përbashkët, domenet e decentralizuara dhe stimuj të qëndrueshëm nëpër aplikacione.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Decentralizoni të gjitha mediat sociale",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "Gjendja përfundimtare: shumë RPC publike, aplikacione konkurruese, identitete portative dhe tregje opsionale të furnizimit në vend të platformave të kapura.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "Një tabelë imazhi e decentralizuar ku çdokush mund të krijojë dhe të zotërojë tabela, dhe tabela të shumta konkurrojnë për secilën slot të drejtorisë.",

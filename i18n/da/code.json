@@ -378,18 +378,6 @@
     "message": "Tags",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Fase 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Fase 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Fase 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Billedtavle",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Hvordan nøgler, hostingdelegering og udskiftelig infrastruktur passer sammen uden at gøre tjenesteudbydere til depoter.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "Tilladelsesløs offentlig RPC",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Et forslag til flerbruger Bitsocial RPC-infrastruktur med isolerede brugere, scoped-tilladelser og varigt ejerskab.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Bitsocialt netværk",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "Appchain-laget foreslog at drive delt likviditet, decentraliserede domæner og varige incitamenter på tværs af apps.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Decentraliser alle sociale medier",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "Sluttilstanden: mange offentlige RPC'er, konkurrerende apps, bærbare identiteter og valgfri feedmarkeder i stedet for bundne platforme.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "Et decentraliseret imageboard, hvor alle kan oprette og eje boards, og flere boards konkurrerer om hver mappeplads.",

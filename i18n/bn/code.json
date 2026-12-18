@@ -378,18 +378,6 @@
     "message": "ট্যাগ্স",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "পর্যায় 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "পর্যায় 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "পর্যায় 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "ইমেজবোর্ড",
     "description": "Apps card eyebrow for 5chan."
@@ -457,30 +445,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "কী, হোস্টিং ডেলিগেশন, এবং প্রতিস্থাপনযোগ্য পরিকাঠামো কীভাবে পরিষেবা প্রদানকারীদের কাস্টোডিয়ানে পরিণত না করে একসাথে ফিট করে।",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "অনুমতিহীন পাবলিক RPC",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "বিচ্ছিন্ন ব্যবহারকারী, সুযোগযুক্ত অনুমতি এবং টেকসই মালিকানা সহ বহু-ব্যবহারকারী বিটসোশ্যাল RPC পরিকাঠামোর জন্য একটি প্রস্তাব।",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "বিটসোশ্যাল নেটওয়ার্ক",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "অ্যাপচেন স্তরটি পাওয়ার শেয়ার্ড লিকুইডিটি, বিকেন্দ্রীভূত ডোমেন এবং অ্যাপ জুড়ে টেকসই ইনসেনটিভের প্রস্তাব করেছে।",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "সমস্ত সোশ্যাল মিডিয়াকে বিকেন্দ্রীকরণ করুন",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "শেষ অবস্থা: ক্যাপটিভ প্ল্যাটফর্মের পরিবর্তে অনেক পাবলিক RPC, প্রতিযোগী অ্যাপ, পোর্টেবল আইডেন্টিটি এবং ঐচ্ছিক ফিড মার্কেট।",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "একটি বিকেন্দ্রীভূত ইমেজবোর্ড যেখানে যে কেউ বোর্ড তৈরি করতে এবং তার মালিক হতে পারে এবং একাধিক বোর্ড প্রতিটি ডিরেক্টরি স্লটের জন্য প্রতিযোগিতা করে।",

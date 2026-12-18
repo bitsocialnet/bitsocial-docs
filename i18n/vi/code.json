@@ -378,18 +378,6 @@
     "message": "Thẻ",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Giai đoạn 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Giai đoạn 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Giai đoạn 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Diễn đàn hình ảnh",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Làm thế nào các khóa, ủy quyền lưu trữ và cơ sở hạ tầng có thể thay thế khớp với nhau mà không biến nhà cung cấp dịch vụ thành người giám sát.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "RPC công cộng không được phép",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Đề xuất về cơ sở hạ tầng Bitsocial RPC nhiều người dùng với người dùng bị cô lập, quyền có phạm vi và quyền sở hữu lâu dài.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Mạng xã hội Bit",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "Lớp chuỗi ứng dụng được đề xuất để tăng cường tính thanh khoản được chia sẻ, các miền phi tập trung và các ưu đãi lâu dài trên các ứng dụng.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Phân cấp tất cả các phương tiện truyền thông xã hội",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "Trạng thái cuối: nhiều RPC công khai, ứng dụng cạnh tranh, danh tính di động và thị trường nguồn cấp dữ liệu tùy chọn thay vì nền tảng cố định.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "Một bảng hình ảnh phi tập trung nơi mọi người có thể tạo và sở hữu các bảng, đồng thời nhiều bảng cạnh tranh nhau cho từng vị trí thư mục.",

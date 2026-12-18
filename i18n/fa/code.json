@@ -378,18 +378,6 @@
     "message": "برچسب‌ها",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "فاز 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "فاز 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "فاز 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "تابلوی تصویر",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "چگونه کلیدها، نمایندگی میزبانی، و زیرساخت قابل تعویض بدون تبدیل ارائه دهندگان خدمات به متولیان، با هم هماهنگ می شوند.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "RPC عمومی بدون مجوز",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "پیشنهادی برای زیرساخت Bitsocial RPC چند کاربره با کاربران ایزوله، مجوزهای محدوده و مالکیت بادوام.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "شبکه بیت اجتماعی",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "لایه appchain برای تقویت نقدینگی مشترک، دامنه های غیرمتمرکز و مشوق های بادوام در بین برنامه ها پیشنهاد می شود.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "تمام رسانه های اجتماعی را غیرمتمرکز کنید",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "وضعیت نهایی: بسیاری از RPCهای عمومی، برنامه های رقیب، هویت های قابل حمل و بازارهای خوراک اختیاری به جای پلتفرم های اسیر.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "یک تابلوی تصویر غیرمتمرکز که در آن هر کسی می‌تواند تابلوهایی ایجاد کند و مالک آن باشد، و تابلوهای متعدد برای هر شکاف دایرکتوری رقابت می‌کنند.",

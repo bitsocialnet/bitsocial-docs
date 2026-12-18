@@ -378,18 +378,6 @@
     "message": "ٹیگز",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "فیز 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "فیز 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "فیز 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "امیج بورڈ",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "کس طرح چابیاں، میزبانی کرنے والا وفد، اور قابل تبدیلی انفراسٹرکچر سروس فراہم کرنے والوں کو رکھوالوں میں تبدیل کیے بغیر ایک ساتھ کیسے فٹ بیٹھتا ہے۔",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "بغیر اجازت عوامی RPC",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "الگ تھلگ صارفین، دائرہ کار کی اجازتوں، اور پائیدار ملکیت کے ساتھ ملٹی یوزر بٹسوشل RPC انفراسٹرکچر کی تجویز۔",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "بٹسوشل نیٹ ورک",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "ایپ چین کی پرت نے تمام ایپس میں مشترکہ لیکویڈیٹی، وکندریقرت ڈومینز اور پائیدار مراعات کی تجویز پیش کی۔",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "تمام سوشل میڈیا کو ڈی سینٹرلائز کریں۔",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "آخری حالت: بہت سے عوامی RPCs، مسابقتی ایپس، پورٹیبل شناخت، اور کیپٹیو پلیٹ فارمز کے بجائے اختیاری فیڈ مارکیٹس۔",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "ایک وکندریقرت امیج بورڈ جہاں کوئی بھی بورڈ بنا سکتا ہے اور اس کا مالک ہوسکتا ہے، اور متعدد بورڈز ہر ڈائرکٹری سلاٹ کے لیے مقابلہ کرتے ہیں۔",

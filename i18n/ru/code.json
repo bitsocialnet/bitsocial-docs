@@ -378,18 +378,6 @@
     "message": "Теги",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Этап 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Этап 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Этап 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Имиджборд",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Как ключи, делегирование хостинга и заменяемая инфраструктура сочетаются друг с другом, не превращая поставщиков услуг в хранителей.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "Публичный RPC без разрешения",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Предложение по многопользовательской инфраструктуре Bitsocial RPC с изолированными пользователями, ограниченными разрешениями и постоянным владением.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Битсоциальная сеть",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "Уровень цепочки приложений предлагал обеспечить общую ликвидность, децентрализованные домены и устойчивые стимулы для всех приложений.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Децентрализовать все социальные сети",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "Конечный результат: множество общедоступных RPC, конкурирующих приложений, портативных удостоверений и дополнительных рынков каналов вместо зависимых платформ.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "Децентрализованная имиджборд, где каждый может создавать и владеть досками, а за каждое место в каталоге конкурируют несколько досок.",

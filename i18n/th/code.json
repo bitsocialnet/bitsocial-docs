@@ -378,18 +378,6 @@
     "message": "แท็ก",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "ระยะที่ 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "ระยะที่ 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "ระยะที่ 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "กระดานภาพ",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "คีย์ การมอบหมายการโฮสต์ และโครงสร้างพื้นฐานที่เปลี่ยนได้เข้ากันได้อย่างไรโดยไม่ต้องเปลี่ยนผู้ให้บริการให้กลายเป็นผู้ดูแล",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "RPC สาธารณะที่ไม่ได้รับอนุญาต",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "ข้อเสนอสำหรับโครงสร้างพื้นฐาน Bitsocial RPC ที่มีผู้ใช้หลายรายพร้อมผู้ใช้แบบแยก สิทธิ์ในขอบเขต และความเป็นเจ้าของแบบถาวร",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "บิทโซเชียลเน็ตเวิร์ก",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "เลเยอร์ Appchain ที่เสนอเพื่อขับเคลื่อนสภาพคล่องที่ใช้ร่วมกัน โดเมนแบบกระจายอำนาจ และสิ่งจูงใจที่คงทนทั่วทั้งแอป",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "กระจายอำนาจโซเชียลมีเดียทั้งหมด",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "สถานะสุดท้าย: RPC สาธารณะจำนวนมาก แอปที่แข่งขันกัน ข้อมูลระบุตัวตนแบบพกพา และตลาดฟีดเสริมแทนที่จะเป็นแพลตฟอร์มแบบ Captive",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "บอร์ดรูปภาพแบบกระจายอำนาจที่ใครๆ ก็สามารถสร้างและเป็นเจ้าของบอร์ดได้ และบอร์ดหลายตัวก็แข่งขันกันในแต่ละช่องไดเร็กทอรี",

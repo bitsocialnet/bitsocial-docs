@@ -378,18 +378,6 @@
     "message": "タグ",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "フェーズ 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "フェーズ4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "フェーズ 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "イメージボード",
     "description": "Apps card eyebrow for 5chan."
@@ -465,30 +453,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "サービスプロバイダーを管理者に変えることなく、キー、ホスティング委任、交換可能なインフラストラクチャをどのように組み合わせるか。",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "許可のないパブリック RPC",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "分離されたユーザー、範囲指定されたアクセス許可、および永続的な所有権を備えたマルチユーザー Bitsocial RPC インフラストラクチャの提案。",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "ビットソーシャルネットワーク",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "アプリチェーン層は、アプリ全体で共有流動性、分散ドメイン、永続的なインセンティブを強化することを提案しました。",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "すべてのソーシャルメディアを分散化する",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "最終状態: 多くのパブリック RPC、競合アプリ、ポータブル ID、キャプティブ プラットフォームの代わりのオプションのフィード マーケット。",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "誰でもボードを作成および所有でき、複数のボードが各ディレクトリ スロットをめぐって競合する分散型イメージボード。",

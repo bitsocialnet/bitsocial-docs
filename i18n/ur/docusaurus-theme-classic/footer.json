@@ -47,10 +47,6 @@
     "message": "React ہکس",
     "description": "The label of footer link with label=React Hooks linking to /developer-tools/react-hooks/"
   },
-  "link.item.label.CLI": {
-    "message": "سی ایل آئی",
-    "description": "The label of footer link with label=CLI linking to /developer-tools/cli/"
-  },
   "link.item.label.Main site": {
     "message": "مرکزی سائٹ",
     "description": "The label of footer link with label=Main site linking to https://bitsocial.net"

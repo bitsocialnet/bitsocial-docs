@@ -378,18 +378,6 @@
     "message": "Etiquetes",
     "description": "The title of the tag list page"
   },
-  "docs.home.roadmap.card.phase2.eyebrow": {
-    "message": "Fase 2",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase4.eyebrow": {
-    "message": "Fase 4",
-    "description": "Roadmap card eyebrow."
-  },
-  "docs.home.roadmap.card.phase5.eyebrow": {
-    "message": "Fase 5",
-    "description": "Roadmap card eyebrow."
-  },
   "docs.home.apps.card.5chan.eyebrow": {
     "message": "Tauler d'imatge",
     "description": "Apps card eyebrow for 5chan."
@@ -457,30 +445,6 @@
   "docs.home.protocol.card.ownership.body": {
     "message": "Com encaixen les claus, la delegació d'allotjament i la infraestructura substituïble sense convertir els proveïdors de serveis en custodis.",
     "description": "Description for the identity and ownership card on the docs home page."
-  },
-  "docs.home.roadmap.card.phase2.title": {
-    "message": "RPC públic sense permís",
-    "description": "Roadmap card title for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase2.body": {
-    "message": "Una proposta per a una infraestructura Bitsocial RPC multiusuari amb usuaris aïllats, permisos amb abast i propietat duradora.",
-    "description": "Roadmap card description for permissionless public RPC."
-  },
-  "docs.home.roadmap.card.phase4.title": {
-    "message": "Xarxa Bitsocial",
-    "description": "Roadmap card title for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase4.body": {
-    "message": "La capa d'aplicacions proposada per alimentar la liquiditat compartida, els dominis descentralitzats i els incentius duradors a través de les aplicacions.",
-    "description": "Roadmap card description for Bitsocial Chain."
-  },
-  "docs.home.roadmap.card.phase5.title": {
-    "message": "Descentralitzar totes les xarxes socials",
-    "description": "Roadmap card title for the decentralize all social media page."
-  },
-  "docs.home.roadmap.card.phase5.body": {
-    "message": "L'estat final: molts RPC públics, aplicacions competidores, identitats portàtils i mercats d'alimentació opcionals en lloc de plataformes captives.",
-    "description": "Roadmap card description for the decentralize all social media page."
   },
   "docs.home.apps.card.5chan.body": {
     "message": "Un tauler d'imatges descentralitzat on qualsevol pot crear i ser propietari de taulers, i diversos taulers competeixen per a cada ranura de directori.",
