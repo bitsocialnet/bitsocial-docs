@@ -45,6 +45,31 @@ La segunda pregunta trata de quién conserva una copia, y esa es la única parte
 - **Archivadores.** Cualquiera puede rastrear comunidades y conservar todo lo que ve. Los archivos son
   servicios normales construidos sobre la red, no una función especial del protocolo.
 
+## Cuando el nodo de una comunidad se desconecta
+
+Una comunidad cuyo nodo se desconecta no se elimina ni queda vetada. Pasa a ser **de solo lectura y
+reactivable**:
+
+- **De solo lectura.** Los pares que siembran la comunidad siguen sirviendo su estado más reciente,
+  así que se puede seguir leyendo. Nadie puede publicar en ella, porque solo el nodo de la comunidad
+  acepta publicaciones.
+- **Reactivable.** El propietario puede volver a iniciar el nodo en cualquier momento con la misma
+  clave y los mismos datos, y la comunidad continúa donde se detuvo. Nadie más puede hacerlo, y
+  nadie puede impedir que el propietario lo haga.
+
+Hoy el estado de solo lectura tiene un límite de tiempo. La dirección de una comunidad conduce a su
+estado más reciente mediante un registro firmado, y ese registro es válido durante 48 horas desde la
+última vez que el nodo lo publicó. Los pares pueden retransmitir el registro, pero no renovarlo.
+Cuando caduca, la comunidad deja de cargarse por su dirección hasta que vuelve el nodo del
+propietario, aunque las publicaciones que se sigan sembrando pueden obtenerse por su CID. Las 48
+horas son un valor predeterminado del software, no un límite del protocolo, y
+[se está debatiendo un valor predeterminado más largo](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Una posible incorporación futura es la sucesión. Una comunidad con un nombre `.bso` se identifica
+por ese nombre, y el propietario del nombre puede apuntarlo a la clave de un nodo nuevo. Si el
+nombre está en manos de una multisig, sus copropietarios podrían trasladar la comunidad a un nodo
+nuevo cuando el original haya desaparecido. Todavía no es un flujo de trabajo probado.
+
 ## Las comunidades eligen su propia retención
 
 Cuánto tiempo conserva una comunidad sus publicaciones antiguas es decisión de su propietario, no una
@@ -71,7 +96,7 @@ Una red que exige que cada nodo conserve cada publicación para siempre tiene qu
 Las redes sociales no necesitan un libro mayor global. No importa que la publicación A se aceptara un
 milisegundo antes que la B, y la mayoría de las publicaciones antiguas apenas se leen. Bitsocial deja
 que cada nodo de comunidad aloje solo sus propias comunidades, lo que mantiene el alojamiento lo
-bastante barato para un portátil, una Raspberry Pi o un VPS pequeño. Consulta [¿Por qué no una blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
+bastante barato para un portátil, [una Raspberry Pi](/hardware-requirements/) o un VPS pequeño. Consulta [¿Por qué no una blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## La contrapartida
 

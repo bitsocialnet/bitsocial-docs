@@ -43,6 +43,29 @@ Toinen kysymys koskee sitä, kuka säilyttää kopion, ja vain sitä ei taata.
 - **Arkistoijat.** Kuka tahansa voi indeksoida yhteisöjä ja säilyttää kaiken näkemänsä. Arkistot ovat
   verkon päälle rakennettuja tavallisia palveluja, eivät protokollan erityisrooli.
 
+## Kun yhteisön solmu poistuu verkosta
+
+Yhteisöä, jonka solmu poistuu verkosta, ei poisteta, eikä sitä ole estetty. Siitä tulee **vain luettava
+ja elvytettävä**:
+
+- **Vain luettava.** Yhteisöä jakavat vertaiset tarjoilevat edelleen sen viimeisintä tilaa, joten sitä
+  voi yhä lukea. Kukaan ei voi julkaista siihen, koska vain yhteisön solmu hyväksyy julkaisuja.
+- **Elvytettävä.** Omistaja voi milloin tahansa käynnistää solmun uudelleen samalla avaimella ja
+  samoilla tiedoilla, ja yhteisö jatkaa siitä, mihin se jäi. Kukaan muu ei voi tehdä sitä, eikä kukaan
+  voi estää omistajaa tekemästä sitä.
+
+Tällä hetkellä vain luku -tilalla on aikaraja. Yhteisön osoite johtaa sen viimeisimpään tilaan
+allekirjoitetun tietueen kautta, ja tietue on voimassa 48 tuntia siitä, kun solmu viimeksi julkaisi sen.
+Vertaiset voivat välittää tietuetta eteenpäin, mutta eivät voi uusia sitä. Kun se vanhenee, yhteisö ei
+enää lataudu osoitteellaan ennen kuin omistajan solmu on palannut, vaikka yhä jaossa olevat julkaisut
+voi hakea niiden CID:llä. Nämä 48 tuntia ovat ohjelmiston oletusarvo, eivät protokollan rajoitus, ja
+[pidemmästä oletusarvosta keskustellaan](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Mahdollinen myöhempi lisäys on seuraanto. Yhteisö, jolla on `.bso`-nimi, tunnistetaan tuosta nimestä, ja
+nimen omistaja voi osoittaa sen uuden solmun avaimeen. Jos nimeä hallitsee multisig-lompakko, sen
+yhteisomistajat voisivat siirtää yhteisön uuteen solmuun, kun alkuperäistä ei enää ole. Tätä työnkulkua
+ei ole vielä testattu.
+
 ## Yhteisöt valitsevat oman säilytysaikansa
 
 Yhteisön omistaja päättää, kuinka pitkään vanhoja julkaisuja säilytetään; se ei ole protokollasääntö.
@@ -68,7 +91,7 @@ Verkon, joka edellyttää jokaisen solmun säilyttävän jokaisen julkaisun ikui
 Sosiaalinen media ei tarvitse maailmanlaajuista pääkirjaa. Ei ole väliä, hyväksyttiinkö julkaisu A
 millisekunnin ennen julkaisua B, ja useimpia vanhoja julkaisuja luetaan harvoin. Bitsocial antaa
 jokaisen yhteisösolmun pitää vain omat yhteisönsä, mikä tekee hostauksesta tarpeeksi halpaa kannettavalle,
-Raspberry Pi:lle tai pienelle VPS:lle. Katso [Miksi ei lohkoketjua?](/peer-to-peer-protocol/#why-not-a-blockchain)
+[Raspberry Pi:lle](/hardware-requirements/) tai pienelle VPS:lle. Katso [Miksi ei lohkoketjua?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Kompromissi
 

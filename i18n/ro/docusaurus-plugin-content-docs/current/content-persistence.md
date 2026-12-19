@@ -45,6 +45,31 @@ A doua întrebare privește cine păstrează o copie, iar aceasta este singura p
 - **Arhiviștii.** Oricine poate parcurge comunități și păstra tot ce vede. Arhivele sunt servicii
   obișnuite construite peste rețea, nu un rol special în protocol.
 
+## Când nodul unei comunități devine offline
+
+O comunitate al cărei nod devine offline nu este ștearsă și nu este interzisă. Ea devine **doar în
+citire și reactivabilă**:
+
+- **Doar în citire.** Nodurile care seedează comunitatea continuă să îi servească cea mai recentă
+  stare, așa că oamenii o pot citi în continuare. Nimeni nu poate publica în ea, deoarece numai nodul
+  comunității acceptă postări.
+- **Reactivabilă.** Proprietarul poate porni din nou nodul oricând, cu aceeași cheie și aceleași date,
+  iar comunitatea continuă de unde s-a oprit. Nimeni altcineva nu poate face asta și nimeni nu îl poate
+  împiedica pe proprietar să o facă.
+
+În prezent, starea doar în citire are o limită de timp. Adresa unei comunități duce la cea mai recentă
+stare a ei printr-o înregistrare semnată, iar acea înregistrare este valabilă 48 de ore după ce nodul
+a publicat-o ultima dată. Celelalte noduri pot transmite înregistrarea mai departe, dar nu o pot
+reînnoi. După ce expiră, comunitatea nu se mai încarcă după adresă până când nodul proprietarului
+revine, deși postările care sunt încă seedate pot fi preluate după CID-ul lor. Cele 48 de ore sunt o
+valoare implicită a software-ului, nu o limită a protocolului, iar
+[o valoare implicită mai lungă este în discuție](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+O posibilă completare ulterioară este succesiunea. O comunitate cu un nume `.bso` este identificată
+prin acel nume, iar proprietarul numelui îl poate îndrepta către cheia unui nod nou. Dacă numele este
+deținut de un multisig, coproprietarii acestuia ar putea muta comunitatea pe un nod nou atunci când cel
+inițial a dispărut. Acesta nu este încă un flux de lucru testat.
+
 ## Comunitățile își aleg propria retenție
 
 Cât timp păstrează o comunitate postările vechi este decizia proprietarului ei, nu o regulă de protocol.
@@ -70,7 +95,7 @@ asta într-un fel:
 Rețelele sociale nu au nevoie de un registru global. Nu contează dacă postarea A a fost acceptată cu o
 milisecundă înaintea postării B, iar majoritatea postărilor vechi sunt citite rareori. Bitsocial lasă
 fiecare nod de comunitate să păstreze numai propriile comunități, ceea ce face găzduirea suficient de
-ieftină pentru un laptop, un Raspberry Pi sau un VPS mic. Consultați
+ieftină pentru un laptop, un [Raspberry Pi](/hardware-requirements/) sau un VPS mic. Consultați
 [De ce nu un blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Compromisul

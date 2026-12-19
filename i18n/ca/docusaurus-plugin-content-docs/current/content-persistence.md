@@ -44,6 +44,31 @@ La segona pregunta és qui en conserva una còpia, i aquesta és l'única part n
 - **Arxivadors.** Qualsevol persona pot rastrejar comunitats i conservar tot el que vegi. Els arxius
   són serveis ordinaris construïts sobre la xarxa, no un rol especial del protocol.
 
+## Quan el node d'una comunitat es desconnecta
+
+Una comunitat el node de la qual es desconnecta no s'esborra ni queda bandejada. Passa a ser **de
+només lectura i reactivable**:
+
+- **De només lectura.** Les parelles que fan de seeders de la comunitat continuen servint-ne l'últim
+  estat, de manera que encara es pot llegir. Ningú no hi pot publicar, perquè només el node de la
+  comunitat accepta publicacions.
+- **Reactivable.** El propietari pot tornar a engegar el node en qualsevol moment amb la mateixa
+  clau i les mateixes dades, i la comunitat continua des d'on es va aturar. Ningú més no ho pot fer,
+  i ningú no pot impedir que el propietari ho faci.
+
+Avui l'estat de només lectura té un límit de temps. L'adreça d'una comunitat porta al seu últim
+estat a través d'un registre signat, i aquest registre és vàlid durant 48 hores des que el node el
+va publicar per última vegada. Les parelles poden transmetre el registre, però no el poden renovar.
+Quan caduca, la comunitat ja no es carrega per la seva adreça fins que el node del propietari torna,
+tot i que les publicacions que encara tenen seeders es poden obtenir pel seu CID. Les 48 hores són
+un valor per defecte del programari, no un límit del protocol, i [s'està debatent un valor per
+defecte més llarg](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Una possible incorporació futura és la successió. Una comunitat amb un nom `.bso` s'identifica per
+aquest nom, i el propietari del nom el pot fer apuntar a la clau d'un node nou. Si el nom és en mans
+d'una multisig, els seus copropietaris podrien traslladar la comunitat a un node nou quan l'original
+ja no hi sigui. Encara no és un procediment provat.
+
 ## Les comunitats trien la seva pròpia retenció
 
 El temps que una comunitat conserva les publicacions antigues és decisió del propietari, no una regla
@@ -70,7 +95,7 @@ Una xarxa que exigeix a cada node conservar cada publicació per sempre ha de pa
 Les xarxes socials no necessiten un registre global. No importa si la publicació A es va acceptar un
 mil·lisegon abans que la B, i la majoria de publicacions antigues rarament es llegeixen. Bitsocial deixa
 que cada node de comunitat només mantingui les seves comunitats, fent l'allotjament prou barat per a un
-portàtil, una Raspberry Pi o un VPS petit. Consulta
+portàtil, [una Raspberry Pi](/hardware-requirements/) o un VPS petit. Consulta
 [Per què no una cadena de blocs?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## La contrapartida

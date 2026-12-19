@@ -41,6 +41,29 @@ Druhá otázka se týká toho, kdo drží kopii, a jen tato část není zaruče
 - **Archiváři.** Kdokoli může komunity procházet a uchovat vše, co vidí. Archivy jsou běžné služby nad
   sítí, ne zvláštní role v protokolu.
 
+## Když uzel komunity přejde offline
+
+Komunita, jejíž uzel přejde offline, není smazána ani zabanována. Je pak **jen pro čtení a lze ji
+oživit**:
+
+- **Jen pro čtení.** Peery, které komunitu seedují, dál poskytují její poslední stav, takže ji lidé
+  mohou stále číst. Nikdo do ní nemůže publikovat, protože příspěvky přijímá jen uzel komunity.
+- **Lze ji oživit.** Vlastník může uzel kdykoli znovu spustit se stejným klíčem a daty a komunita
+  pokračuje tam, kde skončila. Nikdo jiný to udělat nemůže a nikdo v tom vlastníkovi nemůže
+  zabránit.
+
+Dnes má stav jen pro čtení časový limit. Adresa komunity vede k jejímu poslednímu stavu přes
+podepsaný záznam a tento záznam platí 48 hodin od chvíle, kdy jej uzel naposledy zveřejnil. Peery
+mohou záznam předávat dál, ale nemohou jeho platnost prodloužit. Jakmile vyprší, komunita se přes
+svou adresu nenačte, dokud se uzel vlastníka nevrátí, i když příspěvky, které jsou stále seedovány,
+lze stáhnout podle jejich CID. Těch 48 hodin je výchozí nastavení softwaru, ne omezení protokolu, a
+[o delší výchozí hodnotě se diskutuje](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Možným pozdějším doplněním je nástupnictví. Komunita se jménem `.bso` je identifikována tímto jménem
+a vlastník jména jej může nasměrovat na klíč nového uzlu. Pokud jméno drží multisig, jeho
+spoluvlastníci by mohli komunitu přesunout na nový uzel, když ten původní zanikne. Zatím to není
+vyzkoušený postup.
+
 ## Komunity si volí vlastní dobu uchování
 
 O tom, jak dlouho komunita drží staré příspěvky, rozhoduje její vlastník, ne pravidlo protokolu. Některé
@@ -64,7 +87,7 @@ Síť, která vyžaduje, aby každý uzel držel každý příspěvek navždy, t
 
 Sociální média nepotřebují globální účetní knihu. Nezáleží na tom, zda byl příspěvek A přijat o
 milisekundu dříve než B, a většina starých příspěvků se čte jen zřídka. Bitsocial nechává každý uzel
-komunity držet jen vlastní komunity, takže hosting zůstává levný pro notebook, Raspberry Pi nebo malý
+komunity držet jen vlastní komunity, takže hosting zůstává levný pro notebook, [Raspberry Pi](/hardware-requirements/) nebo malý
 VPS. Viz [Proč ne blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Kompromis

@@ -43,6 +43,31 @@ Drugie pytanie dotyczy tego, kto przechowuje kopię, i tylko ta część nie jes
 - **Archiwiści.** Każdy może przeszukiwać społeczności i zachować wszystko, co zobaczy. Archiwa to
   zwykłe usługi zbudowane na sieci, a nie szczególna rola w protokole.
 
+## Gdy węzeł społeczności przechodzi w tryb offline
+
+Społeczność, której węzeł przechodzi w tryb offline, nie zostaje usunięta ani zbanowana. Staje się
+**dostępna tylko do odczytu i możliwa do wznowienia**:
+
+- **Tylko do odczytu.** Peery, które seedują społeczność, nadal udostępniają jej najnowszy stan, więc
+  wciąż można ją czytać. Nikt nie może w niej publikować, bo posty przyjmuje wyłącznie węzeł
+  społeczności.
+- **Możliwa do wznowienia.** Właściciel może w dowolnej chwili ponownie uruchomić węzeł z tym samym
+  kluczem i danymi, a społeczność działa dalej od miejsca, w którym się zatrzymała. Nikt inny nie może
+  tego zrobić i nikt nie może właścicielowi w tym przeszkodzić.
+
+Obecnie stan tylko do odczytu ma limit czasowy. Adres społeczności prowadzi do jej najnowszego stanu
+przez podpisany rekord, a ten rekord jest ważny przez 48 godzin od chwili, gdy węzeł ostatnio go
+opublikował. Peery mogą przekazywać rekord dalej, ale nie mogą go odnowić. Gdy wygaśnie, społeczność
+przestaje się ładować po adresie, dopóki węzeł właściciela nie wróci, choć posty, które nadal są
+seedowane, można pobrać po ich CID. Te 48 godzin to domyślne ustawienie oprogramowania, a nie
+ograniczenie protokołu, i
+[trwa dyskusja nad dłuższą wartością domyślną](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Możliwym późniejszym uzupełnieniem jest sukcesja. Społeczność z nazwą `.bso` jest identyfikowana przez
+tę nazwę, a właściciel nazwy może skierować ją na klucz nowego węzła. Jeśli nazwę trzyma multisig, jego
+współwłaściciele mogliby przenieść społeczność na nowy węzeł, gdy pierwotny przestanie istnieć. Nie
+jest to jeszcze przetestowany sposób postępowania.
+
 ## Społeczności same wybierają retencję
 
 To, jak długo społeczność przechowuje stare posty, jest decyzją jej właściciela, a nie regułą
@@ -68,7 +93,7 @@ Sieć, która wymaga od każdego węzła przechowywania każdego posta na zawsze
 Media społecznościowe nie potrzebują globalnej księgi. Nie ma znaczenia, czy post A został zaakceptowany
 milisekundę przed postem B, a większość starych postów jest rzadko czytana. Bitsocial pozwala każdemu
 węzłowi społeczności przechowywać tylko własne społeczności, dzięki czemu hosting jest dość tani dla
-laptopa, Raspberry Pi albo małego VPS-a. Zobacz [Dlaczego nie blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
+laptopa, [Raspberry Pi](/hardware-requirements/) albo małego VPS-a. Zobacz [Dlaczego nie blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Kompromis
 

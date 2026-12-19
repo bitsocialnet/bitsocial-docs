@@ -44,6 +44,30 @@ A segunda pergunta diz respeito a quem mantém uma cópia, e essa é a única pa
 - **Arquivistas.** Qualquer pessoa pode rastrear comunidades e guardar tudo que vê. Arquivos são
   serviços comuns construídos sobre a rede, não um papel especial no protocolo.
 
+## Quando o nó de uma comunidade fica offline
+
+Uma comunidade cujo nó fica offline não é excluída nem banida. Ela se torna **somente leitura e
+reativável**:
+
+- **Somente leitura.** Os peers que fazem seed da comunidade continuam servindo seu estado mais
+  recente, então as pessoas ainda conseguem lê-la. Ninguém consegue publicar nela, porque só o nó da
+  comunidade aceita posts.
+- **Reativável.** O dono pode iniciar o nó de novo a qualquer momento com a mesma chave e os mesmos
+  dados, e a comunidade continua de onde parou. Ninguém mais pode fazer isso, e ninguém pode impedir o
+  dono de fazê-lo.
+
+Hoje o estado somente leitura tem um limite de tempo. O endereço de uma comunidade leva ao seu estado
+mais recente por meio de um registro assinado, e esse registro é válido por 48 horas depois da última
+vez em que o nó o publicou. Os peers podem repassar o registro, mas não podem renová-lo. Quando ele
+expira, a comunidade deixa de carregar pelo endereço até que o nó do dono volte, embora os posts que
+ainda têm seed possam ser buscados pelo CID. As 48 horas são um padrão do software, não um limite do
+protocolo, e [um padrão mais longo está em discussão](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Uma possível adição futura é a sucessão. Uma comunidade com um nome `.bso` é identificada por esse
+nome, e o dono do nome pode apontá-lo para a chave de um novo nó. Se o nome estiver em uma multisig,
+seus codonos poderiam mover a comunidade para um novo nó quando o original deixar de existir. Esse
+fluxo ainda não foi testado.
+
 ## As comunidades escolhem sua própria retenção
 
 Por quanto tempo uma comunidade guarda posts antigos é decisão de seu dono, não uma regra de protocolo.
@@ -70,7 +94,7 @@ Uma rede que exige que cada nó guarde cada post para sempre precisa pagar por i
 A mídia social não precisa de um livro-razão global. Não importa se o post A foi aceito um milissegundo
 antes do post B, e a maioria dos posts antigos raramente é lida. O Bitsocial deixa cada nó de comunidade
 manter apenas suas próprias comunidades, o que torna a hospedagem barata o suficiente para um laptop,
-um Raspberry Pi ou um VPS pequeno. Veja [Por que não uma blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
+um [Raspberry Pi](/hardware-requirements/) ou um VPS pequeno. Veja [Por que não uma blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## A contrapartida
 

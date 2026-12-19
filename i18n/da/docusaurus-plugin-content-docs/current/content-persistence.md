@@ -42,6 +42,31 @@ Det andet spørgsmål handler om, hvem der beholder en kopi, og det er den enest
 - **Arkivarer.** Alle kan crawle fællesskaber og beholde alt, de ser. Arkiver er almindelige tjenester
   oven på netværket, ikke en særlig rolle i protokollen.
 
+## Når et fællesskabs node går offline
+
+Et fællesskab, hvis node går offline, bliver ikke slettet, og det bliver ikke bandlyst. Det bliver
+**skrivebeskyttet og kan genoplives**:
+
+- **Skrivebeskyttet.** Peers, der seeder fællesskabet, bliver ved med at levere dets seneste
+  tilstand, så man stadig kan læse det. Ingen kan publicere til det, fordi kun fællesskabets node
+  accepterer indlæg.
+- **Kan genoplives.** Ejeren kan når som helst starte noden igen med samme nøgle og data, og
+  fællesskabet fortsætter, hvor det slap. Ingen andre kan gøre det, og ingen kan forhindre ejeren i
+  det.
+
+I dag har den skrivebeskyttede tilstand en tidsgrænse. Et fællesskabs adresse fører til dets seneste
+tilstand gennem en signeret post, og den post er gyldig i 48 timer, efter at noden sidst udgav den.
+Peers kan sende posten videre, men kan ikke forny den. Når den udløber, kan fællesskabet ikke
+længere indlæses via sin adresse, før ejerens node er tilbage, selvom indlæg, der stadig seedes, kan
+hentes via deres CID. De 48 timer er en standardindstilling i softwaren, ikke en grænse i
+protokollen, og [en længere standard er til
+diskussion](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+En mulig senere tilføjelse er succession. Et fællesskab med et `.bso`-navn identificeres ved det
+navn, og navnets ejer kan pege det på en ny nodes nøgle. Hvis en multisig holder navnet, kunne dens
+medejere flytte fællesskabet til en ny node, når den oprindelige er væk. Det er endnu ikke en
+afprøvet arbejdsgang.
+
 ## Fællesskaber vælger selv deres opbevaringstid
 
 Hvor længe et fællesskab beholder gamle indlæg, afgør ejeren, ikke protokollen. Nogle ønsker mange års
@@ -65,7 +90,7 @@ Et netværk, der kræver, at hver node beholder hvert indlæg for altid, må bet
 
 Sociale medier behøver ikke en global hovedbog. Det betyder intet, om indlæg A blev accepteret et
 millisekund før B, og de fleste gamle indlæg læses sjældent. Bitsocial lader hver fællesskabsnode kun
-holde sine egne fællesskaber, så hosting er billigt nok for en bærbar, en Raspberry Pi eller en lille
+holde sine egne fællesskaber, så hosting er billigt nok for en bærbar, [en Raspberry Pi](/hardware-requirements/) eller en lille
 VPS. Se [Hvorfor ikke en blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Afvejningen
