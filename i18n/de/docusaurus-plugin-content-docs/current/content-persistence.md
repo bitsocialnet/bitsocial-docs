@@ -44,6 +44,32 @@ Die zweite Frage betrifft, wer eine Kopie behält; nur dieser Teil ist nicht gar
 - **Archivare.** Jeder kann Communities crawlen und alles aufbewahren, was er sieht. Archive sind
   gewöhnliche Dienste auf dem Netzwerk, keine besondere Rolle im Protokoll.
 
+## Wenn der Node einer Community offline geht
+
+Eine Community, deren Node offline geht, wird weder gelöscht noch gesperrt. Sie wird **nur lesbar
+und wiederbelebbar**:
+
+- **Nur lesbar.** Peers, die die Community seeden, liefern weiterhin ihren letzten Stand aus, sodass
+  man sie noch lesen kann. Niemand kann in ihr veröffentlichen, weil nur der Node der Community
+  Beiträge annimmt.
+- **Wiederbelebbar.** Der Eigentümer kann den Node jederzeit mit demselben Schlüssel und denselben
+  Daten wieder starten, und die Community macht dort weiter, wo sie aufgehört hat. Niemand sonst
+  kann das tun, und niemand kann den Eigentümer daran hindern.
+
+Derzeit ist der Nur-Lese-Zustand zeitlich begrenzt. Die Adresse einer Community führt über einen
+signierten Eintrag zu ihrem letzten Stand, und dieser Eintrag ist 48 Stunden lang gültig, nachdem
+der Node ihn zuletzt veröffentlicht hat. Peers können den Eintrag weitergeben, aber nicht erneuern.
+Sobald er abläuft, lässt sich die Community nicht mehr über ihre Adresse laden, bis der Node des
+Eigentümers zurück ist; Beiträge, die noch geseedet werden, lassen sich aber weiterhin über ihre CID
+abrufen. Die 48 Stunden sind eine Voreinstellung der Software, keine Grenze des Protokolls, und
+[über eine längere Voreinstellung wird
+diskutiert](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Eine mögliche spätere Ergänzung ist die Nachfolge. Eine Community mit einem `.bso`-Namen wird über
+diesen Namen identifiziert, und der Inhaber des Namens kann ihn auf den Schlüssel eines neuen Nodes
+zeigen lassen. Hält eine Multisig den Namen, könnten ihre Miteigentümer die Community auf einen
+neuen Node umziehen, wenn der ursprüngliche nicht mehr da ist. Das ist noch kein erprobter Ablauf.
+
 ## Communities bestimmen ihre eigene Aufbewahrung
 
 Wie lange eine Community alte Beiträge behält, entscheidet ihr Eigentümer, nicht das Protokoll. Manche
@@ -70,7 +96,7 @@ bezahlen:
 Soziale Medien brauchen kein globales Ledger. Es spielt keine Rolle, ob Beitrag A eine Millisekunde vor
 Beitrag B angenommen wurde, und die meisten alten Beiträge werden selten gelesen. Bitsocial lässt jeden
 Community-Node nur seine eigenen Communities halten; dadurch bleibt Hosting günstig genug für einen
-Laptop, einen Raspberry Pi oder einen kleinen VPS. Siehe
+Laptop, [einen Raspberry Pi](/hardware-requirements/) oder einen kleinen VPS. Siehe
 [Warum keine Blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Der Kompromiss

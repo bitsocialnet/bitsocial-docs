@@ -41,6 +41,31 @@ Ang ikalawang tanong ay kung sino ang may kopya, at iyon lamang ang hindi garant
 - **Mga tagapag-archive.** Maaaring i-crawl ng sinuman ang mga komunidad at itago ang lahat ng nakikita nila. Ang
   mga archive ay karaniwang serbisyong nakapatong sa network, hindi espesyal na tungkulin sa protocol.
 
+## Kapag nag-offline ang node ng isang komunidad
+
+Ang komunidad na nag-offline ang node ay hindi nabubura, at hindi rin ito naka-ban. Nagiging **read-only at
+maaaring buhayin muli** ito:
+
+- **Read-only.** Patuloy na inihahatid ng mga peer na nagsi-seed sa komunidad ang pinakabago nitong estado, kaya
+  mababasa pa rin ito ng mga tao. Walang makakapag-publish dito, dahil ang node lamang ng komunidad ang tumatanggap
+  ng mga post.
+- **Maaaring buhayin muli.** Maaaring patakbuhin muli ng may-ari ang node anumang oras gamit ang parehong key at
+  data, at magpapatuloy ang komunidad mula sa kung saan ito huminto. Walang ibang makagagawa niyon, at walang
+  makapipigil sa may-ari na gawin iyon.
+
+Sa ngayon, may takdang panahon ang read-only na estado. Humahantong ang address ng komunidad sa pinakabago nitong
+estado sa pamamagitan ng nilagdaang record, at may bisa ang record na iyon sa loob ng 48 oras matapos itong huling
+i-publish ng node. Maaaring ipasa ng mga peer ang record ngunit hindi nila ito mare-renew. Kapag nag-expire na ito,
+hindi na maglo-load ang komunidad gamit ang address nito hangga't hindi bumabalik ang node ng may-ari, bagaman
+makukuha pa rin sa pamamagitan ng CID ang mga post na sine-seed pa. Default ng software ang 48 oras, hindi
+limitasyon ng protocol, at
+[pinag-uusapan ang mas mahabang default](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Isang posibleng idagdag sa hinaharap ang paghalili (succession). Ang komunidad na may pangalang `.bso` ay
+kinikilala sa pangalang iyon, at maaari itong ituro ng may-ari ng pangalan sa key ng bagong node. Kung multisig ang
+may hawak ng pangalan, maaaring ilipat ng mga kapwa may-ari nito ang komunidad sa bagong node kapag wala na ang
+orihinal. Hindi pa ito subok na workflow.
+
 ## Pinipili ng mga komunidad ang sarili nilang retention
 
 Desisyon ng may-ari kung gaano katagal itinatago ng komunidad ang lumang post, hindi tuntunin ng protocol. May nais
@@ -63,7 +88,7 @@ Ang network na humihingi sa bawat node na itago ang bawat post magpakailanman ay
 
 Hindi kailangan ng social media ang pandaigdigang ledger. Hindi mahalaga kung nauna nang isang millisecond ang post A
 sa B, at bihirang basahin ang karamihan sa lumang post. Hinahayaan ng Bitsocial ang node na hawakan lamang ang sarili
-nitong komunidad, kaya abot-kaya ang hosting sa laptop, Raspberry Pi o maliit na VPS. Tingnan ang [Bakit hindi blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
+nitong komunidad, kaya abot-kaya ang hosting sa laptop, [Raspberry Pi](/hardware-requirements/) o maliit na VPS. Tingnan ang [Bakit hindi blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Ang kapalit
 

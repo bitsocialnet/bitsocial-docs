@@ -42,6 +42,31 @@ De tweede vraag gaat over wie een kopie bewaart, en dat is het enige deel dat ni
 - **Archivarissen.** Iedereen kan communities crawlen en alles bewaren wat diegene ziet. Archieven zijn
   gewone diensten boven op het netwerk, geen speciale rol in het protocol.
 
+## Als de node van een community offline gaat
+
+Een community waarvan de node offline gaat, wordt niet verwijderd en is niet verbannen. Ze is dan
+**alleen-lezen en weer tot leven te wekken**:
+
+- **Alleen-lezen.** Peers die de community seeden, blijven de nieuwste toestand serveren, zodat mensen
+  haar nog steeds kunnen lezen. Niemand kan erin posten, omdat alleen de node van de community berichten
+  accepteert.
+- **Weer tot leven te wekken.** De eigenaar kan de node op elk moment opnieuw starten met dezelfde
+  sleutel en gegevens, en de community gaat verder waar ze was gestopt. Niemand anders kan dat, en
+  niemand kan de eigenaar daarvan weerhouden.
+
+Op dit moment heeft de alleen-lezen-toestand een tijdslimiet. Het adres van een community leidt via een
+ondertekend record naar haar nieuwste toestand, en dat record is 48 uur geldig nadat de node het voor
+het laatst heeft gepubliceerd. Peers kunnen het record doorgeven, maar niet verlengen. Zodra het is
+verlopen, laadt de community niet meer via haar adres totdat de node van de eigenaar terug is, al kunnen
+berichten die nog worden geseed wel via hun CID worden opgehaald. De 48 uur zijn een standaardwaarde van
+de software, geen beperking van het protocol, en [over een langere standaardwaarde wordt
+gediscussieerd](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Een mogelijke latere toevoeging is opvolging. Een community met een `.bso`-naam wordt door die naam
+geïdentificeerd, en de eigenaar van de naam kan die naar de sleutel van een nieuwe node laten wijzen.
+Als een multisig de naam beheert, zouden de mede-eigenaren de community naar een nieuwe node kunnen
+verplaatsen wanneer de oorspronkelijke er niet meer is. Dit is nog geen geteste werkwijze.
+
 ## Communities kiezen hun eigen bewaartermijn
 
 Hoe lang een community oude berichten bewaart, is een beslissing van de eigenaar, geen protocolregel.
@@ -69,7 +94,7 @@ voor betalen:
 Sociale media hebben geen wereldwijd grootboek nodig. Het maakt niet uit of bericht A één milliseconde
 vóór bericht B werd geaccepteerd, en de meeste oude berichten worden zelden gelezen. Bitsocial laat elke
 communitynode alleen zijn eigen communities bewaren, wat hosting goedkoop genoeg houdt voor een laptop,
-een Raspberry Pi of een kleine VPS. Zie [Waarom geen blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
+[een Raspberry Pi](/hardware-requirements/) of een kleine VPS. Zie [Waarom geen blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## De afweging
 

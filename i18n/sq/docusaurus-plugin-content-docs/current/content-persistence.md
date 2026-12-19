@@ -45,6 +45,31 @@ Pyetja e dytë është se kush mban një kopje, dhe kjo është e vetmja pjesë 
 - **Arkivuesit.** Kushdo mund t'i zvarritë komunitetet dhe të ruajë gjithçka që sheh. Arkivat janë
   shërbime të zakonshme të ndërtuara mbi rrjet, jo një rol i veçantë në protokoll.
 
+## Kur nyja e një komuniteti del jashtë linje
+
+Një komunitet, nyja e të cilit del jashtë linje, nuk fshihet dhe nuk ndalohet. Ai bëhet **vetëm për
+lexim dhe i ringjallshëm**:
+
+- **Vetëm për lexim.** Homologët që e seeding komunitetin vazhdojnë të shërbejnë gjendjen e tij më të
+  fundit, prandaj njerëzit mund ta lexojnë ende. Askush nuk mund të publikojë në të, sepse vetëm nyja
+  e komunitetit pranon postime.
+- **I ringjallshëm.** Pronari mund ta nisë sërish nyjen në çdo kohë me të njëjtin çelës dhe të njëjtat
+  të dhëna, dhe komuniteti vazhdon aty ku ndaloi. Askush tjetër nuk mund ta bëjë këtë, dhe askush nuk
+  mund ta pengojë pronarin ta bëjë.
+
+Sot gjendja vetëm për lexim ka një kufi kohor. Adresa e një komuniteti të çon te gjendja e tij më e
+fundit përmes një regjistrimi të nënshkruar, dhe ky regjistrim është i vlefshëm për 48 orë pasi nyja e
+ka publikuar për herë të fundit. Homologët mund ta përcjellin regjistrimin, por nuk mund ta rinovojnë.
+Pasi skadon, komuniteti nuk ngarkohet më përmes adresës së tij derisa nyja e pronarit të kthehet,
+megjithëse postimet që ende seedohen mund të merren përmes CID-it të tyre. 48 orët janë një
+parazgjedhje e softuerit, jo një kufi i protokollit, dhe
+[një parazgjedhje më e gjatë është në diskutim](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Një shtesë e mundshme më vonë është trashëgimia. Një komunitet me një emër `.bso` identifikohet nga ai
+emër, dhe pronari i emrit mund ta drejtojë atë te çelësi i një nyjeje të re. Nëse emrin e mban një
+multisig, bashkëpronarët e tij mund ta zhvendosnin komunitetin në një nyje të re kur nyja fillestare
+nuk është më. Ky nuk është ende një proces i testuar.
+
 ## Komunitetet zgjedhin vetë ruajtjen e tyre
 
 Sa gjatë një komunitet i mban postimet e vjetra është vendim i pronarit, jo rregull protokolli. Disa
@@ -70,7 +95,7 @@ Një rrjet që kërkon që çdo nyje ta mbajë çdo postim përgjithmonë duhet 
 Media sociale nuk ka nevojë për një regjistër global. Nuk ka rëndësi nëse postimi A u pranua një
 milisekondë përpara postimit B, dhe shumica e postimeve të vjetra lexohen rrallë. Bitsocial e lejon çdo
 nyje komuniteti të mbajë vetëm komunitetet e veta, çka e mban strehimin mjaftueshëm të lirë për një
-laptop, një Raspberry Pi ose një VPS të vogël. Shihni [Pse jo një blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
+laptop, një [Raspberry Pi](/hardware-requirements/) ose një VPS të vogël. Shihni [Pse jo një blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Kompromisi
 

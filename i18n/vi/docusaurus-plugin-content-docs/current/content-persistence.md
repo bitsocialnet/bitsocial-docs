@@ -44,6 +44,28 @@ Câu hỏi thứ hai là về việc ai giữ một bản sao, và đó là ph�
 - **Người lưu trữ.** Bất kỳ ai cũng có thể thu thập dữ liệu của cộng đồng và giữ mọi thứ họ thấy. Các kho lưu trữ
   là các dịch vụ thông thường được xây trên mạng, không phải một vai trò đặc biệt trong giao thức.
 
+## Khi node của một cộng đồng ngoại tuyến
+
+Một cộng đồng có node ngoại tuyến không bị xóa, cũng không bị cấm. Nó trở thành **chỉ đọc và có thể hồi sinh**:
+
+- **Chỉ đọc.** Các peer đang seed cộng đồng vẫn tiếp tục phục vụ trạng thái mới nhất của nó, nên mọi người vẫn
+  đọc được. Không ai có thể đăng bài vào đó, vì chỉ node của cộng đồng mới chấp nhận bài đăng.
+- **Có thể hồi sinh.** Người sở hữu có thể khởi động lại node bất cứ lúc nào với cùng khóa và dữ liệu, và cộng
+  đồng tiếp tục từ chỗ nó đã dừng. Không ai khác làm được điều đó, và cũng không ai ngăn được người sở hữu làm
+  vậy.
+
+Hiện nay trạng thái chỉ đọc có giới hạn thời gian. Địa chỉ của một cộng đồng dẫn tới trạng thái mới nhất của nó
+thông qua một bản ghi có chữ ký, và bản ghi đó có hiệu lực trong 48 giờ kể từ lần cuối node công bố nó. Các peer
+có thể chuyển tiếp bản ghi nhưng không thể gia hạn nó. Khi bản ghi hết hạn, cộng đồng không còn tải được bằng
+địa chỉ cho đến khi node của người sở hữu hoạt động trở lại, dù các bài đăng vẫn còn được seed vẫn có thể được
+lấy bằng CID của chúng. 48 giờ là giá trị mặc định của phần mềm, không phải giới hạn của giao thức, và [một giá
+trị mặc định dài hơn đang được thảo luận](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Một bổ sung có thể có về sau là kế thừa. Một cộng đồng có tên `.bso` được nhận diện bằng tên đó, và chủ sở hữu
+tên có thể trỏ nó tới khóa của một node mới. Nếu tên do một multisig nắm giữ, các đồng sở hữu của multisig có
+thể chuyển cộng đồng sang một node mới khi node ban đầu không còn nữa. Đây chưa phải là một quy trình đã được
+kiểm chứng.
+
 ## Cộng đồng tự chọn thời hạn lưu giữ
 
 Thời gian một cộng đồng giữ các bài đăng cũ là quyết định của người sở hữu, không phải quy tắc giao thức. Một số
@@ -67,7 +89,7 @@ Một mạng yêu cầu mọi node phải giữ mọi bài đăng mãi mãi ph�
 
 Mạng xã hội không cần một sổ cái toàn cục. Việc bài đăng A được chấp nhận sớm hơn bài đăng B một mili giây không
 quan trọng, và hầu hết bài đăng cũ hiếm khi được đọc. Bitsocial cho mỗi node cộng đồng chỉ giữ các cộng đồng của
-riêng nó, khiến việc lưu trữ đủ rẻ cho laptop, Raspberry Pi hoặc VPS nhỏ. Xem
+riêng nó, khiến việc lưu trữ đủ rẻ cho laptop, [Raspberry Pi](/hardware-requirements/) hoặc VPS nhỏ. Xem
 [Tại sao không dùng blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Đánh đổi

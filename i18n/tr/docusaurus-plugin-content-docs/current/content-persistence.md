@@ -44,6 +44,30 @@ ya da başkası adına sahte gönderi oluşturamaz.
 - **Arşivciler.** Herkes toplulukları tarayıp gördüğü her şeyi saklayabilir. Arşivler, protokolde özel
   bir rol değil, ağın üzerinde kurulmuş sıradan hizmetlerdir.
 
+## Bir topluluğun düğümü çevrimdışı olduğunda
+
+Düğümü çevrimdışı olan bir topluluk silinmez, yasaklanmış da olmaz. **Salt okunur ve yeniden
+canlandırılabilir** hale gelir:
+
+- **Salt okunur.** Topluluğu tohumlayan eşler en son durumunu sunmayı sürdürür, dolayısıyla insanlar
+  onu okumaya devam edebilir. Kimse topluluğa gönderi yayımlayamaz, çünkü gönderileri yalnızca
+  topluluğun düğümü kabul eder.
+- **Yeniden canlandırılabilir.** İşletmeci, düğümü aynı anahtar ve verilerle istediği zaman yeniden
+  başlatabilir ve topluluk kaldığı yerden devam eder. Bunu başka kimse yapamaz, kimse de
+  işletmecinin bunu yapmasını engelleyemez.
+
+Bugün salt okunur durumun bir süre sınırı var. Bir topluluğun adresi, imzalı bir kayıt aracılığıyla
+en son durumuna ulaştırır ve bu kayıt, düğümün onu son yayımlamasından sonra 48 saat geçerlidir.
+Eşler kaydı başkalarına iletebilir ama yenileyemez. Kaydın süresi dolduğunda topluluk, işletmecinin
+düğümü geri dönene kadar adresiyle yüklenmez; yine de hâlâ tohumlanan gönderiler CID'leriyle
+getirilebilir. 48 saat protokolün bir sınırı değil, yazılımın varsayılan değeridir ve [daha uzun bir
+varsayılan değer tartışılıyor](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+İleride eklenebilecek bir özellik de devralmadır. `.bso` adı olan bir topluluk bu adla tanımlanır ve
+adın sahibi onu yeni bir düğümün anahtarına yönlendirebilir. Ad bir çoklu imza (multisig) cüzdanında
+tutuluyorsa, asıl düğüm ortadan kalktığında ortak sahipleri topluluğu yeni bir düğüme taşıyabilir.
+Bu henüz denenmiş bir iş akışı değildir.
+
 ## Topluluklar kendi saklama süresini seçer
 
 Bir topluluğun eski gönderileri ne kadar süre tuttuğu, protokol kuralı değil işletmecisinin kararıdır.
@@ -70,7 +94,7 @@ gerekir:
 Sosyal medyanın küresel bir deftere ihtiyacı yoktur. A gönderisinin B gönderisinden bir milisaniye önce
 kabul edilmesi önemli değildir ve eski gönderilerin çoğu nadiren okunur. Bitsocial her topluluk
 düğümünün yalnızca kendi topluluklarını tutmasına izin verir; bu da barındırmayı bir dizüstü bilgisayar,
-Raspberry Pi veya küçük bir VPS için yeterince ucuz kılar. Bkz.
+[Raspberry Pi](/hardware-requirements/) veya küçük bir VPS için yeterince ucuz kılar. Bkz.
 [Neden blok zinciri değil?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Bu seçimin bedeli

@@ -42,6 +42,31 @@ Det andre spørsmålet gjelder hvem som beholder en kopi, og det er den eneste d
 - **Arkivarer.** Hvem som helst kan gjennomsøke fellesskap og beholde alt de ser. Arkiver er vanlige
   tjenester bygget oppå nettverket, ikke en spesiell rolle i protokollen.
 
+## Når noden til et fellesskap går offline
+
+Et fellesskap der noden går offline, blir ikke slettet, og det blir ikke utestengt. Det blir
+**skrivebeskyttet og gjenopplivbart**:
+
+- **Skrivebeskyttet.** Peers som seeder fellesskapet, fortsetter å servere den nyeste tilstanden, slik
+  at folk fortsatt kan lese det. Ingen kan publisere til det, fordi bare fellesskapets node godtar
+  innlegg.
+- **Gjenopplivbart.** Eieren kan når som helst starte noden igjen med samme nøkkel og data, og
+  fellesskapet fortsetter der det stoppet. Ingen andre kan gjøre det, og ingen kan hindre eieren i å
+  gjøre det.
+
+I dag har den skrivebeskyttede tilstanden en tidsgrense. Adressen til et fellesskap fører til den
+nyeste tilstanden gjennom en signert oppføring, og den oppføringen er gyldig i 48 timer etter at noden
+sist publiserte den. Peers kan sende oppføringen videre, men kan ikke fornye den. Når den utløper,
+lastes ikke fellesskapet lenger via adressen før eierens node er tilbake, selv om innlegg som fortsatt
+seedes, kan hentes via CID-en sin. De 48 timene er en standardverdi i programvaren, ikke en begrensning
+i protokollen, og
+[en lengre standardverdi er til diskusjon](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Et mulig senere tillegg er suksesjon. Et fellesskap med et `.bso`-navn identifiseres av det navnet, og
+eieren av navnet kan peke det til nøkkelen til en ny node. Hvis en multisig holder navnet, kan
+medeierne flytte fellesskapet til en ny node når den opprinnelige er borte. Dette er ennå ikke en
+testet arbeidsflyt.
+
 ## Fellesskap velger sin egen oppbevaringstid
 
 Hvor lenge et fellesskap beholder gamle innlegg, bestemmes av eieren, ikke av protokollen. Noen
@@ -66,7 +91,7 @@ annen måte:
 
 Sosiale medier trenger ikke en global hovedbok. Det spiller ingen rolle om innlegg A ble godtatt ett
 millisekund før innlegg B, og de fleste gamle innlegg leses sjelden. Bitsocial lar hver fellesskapsnode
-bare holde sine egne fellesskap, noe som holder hosting billig nok for en bærbar PC, en Raspberry Pi
+bare holde sine egne fellesskap, noe som holder hosting billig nok for en bærbar PC, en [Raspberry Pi](/hardware-requirements/)
 eller en liten VPS. Se [Hvorfor ikke en blokkjede?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Avveiningen

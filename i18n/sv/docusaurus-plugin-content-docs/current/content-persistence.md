@@ -41,6 +41,29 @@ Den andra frågan gäller vem som behåller en kopia, och det är den enda delen
 - **Arkiverare.** Vem som helst kan genomsöka communities och behålla allt de ser. Arkiv är vanliga
   tjänster ovanpå nätverket, inte en särskild roll i protokollet.
 
+## När en communitys nod går offline
+
+En community vars nod går offline raderas inte, och den bannlyses inte. Den blir **skrivskyddad och
+möjlig att återuppliva**:
+
+- **Skrivskyddad.** Peers som seedar communityn fortsätter att servera dess senaste tillstånd, så folk
+  kan fortfarande läsa den. Ingen kan publicera i den, eftersom bara communityns nod tar emot inlägg.
+- **Möjlig att återuppliva.** Ägaren kan när som helst starta noden igen med samma nyckel och data, och
+  communityn fortsätter där den slutade. Ingen annan kan göra det, och ingen kan hindra ägaren från
+  att göra det.
+
+I dag har det skrivskyddade tillståndet en tidsgräns. En communitys adress leder till dess senaste
+tillstånd genom en signerad post, och den posten är giltig i 48 timmar efter att noden senast
+publicerade den. Peers kan skicka posten vidare men kan inte förnya den. När den har gått ut laddas
+communityn inte längre via sin adress förrän ägarens nod är tillbaka, även om inlägg som fortfarande
+seedas kan hämtas via sin CID. De 48 timmarna är ett standardvärde i programvaran, inte en gräns i
+protokollet, och [ett längre standardvärde diskuteras](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Ett möjligt senare tillägg är succession. En community med ett `.bso`-namn identifieras av det namnet,
+och namnets ägare kan peka det mot en ny nods nyckel. Om en multisig håller namnet skulle dess
+delägare kunna flytta communityn till en ny nod när den ursprungliga är borta. Detta är ännu inget
+testat arbetsflöde.
+
 ## Communities väljer sin egen bevaringstid
 
 Hur länge en community behåller gamla inlägg är ägarens beslut, inte en protokollregel. Vissa vill ha
@@ -63,7 +86,7 @@ Ett nätverk som kräver att varje nod behåller varje inlägg för alltid måst
 
 Sociala medier behöver ingen global huvudbok. Det spelar ingen roll om inlägg A accepterades en
 millisekund före B, och de flesta gamla inlägg läses sällan. Bitsocial låter varje communitynod hålla
-bara sina egna communities, vilket gör drift billig nog för en laptop, Raspberry Pi eller liten VPS.
+bara sina egna communities, vilket gör drift billig nog för en laptop, [Raspberry Pi](/hardware-requirements/) eller liten VPS.
 Se [Varför inte en blockkedja?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Avvägningen

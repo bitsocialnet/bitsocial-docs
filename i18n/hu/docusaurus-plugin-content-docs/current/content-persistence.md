@@ -45,6 +45,31 @@ A második kérdés arról szól, ki őriz meg egy másolatot, és ez az egyetle
 - **Archiválók.** Bárki feltérképezheti a közösségeket, és megtarthat mindent, amit lát. Az
   archívumok a hálózat tetejére épített közönséges szolgáltatások, nem a protokoll különleges szerepei.
 
+## Amikor egy közösség csomópontja offline állapotba kerül
+
+Az a közösség, amelynek a csomópontja offline állapotba kerül, nem törlődik, és nincs kitiltva.
+**Csak olvashatóvá és újraéleszthetővé** válik:
+
+- **Csak olvasható.** A közösséget seedelő társak továbbra is kiszolgálják a legfrissebb állapotát,
+  így az emberek továbbra is olvashatják. Senki sem tud közzétenni benne, mert bejegyzéseket csak a
+  közösség csomópontja fogad.
+- **Újraéleszthető.** A tulajdonos bármikor újraindíthatja a csomópontot ugyanazzal a kulccsal és
+  ugyanazokkal az adatokkal, és a közösség ott folytatódik, ahol abbamaradt. Erre senki más nem
+  képes, és senki sem akadályozhatja meg ebben a tulajdonost.
+
+Ma a csak olvasható állapotnak időkorlátja van. A közösség címe egy aláírt rekordon keresztül vezet
+a legfrissebb állapotához, és ez a rekord 48 óráig érvényes azután, hogy a csomópont utoljára
+közzétette. A társak továbbadhatják a rekordot, de nem újíthatják meg. Miután lejár, a közösség már
+nem tölthető be a címe alapján, amíg a tulajdonos csomópontja vissza nem tér, bár a még seedelt
+bejegyzések a CID-jük alapján lekérhetők. A 48 óra szoftveres alapértelmezés, nem a protokoll
+korlátja, és [egy hosszabb alapértelmezésről folyik az
+egyeztetés](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Egy lehetséges későbbi kiegészítés az utódlás. A `.bso` névvel rendelkező közösséget ez a név
+azonosítja, és a név tulajdonosa egy új csomópont kulcsára irányíthatja át. Ha a név egy multisig
+birtokában van, annak társtulajdonosai új csomópontra költöztethetnék a közösséget, amikor az
+eredeti már nincs meg. Ez egyelőre nem kipróbált munkafolyamat.
+
 ## A közösségek saját megőrzési időt választanak
 
 A közösség tulajdonosa dönt arról, meddig tartja meg a régi bejegyzéseket, nem egy protokollszabály.
@@ -72,7 +97,7 @@ valahogyan meg kell fizetnie ezt:
 A közösségi médiának nincs szüksége globális főkönyvre. Nem számít, hogy az A bejegyzést egy
 milliszekundummal a B bejegyzés előtt fogadták-e el, és a legtöbb régi bejegyzést ritkán olvassák.
 A Bitsocial lehetővé teszi, hogy minden közösségi csomópont csak a saját közösségeit tartsa, ami elég
-olcsón tartja az üzemeltetést egy laptophoz, Raspberry Pi-hez vagy kis VPS-hez. Lásd:
+olcsón tartja az üzemeltetést egy laptophoz, [Raspberry Pi](/hardware-requirements/)-hez vagy kis VPS-hez. Lásd:
 [Miért nem blokklánc?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## A kompromisszum

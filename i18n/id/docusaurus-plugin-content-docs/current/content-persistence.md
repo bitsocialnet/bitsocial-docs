@@ -43,6 +43,31 @@ dijamin.
 - **Pengarsip.** Siapa pun dapat merayapi komunitas dan menyimpan semua yang dilihatnya. Arsip adalah
   layanan biasa di atas jaringan, bukan peran khusus dalam protokol.
 
+## Saat node komunitas offline
+
+Komunitas yang node-nya offline tidak dihapus dan tidak diblokir. Komunitas itu menjadi **hanya-baca dan
+dapat dihidupkan kembali**:
+
+- **Hanya-baca.** Peer yang men-seed komunitas terus menyajikan keadaan terbarunya, sehingga orang masih
+  dapat membacanya. Tidak ada yang dapat memposting ke sana, karena hanya node komunitas yang menerima
+  postingan.
+- **Dapat dihidupkan kembali.** Pemilik dapat menjalankan node lagi kapan saja dengan kunci dan data
+  yang sama, dan komunitas berlanjut dari titik terakhirnya. Tidak ada orang lain yang dapat
+  melakukannya, dan tidak ada yang dapat menghalangi pemilik melakukannya.
+
+Saat ini keadaan hanya-baca memiliki batas waktu. Alamat komunitas mengarah ke keadaan terbarunya
+melalui catatan bertanda tangan, dan catatan itu berlaku selama 48 jam sejak node terakhir
+menerbitkannya. Peer dapat meneruskan catatan itu tetapi tidak dapat memperpanjangnya. Setelah
+kedaluwarsa, komunitas tidak lagi dapat dimuat lewat alamatnya sampai node pemilik kembali, meskipun
+postingan yang masih di-seed dapat diambil lewat CID-nya. 48 jam itu adalah bawaan perangkat lunak,
+bukan batasan protokol, dan [bawaan yang lebih panjang sedang
+didiskusikan](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Kemungkinan tambahan di kemudian hari adalah suksesi. Komunitas dengan nama `.bso` dikenali lewat nama
+itu, dan pemilik nama dapat mengarahkannya ke kunci node baru. Jika nama itu dipegang oleh multisig,
+para pemilik bersamanya dapat memindahkan komunitas ke node baru ketika node aslinya sudah tidak ada.
+Ini belum menjadi alur kerja yang teruji.
+
 ## Komunitas memilih retensinya sendiri
 
 Berapa lama komunitas menyimpan postingan lama adalah keputusan pemiliknya, bukan aturan protokol.
@@ -66,7 +91,7 @@ Jaringan yang mengharuskan setiap node menyimpan setiap postingan selamanya haru
 
 Media sosial tidak memerlukan buku besar global. Tidak penting apakah postingan A diterima satu milidetik
 sebelum B, dan sebagian besar postingan lama jarang dibaca. Bitsocial membiarkan tiap node komunitas
-menampung komunitasnya sendiri saja, sehingga hosting tetap cukup murah untuk laptop, Raspberry Pi, atau
+menampung komunitasnya sendiri saja, sehingga hosting tetap cukup murah untuk laptop, [Raspberry Pi](/hardware-requirements/), atau
 VPS kecil. Lihat [Mengapa bukan blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Pertukarannya

@@ -44,6 +44,31 @@ La seconda domanda riguarda chi conserva una copia, ed è l'unica parte che non 
 - **Gli archivi.** Chiunque può scansionare le comunità e conservare tutto ciò che vede. Gli archivi
   sono normali servizi costruiti sopra la rete, non un ruolo speciale nel protocollo.
 
+## Quando il nodo di una comunità va offline
+
+Una comunità il cui nodo va offline non viene eliminata e non viene bannata. Diventa **in sola
+lettura e riattivabile**:
+
+- **In sola lettura.** I peer che fanno da seed per la comunità continuano a servire il suo stato
+  più recente, quindi si può ancora leggerla. Nessuno può pubblicarvi, perché solo il nodo della
+  comunità accetta i post.
+- **Riattivabile.** Il proprietario può riavviare il nodo in qualsiasi momento con la stessa chiave
+  e gli stessi dati, e la comunità riprende da dove si era fermata. Nessun altro può farlo, e
+  nessuno può impedire al proprietario di farlo.
+
+Oggi lo stato di sola lettura ha un limite di tempo. L'indirizzo di una comunità porta al suo stato
+più recente attraverso un record firmato, e quel record è valido per 48 ore dall'ultima volta che il
+nodo lo ha pubblicato. I peer possono ritrasmettere il record ma non rinnovarlo. Una volta scaduto,
+la comunità non si carica più dal suo indirizzo finché il nodo del proprietario non torna online,
+anche se i post ancora in seed si possono recuperare tramite il loro CID. Le 48 ore sono un valore
+predefinito del software, non un limite del protocollo, e [si sta discutendo un valore predefinito
+più lungo](https://github.com/pkcprotocol/pkc-js/discussions/742).
+
+Una possibile aggiunta futura è la successione. Una comunità con un nome `.bso` è identificata da
+quel nome, e il proprietario del nome può farlo puntare alla chiave di un nuovo nodo. Se il nome è
+detenuto da un multisig, i suoi comproprietari potrebbero spostare la comunità su un nuovo nodo
+quando quello originale non c'è più. Non è ancora un flusso collaudato.
+
 ## Ogni comunità sceglie quanto conservare
 
 Per quanto tempo una comunità conserva i post vecchi lo decide il suo proprietario, non una regola
@@ -70,7 +95,7 @@ Una rete che obbliga ogni nodo a conservare ogni post per sempre deve pagarlo in
 I social media non hanno bisogno di un registro globale. Non importa se il post A è stato accettato
 un millisecondo prima del post B, e la maggior parte dei post vecchi viene letta di rado. Bitsocial
 lascia che ogni nodo di comunità ospiti solo le proprie comunità, e questo mantiene l'hosting
-abbastanza economico per un portatile, un Raspberry Pi o un piccolo VPS. Vedi
+abbastanza economico per un portatile, [un Raspberry Pi](/hardware-requirements/) o un piccolo VPS. Vedi
 [Perché non una blockchain?](/peer-to-peer-protocol/#why-not-a-blockchain)
 
 ## Il compromesso
