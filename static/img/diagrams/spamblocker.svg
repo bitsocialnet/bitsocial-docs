@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="316" viewBox="0 0 440 243">
+  <title>The service scores the publication. Between automatic pass and rejection, verification may be needed. Connection rules can also require sign-in below the rejection threshold.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="241" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <text x="220" y="31">Example risk scale</text>
+    <path d="M34 57H404m-7-7 7 7-7 7" stroke="var(--ink)"/>
+    <text x="20" y="63">0</text>
+    <text x="420" y="63">1</text>
+    <rect x="18" y="83" width="404" height="48" rx="9" fill="var(--face)"/>
+    <rect x="136" y="83" width="168" height="48" class="link" fill="var(--tint)"/>
+    <text x="77" y="113">Pass</text>
+    <text x="220" y="113" class="accent">Verification</text>
+    <text x="363" y="113">Reject</text>
+    <text x="220" y="159">Communities set the thresholds.</text>
+    <path d="M32 175h376" stroke-opacity=".35"/>
+    <text x="220" y="201">Connection rules can require sign-in</text>
+    <text x="220" y="224">even at low risk.</text>
+  </g>
+</svg>

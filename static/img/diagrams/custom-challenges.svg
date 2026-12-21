@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="315" viewBox="0 0 440 242">
+  <title>The same author can face a captcha in one community and an invite code in another.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="240" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <g transform="translate(220 33)" stroke="var(--blue)" fill="var(--tint)"><circle cy="-8" r="8"/><path d="M-16 15v-3q0-11 16-11t16 11v3z"/></g>
+    <text x="220" y="78">Same author</text>
+    <path class="link" d="M220 92v13H112v20m108-20h108v20"/>
+    <g transform="translate(112 151)" stroke="var(--blue)" fill="var(--tint)"><circle cx="-13" cy="-4" r="6"/><circle cx="13" cy="-4" r="6"/><path d="M-23 12q0-10 10-10H13q10 0 10 10Z"/><circle cy="-10" r="7"/><path d="M-12 15Q-12 0 0 0T12 15Z"/></g>
+    <g transform="translate(328 151)" stroke="var(--blue)" fill="var(--tint)"><circle cx="-13" cy="-4" r="6"/><circle cx="13" cy="-4" r="6"/><path d="M-23 12q0-10 10-10H13q10 0 10 10Z"/><circle cy="-10" r="7"/><path d="M-12 15Q-12 0 0 0T12 15Z"/></g>
+    <text x="112" y="195">Community A</text>
+    <text x="328" y="195">Community B</text>
+    <text x="112" y="221" class="accent">Solve a captcha</text>
+    <text x="328" y="221" class="accent">Enter a voucher</text>
+  </g>
+</svg>
