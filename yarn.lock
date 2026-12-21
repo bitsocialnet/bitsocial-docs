@@ -3029,6 +3029,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@fontsource-variable/exo@npm:5.2.8":
+  version: 5.2.8
+  resolution: "@fontsource-variable/exo@npm:5.2.8"
+  checksum: 10c0/81b2441f056d6ba5065a436126306cf15f3d6775c3b116f9042f884f990bd5489cbcf549d5b33dd24ccbe2d13740743e9c4bae456a6c3df8370522332cace83b
+  languageName: node
+  linkType: hard
+
+"@fontsource-variable/inter@npm:5.3.0":
+  version: 5.3.0
+  resolution: "@fontsource-variable/inter@npm:5.3.0"
+  checksum: 10c0/46fbe41e8482a718f99634c8254346c6081d615415059be12e177224c903d688199125967825e75d4b8122668fd83f70880e11d4e02d08c20b503c65fe2a96d1
+  languageName: node
+  linkType: hard
+
 "@hapi/hoek@npm:^9.0.0, @hapi/hoek@npm:^9.3.0":
   version: 9.3.0
   resolution: "@hapi/hoek@npm:9.3.0"
@@ -6238,6 +6252,8 @@ __metadata:
     "@docusaurus/preset-classic": "npm:3.9.2"
     "@docusaurus/tsconfig": "npm:3.9.2"
     "@docusaurus/types": "npm:3.9.2"
+    "@fontsource-variable/exo": "npm:5.2.8"
+    "@fontsource-variable/inter": "npm:5.3.0"
     "@mdx-js/react": "npm:3.1.1"
     "@playwright/cli": "npm:0.1.19"
     "@types/react": "npm:19.2.14"

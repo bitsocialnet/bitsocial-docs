@@ -252,15 +252,26 @@ function searchPage(t) {
     return { ok: true, headers: new Headers({ "content-type": "text/javascript" }) };
   });
   const mounted = [];
+  const queries = [];
+  const destroyed = [];
   return {
     probes,
     mounted,
+    queries,
+    destroyed,
     scripts: () => nodes.filter((node) => node.tagName === "script"),
     /** Runs pagefind-ui.js: it defines the UI class, then the tag fires load. */
     loadScript(script) {
       window.PagefindUI = class {
         constructor(options) {
-          mounted.push(options.element);
+          this.element = options.element;
+          mounted.push(this.element);
+        }
+        triggerSearch(term) {
+          queries.push(term);
+        }
+        destroy() {
+          destroyed.push(this.element);
         }
       };
       script.fire("load");
@@ -269,12 +280,13 @@ function searchPage(t) {
 }
 
 /** One search box: the navbar's or the search page's, each with its own container. */
-function mountSearchBox(client) {
+function mountSearchBox(client, pendingInput, input) {
   const options = {
     bundlePath: "/pagefind/",
     scriptUrl: "/pagefind/pagefind-ui.js",
     styleUrl: "/pagefind/pagefind-ui.css",
-    containerRef: { current: { replaceChildren() {} } },
+    containerRef: { current: { querySelector: () => input } },
+    pendingInputRef: { current: pendingInput },
     uiOptions: {},
   };
   const runner = createHookRunner(() => client.usePagefindUi(options));
@@ -290,7 +302,7 @@ test("a search box mounted after a failed Pagefind load tries again", async (t) 
   const [failedScript] = page.scripts();
   failedScript.fire("error");
   await settle();
-  assert.equal(navbar.render().status, "error");
+  assert.equal(navbar.render(), "error");
 
   // In-app navigation to /search/ mounts the full-page search box.
   const searchBox = mountSearchBox(client);
@@ -300,21 +312,74 @@ test("a search box mounted after a failed Pagefind load tries again", async (t) 
   assert.equal(page.scripts().length, 1);
   page.loadScript(retry);
   await settle();
-  assert.equal(searchBox.render().status, "ready");
+  assert.equal(searchBox.render(), "ready");
 });
 
 test("search boxes mounted together load pagefind-ui.js once", async (t) => {
   const page = searchPage(t);
   const client = await loadDocsClient();
   const navbar = mountSearchBox(client);
-  const homeSearch = mountSearchBox(client);
+  const pageSearch = mountSearchBox(client);
   await settle();
-  assert.equal(page.probes.length, 1);
+  assert.equal(page.probes.length, 0, "the script can load without a preceding HEAD request");
   assert.equal(page.scripts().length, 1);
 
   page.loadScript(page.scripts()[0]);
   await settle();
-  assert.equal(navbar.render().status, "ready");
-  assert.equal(homeSearch.render().status, "ready");
+  assert.equal(navbar.render(), "ready");
+  assert.equal(pageSearch.render(), "ready");
   assert.equal(page.mounted.length, 2);
+});
+
+test("a successful response without PagefindUI fails visibly and can be retried", async (t) => {
+  const page = searchPage(t);
+  const client = await loadDocsClient();
+  const navbar = mountSearchBox(client);
+  await settle();
+  page.scripts()[0].fire("load");
+  await settle();
+  assert.equal(navbar.render(), "error");
+  assert.equal(page.scripts().length, 0);
+
+  const retry = mountSearchBox(client);
+  await settle();
+  page.loadScript(page.scripts()[0]);
+  await settle();
+  assert.equal(retry.render(), "ready");
+});
+
+test("a query typed before Pagefind arrives keeps its text and focus", async (t) => {
+  const page = searchPage(t);
+  const client = await loadDocsClient();
+  const pending = { value: "" };
+  const input = {
+    focus: () => {
+      document.activeElement = input;
+    },
+  };
+  const search = mountSearchBox(client, pending, input);
+
+  document.activeElement = pending;
+  pending.value = "local moderation";
+  page.loadScript(page.scripts()[0]);
+  await settle();
+  assert.deepEqual(page.queries, ["local moderation"]);
+  assert.equal(document.activeElement, input);
+
+  search.unmount();
+  assert.deepEqual(page.destroyed, page.mounted);
+});
+
+test("the live dev server never tries to execute its HTML fallback as Pagefind", async (t) => {
+  const page = searchPage(t);
+  const previous = process.env.NODE_ENV;
+  process.env.NODE_ENV = "development";
+  t.after(() => {
+    if (previous === undefined) delete process.env.NODE_ENV;
+    else process.env.NODE_ENV = previous;
+  });
+  const client = await loadDocsClient();
+  const navbar = mountSearchBox(client);
+  assert.equal(page.scripts().length, 0);
+  assert.equal(navbar.render(), "error");
 });

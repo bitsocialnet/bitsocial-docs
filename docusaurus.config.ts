@@ -64,12 +64,6 @@ const config: Config = {
       ]
     : [],
   scripts: isVercel ? [{ src: "/_vercel/insights/script.js", defer: true }] : [],
-  stylesheets: [
-    {
-      href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Exo:wght@400;500;600;700;800;900&display=swap",
-      type: "text/css",
-    },
-  ],
   plugins: [require.resolve("./plugins/react-perf.cjs")],
   clientModules: ["./src/clientModules/agentation.js"],
   presets: [
@@ -133,7 +127,6 @@ const config: Config = {
           position: "left",
           activeBaseRegex: "^/$",
         },
-        { to: "/search/", label: "Search", position: "left" },
         { to: "/agent-playbooks/", label: "Contributor", position: "left" },
         {
           type: "localeDropdown",
