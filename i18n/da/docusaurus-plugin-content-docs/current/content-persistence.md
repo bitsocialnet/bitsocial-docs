@@ -47,6 +47,8 @@ Det andet spørgsmål handler om, hvem der beholder en kopi, og det er den enest
 Et fællesskab, hvis node går offline, bliver ikke slettet, og det bliver ikke bandlyst. Det bliver
 **skrivebeskyttet og kan genoplives**:
 
+![Node offline → Opslag sat på pause. Delende peer → Kopier kan læses](/img/diagrams/offline.svg)
+
 - **Skrivebeskyttet.** Peers, der seeder fællesskabet, bliver ved med at levere dets seneste
   tilstand, så man stadig kan læse det. Ingen kan publicere til det, fordi kun fællesskabets node
   accepterer indlæg.

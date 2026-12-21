@@ -20,6 +20,8 @@ Danh tính được kiểm soát bằng khóa thì khác:
 - lựa chọn ứng dụng có thể thay đổi
 - quyền sở hữu không cần phải di chuyển với cơ sở hạ tầng
 
+![Cùng khóa cộng đồng — Máy chủ cũ → Di chuyển → Máy chủ mới](/img/diagrams/identity-and-ownership.svg)
+
 ## Phái đoàn có nghĩa là gì
 
 Ủy quyền có nghĩa là sẵn sàng trợ giúp chứ không phải từ bỏ quyền kiểm soát.

@@ -49,6 +49,8 @@ A segunda pergunta diz respeito a quem mantém uma cópia, e essa é a única pa
 Uma comunidade cujo nó fica offline não é excluída nem banida. Ela se torna **somente leitura e
 reativável**:
 
+![Nó offline → Novos posts em pausa. Par semeador → Cópias ainda legíveis](/img/diagrams/offline.svg)
+
 - **Somente leitura.** Os peers que fazem seed da comunidade continuam servindo seu estado mais
   recente, então as pessoas ainda conseguem lê-la. Ninguém consegue publicar nela, porque só o nó da
   comunidade aceita posts.

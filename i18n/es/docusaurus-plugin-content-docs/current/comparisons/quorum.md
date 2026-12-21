@@ -76,6 +76,8 @@ de 2026.
 
 ### Grupos privados y comunidades públicas
 
+![Quorum — Unirse al espacio → Obtener claves → Leer el chat. Bitsocial — Abrir dirección → Cargar posts → Leer posts.](/img/diagrams/quorum.svg)
+
 Un Space de Quorum es un grupo de miembros: solo quienes tienen sus claves pueden leerlo, y para
 unirse hace falta un enlace de invitación. Un enlace público deja entrar a cualquiera, pero solo
 después de unirse. Una comunidad de Bitsocial no tiene membresía. Cualquiera puede leerla, desde

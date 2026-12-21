@@ -17,6 +17,16 @@ sidebar_position: 1
 | Dator      | Tillgänglig för Mac, Windows och Linux                                               |
 | Mobil      | Tillgänglig för Android                                                              |
 
+## Skärmbilder
+
+**Katalog** — Bläddra bland miniatyrerna på tavlan Djur och natur. Varje bild öppnar en tråd.
+
+[![Miniatyrer från djurtavlan på 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Tråd** — Följ det ursprungliga inlägget och svaren i en diskussion om fotografering.
+
+[![Fotodiskussion på 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Så fungerar boards
 
 5chan organiserar innehåll i boards med en klassisk kataloglayout (t.ex. `/b/`, `/g/`). Till skillnad från traditionella imageboards där en central administratör styr varje board kan vilken användare som helst skapa och fullt ut äga sin egen board på 5chan. När flera boards siktar på samma katalogplats konkurrerar de om den positionen; se [Kataloger](/directories/).

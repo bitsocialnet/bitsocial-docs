@@ -39,6 +39,8 @@ névregiszter levezethető az Ethereum L1 előzményeiből anélkül, hogy a kö
 - a bejegyzések, a szavazatok, a moderáció, a hírfolyamok és a közösségi tartalom láncon kívül,
   peer-to-peer marad
 
+![Névjegyzék · kísérleti változat — Ethereum L1 → Levezetés → Névjegyzék. Közösségi tartalom a láncon kívül — Nyilvános kulcs → Társak → Bejegyzések](/img/diagrams/bitsocial-network.svg)
+
 Ez a proof of concept nem éles, Stage 2 szintű indulás. Egyelőre nincs hozzá bizonyítási rendszer,
 kihívási játék, auditált kód, élő telepítés, végleges árazás vagy végleges irányítási modell. Hosszú távú
 alapállása szerint alapértelmezés szerint átlátható és felépítésénél fogva adatvédelem-kompatibilis: az

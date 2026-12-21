@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Khi một tác giả định xuất bản, hệ thống thử thách sẽ yêu cầu họ nhập mã voucher.
 4. Mã được kiểm tra -- nếu mã hợp lệ và chưa từng được dùng, nội dung sẽ được chấp nhận xuất bản.
 
+![Tác giả A → Mã mới → Đã dùng. Tác giả B → Cùng mã → Bị từ chối](/img/diagrams/voucher-challenge.svg)
+
 Mỗi mã voucher, sau khi được sử dụng, sẽ gắn với một tác giả cụ thể, nên người khác không thể dùng lại.
 
 ## Tài liệu tham chiếu hiện hành của gói

@@ -17,6 +17,16 @@ sidebar_position: 1
 | Desktop   | Tilgængelig til Mac, Windows og Linux                                                |
 | Mobil     | Tilgængelig til Android                                                              |
 
+## Skærmbilleder
+
+**Katalog** — Gennemse tavlen Dyr og natur via miniaturebilleder. Hvert billede åbner en tråd.
+
+[![Miniaturebilleder fra dyretavlen på 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Tråd** — Følg det oprindelige opslag og svarene i en diskussion om fotografering.
+
+[![Fotodiskussion på 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Sådan fungerer boards
 
 5chan organiserer indhold i boards ved hjælp af et klassisk katalogopsæt (f.eks. `/b/`, `/g/`). I modsætning til traditionelle imageboards, hvor en central administrator styrer hvert board, lader 5chan enhver bruger oprette og fuldt ud eje sit eget board. Når flere boards sigter mod den samme plads i kataloget, konkurrerer de om positionen; se [Kataloger](/directories/).

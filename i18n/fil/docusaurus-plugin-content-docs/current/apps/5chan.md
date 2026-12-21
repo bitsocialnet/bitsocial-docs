@@ -17,6 +17,16 @@ Ang 5chan ay isang walang server, walang admin, at ganap na desentralisadong ima
 | Desktop   | Available para sa Mac, Windows, at Linux                                                        |
 | Mobile    | Available para sa Android                                                                       |
 
+## Mga screenshot
+
+**Katalogo** — Tingnan ang maliliit na larawan sa board ng Hayop at Kalikasan. Bawat larawan ay nagbubukas ng isang talakayan.
+
+[![Maliliit na larawan sa board ng mga hayop sa 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Talakayan** — Sundan ang unang post at mga sagot sa talakayan tungkol sa potograpiya.
+
+[![Talakayan sa potograpiya sa 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Paano gumagana ang mga board
 
 Inaayos ng 5chan ang nilalaman sa mga board gamit ang klasikong layout ng direktoryo (hal., `/b/`, `/g/`). Hindi tulad ng tradisyonal na mga imageboard kung saan kinokontrol ng isang sentral na admin ang bawat board, hinahayaan ng 5chan ang sinumang user na gumawa at ganap na magmay-ari ng sarili niyang board. Kapag maraming board ang nagta-target sa iisang slot sa direktoryo, naglalaban sila para sa posisyong iyon; tingnan ang [Mga Direktoryo](/directories/).

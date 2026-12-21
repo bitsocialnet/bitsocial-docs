@@ -55,6 +55,8 @@ Il possède sa propre paire de clés. La clé publique donne à la communauté u
 
 Cela signifie qu'une communauté peut survivre à une seule interface. Une application peut l'afficher sous forme de tableau. Une autre application peut l'afficher sous forme de forum. Une future application pourra l’afficher dans un flux basé sur un profil. L'application peut changer, mais l'adresse de la communauté pointe toujours vers la même communauté.
 
+![Une adresse de communauté — Vue tableau, Vue forum](/img/diagrams/shared-community.svg)
+
 ## Comment fonctionne la lecture
 
 Lorsqu'un utilisateur ouvre une communauté Bitsocial, l'application ne demande pas la page à une base de données centrale.

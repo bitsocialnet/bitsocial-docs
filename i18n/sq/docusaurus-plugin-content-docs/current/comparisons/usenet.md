@@ -26,6 +26,8 @@ Në Bitsocial, krijon një [çift çelësash për komunitetin](/identity-and-own
 
 ### Kush mund t’i ndalojë mesazhet e padëshiruara
 
+![Grup pa moderim — A shfaq reklamën, B fsheh reklamën. Bitsocial — Nyja refuzon reklamën, Pa reklamë për A, Pa reklamë për B.](/img/diagrams/usenet.svg)
+
 Nëse një server Usenet filtron një reklamë për një dyqan radiosh, lexuesit në një server tjetër mund ta shohin ende. Në një grup të moderuar, moderatori mund ta refuzojë reklamën para se ajo të qarkullojë.
 
 Një komunitet Bitsocial mund të zbatojë një [provë](/custom-challenges/) për çdo përgjigje, për shembull një CAPTCHA për ata që postojnë për herë të parë. Nëse nyja e refuzon përgjigjen, ajo nuk bëhet kurrë pjesë e diskutimit të komunitetit. [Moderatorët](/local-moderation/) mund t’i heqin postimet edhe më vonë.

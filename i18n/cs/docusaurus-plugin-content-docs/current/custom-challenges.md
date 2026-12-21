@@ -20,6 +20,8 @@ Chcete-li získat úplný tok v jednoduché angličtině od adres komunity až p
 - Seznam povolených
 - Jakákoli jiná politika, která může být vyjádřena v kódu
 
+![Stejný autor — Komunita A → Vyřešit captchu, Komunita B → Zadat kód](/img/diagrams/custom-challenges.svg)
+
 ## Proč na tom záleží
 
 Odolnost proti spamu zůstává místní komunitě namísto toho, aby byla zadávána externím organizacím pro moderování celého protokolu. Uzel, který je hostitelem komunity, může komunikovat výzvu peer-to-peer, což znamená, že komunity mohou přizpůsobit svou obranu, aniž by celou síť nutily k jedné politice.

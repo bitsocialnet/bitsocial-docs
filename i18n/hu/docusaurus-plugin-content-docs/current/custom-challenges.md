@@ -20,6 +20,8 @@ Olvassa el a teljes egyszerű angol nyelvű folyamot a közösségi címektől a
 - Egy engedélyezési lista
 - Bármilyen más szabályzat, amely kódban kifejezhető
 
+![Azonos szerző — A közösség → CAPTCHA megoldása, B közösség → Kód megadása](/img/diagrams/custom-challenges.svg)
+
 ## Miért számít ez
 
 A levélszemét-ellenállás helyi szinten marad a közösségben, ahelyett, hogy egy protokollszintű moderátor hatósághoz adnák ki. A közösséget kiszolgáló csomópont képes kommunikálni a kihívást egyenrangú kapcsolattal, ami azt jelenti, hogy a közösségek úgy alakíthatják ki védekezésüket, hogy a teljes hálózatot nem kényszerítik egyetlen irányelvre.

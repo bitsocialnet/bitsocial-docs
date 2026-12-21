@@ -38,6 +38,8 @@ que la comparació tracta sobretot de com cadascun allotja, posseeix i modera le
 
 ### Qui és el propietari d'una comunitat
 
+![Mirage — Un nom (Vista de l’equip A, Vista de l’equip B). Bitsocial — Claus diferents (Comunitat A, Comunitat B).](/img/diagrams/mirage.svg)
+
 A Seedit, qui crea una comunitat en té el parell de claus, n'executa el node o en delega l'execució,
 i la modera. A Mirage, ningú no és propietari d'una comunitat: equips de curadors que competeixen
 entre ells ofereixen vistes moderades del mateix nom, i la vista per defecte és l'equip triat per

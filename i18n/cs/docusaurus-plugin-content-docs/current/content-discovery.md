@@ -16,6 +16,8 @@ Díky tomu je protokol malý a zároveň ponechává prostor pro konkurenci mnoh
 
 Každá komunita má stabilní adresu odvozenou z jejího veřejného klíče. Když klient již zná tuto adresu, dotazuje se lehkých směrovačů HTTP, aby našel partnery, kteří se pro ni oznámili jako poskytovatelé.
 
+![Vaše aplikace → Směrovač → Adresy uzlů. Vaše aplikace → Načíst dle hashe → Uzly → Data příspěvku](/img/diagrams/finding-posts.svg)
+
 Směrovače vracejí pouze partnerské adresy poskytovatelů. Neukládají příspěvky, metadata, seznamy uživatelů ani lidsky čitelný adresář komunit. Poté, co klient obdrží partnerské adresy, připojí se k těmto kolegům a načte nejnovější metadata komunity plus ukazatele obsahu, poté načte aktuální data příspěvků pomocí hash.
 
 To odpovídá na otázku protokolu: "Kde mohu získat nejnovější stav pro tuto komunitu?"

@@ -55,6 +55,8 @@ Siinä on oma avainparinsa. Julkinen avain antaa yhteisölle vakaan verkko-osoit
 
 Tämä tarkoittaa, että yhteisö voi elää kauemmin kuin yksi käyttöliittymä. Yksi sovellus voi näyttää sen tauluna. Toinen sovellus voi näyttää sen foorumina. Tuleva sovellus voi näyttää sen profiilipohjaisessa syötteessä. Sovellus voi muuttua, mutta yhteisön osoite viittaa silti samaan omistettuun yhteisöön.
 
+![Yksi yhteisöosoite — Lautanäkymä, Fooruminäkymä](/img/diagrams/shared-community.svg)
+
 ## Kuinka lukeminen toimii
 
 Kun käyttäjä avaa Bitsocial-yhteisön, sovellus ei kysy yhtä keskustietokantaa sivulle.

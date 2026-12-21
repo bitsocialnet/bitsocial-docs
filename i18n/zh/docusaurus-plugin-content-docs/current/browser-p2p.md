@@ -28,6 +28,8 @@ Bitsocial 网页应用不必充当某个人服务器的客户端。它可以在�
 `pkc-js` 通过**安全 WebSockets** 拨号连接对等节点。WebRTC 和 WebTransport 拨号默认由连接门控（connection gater）拒绝，因为在浏览器中它们会引入漫长且经常失败的连接建立流程——STUN/ICE 协商、certhash 轮换——从而拖慢页面加载，而 WebSocket 提供的是直接且可靠的传输。确实需要 WebRTC 或 WebTransport 的调用方，可以通过
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater` 覆盖该门控。
 
+![浏览器标签页 → Helia 节点 → 安全 WebSocket → WSS 节点](/img/diagrams/browser-p2p.svg)
+
 由此带来的实际结果是，浏览器对等节点连接的是暴露了 WSS 端点的节点，这意味着那些节点需要拥有域名和 CA 签发的证书。处在普通家庭宽带之后、不具备这些条件的对等节点，只能被间接触及，而无法从标签页直接拨号。
 
 ## 为什么从浏览器发帖直到 2026 年才开始生效

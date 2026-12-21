@@ -19,6 +19,8 @@ Para uma explicação mais ampla e simples sobre propriedade da comunidade, publ
 
 Se um aplicativo filtrar você, outro aplicativo ainda poderá optar por mostrar você. Se uma comunidade rejeitar você, outra comunidade poderá aceitá-lo ou você poderá criar a sua própria.
 
+![Um post publicado — App A → Post filtrado, App B → Post visível](/img/diagrams/local-moderation.svg)
+
 ## O que o Bitsocial evita
 
 A Bitsocial evita o conhecido ponto de estrangulamento da plataforma onde uma empresa controla:

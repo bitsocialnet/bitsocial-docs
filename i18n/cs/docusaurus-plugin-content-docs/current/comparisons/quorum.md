@@ -69,6 +69,8 @@ aplikaci a z [quorum-mobile](https://github.com/QuilibriumNetwork/quorum-mobile)
 
 ### Soukromé skupiny a veřejné komunity
 
+![Quorum — Vstoupit do Space → Získat klíče → Číst chat. Bitsocial — Otevřít adresu → Načíst příspěvky → Číst příspěvky.](/img/diagrams/quorum.svg)
+
 Space v Quorum je skupina členů: číst ho mohou jen lidé, kteří mají jeho klíče, a ke vstupu je
 potřeba pozvánkový odkaz. Veřejný odkaz pustí dovnitř kohokoli, ale až po vstupu. Komunita v
 Bitsocialu žádné členství nemá. Číst ji může kdokoli, z jakékoli aplikace, bez vstupu, a kdokoli se

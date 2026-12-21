@@ -72,6 +72,8 @@ e [quorum-mobile](https://github.com/QuilibriumNetwork/quorum-mobile).
 
 ### Gruppi privati e comunità pubbliche
 
+![Quorum — Entra in Space → Ottieni chiavi → Leggi la chat. Bitsocial — Apri indirizzo → Carica post → Leggi i post.](/img/diagrams/quorum.svg)
+
 Uno Space di Quorum è un gruppo di membri: solo chi ne possiede le chiavi può leggerlo, e per
 entrare serve un link di invito. Un link pubblico permette a chiunque di entrare, ma solo unendosi
 allo Space. Una comunità Bitsocial non prevede iscrizioni. Chiunque può leggerla, da qualsiasi app,

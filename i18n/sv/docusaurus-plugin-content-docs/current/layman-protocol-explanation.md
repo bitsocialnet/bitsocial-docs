@@ -55,6 +55,8 @@ Den har ett eget nyckelpar. Den publika nyckeln ger gemenskapen en stabil nätve
 
 Det betyder att en gemenskap kan överleva ett gränssnitt. En app kan visa den som en tavla. En annan app kan visa den som ett forum. En framtida app kan visa det i ett profilbaserat flöde. Appen kan ändras, men communityadressen pekar fortfarande på samma ägda community.
 
+![En gruppadress — Tavelvy, Forumvy](/img/diagrams/shared-community.svg)
+
 ## Hur läsning fungerar
 
 När en användare öppnar en Bitsocial-gemenskap frågar appen inte en central databas för sidan.

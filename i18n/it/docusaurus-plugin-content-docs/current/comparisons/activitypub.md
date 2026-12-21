@@ -36,6 +36,8 @@ a comunità tematiche, il che lo rende l'equivalente più vicino, nel Fediverse,
 
 ### L'identità appartiene a un dominio
 
+![Mastodon — Vecchio account → Reindirizzo → Nuovo account. Bitsocial — Vecchio host → Stessa chiave → Nuovo host.](/img/diagrams/activitypub.svg)
+
 Un account del Fediverse appartiene al dominio del suo server. Mastodon può reindirizzare i follower
 verso un nuovo account, ma [i post non si spostano](https://docs.joinmastodon.org/user/moving/), il
 trasferimento deve partire dal vecchio server e c'è un periodo di attesa di 30 giorni. In Bitsocial

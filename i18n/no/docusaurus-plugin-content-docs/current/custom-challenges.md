@@ -20,6 +20,8 @@ For hele ren engelsk flyt fra fellesskapsadresser til utfordringsbaserte innlegg
 - En godkjenningsliste
 - Enhver annen policy som kan uttrykkes i kode
 
+![Samme forfatter — Fellesskap A → Løs en captcha, Fellesskap B → Oppgi kode](/img/diagrams/custom-challenges.svg)
+
 ## Hvorfor dette betyr noe
 
 Resistensen mot spam forblir lokal for samfunnet i stedet for å bli satt ut til en protokollomfattende modereringsmyndighet. Noden som er vert for fellesskapet kan kommunisere utfordringen peer-to-peer, noe som betyr at samfunn kan tilpasse forsvaret uten å tvinge hele nettverket inn i én policy.

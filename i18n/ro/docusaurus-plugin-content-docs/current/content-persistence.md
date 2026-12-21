@@ -50,6 +50,8 @@ A doua întrebare privește cine păstrează o copie, iar aceasta este singura p
 O comunitate al cărei nod devine offline nu este ștearsă și nu este interzisă. Ea devine **doar în
 citire și reactivabilă**:
 
+![Nod offline → Publicare suspendată. Nod sursă → Copii încă lizibile](/img/diagrams/offline.svg)
+
 - **Doar în citire.** Nodurile care seedează comunitatea continuă să îi servească cea mai recentă
   stare, așa că oamenii o pot citi în continuare. Nimeni nu poate publica în ea, deoarece numai nodul
   comunității acceptă postări.

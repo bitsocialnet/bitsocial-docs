@@ -41,6 +41,8 @@ protocol i els productes relacionats a Network School.
 
 ### Cadenes de blocs i validadors
 
+![Farcaster — Cast → Validadors → Snapchain. Bitsocial — Publicació → El node revisa → Comunitat.](/img/diagrams/farcaster.svg)
+
 Farcaster depèn d'OP Mainnet per als comptes i els pagaments, i de Snapchain, una xarxa semblant a
 una cadena de blocs, per ordenar totes les dades socials. El conjunt de validadors de Snapchain és
 permissionat: els validadors són claus de confiança que figuren en un contracte de registre de

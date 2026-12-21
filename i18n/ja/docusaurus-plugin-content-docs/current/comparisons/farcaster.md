@@ -20,6 +20,8 @@ description: オンチェーンのアカウント、ストレージ賃料、Snap
 
 ### ブロックチェーンとバリデーター
 
+![Farcaster — Cast → 検証者 → Snapchain. Bitsocial — 投稿 → ノードが確認 → コミュニティ.](/img/diagrams/farcaster.svg)
+
 Farcaster は、アカウントと支払いを OP Mainnet に、すべてのソーシャルデータの順序付けをブロックチェーンに似たネットワークである Snapchain に依存しています。Snapchain のバリデーターセットは許可制で、バリデーターは Ethereum 上の設定レジストリコントラクトに登録された信頼済みの鍵です。ホワイトペーパーは、世界中に分散した約 10 のバリデーターがあれば検閲は難しくなると述べていますが、2026 年 12 月の時点で [バリデーターセット](https://snapchain.farcaster.xyz/validators) は 7 つでした。Bitsocial には、チェーンもバリデーターもコンセンサスもありません。
 
 ### 投稿にお金を払う

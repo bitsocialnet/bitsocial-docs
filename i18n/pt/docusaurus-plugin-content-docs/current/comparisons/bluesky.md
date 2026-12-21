@@ -40,6 +40,8 @@ hospedagem, "em oposição a um modelo peer-to-peer"
 
 ### Servidores ou peers
 
+![Bluesky — Host da conta → Retransmissor → AppView. Bitsocial — Comunidade → Pares → Navegador.](/img/diagrams/bluesky.svg)
+
 Os dados do Bluesky ficam em servidores: um PDS hospeda cada conta, os relays transportam o firehose e
 os AppViews servem o que os clientes exibem. Um navegador é um cliente HTTP desses serviços, nunca um
 peer. No Bitsocial, o nó da comunidade e os peers que a leem servem o conteúdo, e um app web pode

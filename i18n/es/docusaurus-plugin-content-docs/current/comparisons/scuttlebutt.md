@@ -42,6 +42,8 @@ cada par y dónde se detiene el spam.
 
 ### Qué almacena un par
 
+![Scuttlebutt — Autor → Feed completo → Copia local. Bitsocial — Comunidad → Último estado → Tu aplicación.](/img/diagrams/scuttlebutt.svg)
+
 Un par de SSB guarda una copia completa de cada feed dentro de su alcance de replicación, desde el
 primer mensaje de cada feed, y sirve esos feeds a otros. Eso es lo que permite a SSB funcionar sin
 conexión, pero el almacenamiento crece con cada mensaje dentro del alcance, y una instalación nueva

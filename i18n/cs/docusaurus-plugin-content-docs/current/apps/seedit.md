@@ -17,6 +17,16 @@ Seedit je bezserverová, správná a plně decentralizovaná alternativa ke star
 | Desktop   | K dispozici pro Mac, Windows a Linux                                                  |
 | Mobil     | K dispozici pro Android                                                               |
 
+## Snímky obrazovky
+
+**Modern** — Kompaktní kanál obsahuje v postranním panelu odkazy na komunity.
+
+[![Kanál Modern na Seedit s postranním panelem komunit](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Stejný kanál používá menší řádky, hlasovací šipky a karty řazení.
+
+[![Kanál Old na Seedit s hlasovacími šipkami](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Jak fungují komunity
 
 Seedit organizuje obsah do komunit podobně jako subreddits. Každá komunita je vlastněna jejím tvůrcem a funguje bez centralizované správy. O stejnou cestu [adresáře](/directories/), například `/s/funny`, může soutěžit více komunit; tato cesta otevře aktuálního vítěze. Odběry a odkazy na příspěvky vždy směřují na konkrétní komunitu.

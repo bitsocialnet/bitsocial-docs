@@ -20,6 +20,8 @@ Aplikace Bitsocial tomu předcházejí pomocí **adresářů**. Adresář je tem
 
 Kód adresáře je jen cesta k objevování obsahu. Vše trvalé ukazuje na konkrétní komunitu:
 
+![/s/funny — Před A, Po B. Stávající odběr — A.](/img/diagrams/directory-switch.svg)
+
 - Přihlášení k odběru z `/s/funny` přihlásí k odběru přesné adresy aktuálního vítěze. Samotný kód adresáře se jako odběr nikdy neukládá.
 - Odkazy na příspěvky vždy používají přesnou adresu komunity, takže starý odkaz nemůže po změně vítěze začít ukazovat na jinou komunitu.
 - Když se vítěz změní, Seedit stávající odběry ponechá beze změny a každého odběratele se zeptá, zda chce přejít k novému vítězi, ponechat si obě komunity, nebo zůstat u stávající. Automatické přepínání je volitelné nastavení pro každý adresář zvlášť a automatické přepnutí zobrazí oznámení s možností vrátit ho zpět.

@@ -40,6 +40,8 @@ host, "sebagai lawan dari model peer-to-peer" ([ikhtisar](https://atproto.com/gu
 
 ### Server atau peer
 
+![Bluesky — Host akun → Relai → AppView. Bitsocial — Komunitas → Peer → Peramban.](/img/diagrams/bluesky.svg)
+
 Data Bluesky berada di server: PDS menampung setiap akun, relay membawa firehose, dan AppView
 menyajikan apa yang ditampilkan klien. Browser adalah klien HTTP bagi layanan-layanan itu, tidak
 pernah menjadi peer. Di Bitsocial, node komunitas dan peer yang membacanya menyajikan konten, dan

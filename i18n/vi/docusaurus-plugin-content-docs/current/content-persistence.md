@@ -48,6 +48,8 @@ Câu hỏi thứ hai là về việc ai giữ một bản sao, và đó là ph�
 
 Một cộng đồng có node ngoại tuyến không bị xóa, cũng không bị cấm. Nó trở thành **chỉ đọc và có thể hồi sinh**:
 
+![Nút ngoại tuyến → Tạm dừng đăng bài. Nút chia sẻ → Vẫn đọc được bản sao](/img/diagrams/offline.svg)
+
 - **Chỉ đọc.** Các peer đang seed cộng đồng vẫn tiếp tục phục vụ trạng thái mới nhất của nó, nên mọi người vẫn
   đọc được. Không ai có thể đăng bài vào đó, vì chỉ node của cộng đồng mới chấp nhận bài đăng.
 - **Có thể hồi sinh.** Người sở hữu có thể khởi động lại node bất cứ lúc nào với cùng khóa và dữ liệu, và cộng

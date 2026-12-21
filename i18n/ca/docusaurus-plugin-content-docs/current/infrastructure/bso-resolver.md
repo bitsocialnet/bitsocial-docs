@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Els noms de Bitsocial volen ser punts d'entrada llegibles per a les persones cap a comunitats i autors. El resolutor manté aquesta capa de noms separada del codi de l'aplicació, de manera que els clients poden preguntar si un nom és compatible i tot seguit resoldre'l a través del punt d'entrada específic de cada entorn d'execució del paquet.
 
+![Nom .bso → Registre TXT → Clau pública](/img/diagrams/bso-resolver.svg)
+
 Feu-lo servir quan integreu un client, una eina de línia d'ordres o un servei compatible amb Bitsocial que hagi d'acceptar noms `.bso` i no només claus públiques en brut.
 
 ## Referència del paquet actual

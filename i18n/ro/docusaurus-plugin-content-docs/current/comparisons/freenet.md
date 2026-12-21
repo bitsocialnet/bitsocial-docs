@@ -7,6 +7,8 @@ description: "Cum se compară Freenet și aplicația sa de chat River cu Bitsoci
 
 [Freenet](https://freenet.org/) este o rețea peer-to-peer pentru rularea aplicațiilor. În aplicația sa de chat de grup, [River](https://github.com/freenet/river), fiecare cameră are un proprietar, membri și reguli. Nodurile Freenet stochează camera și verifică mesajele noi, astfel încât membrii pot continua conversația când creatorul este deconectat. Și în Bitsocial, multe noduri pot distribui postările unei comunități, dar numai nodul propriu al comunității poate accepta o postare nouă.
 
+![River · proprietar offline — Mesaj → Nodurile verifică → Cameră. Bitsocial — Răspuns → Nod offline → În așteptare.](/img/diagrams/freenet.svg)
+
 Două proiecte au folosit numele Freenet. Această pagină se referă la rețeaua numită inițial Locutus, care a preluat numele Freenet în 2023. Rețeaua mai veche de publicare anonimă continuă sub numele de [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
 ## Cum funcționează Freenet

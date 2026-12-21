@@ -17,6 +17,16 @@ sidebar_position: 1
 | Desktop   | Në dispozicion për Mac, Windows dhe Linux                                                |
 | Celular   | Në dispozicion për Android                                                               |
 
+## Pamje ekrani
+
+**Katalogu** — Shfleto tabelën Kafshët dhe natyra me miniatura. Çdo imazh hap një diskutim.
+
+[![Miniaturat e tabelës së kafshëve në 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Diskutim** — Ndiq postimin fillestar dhe përgjigjet në një diskutim mbi fotografinë.
+
+[![Diskutim për fotografinë në 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Si funksionojnë bordet
 
 5chan e organizon përmbajtjen në borde duke përdorur një strukturë klasike drejtorish (p.sh. `/b/`, `/g/`). Ndryshe nga imageboard-et tradicionale, ku një administrator qendror kontrollon çdo bord, 5chan i lejon çdo përdoruesi të krijojë dhe të zotërojë plotësisht bordin e vet. Kur disa borde synojnë të njëjtin vend drejtorie, ato konkurrojnë për atë pozicion; shih [Drejtoritë](/directories/).

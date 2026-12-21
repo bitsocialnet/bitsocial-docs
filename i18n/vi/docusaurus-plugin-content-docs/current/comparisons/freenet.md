@@ -7,6 +7,8 @@ description: "So sánh Freenet và ứng dụng trò chuyện River với Bitsoc
 
 [Freenet](https://freenet.org/) là mạng ngang hàng để chạy ứng dụng. Trong ứng dụng trò chuyện nhóm [River](https://github.com/freenet/river), mỗi phòng có chủ sở hữu, thành viên và quy tắc riêng. Các nút Freenet lưu phòng và kiểm tra tin nhắn mới nên thành viên vẫn trò chuyện được khi người tạo phòng ngoại tuyến. Nhiều nút cũng có thể cung cấp bài đăng của một cộng đồng Bitsocial, nhưng chỉ nút của chính cộng đồng đó được nhận bài mới.
 
+![River · chủ phòng ngoại tuyến — Tin nhắn → Các nút kiểm tra → Phòng. Bitsocial — Phản hồi → Nút ngoại tuyến → Phản hồi chờ.](/img/diagrams/freenet.svg)
+
 Hai dự án từng dùng tên Freenet. Trang này nói về mạng ban đầu có tên Locutus, đổi thành Freenet vào năm 2023. Mạng xuất bản ẩn danh trước đó tiếp tục hoạt động với tên [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
 ## Cách Freenet hoạt động

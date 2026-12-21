@@ -56,6 +56,8 @@ dalam hal siapa yang harus menjalankan server dan bagaimana spam dijauhkan.
 
 ### Siapa yang harus menjalankan server
 
+![Urbit — Aplikasi Tlon → Kapal Anda → Host grup. Bitsocial — Peramban → Peer dalam tab → Komunitas.](/img/diagrams/urbit.svg)
+
 Di Urbit, setiap peserta adalah server. Aplikasi Tlon adalah antarmuka untuk kapal milik pengguna
 sendiri, dan bahkan membaca sebuah grup pun melewati kapal itu. Orang yang tidak menjalankan kapal
 sendiri menyewanya, yang membawa penyedia hosting kembali ke dalam gambaran: Tlon memegang kunci

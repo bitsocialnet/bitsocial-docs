@@ -23,6 +23,8 @@ Internetverbindungen, auch direkt aus einem Browser-Tab, und definiert Communiti
 und Anti-Spam-Challenges pro Community. Siehe [Peer-to-Peer-Protokoll](/peer-to-peer-protocol/) und
 [Browser-Peer-to-Peer](/browser-p2p/).
 
+![Anwendungsschicht — Bitsocial, Andere Apps. Netzwerkschicht — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Im Stack von Bitsocial säße Reticulum ungefähr dort, wo libp2p sitzt, und nicht dort, wo das
 Bitsocial-Protokoll sitzt.
 

@@ -26,6 +26,8 @@ Bitsocialissa luot [yhteisön avainparin](/identity-and-ownership/), käynnistä
 
 ### Kuka voi pysäyttää roskapostin?
 
+![Moderoimaton ryhmä — A näyttää mainoksen, B piilottaa mainoksen. Bitsocial — Solmu torjuu mainoksen, Ei mainosta A:lle, Ei mainosta B:lle.](/img/diagrams/usenet.svg)
+
 Jos yksi Usenet-palvelin suodattaa radioliikkeen mainoksen pois, toisen palvelimen lukijat voivat silti nähdä sen. Moderoidussa ryhmässä moderaattori voi hylätä mainoksen ennen kuin se lähtee jakeluun.
 
 Bitsocial-yhteisö voi käyttää kunkin vastauksen yhteydessä [varmennustehtävää](/custom-challenges/), esimerkiksi CAPTCHA-tehtävää ensikertalaisille. Jos solmu hylkää vastauksen, se ei koskaan päädy yhteisön keskusteluketjuun. [Moderaattorit](/local-moderation/) voivat myös poistaa julkaisuja jälkikäteen.

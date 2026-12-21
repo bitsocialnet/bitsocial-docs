@@ -19,6 +19,8 @@ A közösség tulajdonjogával, közzétételével, kihívásaival és moderáto
 
 Ha az egyik alkalmazás szűri Önt, egy másik alkalmazás továbbra is megjelenítheti. Ha egy közösség elutasít téged, egy másik közösség elfogadhat téged, vagy létrehozhatod a sajátodat.
 
+![Egy közzétett bejegyzés — A alkalmazás → Kiszűrve, B alkalmazás → Látható](/img/diagrams/local-moderation.svg)
+
 ## Amit a Bitsocial elkerül
 
 A Bitsocial elkerüli az ismerős platform fojtópontot, ahol az egyik vállalat irányítja:

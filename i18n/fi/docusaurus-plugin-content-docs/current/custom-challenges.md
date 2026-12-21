@@ -20,6 +20,8 @@ Lue koko pelkkä englanninkielinen kulku yhteisön osoitteista haasteisiin liitt
 - Sallittujen luettelo
 - Mikä tahansa muu käytäntö, joka voidaan ilmaista koodilla
 
+![Sama tekijä — Yhteisö A → Ratkaise captcha, Yhteisö B → Syötä koodi](/img/diagrams/custom-challenges.svg)
+
 ## Miksi tällä on väliä
 
 Roskapostin vastustuskyky pysyy paikallisena yhteisössä sen sijaan, että se olisi ulkoistettu protokollan laajuiselle valvontaviranomaiselle. Yhteisöä isännöivä solmu voi viestiä haasteesta vertaisverkkoon, mikä tarkoittaa, että yhteisöt voivat mukauttaa puolustustaan ​​pakottamatta koko verkkoa yhteen käytäntöön.

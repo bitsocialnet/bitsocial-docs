@@ -39,6 +39,8 @@ modelu peer-to-peer” ([przegląd](https://atproto.com/guides/overview)).
 
 ### Serwery czy peery
 
+![Bluesky — Host konta → Przekaźnik → AppView. Bitsocial — Społeczność → Węzły → Przeglądarka.](/img/diagrams/bluesky.svg)
+
 Dane Bluesky są na serwerach: PDS hostuje każde konto, przekaźniki przenoszą firehose, a AppView
 udostępniają to, co wyświetlają klienci. Przeglądarka jest klientem HTTP tych usług, nigdy peerem. W
 Bitsocial treść udostępniają węzeł społeczności i peery, które ją czytają, a aplikacja webowa może

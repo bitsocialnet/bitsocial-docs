@@ -39,6 +39,8 @@ Neynar, Farcaster istemcisini, protokol depolarını ve ilgili ürünleri Networ
 
 ### Blok zincirleri ve doğrulayıcılar
 
+![Farcaster — Cast → Doğrulayıcılar → Snapchain. Bitsocial — Gönderi → Düğüm denetler → Topluluk.](/img/diagrams/farcaster.svg)
+
 Farcaster hesaplar ve ödemeler için OP Mainnet'e, tüm sosyal verilerin sıralanması için de blok
 zinciri benzeri bir ağ olan Snapchain'e bağlıdır. Snapchain'in doğrulayıcı kümesi izne tabidir:
 doğrulayıcılar, Ethereum üzerindeki bir yapılandırma kayıt sözleşmesinde listelenen güvenilir

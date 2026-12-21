@@ -38,6 +38,8 @@ al aplicațiilor Bitsocial precum [Seedit](/apps/seedit/).
 
 ### Identitatea aparține unui domeniu
 
+![Mastodon — Cont vechi → Redirecționare → Cont nou. Bitsocial — Gazdă veche → Aceeași cheie → Gazdă nouă.](/img/diagrams/activitypub.svg)
+
 Un cont din Fediverse aparține domeniului serverului său. Mastodon poate redirecționa urmăritorii
 către un cont nou, dar [postările nu se mută](https://docs.joinmastodon.org/user/moving/), mutarea
 trebuie inițiată de pe vechiul server și există o perioadă de așteptare de 30 de zile. În Bitsocial,

@@ -17,6 +17,16 @@ O 5chan é um imageboard sem servidor, sem administrador e totalmente descentral
 | Desktop    | Disponível para Mac, Windows e Linux                                              |
 | Celular    | Disponível para Android                                                           |
 
+## Capturas de tela
+
+**Catálogo** — Explore o mural de animais e natureza pelas miniaturas. Cada imagem abre um tópico.
+
+[![Miniaturas do mural de animais do 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Tópico** — Acompanhe o post original e as respostas em uma discussão sobre fotografia.
+
+[![Discussão sobre fotografia no 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Como funcionam os boards
 
 O 5chan organiza o conteúdo em boards usando o layout clássico de diretórios (por exemplo, `/b/`, `/g/`). Ao contrário dos imageboards tradicionais, em que um administrador central controla todos os boards, o 5chan permite que qualquer usuário crie e seja plenamente dono do próprio board. Quando vários boards apontam para o mesmo espaço de diretório, eles disputam essa posição; veja [Diretórios](/directories/).

@@ -26,6 +26,8 @@ Sur Bitsocial, vous créez une [paire de clés pour la communauté](/identity-an
 
 ### Qui peut bloquer le spam ?
 
+![Groupe non modéré — A affiche la pub, B masque la pub. Bitsocial — Le nœud refuse la pub, A sans pub, B sans pub.](/img/diagrams/usenet.svg)
+
 Si un serveur Usenet filtre une publicité pour un magasin de radios, les lecteurs d’un autre serveur peuvent encore la voir. Dans un groupe modéré, le modérateur peut refuser la publicité avant qu’elle ne circule.
 
 Une communauté Bitsocial peut appliquer un [test](/custom-challenges/) à chaque réponse, par exemple un captcha pour les personnes qui publient pour la première fois. Si le nœud refuse la réponse, elle n’entre jamais dans le fil de la communauté. Les [modérateurs](/local-moderation/) peuvent aussi supprimer des publications par la suite.

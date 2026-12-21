@@ -17,6 +17,16 @@ Seedit, Bitsocial protokolü üzerine kurulu, eski tarz Reddit'e sunucusuz, yön
 | Masaüstü  | Mac, Windows ve Linux için kullanılabilir                                                     |
 | Mobil     | Android için mevcut                                                                           |
 
+## Ekran görüntüleri
+
+**Modern** — Kompakt akışta topluluk kısayolları kenar çubuğundadır.
+
+[![Topluluk kenar çubuğuyla Seedit Modern akışı](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Aynı akış daha küçük satırlar, oylama okları ve sıralama sekmeleri kullanır.
+
+[![Oylama oklarıyla Seedit Old akışı](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Topluluklar nasıl çalışır?
 
 Seedit, içeriği alt dizinlere benzer topluluklar halinde düzenler. Her topluluk, yaratıcısına aittir ve merkezi yönetim olmadan çalışır. Birden fazla topluluk `/s/funny` gibi aynı [dizin](/directories/) rotası için rekabet edebilir; bu rota mevcut kazananı açar. Abonelikler ve gönderi bağlantıları her zaman tam olarak o topluluğu gösterir.

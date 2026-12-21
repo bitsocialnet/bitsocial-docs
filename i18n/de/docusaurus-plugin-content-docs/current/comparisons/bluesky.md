@@ -40,6 +40,8 @@ Gegensatz zu einem Peer-to-Peer-Modell“ ([Überblick](https://atproto.com/guid
 
 ### Server oder Peers
 
+![Bluesky — Konto-Host → Relay → AppView. Bitsocial — Community → Peers → Browser.](/img/diagrams/bluesky.svg)
+
 Die Daten von Bluesky liegen auf Servern: Ein PDS hostet jedes Konto, Relays transportieren den
 Firehose, und AppViews liefern aus, was Clients anzeigen. Ein Browser ist ein HTTP-Client dieser
 Dienste, nie ein Peer. Bei Bitsocial liefern der Node der Community und die Peers, die sie lesen,

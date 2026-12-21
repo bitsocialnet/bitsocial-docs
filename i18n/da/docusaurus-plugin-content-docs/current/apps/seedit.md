@@ -17,6 +17,16 @@ Seedit er et serverløst, adminløst og fuldt decentraliseret alternativ til gam
 | Desktop   | Tilgængelig til Mac, Windows og Linux                                                 |
 | Mobil     | Tilgængelig til Android                                                               |
 
+## Skærmbilleder
+
+**Modern** — Det kompakte feed viser genveje til fællesskaber i sidepanelet.
+
+[![Seedit Modern med fællesskaber i sidepanelet](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Samme feed har mindre rækker, stemmepile og sorteringsfaner.
+
+[![Seedit Old med stemmepile](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Hvordan fællesskaber fungerer
 
 Seedit organiserer indhold i fællesskaber, der ligner subreddits. Hvert fællesskab ejes af dets skaber og fungerer uden centraliseret administration. Flere fællesskaber kan konkurrere om den samme rute i et [katalog](/directories/), f.eks. `/s/funny`, som åbner den aktuelle vinder. Abonnementer og links til opslag peger altid på det præcise fællesskab.

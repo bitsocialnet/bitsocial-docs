@@ -37,6 +37,8 @@ repositorier och relaterade produkter till Network School.
 
 ### Blockkedjor och validatorer
 
+![Farcaster — Cast → Validerare → Snapchain. Bitsocial — Inlägg → Nod granskar → Grupp.](/img/diagrams/farcaster.svg)
+
 Farcaster är beroende av OP Mainnet för konton och betalningar, och av Snapchain, ett
 blockkedjeliknande nätverk, för att ordna all social data. Snapchains uppsättning validatorer är
 tillståndsbaserad (permissioned): validatorerna är betrodda nycklar som listas i ett

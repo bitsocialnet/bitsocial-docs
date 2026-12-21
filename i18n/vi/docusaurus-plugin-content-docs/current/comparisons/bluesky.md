@@ -39,6 +39,8 @@ mà mọi người nhìn thấy. Tài liệu của nó mô tả dữ liệu tài
 
 ### Máy chủ hay peer
 
+![Bluesky — Máy chủ tài khoản → Trạm chuyển tiếp → AppView. Bitsocial — Cộng đồng → Nút mạng → Trình duyệt.](/img/diagrams/bluesky.svg)
+
 Dữ liệu của Bluesky nằm trên máy chủ: một PDS lưu trữ mỗi tài khoản, relay chuyển tải firehose, và
 AppView phục vụ những gì client hiển thị. Trình duyệt là một client HTTP của các dịch vụ đó, không bao
 giờ là một peer. Trong Bitsocial, nút của cộng đồng và các peer đọc cộng đồng đó phục vụ nội dung, và

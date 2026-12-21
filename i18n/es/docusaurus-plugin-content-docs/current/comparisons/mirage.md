@@ -40,6 +40,8 @@ la comparación trata sobre todo de cómo cada uno aloja, posee y modera las com
 
 ### Quién es dueño de una comunidad
 
+![Mirage — Un nombre (Vista del equipo A, Vista del equipo B). Bitsocial — Claves distintas (Comunidad A, Comunidad B).](/img/diagrams/mirage.svg)
+
 En Seedit, el creador de una comunidad tiene su par de claves, ejecuta o delega su nodo y la modera.
 En Mirage, nadie es dueño de una comunidad: equipos de curadores rivales ofrecen vistas moderadas
 del mismo nombre, y la vista predeterminada es la del equipo elegido por más suscriptores de pago.

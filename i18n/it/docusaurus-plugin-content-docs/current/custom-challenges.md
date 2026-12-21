@@ -20,6 +20,8 @@ Per il flusso completo in inglese semplice dagli indirizzi della community ai po
 - Un lista consentita
 - Qualsiasi altra politica che può essere espressa nel codice
 
+![Stesso autore — Comunità A → Risolvi un captcha, Comunità B → Inserisci un codice](/img/diagrams/custom-challenges.svg)
+
 ## Perché è importante
 
 La resistenza allo spam rimane locale nella comunità invece di essere esternalizzata a un'autorità di moderazione a livello di protocollo. Il nodo che ospita la comunità può comunicare la sfida peer-to-peer, il che significa che le comunità possono adattare le proprie difese senza forzare l'intera rete in un'unica policy.

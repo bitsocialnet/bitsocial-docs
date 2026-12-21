@@ -37,6 +37,8 @@ med varandra. [Mastodon](https://joinmastodon.org/) är dess mest kända mjukvar
 
 ### Identiteten tillhör en domän
 
+![Mastodon — Gammalt konto → Omdirigering → Nytt konto. Bitsocial — Gammal värd → Samma nyckel → Ny värd.](/img/diagrams/activitypub.svg)
+
 Ett Fediverse-konto tillhör serverns domän. Mastodon kan omdirigera följare till ett nytt konto, men
 [inläggen flyttar inte med](https://docs.joinmastodon.org/user/moving/), flytten måste startas från
 den gamla servern och det finns en spärrperiod på 30 dagar. I Bitsocial är profiler och communityer

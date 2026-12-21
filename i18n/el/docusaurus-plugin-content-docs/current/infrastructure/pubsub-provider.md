@@ -20,6 +20,8 @@ sidebar_position: 3
 - μετρήσεις Prometheus στο `/metrics`
 - προαιρετική πρόσβαση με basic auth στο πλήρες API RPC του Kubo
 
+![Κόμβος ιστού → Pubsub. Προαιρετική εφεδρεία — Περιηγητής → Proxy HTTP → Pubsub Kubo](/img/diagrams/pubsub-provider.svg)
+
 ## Θύρες
 
 Οι προεπιλογές έχουν επιλεγεί ώστε το Pubsub Provider να μπορεί να εκτελείται δίπλα στο [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) στο ίδιο VPS, χωρίς σύγκρουση στη θύρα swarm.

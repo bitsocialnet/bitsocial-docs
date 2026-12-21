@@ -37,6 +37,8 @@ októberében még nem volt nyilvános hálózata, és két csomópont összekap
 
 ### Ki szűri a spamet
 
+![Lapis — Új bejegyzés → Társak terjesztik → Olvasó szűr. Bitsocial — Új bejegyzés → Csomópont fogad → Társak terjesztik.](/img/diagrams/lapis.svg)
+
 A Lapis az olvasónál szűr. A tartalom terjed, majd az egyes olvasók bizalmi gráfja és az általuk
 használt alkalmazás fizetési szabályai döntik el, mi kerül a felszínre. A Bitsocial a közösség
 szintjén szűr: egy bejegyzésnek teljesítenie kell a közösség kihívását, mielőtt a közösségi

@@ -49,6 +49,8 @@ La seconda domanda riguarda chi conserva una copia, ed è l'unica parte che non 
 Una comunità il cui nodo va offline non viene eliminata e non viene bannata. Diventa **in sola
 lettura e riattivabile**:
 
+![Nodo offline → Nuovi post in pausa. Peer in seeding → Copie ancora leggibili](/img/diagrams/offline.svg)
+
 - **In sola lettura.** I peer che fanno da seed per la comunità continuano a servire il suo stato
   più recente, quindi si può ancora leggerla. Nessuno può pubblicarvi, perché solo il nodo della
   comunità accetta i post.

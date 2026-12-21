@@ -22,6 +22,8 @@ Bitsocial یک پروتکل اجتماعی است. روی پشتهٔ IPFS/libp2p
 انجمن را تعریف می‌کند. [پروتکل همتا به همتا](/peer-to-peer-protocol/) و
 [همتا به همتا در مرورگر](/browser-p2p/) را ببینید.
 
+![لایهٔ برنامه — Bitsocial, سایر برنامه‌ها. لایهٔ شبکه — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 در پشتهٔ Bitsocial، جایگاه Reticulum تقریباً همان جایی است که libp2p قرار دارد، نه جایی که خود
 پروتکل Bitsocial قرار دارد.
 

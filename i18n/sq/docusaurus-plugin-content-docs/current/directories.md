@@ -20,6 +20,8 @@ Aplikacionet Bitsocial e shmangin këtë me **drejtori**. Një drejtori është 
 
 Një kod drejtorie është vetëm një rrugë zbulimi. Çdo gjë e qëndrueshme tregon drejt një komuniteti të saktë:
 
+![/s/funny — Para A, Pas B. Abonimi ekzistues — A.](/img/diagrams/directory-switch.svg)
+
 - Abonimi nga `/s/funny` të abonon te adresa e saktë e fituesit aktual. Vetë kodi i drejtorisë nuk ruhet kurrë si abonim.
 - Lidhjet e postimeve përdorin gjithmonë adresën e saktë të komunitetit, kështu që një lidhje e vjetër nuk mund të fillojë të tregojë drejt një komuniteti tjetër pasi ndryshon fituesi.
 - Kur ndryshon fituesi, Seedit i lë të paprekura abonimet ekzistuese dhe e pyet çdo abonent nëse do të kalojë te fituesi i ri, t'i mbajë të dy, apo të mbajë komunitetin aktual. Kalimi automatik është një cilësim për çdo drejtori që duhet aktivizuar vetë, dhe një kalim automatik shfaq një njoftim me mundësi zhbërjeje.

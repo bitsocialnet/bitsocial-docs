@@ -37,6 +37,8 @@ koble sammen to noder var et manuelt steg, ifølge
 
 ### Hvem som filtrerer spam
 
+![Lapis — Nytt innlegg → Noder deler → Leser filtrerer. Bitsocial — Nytt innlegg → Node godtar → Noder deler.](/img/diagrams/lapis.svg)
+
 Lapis filtrerer hos seeren. Innholdet spres, og deretter avgjør hver seers tillitsgraf og
 betalingsreglene i appen vedkommende bruker, hva som kommer til overflaten. Bitsocial filtrerer i
 fellesskapet: et innlegg må bestå fellesskapets utfordring før fellesskapsnoden godtar det, så

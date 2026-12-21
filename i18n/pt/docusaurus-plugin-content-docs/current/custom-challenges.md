@@ -20,6 +20,8 @@ Para obter o fluxo completo em inglês simples, desde endereços da comunidade a
 - Uma lista de permissões
 - Qualquer outra política que possa ser expressa em código
 
+![Mesmo autor — Comunidade A → Resolva o captcha, Comunidade B → Digite um código](/img/diagrams/custom-challenges.svg)
+
 ## Por que isso é importante
 
 A resistência ao spam permanece local na comunidade, em vez de ser terceirizada para uma autoridade de moderação de todo o protocolo. O nó que hospeda a comunidade pode comunicar o desafio ponto a ponto, o que significa que as comunidades podem adaptar as suas defesas sem forçar toda a rede a uma política.

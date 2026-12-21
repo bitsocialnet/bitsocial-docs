@@ -49,6 +49,8 @@ dati e in chi controlla l'accesso.
 
 ### Chi memorizza e serve i post
 
+![Nostr — Evento firmato → Relay → Lettore. Bitsocial — Post accettato → Peer in seeding → Lettore.](/img/diagrams/nostr.svg)
+
 In Nostr i relay sono il livello di archiviazione e consegna: un server deve mantenere online ogni
 post. In Bitsocial i router HTTP aiutano soltanto i client a trovare i peer. Non memorizzano post,
 profili, metadati delle comunità o stato di moderazione; i client recuperano i contenuti dal nodo

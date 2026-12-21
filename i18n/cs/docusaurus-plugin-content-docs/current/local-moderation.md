@@ -19,6 +19,8 @@ Chcete-li získat širší jednoduchý anglický návod na vlastnictví komunity
 
 Pokud vás jedna aplikace filtruje, jiná aplikace se stále může rozhodnout, že vám ji zobrazí. Pokud vás jedna komunita odmítne, může vás přijmout jiná komunita nebo si můžete vytvořit vlastní.
 
+![Jeden zveřejněný příspěvek — Aplikace A → Odfiltrováno, Aplikace B → Viditelný](/img/diagrams/local-moderation.svg)
+
 ## Čemu se Bitsocial vyhýbá
 
 Bitsocial se vyhýbá známému škrtícímu bodu platformy, kde jedna společnost ovládá:

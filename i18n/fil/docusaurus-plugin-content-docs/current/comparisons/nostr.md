@@ -52,6 +52,8 @@ data at kung sino ang may hawak ng tarangkahan.
 
 ### Sino ang nag-iimbak at naghahatid ng mga post
 
+![Nostr — Nilagdaang event → Relay → Mambabasa. Bitsocial — Tinanggap na post → Mga seeder → Mambabasa.](/img/diagrams/nostr.svg)
+
 Sa Nostr, ang mga relay ang layer ng imbakan at paghahatid: kailangang panatilihing online ng isang
 server ang bawat post. Sa Bitsocial, tinutulungan lang ng mga HTTP router ang mga kliyente na
 makahanap ng mga peer. Hindi sila nag-iimbak ng mga post, profile, metadata ng komunidad o estado ng

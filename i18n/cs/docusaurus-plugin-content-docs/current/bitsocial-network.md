@@ -38,6 +38,8 @@ jmen lze odvodit z historie Ethereum L1, aniž by se sociální obsah dostal on-
   peer-to-peer
 - příspěvky, hlasy, moderace, feedy i obsah komunit zůstávají mimo chain a peer-to-peer
 
+![Registr jmen · ověření konceptu — Ethereum L1 → Odvození → Registr. Sociální obsah mimo blockchain — Veřejný klíč → Uzly → Příspěvky](/img/diagrams/bitsocial-network.svg)
+
 Tento proof of concept není produkčním spuštěním na úrovni Stage 2. Zatím nemá důkazní systém,
 challenge game, auditovaný kód, živé nasazení, konečné ceny ani konečnou podobu governance.
 Dlouhodobě má být ve výchozím stavu transparentní a zároveň navržený tak, aby byl slučitelný se

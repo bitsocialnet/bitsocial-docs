@@ -55,6 +55,8 @@ server moet draaien en in hoe spam wordt buitengehouden.
 
 ### Wie een server moet draaien
 
+![Urbit — Tlon-app → Je schip → Groepshost. Bitsocial — Browser → Peer in tab → Groep.](/img/diagrams/urbit.svg)
+
 Bij Urbit is elke deelnemer een server. De apps van Tlon zijn frontends voor het eigen schip van de
 gebruiker, en zelfs het lezen van een groep loopt via dat schip. Wie zelf geen schip draait, huurt
 er een, en daarmee komt er weer een hostingprovider in beeld: Tlon bewaart de sleutels van gehoste

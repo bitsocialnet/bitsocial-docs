@@ -55,6 +55,8 @@ Ia memiliki pasangan kuncinya sendiri. Kunci publik memberi komunitas alamat jar
 
 Artinya, sebuah komunitas dapat bertahan lebih lama dari satu antarmuka. Satu aplikasi dapat menampilkannya sebagai papan. Aplikasi lain dapat menampilkannya sebagai forum. Aplikasi masa depan dapat menampilkannya di feed berbasis profil. Aplikasi dapat berubah, namun alamat komunitas tetap mengarah ke komunitas milik yang sama.
 
+![Satu alamat komunitas — Tampilan papan, Tampilan forum](/img/diagrams/shared-community.svg)
+
 ## Cara kerja membaca
 
 Saat pengguna membuka komunitas Bitsocial, aplikasi tidak meminta satu database pusat untuk halaman tersebut.

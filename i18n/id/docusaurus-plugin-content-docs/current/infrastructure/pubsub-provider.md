@@ -20,6 +20,8 @@ Pubsub Provider adalah layanan operator untuk menjalankan relai pubsub cadangan 
 - metrik Prometheus di `/metrics`
 - akses opsional dengan basic auth ke seluruh API RPC Kubo
 
+![Peer peramban → Pubsub. Cadangan opsional — Peramban → Proksi HTTP → Pubsub Kubo](/img/diagrams/pubsub-provider.svg)
+
 ## Port
 
 Nilai bawaannya dipilih agar Pubsub Provider bisa berjalan berdampingan dengan [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) pada VPS yang sama tanpa konflik port swarm.

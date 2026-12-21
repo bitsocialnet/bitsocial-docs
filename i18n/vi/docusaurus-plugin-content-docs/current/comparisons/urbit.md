@@ -54,6 +54,8 @@ máy chủ và spam bị chặn bên ngoài bằng cách nào.
 
 ### Ai phải chạy máy chủ
 
+![Urbit — Ứng dụng Tlon → Tàu của bạn → Máy chủ nhóm. Bitsocial — Trình duyệt → Nút trong thẻ → Cộng đồng.](/img/diagrams/urbit.svg)
+
 Trên Urbit, mọi người tham gia đều là một máy chủ. Các ứng dụng của Tlon là giao diện cho chính tàu
 của người dùng, và ngay cả việc đọc một nhóm cũng đi qua tàu đó. Những ai không tự chạy tàu thì thuê
 một chiếc, và điều này đưa nhà cung cấp hosting trở lại bức tranh: Tlon giữ khóa của những người

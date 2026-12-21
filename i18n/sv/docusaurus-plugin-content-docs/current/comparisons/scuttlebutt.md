@@ -40,6 +40,8 @@ varje peer lagrar och var spam stoppas.
 
 ### Vad en peer lagrar
 
+![Scuttlebutt — Skribent → Hela flödet → Lokal kopia. Bitsocial — Grupp → Senaste läge → Din app.](/img/diagrams/scuttlebutt.svg)
+
 En SSB-peer behåller en fullständig kopia av varje flöde inom sitt replikeringsområde, från varje
 flödes första meddelande, och levererar de flödena till andra. Det är det som gör att SSB fungerar
 offline, men lagringen växer med varje meddelande inom området, och en ny installation måste ladda

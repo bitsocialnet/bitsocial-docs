@@ -20,6 +20,8 @@ En moderators avgjørelse får ulike følger i de to systemene. I Aether kan to 
 
 ### Hva skjer når en moderator fjerner et svar?
 
+![Aether — Leseren velger (A ser svaret, B skjuler svar). Bitsocial — Fjerning godkjent (A ser fjerning, B ser fjerning).](/img/diagrams/aether.svg)
+
 Tenk deg at en moderator fjerner et svar fordi det er utenfor temaet. Aether sprer modereringshandlingen sammen med diskusjonen. Svaret skjules for en leser som stoler på moderatoren. En som har deaktivert moderatoren, kan fortsatt se svaret i sin kopi. Begge kan bli værende i samme forum.
 
 I Bitsocial sjekker fellesskapets node moderatorens signerte forespørsel opp mot rollene eieren har tildelt. Godkjenner noden fjerningen, publiserer fellesskapet endringen for alle. Den som lagret det opprinnelige svaret, kan fortsatt ha en kopi. Hver app kan også filtrere det den viser. Se [Lokal moderering](/local-moderation/).

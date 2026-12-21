@@ -11,6 +11,8 @@ Bitsocial nie używa blockchaina: media społecznościowe nie potrzebują global
 posta, więc Bitsocial pomija konsensus, gaz i staking. Uzasadnienie znajdziesz w artykule
 [Protokół peer-to-peer](/peer-to-peer-protocol/).
 
+![Blockchain · wspólna historia (A1, B1, B2, A2). Bitsocial · osobne społeczności (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Co je łączy
 
 - **Ktoś płaci za każdy zapis.** Lens pobiera gaz, który aplikacje mogą sponsorować; DeSo pobiera

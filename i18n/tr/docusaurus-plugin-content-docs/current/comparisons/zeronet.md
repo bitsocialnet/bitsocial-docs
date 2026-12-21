@@ -20,6 +20,8 @@ ZeroTalk'ta da Bitsocial'da da okurlar tartışmanın erişilebilir kalmasına k
 
 ### Yanıtı kim kabul eder?
 
+![ZeroTalk — Yazar → İmzalı dosya → Eşler doğrular. Bitsocial — Yazar → İmzalı yanıt → Düğüm doğrular.](/img/diagrams/zeronet.svg)
+
 ZeroTalk'ta site sahibi kuralları önceden belirler. Yazar tanınan bir sağlayıcıdan sertifika aldıktan sonra sağlayıcının veya site sahibinin her yanıtı imzalaması gerekmez. Kuralları bilen eşler yazarın yeni dosyasını doğrudan kabul edebilir. Hangi sağlayıcılara güvenileceği dahil sitenin kendisiyle ilgili değişiklikleri site sahibi yönetmeye devam eder.
 
 Bitsocial'da yazar yanıtı imzalayıp topluluk düğümüne gönderir. Düğüm gönderiyi denetler, topluluğun doğrulama adımını çalıştırır ve yanıtı kabul edip etmeyeceğine karar verir. Diğer eşler sonucu dağıtabilir. Topluluk verilerini paylaşmak onlara topluluk adına gönderi kabul etme yetkisi vermez. Bkz. [Eşler arası protokol](/peer-to-peer-protocol/).

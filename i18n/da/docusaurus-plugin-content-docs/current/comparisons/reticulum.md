@@ -23,6 +23,8 @@ internetforbindelser, også fra en browserfane, og definerer fællesskaber, publ
 anti-spam-udfordringer pr. fællesskab. Se [Peer-to-peer-protokol](/peer-to-peer-protocol/) og
 [Peer-to-peer i browseren](/browser-p2p/).
 
+![Applikationslag — Bitsocial, Andre apps. Netværkslag — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 I Bitsocials stak ville Reticulum ligge omtrent der, hvor libp2p ligger, og ikke der, hvor
 Bitsocial-protokollen ligger.
 

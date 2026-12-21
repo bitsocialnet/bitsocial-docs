@@ -17,6 +17,16 @@ Seedit és una alternativa sense servidor, sense administrador i totalment desce
 | Escriptori | Disponible per a Mac, Windows i Linux                                                    |
 | Mòbil      | Disponible per a Android                                                                 |
 
+## Captures de pantalla
+
+**Modern** — En el canal compacte, la barra lateral ofereix dreceres a les comunitats.
+
+[![Canal Modern de Seedit amb comunitats a la barra lateral](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — El mateix canal té files més petites, fletxes per votar i pestanyes d’ordenació.
+
+[![Canal Old de Seedit amb fletxes per votar](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Com funcionen les comunitats
 
 Seedit organitza el contingut en comunitats semblants als subreddits. Cada comunitat és propietat del seu creador i funciona sense administració centralitzada. Diverses comunitats poden competir per la mateixa ruta de [directori](/directories/), com ara `/s/funny`, que obre la guanyadora actual. Les subscripcions i els enllaços a publicacions sempre apunten a la comunitat exacta.

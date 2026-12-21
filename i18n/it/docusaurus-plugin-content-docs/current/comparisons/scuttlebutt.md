@@ -41,6 +41,8 @@ peer e su dove viene fermato lo spam.
 
 ### Cosa memorizza un peer
 
+![Scuttlebutt — Autore → Feed completo → Copia locale. Bitsocial — Comunità → Ultimo stato → La tua app.](/img/diagrams/scuttlebutt.svg)
+
 Un peer SSB conserva una copia completa di ogni feed nel suo raggio di replica, dal primo messaggio
 di ciascun feed, e serve quei feed agli altri. È questo che permette a SSB di funzionare offline, ma
 lo spazio occupato cresce con ogni messaggio nel raggio, e una nuova installazione deve scaricare

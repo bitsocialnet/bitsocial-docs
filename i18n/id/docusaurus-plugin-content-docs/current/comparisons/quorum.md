@@ -70,6 +70,8 @@ serta [quorum-mobile](https://github.com/QuilibriumNetwork/quorum-mobile).
 
 ### Grup privat dan komunitas publik
 
+![Quorum — Gabung Space → Ambil kunci → Baca obrolan. Bitsocial — Buka alamat → Ambil kiriman → Baca kiriman.](/img/diagrams/quorum.svg)
+
 Space Quorum adalah sekelompok anggota: hanya orang yang memegang kuncinya yang bisa membacanya, dan
 bergabung memerlukan tautan undangan. Tautan publik memungkinkan siapa pun masuk, tetapi hanya
 setelah bergabung. Komunitas Bitsocial tidak punya keanggotaan. Siapa pun bisa membacanya, dari

@@ -17,6 +17,16 @@ Seedit は、Bitsocial プロトコルに基づいて構築された、古いス
 | デスクトップ     | Mac、Windows、Linux で利用可能                                                             |
 | モバイル         | Android で利用可能                                                                         |
 
+## スクリーンショット
+
+**Modern** — コンパクト表示ではサイドバーにコミュニティへのショートカットが並びます。
+
+[![コミュニティのサイドバーがある Seedit Modern のフィード](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — 同じフィードを、行間を詰めて投票用の矢印と並べ替えタブ付きで表示します。
+
+[![投票用の矢印がある Seedit Old のフィード](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## コミュニティの仕組み
 
 Seedit は、次のようなコミュニティにコンテンツを編成します。サブレディット。各コミュニティは作成者によって所有され、集中管理なしで動作します。複数のコミュニティが `/s/funny` のような同じ[ディレクトリ](/directories/)のルートをめぐって競い合うことができ、そのルートを開くと現在の勝者が表示されます。購読と投稿へのリンクは、常に特定のコミュニティを正確に指します。

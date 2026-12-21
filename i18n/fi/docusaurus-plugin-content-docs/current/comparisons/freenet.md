@@ -7,6 +7,8 @@ description: "Miten Freenet ja sen River-keskustelusovellus eroavat Bitsocialist
 
 [Freenet](https://freenet.org/) on sovellusten ajamiseen tarkoitettu vertaisverkko. Sen [River](https://github.com/freenet/river)-ryhmäkeskustelusovelluksessa jokaisella huoneella on omistaja, jäsenet ja säännöt. Freenetin solmut tallentavat huoneen ja tarkistavat uudet viestit, joten jäsenet voivat jatkaa keskustelua perustajan ollessa poissa verkosta. Myös Bitsocial-yhteisön julkaisuja voi jakaa moni solmu, mutta vain yhteisön oma solmu voi hyväksyä uuden julkaisun.
 
+![River · omistaja ei verkossa — Viesti → Vertaiset tarkistavat → Huone. Bitsocial — Vastaus → Solmu poissa → Vastaus odottaa.](/img/diagrams/freenet.svg)
+
 Kaksi projektia on käyttänyt nimeä Freenet. Tällä sivulla käsitellään alun perin Locutus-nimistä verkkoa, joka otti Freenet-nimen käyttöön vuonna 2023. Vanhempi anonyymin julkaisemisen verkko jatkaa nimellä [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
 ## Miten Freenet toimii?

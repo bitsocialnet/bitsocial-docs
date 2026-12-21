@@ -38,6 +38,8 @@ Fediverse'teki en yakın karşılığı yapar.
 
 ### Kimlik bir alan adına aittir
 
+![Mastodon — Eski hesap → Yönlendirme → Yeni hesap. Bitsocial — Eski sunucu → Aynı anahtar → Yeni sunucu.](/img/diagrams/activitypub.svg)
+
 Bir Fediverse hesabı, sunucusunun alan adına aittir. Mastodon takipçileri yeni bir hesaba
 yönlendirebilir, ama [gönderiler taşınmaz](https://docs.joinmastodon.org/user/moving/), taşıma eski
 sunucudan başlatılmak zorundadır ve 30 günlük bir bekleme süresi vardır. Bitsocial'da profiller ve

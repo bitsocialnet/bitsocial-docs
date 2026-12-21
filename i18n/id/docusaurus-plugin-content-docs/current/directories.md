@@ -20,6 +20,8 @@ Aplikasi Bitsocial menghindari hal ini dengan **direktori**. Direktori adalah na
 
 Kode direktori hanyalah rute penemuan. Semua hal yang bersifat tetap mengarah ke komunitas tertentu melalui alamat persisnya:
 
+![/s/funny — Sebelum A, Sesudah B. Langganan saat ini — A.](/img/diagrams/directory-switch.svg)
+
 - Berlangganan dari `/s/funny` berarti berlangganan ke alamat persis milik pemenang saat ini. Kode direktori itu sendiri tidak pernah disimpan sebagai langganan.
 - Tautan postingan selalu menggunakan alamat persis komunitas, sehingga tautan lama tidak bisa tiba-tiba mengarah ke komunitas lain setelah pemenangnya berganti.
 - Saat pemenang berganti, Seedit membiarkan langganan yang ada apa adanya dan menanyakan kepada setiap pelanggan apakah ingin beralih ke pemenang baru, mempertahankan keduanya, atau tetap dengan komunitas saat ini. Peralihan otomatis adalah pengaturan opsional per direktori yang harus diaktifkan sendiri, dan setiap peralihan otomatis menampilkan pemberitahuan dengan opsi untuk membatalkannya.

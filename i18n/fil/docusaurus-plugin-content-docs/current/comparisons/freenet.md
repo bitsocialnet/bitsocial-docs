@@ -7,6 +7,8 @@ description: "Paghahambing ng Freenet at ng chat app nitong River sa Bitsocial p
 
 Ang [Freenet](https://freenet.org/) ay isang peer-to-peer na network para sa pagpapatakbo ng mga app. Sa group chat app nitong [River](https://github.com/freenet/river), may may-ari, mga miyembro at mga patakaran ang bawat silid. Ang mga peer ng Freenet ang nag-iimbak ng silid at sumusuri ng bagong mensahe kaya tuloy ang usapan kahit offline ang gumawa nito. Marami ring peer ang puwedeng magbahagi ng mga post ng komunidad sa Bitsocial, pero sariling node lang ng komunidad ang makakatanggap ng bagong post.
 
+![River · offline ang may-ari — Mensahe → Suri ng mga peer → Silid. Bitsocial — Sagot → Offline ang node → Sagot naantala.](/img/diagrams/freenet.svg)
+
 Dalawang proyekto ang gumamit ng pangalang Freenet. Ang tinatalakay rito ay ang network na dating Locutus na naging Freenet noong 2023. Nagpapatuloy bilang [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html) ang mas lumang network para sa paglalathala nang hindi nagpapakilala.
 
 ## Paano gumagana ang Freenet

@@ -17,6 +17,16 @@ sidebar_position: 1
 | Desktop   | Tersedia untuk Mac, Windows, dan Linux                                                   |
 | Seluler   | Tersedia untuk Android                                                                   |
 
+## Tangkapan layar
+
+**Katalog** — Jelajahi papan Hewan dan Alam lewat gambar mini. Tiap gambar membuka utas.
+
+[![Gambar mini papan hewan di 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Utas** — Ikuti kiriman awal beserta balasannya dalam diskusi fotografi.
+
+[![Diskusi fotografi di 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Cara kerja papan
 
 5chan menata konten ke dalam papan menggunakan tata letak direktori klasik (misalnya `/b/`, `/g/`). Berbeda dengan imageboard tradisional yang setiap papannya dikendalikan oleh admin pusat, 5chan memungkinkan setiap pengguna membuat dan sepenuhnya memiliki papannya sendiri. Ketika beberapa papan mengincar slot direktori yang sama, mereka memperebutkan posisi itu; lihat [Direktori](/directories/).

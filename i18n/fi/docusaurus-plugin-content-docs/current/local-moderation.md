@@ -19,6 +19,8 @@ Jos haluat laajemman englanninkielisen esittelyn yhteisön omistajuudesta, julka
 
 Jos jokin sovellus suodattaa sinut, toinen sovellus voi silti näyttää sinulle. Jos yksi yhteisö hylkää sinut, toinen yhteisö voi hyväksyä sinut tai voit luoda oman.
 
+![Yksi julkaisu — Sovellus A → Suodatettu, Sovellus B → Näkyvissä](/img/diagrams/local-moderation.svg)
+
 ## Mitä Bitsocial välttää
 
 Bitsocial välttää tutun alustan kuristuspisteen, jossa yksi yritys hallitsee:

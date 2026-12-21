@@ -7,6 +7,8 @@ description: "Si krahasohen Freenet dhe aplikacioni i tij i bisedave River me Bi
 
 [Freenet](https://freenet.org/) është një rrjet peer-to-peer për ekzekutimin e aplikacioneve. Në aplikacionin e tij për biseda në grup, [River](https://github.com/freenet/river), çdo dhomë ka një pronar, anëtarë dhe rregulla. Nyjet e Freenet ruajnë dhomën dhe kontrollojnë mesazhet e reja, ndaj anëtarët mund të vazhdojnë bisedën kur krijuesi shkëputet nga rrjeti. Edhe postimet e një komuniteti Bitsocial mund të shpërndahen nga shumë nyje, por vetëm nyja e vetë komunitetit mund të pranojë një postim të ri.
 
+![River · pronari jashtë linje — Mesazh → Nyjet verifikojnë → Dhomë. Bitsocial — Përgjigje → Nyja jashtë linje → Përgjigjja pret.](/img/diagrams/freenet.svg)
+
 Dy projekte kanë përdorur emrin Freenet. Kjo faqe trajton rrjetin e quajtur fillimisht Locutus, që mori emrin Freenet në vitin 2023. Rrjeti më i vjetër për publikime anonime vazhdon si [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
 ## Si funksionon Freenet

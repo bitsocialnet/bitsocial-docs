@@ -17,6 +17,16 @@ Seedit est une alternative sans serveur, sans administrateur et entièrement dé
 | Bureau     | Disponible pour Mac, Windows et Linux                                              |
 | Mobile     | Disponible pour Android                                                            |
 
+## Captures d’écran
+
+**Modern** — Dans le flux compact, la barre latérale propose des raccourcis vers les communautés.
+
+[![Flux Modern de Seedit avec les communautés dans la barre latérale](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Ce même flux utilise des lignes plus petites, des flèches de vote et des onglets de tri.
+
+[![Flux Old de Seedit avec flèches de vote](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Comment fonctionnent les communautés
 
 Seedit organise le contenu en communautés similaires aux subreddits. Chaque communauté appartient à son créateur et fonctionne sans administration centralisée. Plusieurs communautés peuvent se disputer la même route de [répertoire](/directories/), comme `/s/funny`, qui ouvre la gagnante actuelle. Les abonnements et les liens vers les publications pointent toujours vers la communauté exacte.

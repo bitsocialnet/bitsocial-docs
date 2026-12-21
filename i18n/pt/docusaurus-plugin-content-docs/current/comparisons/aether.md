@@ -20,6 +20,8 @@ As decisões dos moderadores têm efeitos diferentes nos dois sistemas. No Aethe
 
 ### O que acontece quando um moderador remove uma resposta
 
+![Aether — O leitor decide (A vê a resposta, B a oculta). Bitsocial — Remoção aceita (A vê a remoção, B vê a remoção).](/img/diagrams/aether.svg)
+
 Imagine que um moderador remova uma resposta por fugir do assunto. O Aether distribui a ação de moderação junto com a discussão. Para quem confia nesse moderador, a resposta fica oculta. Quem o desativou ainda pode vê-la em sua cópia. Ambos podem continuar no mesmo fórum.
 
 No Bitsocial, o nó da comunidade verifica a solicitação assinada do moderador de acordo com as funções atribuídas pelo proprietário. Se aceitar a remoção, a comunidade publica a alteração para todos. Quem salvou a resposta original ainda pode ter uma cópia. Cada aplicativo também pode filtrar o que exibe. Veja [Moderação local](/local-moderation/).

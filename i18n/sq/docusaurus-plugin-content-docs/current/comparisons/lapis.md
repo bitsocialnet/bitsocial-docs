@@ -38,6 +38,8 @@ rrjet publik, dhe lidhja e dy nyjeve ishte një hap manual.
 
 ### Kush e filtron spamin
 
+![Lapis — Postim i ri → Nyjet ndajnë → Lexuesi filtron. Bitsocial — Postim i ri → Nyja pranon → Nyjet ndajnë.](/img/diagrams/lapis.svg)
+
 Lapis filtron te lexuesi. Përmbajtja përhapet, dhe më pas grafi i besimit i secilit lexues dhe
 rregullat e pagesave të aplikacionit që përdor ai vendosin çfarë del në sipërfaqe. Bitsocial filtron
 te komuniteti: një postim duhet të kalojë sfidën e komunitetit përpara se nyja e komunitetit ta

@@ -57,6 +57,8 @@ d'executar un servidor i en com es manté fora l'spam.
 
 ### Qui ha d'executar un servidor
 
+![Urbit — App de Tlon → La teva nau → Host del grup. Bitsocial — Navegador → Parell a la pestanya → Comunitat.](/img/diagrams/urbit.svg)
+
 A Urbit, cada participant és un servidor. Les aplicacions de Tlon són interfícies per a la nau
 pròpia de l'usuari, i fins i tot llegir un grup passa per ella. Qui no executa una nau pròpia en
 lloga una, cosa que torna a posar en escena un proveïdor d'allotjament: Tlon guarda les claus dels

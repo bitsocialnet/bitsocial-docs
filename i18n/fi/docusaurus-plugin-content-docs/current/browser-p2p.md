@@ -36,6 +36,8 @@ jotka hidastavat sivujen latautumista, kun taas WebSocket tarjoaa suoran ja luot
 Kutsuja, joka nimenomaan haluaa käyttää WebRTC:tä tai WebTransportia, voi ohittaa portin asetuksella
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Välilehti → Helia-solmu → Suojattu WebSocket → WSS-solmu](/img/diagrams/browser-p2p.svg)
+
 Käytännön seuraus on, että selainvertainen yhdistää solmuihin, jotka tarjoavat WSS-päätepisteen,
 mikä tarkoittaa, että näillä solmuilla on oltava verkkotunnus ja CA:n allekirjoittama varmenne.
 Vertaiset, jotka ovat kuluttajayhteyksien takana ilman sellaista, tavoitetaan epäsuorasti sen

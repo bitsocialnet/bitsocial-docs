@@ -56,6 +56,8 @@ në atë se kush duhet të mbajë një server dhe si mbahet spami jashtë.
 
 ### Kush duhet të mbajë një server
 
+![Urbit — Aplikacioni Tlon → Anija jote → Hosti i grupit. Bitsocial — Shfletues → Nyje në skedë → Komunitet.](/img/diagrams/urbit.svg)
+
 Në Urbit, çdo pjesëmarrës është një server. Aplikacionet e Tlon janë ndërfaqe për anijen e vetë
 përdoruesit, dhe madje edhe leximi i një grupi kalon përmes saj. Ata që nuk mbajnë vetë një anije,
 marrin një me qira, gjë që e rikthen në skenë një ofrues strehimi: Tlon mban çelësat e përdoruesve

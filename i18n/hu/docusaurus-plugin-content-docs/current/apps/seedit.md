@@ -17,6 +17,16 @@ A Seedit a régi stílusú Reddit szerver nélküli, adminisztrátor nélküli �
 | Asztali   | Elérhető Mac, Windows és Linux rendszerekhez                                                         |
 | Mobil     | Elérhető Android                                                                                     |
 
+## Képernyőképek
+
+**Modern** — A kompakt hírfolyamban a közösségek gyorshivatkozásai az oldalsávra kerülnek.
+
+[![A Seedit Modern hírfolyama közösségi oldalsávval](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Ugyanez a hírfolyam kisebb sorokat, szavazónyilakat és rendezési lapokat használ.
+
+[![A Seedit Old hírfolyama szavazónyilakkal](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Hogyan működnek a közösségek
 
 A Seedit a subredditekhez hasonló közösségekbe rendezi a tartalmat. Minden közösség a létrehozója tulajdonában van, és központosított adminisztráció nélkül működik. Több közösség is versenghet ugyanazért a [címtár](/directories/)-útvonalért, például a `/s/funny` útvonalért, amely az aktuális győztest nyitja meg. A feliratkozások és a bejegyzéslinkek mindig a pontosan meghatározott közösségre mutatnak.

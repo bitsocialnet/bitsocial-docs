@@ -10,6 +10,8 @@ các quy tắc xoay quanh chúng trở thành giao dịch được validator s�
 dùng blockchain: mạng xã hội không cần thứ tự toàn cục cho từng bài đăng, nên Bitsocial bỏ qua đồng
 thuận, gas và staking. Xem [Giao thức ngang hàng](/peer-to-peer-protocol/) để biết lập luận đó.
 
+![Chuỗi khối · một lịch sử chung (A1, B1, B2, A2). Bitsocial · cộng đồng riêng biệt (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Điểm chung
 
 - **Mỗi thao tác ghi đều có người trả tiền.** Lens thu gas, khoản mà ứng dụng có thể tài trợ; DeSo thu

@@ -39,6 +39,8 @@ vooral over hoe elk van beide communities host, bezit en modereert.
 
 ### Wie een community bezit
 
+![Mirage — Eén naam (Visie van team A, Visie van team B). Bitsocial — Aparte sleutels (Groep A, Groep B).](/img/diagrams/mirage.svg)
+
 In Seedit houdt de maker van een community het sleutelpaar ervan, draait of delegeert de node ervan,
 en modereert die community. In Mirage is niemand eigenaar van een community: concurrerende
 curatorteams bieden gemodereerde weergaven van dezelfde naam aan, en de standaardweergave is die van

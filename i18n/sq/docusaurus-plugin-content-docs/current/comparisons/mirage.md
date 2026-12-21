@@ -40,6 +40,8 @@ krahasimi ka të bëjë kryesisht me mënyrën si secili i strehon, i zotëron d
 
 ### Kush e zotëron një komunitet
 
+![Mirage — Një emër (Pamja e ekipit A, Pamja e ekipit B). Bitsocial — Çelësa të veçantë (Komuniteti A, Komuniteti B).](/img/diagrams/mirage.svg)
+
 Në Seedit, krijuesi i një komuniteti mban çiftin e tij të çelësave, e ekzekuton ose e delegon nyjen
 e tij dhe e moderon atë. Në Mirage, askush nuk e zotëron një komunitet: ekipe kuratorësh në
 konkurrencë ofrojnë pamje të moderuara të të njëjtit emër, dhe pamja e parazgjedhur është ajo e

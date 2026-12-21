@@ -20,6 +20,8 @@ description: 依靠个人数据服务器、中继和 AppView 运作的 Bluesky �
 
 ### 服务器还是对等点
 
+![Bluesky — 账号主机 → 中继 → AppView. Bitsocial — 社区 → 对等节点 → 浏览器.](/img/diagrams/bluesky.svg)
+
 Bluesky 的数据存放在服务器上：PDS 托管每个账号，中继传送 firehose，AppView 提供客户端所显示的内容。浏览器是这些服务的 HTTP 客户端，从来不是对等点。在 Bitsocial 中，内容由社区的节点和读取该社区的对等点提供，网页应用也可以运行自己的点对点节点。参见[浏览器点对点网络](/browser-p2p/)。
 
 ### 全局视图还是社区

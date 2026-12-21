@@ -16,6 +16,8 @@ Això manté el protocol petit i deixa espai per a moltes experiències de desco
 
 Cada comunitat té una adreça estable derivada de la seva clau pública. Quan un client ja coneix aquesta adreça, consulta els encaminadors HTTP lleugers per trobar companys que s'anunciïn com a proveïdors.
 
+![La teva app → Encaminador → Adreces dels parells. La teva app → Cerca per hash → Parells → Dades del post](/img/diagrams/finding-posts.svg)
+
 Els encaminadors només retornen adreces d'iguals del proveïdor. No emmagatzemen publicacions, metadades, llistes d'usuaris ni un directori de comunitats llegible pels humans. Després que el client rebi adreces d'iguals, es connecta a aquests iguals i obté les últimes metadades de la comunitat més els punters de contingut, i després obté les dades de publicació reals mitjançant hash.
 
 Això respon a la pregunta del protocol: "On puc obtenir l'estat més recent per a aquesta comunitat?"

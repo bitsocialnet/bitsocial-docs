@@ -24,6 +24,8 @@ internet normals, fins i tot des d'una pestanya del navegador, i defineix comuni
 reptes antispam propis de cada comunitat. Consulta
 [Protocol peer-to-peer](/peer-to-peer-protocol/) i [Peer-to-peer al navegador](/browser-p2p/).
 
+![Capa d’aplicació — Bitsocial, Altres aplicacions. Capa de xarxa — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 A la pila de Bitsocial, Reticulum ocuparia aproximadament el lloc de libp2p, no el del protocol
 Bitsocial.
 

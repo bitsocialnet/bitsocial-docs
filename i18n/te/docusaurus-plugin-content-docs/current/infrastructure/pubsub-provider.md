@@ -20,6 +20,8 @@ Pubsub Provider అనేది బండిల్ చేసిన Kubo నో�
 - `/metrics` వద్ద Prometheus మెట్రిక్‌లు
 - పూర్తి Kubo RPC APIకి ఐచ్ఛిక బేసిక్-ఆథ్ యాక్సెస్
 
+![బ్రౌజర్ పీర్ → Pubsub. ఐచ్ఛిక ప్రత్యామ్నాయం — బ్రౌజర్ → HTTP ప్రాక్సీ → Kubo పబ్‌సబ్](/img/diagrams/pubsub-provider.svg)
+
 ## పోర్ట్‌లు
 
 స్వార్మ్-పోర్ట్ వైరుధ్యం లేకుండా ఒకే VPSలో [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) పక్కనే Pubsub Provider నడవగలిగేలా డిఫాల్ట్‌లు ఎంచుకోబడ్డాయి.

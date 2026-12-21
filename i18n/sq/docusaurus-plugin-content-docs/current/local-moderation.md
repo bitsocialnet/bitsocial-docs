@@ -19,6 +19,8 @@ Për një përmbledhje më të gjerë në anglisht të pronësisë së komunitet
 
 Nëse një aplikacion ju filtron, një aplikacion tjetër mund të zgjedhë përsëri t'ju shfaqë. Nëse një komunitet ju refuzon, një komunitet tjetër mund t'ju pranojë, ose ju mund të krijoni tuajin.
 
+![Një postim i publikuar — Aplikacioni A → Postimi u filtrua, Aplikacioni B → Postimi duket](/img/diagrams/local-moderation.svg)
+
 ## Çfarë shmang Bitsocial
 
 Bitsocial shmang pikën e njohur të mbytjes së platformës ku një kompani kontrollon:

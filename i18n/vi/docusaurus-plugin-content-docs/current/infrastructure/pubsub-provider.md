@@ -20,6 +20,8 @@ Pubsub Provider là dịch vụ dành cho nhà điều hành, dùng để chạy
 - các chỉ số Prometheus tại `/metrics`
 - tùy chọn truy cập toàn bộ API RPC của Kubo bằng basic-auth
 
+![Nút trình duyệt → Pubsub. Dự phòng tùy chọn — Trình duyệt → Proxy HTTP → Pubsub Kubo](/img/diagrams/pubsub-provider.svg)
+
 ## Cổng mạng
 
 Các giá trị mặc định được chọn sao cho Pubsub Provider chạy được cạnh [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) trên cùng một VPS mà không xung đột cổng swarm.

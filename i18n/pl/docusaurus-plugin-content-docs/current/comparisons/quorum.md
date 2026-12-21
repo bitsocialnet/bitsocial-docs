@@ -72,6 +72,8 @@ na październik 2026 roku.
 
 ### Prywatne grupy i publiczne społeczności
 
+![Quorum — Dołącz do Space → Pobierz klucze → Czytaj czat. Bitsocial — Otwórz adres → Pobierz wpisy → Czytaj wpisy.](/img/diagrams/quorum.svg)
+
 Space w Quorum to grupa członków: czytać go mogą tylko osoby, które mają jego klucze, a dołączenie
 wymaga linku z zaproszeniem. Link publiczny wpuszcza każdego, ale dopiero po dołączeniu. Społeczność
 Bitsocial nie ma członkostwa. Każdy może ją czytać, z dowolnej aplikacji, bez dołączania, i każdy

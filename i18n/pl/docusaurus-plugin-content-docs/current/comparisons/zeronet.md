@@ -20,6 +20,8 @@ Zarówno w ZeroTalk, jak i w Bitsocial czytelnicy mogą pomagać w utrzymaniu do
 
 ### Kto przyjmuje odpowiedź
 
+![ZeroTalk — Autor → Podpisany plik → Węzły weryfikują. Bitsocial — Autor → Podpisana odpowiedź → Węzeł weryfikuje.](/img/diagrams/zeronet.svg)
+
 Właściciel forum ZeroTalk z góry ustala reguły. Gdy autor ma już certyfikat od akceptowanego wystawcy, ani wystawca, ani właściciel witryny nie muszą podpisywać każdej odpowiedzi. Węzły znające reguły witryny mogą bezpośrednio przyjąć nowy plik autora. Właściciel nadal kontroluje zmiany w samej witrynie, w tym wybór zaufanych wystawców.
 
 W Bitsocial autor podpisuje odpowiedź i wysyła ją do węzła społeczności. Węzeł sprawdza publikację, uruchamia mechanizm weryfikacji społeczności i decyduje, czy uwzględnić odpowiedź. Inne węzły mogą rozpowszechniać wynik, ale samo udostępnianie treści społeczności nie uprawnia ich do przyjmowania wpisów w jej imieniu. Zobacz [Protokół peer-to-peer](/peer-to-peer-protocol/).

@@ -49,6 +49,8 @@ Die zweite Frage betrifft, wer eine Kopie behält; nur dieser Teil ist nicht gar
 Eine Community, deren Node offline geht, wird weder gelöscht noch gesperrt. Sie wird **nur lesbar
 und wiederbelebbar**:
 
+![Knoten offline → Beiträge pausiert. Verteilender Peer → Kopien weiter lesbar](/img/diagrams/offline.svg)
+
 - **Nur lesbar.** Peers, die die Community seeden, liefern weiterhin ihren letzten Stand aus, sodass
   man sie noch lesen kann. Niemand kann in ihr veröffentlichen, weil nur der Node der Community
   Beiträge annimmt.

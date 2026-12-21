@@ -7,6 +7,8 @@ description: "Comparación de Freenet y su aplicación de chat River con Bitsoci
 
 [Freenet](https://freenet.org/) es una red entre pares para ejecutar aplicaciones. En su aplicación de chat en grupo, [River](https://github.com/freenet/river), cada sala tiene un propietario, miembros y reglas. Los pares de Freenet almacenan los datos de la sala y verifican los mensajes nuevos, así que los miembros pueden seguir hablando aunque el creador se desconecte. En Bitsocial también puede haber muchos pares sirviendo las publicaciones de una comunidad, pero solo el nodo de la propia comunidad puede aceptar una nueva.
 
+![River · propietario sin conexión — Mensaje → Los pares revisan → Sala. Bitsocial — Respuesta → Nodo sin red → En espera.](/img/diagrams/freenet.svg)
+
 Dos proyectos han usado el nombre Freenet. Esta página trata de la red que se llamaba Locutus y adoptó el nombre de Freenet en 2023. La red de publicación anónima anterior continúa como [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
 ## Cómo funciona Freenet

@@ -55,6 +55,8 @@ Den har sit eget nøglepar. Den offentlige nøgle giver fællesskabet en stabil 
 
 Det betyder, at et fællesskab kan overleve én grænseflade. Én app kan vise den som en tavle. En anden app kan vise det som et forum. En fremtidig app kan vise det i et profilbaseret feed. Appen kan ændres, men fællesskabsadressen peger stadig på det samme ejede fællesskab.
 
+![Én fællesskabsadresse — Tavlevisning, Forumvisning](/img/diagrams/shared-community.svg)
+
 ## Sådan fungerer læsning
 
 Når en bruger åbner et Bitsocial-fællesskab, beder appen ikke én central database om siden.

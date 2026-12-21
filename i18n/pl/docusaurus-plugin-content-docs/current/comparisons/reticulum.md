@@ -23,6 +23,8 @@ internetowe, także z karty przeglądarki, i definiuje społeczności, publikacj
 antyspamowe ustalane osobno dla każdej społeczności. Zobacz
 [Protokół peer-to-peer](/peer-to-peer-protocol/) i [Peer-to-peer w przeglądarce](/browser-p2p/).
 
+![Warstwa aplikacji — Bitsocial, Inne aplikacje. Warstwa sieci — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 W stosie Bitsocial Reticulum znalazłby się mniej więcej tam, gdzie libp2p, a nie tam, gdzie protokół
 Bitsocial.
 

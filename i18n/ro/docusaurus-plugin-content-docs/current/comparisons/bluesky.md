@@ -39,6 +39,8 @@ care le văd oamenii. Documentația descrie datele conturilor ca fiind stocate p
 
 ### Servere sau peeri
 
+![Bluesky — Gazda contului → Releu → AppView. Bitsocial — Comunitate → Noduri → Browser.](/img/diagrams/bluesky.svg)
+
 Datele Bluesky stau pe servere: un PDS găzduiește fiecare cont, releele transportă firehose-ul, iar
 AppView-urile servesc ceea ce afișează clienții. Un browser este un client HTTP al acestor servicii,
 niciodată un peer. În Bitsocial, nodul comunității și peerii care o citesc servesc conținutul, iar o

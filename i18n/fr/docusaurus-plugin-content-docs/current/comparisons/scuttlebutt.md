@@ -44,6 +44,8 @@ opposés quant à ce que stocke chaque pair et à l'endroit où le spam est arr�
 
 ### Ce que stocke un pair
 
+![Scuttlebutt — Auteur → Flux complet → Copie locale. Bitsocial — Communauté → Dernier état → Votre appli.](/img/diagrams/scuttlebutt.svg)
+
 Un pair SSB conserve une copie complète de chaque flux compris dans sa zone de réplication, depuis
 le premier message de chaque flux, et sert ces flux aux autres. C'est ce qui permet à SSB de
 fonctionner hors ligne, mais le stockage croît avec chaque message de cette zone, et une nouvelle

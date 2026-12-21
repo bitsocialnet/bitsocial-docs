@@ -20,6 +20,8 @@ Bitsocial-appar undviker detta med **kataloger**. En katalog är ett ämnesnamn,
 
 En katalogkod är bara en väg för att hitta innehåll. Allt som ska bestå pekar på en specifik gemenskap:
 
+![/s/funny — Före A, Efter B. Befintlig prenumeration — A.](/img/diagrams/directory-switch.svg)
+
 - En prenumeration från `/s/funny` gäller den nuvarande vinnarens exakta adress. Själva katalogkoden sparas aldrig som en prenumeration.
 - Inläggslänkar använder alltid gemenskapens exakta adress, så en gammal länk kan inte börja peka på en annan gemenskap när vinnaren byts.
 - När vinnaren byts låter Seedit befintliga prenumerationer vara och frågar varje prenumerant om hen vill byta till den nya vinnaren, behålla båda eller behålla den nuvarande gemenskapen. Automatiskt byte är en inställning som du själv aktiverar per katalog, och ett automatiskt byte visar ett meddelande med möjlighet att ångra.

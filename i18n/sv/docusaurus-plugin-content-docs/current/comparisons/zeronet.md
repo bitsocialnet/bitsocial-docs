@@ -20,6 +20,8 @@ Både i ZeroTalk och i Bitsocial kan läsare hjälpa till att hålla en diskussi
 
 ### Vem godkänner ett svar?
 
+![ZeroTalk — Skribent → Signerad fil → Noder granskar. Bitsocial — Skribent → Signerat svar → Nod granskar.](/img/diagrams/zeronet.svg)
+
 Ägaren till ett ZeroTalk-forum bestämmer reglerna i förväg. När en skribent har ett certifikat från en godkänd utfärdare behöver varken utfärdaren eller webbplatsens ägare signera varje svar. Noder som har webbplatsens regler kan godta skribentens nya fil direkt. Ägaren bestämmer fortfarande över ändringar av själva webbplatsen, inklusive vilka utfärdare den litar på.
 
 I Bitsocial signerar skribenten svaret och skickar det till gruppens nod. Noden granskar publiceringen, kör gruppens kontroll och avgör om svaret ska tas med. Andra noder kan sprida resultatet, men att dela en grupps innehåll ger dem inte rätt att godkänna inlägg åt gruppen. Se [Peer-to-peer-protokollet](/peer-to-peer-protocol/).

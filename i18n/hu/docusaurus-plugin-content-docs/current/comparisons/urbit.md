@@ -56,6 +56,8 @@ kinek kell szervert futtatnia, és hogyan tartják távol a spamet.
 
 ### Kinek kell szervert futtatnia
 
+![Urbit — Tlon app → A hajód → Csoportszerver. Bitsocial — Böngésző → Társ a lapon → Közösség.](/img/diagrams/urbit.svg)
+
 Az Urbiton minden résztvevő szerver. A Tlon alkalmazásai a felhasználó saját hajójának
 felhasználói felületei, és még egy csoport olvasása is a hajón keresztül történik. Akik nem
 futtatnak maguk hajót, bérelnek egyet, így egy tárhelyszolgáltató ismét a képbe kerül: a Tlon őrzi

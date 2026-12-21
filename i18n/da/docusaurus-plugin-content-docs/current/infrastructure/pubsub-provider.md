@@ -20,6 +20,8 @@ Pubsub Provider er en operatørtjeneste til at køre et Bitsocial-kompatibelt pu
 - Prometheus-metrikker på `/metrics`
 - valgfri basic-auth-adgang til hele Kubo RPC-API'et
 
+![Browser-peer → Pubsub. Valgfri reserve — Browser → HTTP-proxy → Kubo-pubsub](/img/diagrams/pubsub-provider.svg)
+
 ## Porte
 
 Standardværdierne er valgt, så Pubsub Provider kan køre side om side med [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) på den samme VPS uden konflikt om swarm-porten.

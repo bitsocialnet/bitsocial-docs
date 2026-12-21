@@ -20,6 +20,8 @@ Pubsub Provider คือบริการสำหรับผู้ดำเ�
 - เมตริก Prometheus ที่ `/metrics`
 - การเข้าถึง Kubo RPC API แบบเต็มด้วย basic auth ซึ่งจะเปิดใช้หรือไม่ก็ได้
 
+![เพียร์เบราว์เซอร์ → Pubsub. ทางสำรองที่เลือกใช้ได้ — เบราว์เซอร์ → พร็อกซี HTTP → พับซับ Kubo](/img/diagrams/pubsub-provider.svg)
+
 ## พอร์ต
 
 ค่าเริ่มต้นถูกเลือกมาเพื่อให้ Pubsub Provider รันอยู่ข้าง ๆ [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) บน VPS เครื่องเดียวกันได้โดยพอร์ต swarm ไม่ชนกัน

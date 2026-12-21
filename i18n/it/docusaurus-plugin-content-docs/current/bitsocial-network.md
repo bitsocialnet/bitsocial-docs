@@ -39,6 +39,8 @@ contenuti sociali:
   protocollo peer-to-peer
 - post, voti, moderazione, feed e contenuti delle comunità restano off-chain e peer-to-peer
 
+![Registro dei nomi · prova di fattibilità — Ethereum L1 → Derivazione → Registro. Contenuti social fuori dalla blockchain — Chiave pubblica → Peer → Post](/img/diagrams/bitsocial-network.svg)
+
 Quel proof of concept non è un lancio in produzione di Stage 2. Non ha ancora un sistema di prove, un
 meccanismo di contestazione, codice sottoposto ad audit, un deployment attivo, prezzi definitivi o
 una governance definitiva. La sua impostazione di lungo periodo è trasparente per impostazione

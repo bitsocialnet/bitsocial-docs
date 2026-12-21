@@ -20,6 +20,8 @@ Anahtar kontrollü kimlik farklıdır:
 - uygulama seçimi değişebilir
 - mülkiyetin altyapıyla birlikte taşınmasına gerek yoktur
 
+![Aynı topluluk anahtarı — Eski sunucu → Taşı → Yeni sunucu](/img/diagrams/identity-and-ownership.svg)
+
 ## Delegasyon ne anlama gelmeli?
 
 Yetki devri, kontrolün teslim edilmesi değil, kullanılabilirlik konusunda yardım anlamına gelmelidir.

@@ -17,6 +17,16 @@ sidebar_position: 1
 | Desktop     | Disponibile per Mac, Windows e Linux                                                 |
 | Mobile      | Disponibile per Android                                                              |
 
+## Schermate
+
+**Catalogo** — Esplora la bacheca Animali e natura tramite le miniature. Ogni immagine apre una discussione.
+
+[![Miniature della bacheca degli animali di 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Discussione** — Segui il post iniziale e le risposte in una discussione sulla fotografia.
+
+[![Discussione sulla fotografia su 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Come funzionano le board
 
 5chan organizza i contenuti in board seguendo il classico schema a directory (ad esempio `/b/`, `/g/`). A differenza degli imageboard tradizionali, dove un amministratore centrale controlla ogni board, 5chan permette a qualsiasi utente di creare e possedere interamente la propria board. Quando più board puntano allo stesso slot di directory, competono per quella posizione; vedi [Directory](/directories/).

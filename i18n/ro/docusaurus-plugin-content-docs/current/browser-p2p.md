@@ -37,6 +37,8 @@ conexiunii, care eșuează adesea — negociere STUN/ICE, rotația certhash —,
 anume WebRTC sau WebTransport pot suprascrie gater-ul prin
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Filă browser → Nod Helia → Securizat WebSocket → Nod WSS](/img/diagrams/browser-p2p.svg)
+
 Consecința practică este că un peer din browser se conectează la noduri care expun un endpoint WSS,
 ceea ce înseamnă că acele noduri au nevoie de un domeniu și de un certificat semnat de o autoritate
 de certificare. Peerii aflați în spatele conexiunilor casnice, fără așa ceva, sunt atinși indirect,

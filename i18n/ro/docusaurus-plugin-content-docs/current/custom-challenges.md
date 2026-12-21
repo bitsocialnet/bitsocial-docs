@@ -20,6 +20,8 @@ Pentru fluxul complet în limba engleză, de la adresele comunității până la
 - O listă de permise
 - Orice altă politică care poate fi exprimată în cod
 
+![Același autor — Comunitatea A → Rezolvă captcha, Comunitatea B → Introdu un cod](/img/diagrams/custom-challenges.svg)
+
 ## De ce contează asta
 
 Rezistența la spam rămâne locală comunității în loc să fie externalizată către o autoritate de moderare la nivel de protocol. Nodul care găzduiește comunitatea poate comunica provocarea peer-to-peer, ceea ce înseamnă că comunitățile își pot adapta apărarea fără a forța întreaga rețea să adopte o singură politică.

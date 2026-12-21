@@ -39,6 +39,8 @@ connexion de deux nœuds était une opération manuelle, d'après son
 
 ### Qui filtre le spam
 
+![Lapis — Nouveau post → Pairs diffuseurs → Le lecteur filtre. Bitsocial — Nouveau post → Le nœud accepte → Pairs diffuseurs.](/img/diagrams/lapis.svg)
+
 Lapis filtre au niveau du lecteur. Le contenu se propage, puis le graphe de confiance de chaque
 lecteur et les règles de paiement de l'application qu'il utilise décident de ce qui remonte.
 Bitsocial filtre au niveau de la communauté : une publication doit réussir le défi de la communauté

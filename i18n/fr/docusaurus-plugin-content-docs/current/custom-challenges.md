@@ -20,6 +20,8 @@ Pour le flux complet en anglais simple, des adresses de la communauté aux publi
 - Une liste blanche
 - Toute autre politique pouvant être exprimée en code
 
+![Même auteur — Communauté A → Résoudre un captcha, Communauté B → Saisir un code](/img/diagrams/custom-challenges.svg)
+
 ## Pourquoi c'est important
 
 La résistance au spam reste locale au sein de la communauté au lieu d'être externalisée vers une autorité de modération à l'échelle du protocole. Le nœud qui héberge la communauté peut communiquer le défi peer-to-peer, ce qui signifie que les communautés peuvent adapter leurs défenses sans forcer l'ensemble du réseau à adopter une seule politique.

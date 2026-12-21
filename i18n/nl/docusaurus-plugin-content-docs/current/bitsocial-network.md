@@ -38,6 +38,8 @@ te zetten:
   het peer-to-peer protocol
 - posts, stemmen, moderatie, feeds en communitycontent blijven off-chain en peer-to-peer
 
+![Naamregister · proefopstelling — Ethereum L1 → Afleiding → Register. Sociale inhoud buiten de keten — Publieke sleutel → Peers → Berichten](/img/diagrams/bitsocial-network.svg)
+
 Dat proof of concept is geen Stage 2-lancering in productie. Er is nog geen proofsysteem, challenge
 game, geauditeerde code, live deployment, definitieve prijsstelling of definitieve governance. De
 langetermijnhouding is standaard transparant en privacycompatibel van opzet: de kernchain is publiek,

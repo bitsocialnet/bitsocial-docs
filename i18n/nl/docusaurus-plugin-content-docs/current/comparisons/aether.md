@@ -20,6 +20,8 @@ Een beslissing van een moderator heeft in de twee systemen verschillende gevolge
 
 ### Wat gebeurt er als een moderator een reactie verwijdert?
 
+![Aether — Lezer kiest (A ziet reactie, B verbergt reactie). Bitsocial — Verwijdering akkoord (A ziet verwijdering, B ziet verwijdering).](/img/diagrams/aether.svg)
+
 Stel dat een moderator een reactie verwijdert omdat die niet over het onderwerp gaat. Aether verspreidt de moderatieactie samen met de discussie. Voor een lezer die de moderator vertrouwt, is de reactie verborgen. Iemand die de moderator heeft uitgeschakeld, kan de reactie nog in de eigen kopie zien. Beiden kunnen op hetzelfde forum blijven.
 
 Bij Bitsocial toetst het knooppunt van de community het ondertekende verzoek van de moderator aan de rollen die de eigenaar heeft toegekend. Als het knooppunt de verwijdering accepteert, publiceert de community de wijziging voor iedereen. Wie de oorspronkelijke reactie heeft opgeslagen, kan nog een kopie hebben. Elke app kan ook zelf filteren wat ze weergeeft. Zie [Lokale moderatie](/local-moderation/).

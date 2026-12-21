@@ -40,6 +40,8 @@ a kapcsolódó termékeket a Network Schoolnak.
 
 ### Blokkláncok és validátorok
 
+![Farcaster — Cast → Érvényesítők → Snapchain. Bitsocial — Bejegyzés → A csomópont szűr → Közösség.](/img/diagrams/farcaster.svg)
+
 A Farcaster a fiókok és a fizetések tekintetében az OP Mainnettől, az összes közösségi adat sorba
 rendezése tekintetében pedig a Snapchaintől, egy blokkláncszerű hálózattól függ. A Snapchain
 validátorköre engedélyhez kötött: a validátorok megbízható kulcsok, amelyek egy Ethereumon lévő

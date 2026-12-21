@@ -39,6 +39,8 @@ sitä, miten kumpikin isännöi, omistaa ja moderoi yhteisöjä.
 
 ### Kuka omistaa yhteisön
 
+![Mirage — Yksi nimi (Tiimin A näkymä, Tiimin B näkymä). Bitsocial — Eri avaimet (Yhteisö A, Yhteisö B).](/img/diagrams/mirage.svg)
+
 Seeditissä yhteisön luoja pitää hallussaan sen avainparia, ajaa sen solmua tai delegoi sen ja
 moderoi yhteisöä. Miragessa kukaan ei omista yhteisöä: kilpailevat kuraattoritiimit tarjoavat
 moderoituja näkymiä samaan nimeen, ja oletusnäkymä on sen tiimin, jonka useimmat maksavat tilaajat

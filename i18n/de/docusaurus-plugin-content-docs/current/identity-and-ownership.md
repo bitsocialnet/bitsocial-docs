@@ -20,6 +20,8 @@ Eine schlüsselgesteuerte Identität ist anders:
 - Die App-Auswahl kann sich ändern
 - Das Eigentum muss nicht mit der Infrastruktur verschoben werden
 
+![Gleicher Community-Schlüssel — Alter Host → Umzug → Neuer Host](/img/diagrams/identity-and-ownership.svg)
+
 ## Was Delegation bedeuten sollte
 
 Delegation sollte Hilfe bei der Verfügbarkeit bedeuten und nicht die Aufgabe der Kontrolle.

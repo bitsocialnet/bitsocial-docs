@@ -38,6 +38,8 @@ Fediverse për aplikacionet Bitsocial si [Seedit](/apps/seedit/).
 
 ### Identiteti i përket një domeni
 
+![Mastodon — Llogaria e vjetër → Ridrejtim → Llogaria e re. Bitsocial — Hosti i vjetër → I njëjti çelës → Hosti i ri.](/img/diagrams/activitypub.svg)
+
 Një llogari në Fediverse i përket domenit të serverit të saj. Mastodon mund t'i ridrejtojë ndjekësit
 te një llogari e re, por [postimet nuk zhvendosen](https://docs.joinmastodon.org/user/moving/),
 zhvendosja duhet të nisë nga serveri i vjetër, dhe ka një periudhë pritjeje prej 30 ditësh. Te

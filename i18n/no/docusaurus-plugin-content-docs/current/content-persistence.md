@@ -47,6 +47,8 @@ Det andre spørsmålet gjelder hvem som beholder en kopi, og det er den eneste d
 Et fellesskap der noden går offline, blir ikke slettet, og det blir ikke utestengt. Det blir
 **skrivebeskyttet og gjenopplivbart**:
 
+![Node frakoblet → Nye innlegg på vent. Delende node → Kopier kan leses](/img/diagrams/offline.svg)
+
 - **Skrivebeskyttet.** Peers som seeder fellesskapet, fortsetter å servere den nyeste tilstanden, slik
   at folk fortsatt kan lese det. Ingen kan publisere til det, fordi bare fellesskapets node godtar
   innlegg.

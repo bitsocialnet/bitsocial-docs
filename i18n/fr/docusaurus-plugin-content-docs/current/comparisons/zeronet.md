@@ -20,6 +20,8 @@ Sur ZeroTalk comme sur Bitsocial, les lecteurs peuvent contribuer à maintenir u
 
 ### Qui accepte une réponse ?
 
+![ZeroTalk — Auteur → Fichier signé → Les pairs vérifient. Bitsocial — Auteur → Réponse signée → Le nœud vérifie.](/img/diagrams/zeronet.svg)
+
 Le propriétaire d’un forum ZeroTalk fixe les règles à l’avance. Une fois que l’auteur a obtenu un certificat auprès d’un émetteur reconnu, ni l’émetteur ni le propriétaire du site n’ont à signer chaque réponse. Les pairs qui disposent des règles du site peuvent accepter directement le nouveau fichier de l’auteur. Le propriétaire garde la maîtrise des modifications du site lui-même, y compris du choix des émetteurs de confiance.
 
 Sur Bitsocial, l’auteur signe sa réponse et l’envoie au nœud de la communauté. Ce nœud vérifie la publication, exécute le test prévu par la communauté et décide d’inclure ou non la réponse. Les autres pairs peuvent diffuser le résultat, mais relayer les contenus d’une communauté ne les autorise pas à accepter des publications en son nom. Voir [Protocole pair à pair](/peer-to-peer-protocol/).

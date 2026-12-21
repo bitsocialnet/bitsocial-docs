@@ -19,6 +19,8 @@ description: Secure Scuttlebutt（SSB）及其应用 Manyverse 与 Bitsocial 有
 
 ### 对等点存储什么
 
+![Scuttlebutt — 作者 → 完整动态流 → 本地副本. Bitsocial — 社区 → 最新状态 → 你的应用.](/img/diagrams/scuttlebutt.svg)
+
 SSB 对等点会保留其复制范围内每个信息流的完整副本，从每个信息流的第一条消息开始，并把这些信息流提供给其他人。正是这一点让 SSB 可以离线工作，但存储会随着范围内的每条消息不断增长，新安装的客户端也必须先下载这些信息流，才能显示出较多内容。Bitsocial 客户端从社区的节点以及为其做种的对等点获取它所打开社区的最新状态，而网络只保留这一最新状态。参见[点对点协议](/peer-to-peer-protocol/)。
 
 ### 删除与设备

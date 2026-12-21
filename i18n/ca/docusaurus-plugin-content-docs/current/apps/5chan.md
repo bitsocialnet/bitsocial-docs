@@ -17,6 +17,16 @@ sidebar_position: 1
 | Escriptori | Disponible per a Mac, Windows i Linux                                                   |
 | Mòbil      | Disponible per a Android                                                                |
 
+## Captures de pantalla
+
+**Catàleg** — Explora el tauler d’animals i natura per miniatures. Cada imatge obre un fil.
+
+[![Miniatures del tauler d’animals de 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Fil** — Segueix el missatge inicial i les respostes en una conversa sobre fotografia.
+
+[![Conversa sobre fotografia a 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Com funcionen els taulers
 
 5chan organitza el contingut en taulers seguint una disposició de directoris clàssica (p. ex., `/b/`, `/g/`). A diferència dels taulers d'imatges tradicionals, on un administrador central controla tots els taulers, 5chan permet que qualsevol usuari creï i sigui plenament propietari del seu propi tauler. Quan diversos taulers apunten a la mateixa posició del directori, competeixen per aquesta posició; vegeu [Directoris](/directories/).

@@ -17,6 +17,16 @@ sidebar_position: 1
 | Escritorio | Disponible para Mac, Windows y Linux                                                     |
 | Móvil      | Disponible para Android                                                                  |
 
+## Capturas de pantalla
+
+**Catálogo** — Explora el tablón de animales y naturaleza por miniaturas. Cada imagen abre un hilo.
+
+[![Miniaturas del tablón de animales de 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Hilo** — Sigue la publicación original y sus respuestas en una conversación sobre fotografía.
+
+[![Conversación sobre fotografía en 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Cómo funcionan los tablones
 
 5chan organiza el contenido en tablones con la clásica estructura de directorios (por ejemplo, `/b/`, `/g/`). A diferencia de los imageboards tradicionales, donde un administrador central controla todos los tablones, en 5chan cualquier usuario puede crear un tablón y ser su dueño por completo. Cuando varios tablones aspiran al mismo puesto del directorio, compiten por esa posición; consulta [Directorios](/directories/).

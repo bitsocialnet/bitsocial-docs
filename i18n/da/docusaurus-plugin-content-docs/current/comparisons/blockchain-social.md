@@ -11,6 +11,8 @@ ingen blockchain: sociale medier har ikke brug for en global rækkefølge for hv
 Bitsocial springer konsensus, gas og staking over. Se
 [Peer-to-peer-protokol](/peer-to-peer-protocol/) for begrundelsen.
 
+![Blockchain · fælles historik (A1, B1, B2, A2). Bitsocial · adskilte fællesskaber (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Hvad de har til fælles
 
 - **Nogen betaler for hver skrivning.** Lens opkræver gas, som apps kan sponsorere; DeSo opkræver et

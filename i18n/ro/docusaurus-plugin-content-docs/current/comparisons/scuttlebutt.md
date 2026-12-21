@@ -42,6 +42,8 @@ a ceea ce stochează fiecare peer și a locului în care este oprit spamul.
 
 ### Ce stochează un peer
 
+![Scuttlebutt — Autor → Flux complet → Copie locală. Bitsocial — Comunitate → Ultima stare → Aplicația ta.](/img/diagrams/scuttlebutt.svg)
+
 Un peer SSB păstrează o copie completă a fiecărui feed din aria sa de replicare, de la primul mesaj
 al fiecărui feed, și servește aceste feed-uri altora. Asta îi permite lui SSB să funcționeze
 offline, dar spațiul de stocare crește cu fiecare mesaj din această arie, iar o instalare nouă

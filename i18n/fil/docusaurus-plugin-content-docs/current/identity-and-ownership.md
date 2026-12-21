@@ -20,6 +20,8 @@ Iba ang pagkakakilanlan na kinokontrol ng susi:
 - maaaring magbago ang pagpili ng app
 - ang pagmamay-ari ay hindi kailangang lumipat sa imprastraktura
 
+![Iisang susi ng komunidad — Lumang host → Ilipat → Bagong host](/img/diagrams/identity-and-ownership.svg)
+
 ## Ano ang ibig sabihin ng delegasyon
 
 Ang delegasyon ay dapat mangahulugan ng tulong sa pagkakaroon, hindi pagsuko ng kontrol.

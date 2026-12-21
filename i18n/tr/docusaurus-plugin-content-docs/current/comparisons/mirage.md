@@ -39,6 +39,8 @@ büyük ölçüde her birinin toplulukları nasıl barındırdığı, sahiplendi
 
 ### Bir topluluğun sahibi kim
 
+![Mirage — Tek ad (A ekibinin görünümü, B ekibinin görünümü). Bitsocial — Ayrı anahtarlar (Topluluk A, Topluluk B).](/img/diagrams/mirage.svg)
+
 Seedit'te bir topluluğu kuran kişi topluluğun anahtar çiftini tutar, düğümünü çalıştırır veya bu işi
 devreder ve topluluğu modere eder. Mirage'da hiç kimse bir topluluğa sahip değildir: rakip küratör
 ekipleri aynı adın moderasyonlu görünümlerini sunar ve varsayılan görünüm, en çok ücretli abonenin

@@ -20,6 +20,8 @@ Pubsub Provider ही ऑपरेटरसाठीची सेवा अस�
 - `/metrics` येथे Prometheus मेट्रिक्स
 - संपूर्ण Kubo RPC API ला पर्यायी बेसिक-ऑथ प्रवेश
 
+![ब्राउझर पीअर → Pubsub. पर्यायी मार्ग — ब्राउझर → HTTP प्रॉक्सी → Kubo पबसब](/img/diagrams/pubsub-provider.svg)
+
 ## पोर्ट
 
 मूलभूत मूल्ये अशी निवडली आहेत की Pubsub Provider हा त्याच VPS वर [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) च्या शेजारी swarm-पोर्टच्या टकरीशिवाय चालू शकेल.

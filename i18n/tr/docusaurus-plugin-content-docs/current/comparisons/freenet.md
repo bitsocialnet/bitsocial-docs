@@ -7,6 +7,8 @@ description: "Freenet ve sohbet uygulaması River ile Bitsocial'ın barındırma
 
 [Freenet](https://freenet.org/), uygulamaları çalıştırmak için kullanılan eşler arası bir ağdır. Grup sohbeti uygulaması [River](https://github.com/freenet/river) içinde her odanın sahibi, üyeleri ve kuralları vardır. Freenet eşleri odayı saklayıp yeni mesajları denetlediği için kurucu çevrimdışıyken de üyeler sohbet edebilir. Bitsocial'da da çok sayıda eş topluluk gönderilerini sunabilir, ancak yeni bir gönderiyi yalnızca topluluğun kendi düğümü kabul edebilir.
 
+![River · sahip çevrimdışı — İleti → Eşler denetler → Oda. Bitsocial — Yanıt → Düğüm kapalı → Yanıt bekler.](/img/diagrams/freenet.svg)
+
 Freenet adını iki proje kullandı. Bu sayfa, 2023'te Freenet adını alan ve daha önce Locutus olarak bilinen ağı inceliyor. Daha eski anonim yayın ağı [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html) adıyla devam ediyor.
 
 ## Freenet nasıl çalışır?

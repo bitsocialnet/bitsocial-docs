@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Wanneer een auteur probeert te publiceren, vraagt het challengesysteem om een vouchercode.
 4. De code wordt gevalideerd -- is hij echt en nog niet gebruikt, dan wordt de publicatie geaccepteerd.
 
+![Auteur A → Nieuwe code → Ingewisseld. Auteur B → Zelfde code → Geweigerd](/img/diagrams/voucher-challenge.svg)
+
 Elke vouchercode wordt na inwisseling aan één specifieke auteur gekoppeld, zodat anderen hem niet opnieuw kunnen gebruiken.
 
 ## Actuele pakketdocumentatie

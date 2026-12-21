@@ -40,6 +40,8 @@ description: Secure Scuttlebutt(SSB)와 그 대표 앱 Manyverse가 Bitsocial과
 
 ### 피어가 저장하는 것
 
+![Scuttlebutt — 작성자 → 전체 피드 → 로컬 사본. Bitsocial — 커뮤니티 → 최신 상태 → 내 앱.](/img/diagrams/scuttlebutt.svg)
+
 SSB 피어는 복제 범위 안에 있는 모든 피드의 전체 사본을 각 피드의 첫 메시지부터 보관하고, 그 피드들을
 다른 피어에게 제공합니다. 덕분에 SSB는 오프라인에서도 동작하지만, 범위 안의 메시지가 늘어날 때마다
 저장 공간도 커지고, 새로 설치한 앱은 그 피드들을 내려받기 전까지 보여줄 것이 별로 없습니다.

@@ -17,6 +17,16 @@ sidebar_position: 1
 | 桌面       | 支持 Mac、Windows 和 Linux                                                         |
 | 移动       | 支持 Android                                                                       |
 
+## 截图
+
+**目录** — 通过缩略图浏览动物与自然版。点击图片可打开相应的讨论串。
+
+[![5chan 动物版缩略图](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**讨论串** — 在摄影讨论中查看原帖和回复。
+
+[![5chan 摄影讨论](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## 板块如何运作
 
 5chan 使用经典的目录布局（例如 `/b/`、`/g/`）把内容组织成板块。传统图版由中心管理员控制每一个板块，而 5chan 允许任何用户创建并完全拥有自己的板块。当多个板块指向同一个目录位置时，它们会竞争这个位置；参见[目录](/directories/)。

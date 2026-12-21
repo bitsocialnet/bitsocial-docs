@@ -26,6 +26,8 @@ description: "对比 Usenet 新闻组和 Bitsocial 社区，看看如何创建�
 
 ### 谁能拦截垃圾信息
 
+![无审核群组 — A 显示广告, B 隐藏广告. Bitsocial — 节点拒绝广告, A 无广告, B 无广告.](/img/diagrams/usenet.svg)
+
 如果一台 Usenet 服务器过滤了某家收音机商店的广告，另一台服务器上的读者仍可能看到它。在需要审核的新闻组中，版主可以在广告传播前拒绝发布。
 
 Bitsocial 社区可以对每条回复发起[验证挑战](/custom-challenges/)，例如要求首次发帖的人填写验证码。节点拒绝的回复不会出现在社区的讨论串中。[版主](/local-moderation/)也可以在帖子发布后将其移除。

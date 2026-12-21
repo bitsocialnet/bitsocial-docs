@@ -53,6 +53,8 @@ server, og i hvordan spam holdes ute.
 
 ### Hvem som må drive en server
 
+![Urbit — Tlon-app → Ditt skip → Gruppevert. Bitsocial — Nettleser → Node i fanen → Fellesskap.](/img/diagrams/urbit.svg)
+
 På Urbit er hver deltaker en server. Tlons apper er frontender for brukerens eget skip, og selv
 lesing av en gruppe går gjennom det. De som ikke driver et skip selv, leier et, og dermed kommer en
 hostingleverandør inn i bildet igjen: Tlon har nøklene til brukerne den drifter skip for, og

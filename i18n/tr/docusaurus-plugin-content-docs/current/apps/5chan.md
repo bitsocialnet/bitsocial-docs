@@ -17,6 +17,16 @@ sidebar_position: 1
 | Masaüstü  | Mac, Windows ve Linux için kullanılabilir                                                    |
 | Mobil     | Android için kullanılabilir                                                                  |
 
+## Ekran görüntüleri
+
+**Katalog** — Hayvanlar ve Doğa panosuna küçük resimlerle göz atın. Her resim bir başlık açar.
+
+[![5chan hayvan panosundaki küçük resimler](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Başlık** — Fotoğrafçılık tartışmasındaki ilk gönderiyi ve yanıtlarını takip edin.
+
+[![5chan fotoğrafçılık tartışması](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Panolar nasıl çalışır
 
 5chan, içeriği klasik bir dizin düzeni kullanarak panolar hâlinde düzenler (örneğin `/b/`, `/g/`). Her panonun merkezi bir yöneticinin denetiminde olduğu geleneksel imageboard'ların aksine 5chan, herhangi bir kullanıcının kendi panosunu oluşturmasına ve ona tümüyle sahip olmasına izin verir. Birden fazla pano aynı dizin yuvasını hedeflediğinde, o konum için rekabet ederler; bkz. [Dizinler](/directories/).

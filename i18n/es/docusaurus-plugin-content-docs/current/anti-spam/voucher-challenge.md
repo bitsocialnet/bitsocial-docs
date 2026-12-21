@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Cuando un autor intenta publicar, el sistema de desafíos le pide un código de vale.
 4. El código se valida: si es auténtico y no se ha usado antes, la publicación se acepta.
 
+![Autor A → Nuevo código → Canjeado. Autor B → Mismo código → Rechazado](/img/diagrams/voucher-challenge.svg)
+
 Cada código de vale queda vinculado a un autor concreto en cuanto se canjea, de modo que nadie más puede reutilizarlo.
 
 ## Referencia actual del paquete

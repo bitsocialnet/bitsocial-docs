@@ -20,6 +20,8 @@ Di ZeroTalk dan Bitsocial, pembaca bisa membantu menjaga agar diskusi tetap bisa
 
 ### Siapa yang menerima balasan
 
+![ZeroTalk — Penulis → Berkas ber-TTD → Peer memeriksa. Bitsocial — Penulis → Balasan ber-TTD → Node memeriksa.](/img/diagrams/zeronet.svg)
+
 Pemilik ZeroTalk menetapkan aturan sejak awal. Begitu penulis memiliki sertifikat dari penerbit yang diakui, penerbit dan pemilik situs tak perlu menandatangani setiap balasan. Simpul yang memiliki aturan situs dapat langsung menerima berkas baru penulis. Pemilik tetap mengendalikan perubahan situs, termasuk daftar penerbit tepercaya.
 
 Penulis di Bitsocial menandatangani balasan dan mengirimkannya ke simpul komunitas. Simpul itu memeriksa kiriman, menjalankan tantangan komunitas dan menentukan apakah balasan diterima. Simpul lain dapat menyebarkan hasilnya, tetapi membantu membagikan konten komunitas tidak memberi mereka wewenang menerima kiriman atas nama komunitas. Lihat [Protokol antarsimpul](/peer-to-peer-protocol/).

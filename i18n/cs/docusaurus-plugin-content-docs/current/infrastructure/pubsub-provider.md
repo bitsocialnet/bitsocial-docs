@@ -20,6 +20,8 @@ Pubsub Provider je služba pro provozovatele, která spouští záložní pubsub
 - metriky Prometheus na `/metrics`
 - volitelný přístup k plnému RPC API uzlu Kubo přes basic auth
 
+![Webový uzel → Pubsub. Volitelná záloha — Prohlížeč → HTTP proxy → Pubsub Kubo](/img/diagrams/pubsub-provider.svg)
+
 ## Porty
 
 Výchozí hodnoty jsou zvolené tak, aby Pubsub Provider mohl běžet na stejném VPS vedle [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) bez konfliktu na swarm portu.

@@ -36,6 +36,8 @@ Lapis çalışan bir prototiptir. [Deposuna](https://github.com/lapisproject-dev
 
 ### Spamı kim filtreler
 
+![Lapis — Yeni gönderi → Eşler paylaşır → Okur filtreler. Bitsocial — Yeni gönderi → Düğüm onaylar → Eşler paylaşır.](/img/diagrams/lapis.svg)
+
 Lapis görüntüleyici düzeyinde filtreler. İçerik yayılır, ardından neyin öne çıkacağına her
 görüntüleyicinin güven grafı ve kullandığı uygulamanın ödeme kuralları karar verir. Bitsocial topluluk
 düzeyinde filtreler: bir gönderinin, topluluk düğümü onu kabul etmeden önce topluluğun sınamasını

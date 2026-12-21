@@ -20,6 +20,8 @@ Sekä ZeroTalkissa että Bitsocialissa lukijat voivat auttaa pitämään keskust
 
 ### Kuka hyväksyy vastauksen?
 
+![ZeroTalk — Tekijä → Allekirj. tiedosto → Vertaiset tarkistavat. Bitsocial — Tekijä → Allekirj. vastaus → Solmu tarkistaa.](/img/diagrams/zeronet.svg)
+
 ZeroTalk-foorumin omistaja asettaa säännöt etukäteen. Kun kirjoittajalla on hyväksytyn myöntäjän varmenne, sen enempää myöntäjän kuin sivuston omistajankaan ei tarvitse allekirjoittaa jokaista vastausta. Sivuston säännöt tuntevat solmut voivat hyväksyä kirjoittajan uuden tiedoston suoraan. Omistaja päättää edelleen itse sivuston muutoksista, myös siitä, mihin myöntäjiin sivusto luottaa.
 
 Bitsocialissa kirjoittaja allekirjoittaa vastauksen ja lähettää sen yhteisön solmulle. Solmu tarkistaa julkaisun, suorittaa yhteisön määrittämän varmennustehtävän ja päättää, otetaanko vastaus mukaan. Muut solmut voivat levittää tulosta, mutta yhteisön sisällön jakaminen ei anna niille oikeutta hyväksyä julkaisuja yhteisön puolesta. Katso [vertaisverkkoprotokolla](/peer-to-peer-protocol/).

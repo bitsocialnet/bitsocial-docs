@@ -20,6 +20,8 @@ SpamBlocker chấm điểm rủi ro spam cho bài đăng, trả lời và lượ
 3. Ở khoảng giữa, lần đăng nhập được ghi nhớ của tác giả sẽ được dùng lại nếu đủ. Nếu không, tác giả nhận được một trang xác minh: CAPTCHA khi chỉ riêng CAPTCHA là có thể qua, hoặc đăng nhập. Qua kết nối VPN, proxy hoặc trung tâm dữ liệu mà cộng đồng hạn chế, tác giả cần đăng nhập ở mọi mức điểm dưới ngưỡng tự động từ chối, trừ khi áp dụng một miễn trừ trong mục Chính sách kết nối.
 4. Sau đó cộng đồng đối chiếu kết quả với dịch vụ và áp dụng quy tắc riêng của mình về quốc gia, rủi ro IP và loại kết nối.
 
+![Ví dụ về thang rủi ro — Duyệt → Xác minh → Từ chối. Cộng đồng đặt các ngưỡng. Quy tắc kết nối có thể yêu cầu đăng nhập ngay cả khi rủi ro thấp.](/img/diagrams/spamblocker.svg)
+
 Trước khi tải lên tệp đính kèm, máy khách có thể chạy cùng phép kiểm tra đó dưới dạng kiểm tra trước, nhờ vậy phần lớn những tác giả sẽ bị từ chối không phải tải lên. Nội dung được kiểm tra lại khi được đăng, nên vẫn có thể bị từ chối dù kiểm tra trước đã được thông qua.
 
 ## Điểm rủi ro

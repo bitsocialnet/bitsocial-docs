@@ -35,6 +35,8 @@ hostují, vlastní a moderují.
 
 ### Kdo komunitu vlastní
 
+![Mirage — Jedno jméno (Pohled týmu A, Pohled týmu B). Bitsocial — Různé klíče (Komunita A, Komunita B).](/img/diagrams/mirage.svg)
+
 V Seeditu drží zakladatel komunity její pár klíčů, provozuje její uzel nebo jeho provoz deleguje a
 komunitu moderuje. V Mirage komunitu nevlastní nikdo: konkurenční kurátorské týmy nabízejí
 moderované pohledy na stejné jméno a výchozím pohledem je tým, který zvolil největší počet platících

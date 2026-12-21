@@ -17,6 +17,16 @@ nasionko to bezserwerowa, pozbawiona administratora i w pełni zdecentralizowana
 | Pulpit     | Dostępne dla komputerów Mac, Windows i Linux                                          |
 | Komórka    | Dostępne dla Androida                                                                 |
 
+## Zrzuty ekranu
+
+**Modern** — W widoku kompaktowym skróty do społeczności znajdują się na pasku bocznym.
+
+[![Kanał Modern w Seedit z paskiem bocznym społeczności](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Ten sam kanał ma mniejsze wiersze, strzałki do głosowania i karty sortowania.
+
+[![Kanał Old w Seedit ze strzałkami do głosowania](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Jak działają społeczności
 
 Seedit organizuje treści w społeczności podobne do subredditów. Każda społeczność jest własnością swojego twórcy i działa bez scentralizowanej administracji. Wiele społeczności może konkurować o tę samą ścieżkę [katalogu](/directories/), taką jak `/s/funny`, która otwiera aktualnego zwycięzcę. Subskrypcje i linki do postów zawsze wskazują konkretną społeczność.

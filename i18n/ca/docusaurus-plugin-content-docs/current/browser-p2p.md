@@ -37,6 +37,8 @@ certhash— que alenteixen la càrrega de la pàgina, mentre que WebSocket ofere
 fiable. Qui vulgui específicament WebRTC o WebTransport pot substituir aquest filtre mitjançant
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Pestanya → Parell Helia → Segur WebSocket → Parell WSS](/img/diagrams/browser-p2p.svg)
+
 La conseqüència pràctica és que un parell de navegador es connecta a nodes que exposen un punt
 d'accés WSS, cosa que vol dir que aquests nodes necessiten un domini i un certificat signat per una
 CA. Els parells que hi ha darrere de connexions domèstiques sense aquests requisits s'assoleixen de

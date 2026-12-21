@@ -56,6 +56,8 @@ beiden unterscheiden sich darin, wer einen Server betreiben muss und wie Spam fe
 
 ### Wer einen Server betreiben muss
 
+![Urbit — Tlon-App → Dein Schiff → Gruppenhost. Bitsocial — Browser → Peer im Tab → Community.](/img/diagrams/urbit.svg)
+
 Bei Urbit ist jeder Teilnehmer ein Server. Die Apps von Tlon sind Frontends für das eigene Schiff
 des Nutzers, und selbst das Lesen einer Gruppe läuft darüber. Wer selbst kein Schiff betreibt,
 mietet eines, und damit kommt wieder ein Hosting-Anbieter ins Spiel: Tlon hält die Schlüssel

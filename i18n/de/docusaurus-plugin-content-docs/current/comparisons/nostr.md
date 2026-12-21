@@ -52,6 +52,8 @@ Datenschicht und darin, wer den Zugang kontrolliert.
 
 ### Wer Beiträge speichert und ausliefert
 
+![Nostr — Signiertes Event → Relay → Leser. Bitsocial — Beitrag erlaubt → Verteilende Peers → Leser.](/img/diagrams/nostr.svg)
+
 Bei Nostr sind Relays die Speicher- und Auslieferungsschicht: Ein Server muss jeden Beitrag online
 halten. Bei Bitsocial helfen HTTP-Router den Clients nur dabei, Peers zu finden. Sie speichern weder
 Beiträge noch Profile, Community-Metadaten oder Moderationszustände; Clients holen Inhalte vom Node

@@ -37,6 +37,8 @@ zawodne ścieżki zestawiania połączenia — negocjację STUN/ICE, rotację ce
 świadomie chce użyć WebRTC lub WebTransport, może nadpisać gater przez
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Karta → Węzeł Helia → Bezpieczny WebSocket → Węzeł WSS](/img/diagrams/browser-p2p.svg)
+
 W praktyce peer w przeglądarce łączy się z węzłami udostępniającymi punkt końcowy WSS, co oznacza,
 że takie węzły potrzebują domeny i certyfikatu podpisanego przez CA. Peery działające na łączach
 konsumenckich bez takiego zaplecza są osiągane pośrednio, a nie przez bezpośrednie połączenie z karty.

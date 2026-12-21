@@ -47,6 +47,8 @@ La seconde question concerne qui en conserve une copie, et c'est la seule partie
 Une communauté dont le nœud passe hors ligne n'est ni supprimée ni bannie. Elle devient **en lecture seule et
 réactivable** :
 
+![Nœud hors ligne → Envoi suspendu. Pair source → Copies lisibles](/img/diagrams/offline.svg)
+
 - **En lecture seule.** Les pairs qui seedent la communauté continuent de servir son dernier état, si bien qu'on
   peut toujours la lire. Personne ne peut y publier, car seul le nœud de la communauté accepte les publications.
 - **Réactivable.** Le propriétaire peut relancer le nœud à tout moment avec la même clé et les mêmes données, et la

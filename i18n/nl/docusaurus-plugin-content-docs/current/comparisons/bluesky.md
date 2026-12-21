@@ -40,6 +40,8 @@ accountgegevens als opgeslagen op hostservers, "in tegenstelling tot een peer-to
 
 ### Servers of peers
 
+![Bluesky — Accounthost → Relay → AppView. Bitsocial — Groep → Peers → Browser.](/img/diagrams/bluesky.svg)
+
 De data van Bluesky staat op servers: een PDS host elk account, relays dragen de firehose, en
 AppViews leveren wat clients tonen. Een browser is een HTTP-client van die diensten, nooit een peer.
 Bij Bitsocial leveren de node van de community en de peers die de community lezen de inhoud, en een

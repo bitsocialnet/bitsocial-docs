@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Quan un autor intenta publicar, el sistema de reptes li demana un codi de val.
 4. El codi es valida: si és autèntic i encara no s'ha fet servir, la publicació s'accepta.
 
+![Autor A → Codi nou → Bescanviat. Autor B → Mateix codi → Rebutjat](/img/diagrams/voucher-challenge.svg)
+
 Un cop bescanviat, cada codi de val queda lligat a un autor concret, cosa que n'impedeix la reutilització per part d'altres.
 
 ## Referència actual del paquet

@@ -20,6 +20,8 @@ A ZeroTalk és a Bitsocial olvasói egyaránt segíthetnek abban, hogy a beszél
 
 ### Ki fogadja el a választ?
 
+![ZeroTalk — Szerző → Aláírt fájl → Társak ellenőrzik. Bitsocial — Szerző → Aláírt válasz → Csomópont ellenőrzi.](/img/diagrams/zeronet.svg)
+
 A ZeroTalk-fórum tulajdonosa előre meghatározza a szabályokat. Ha a szerző már kapott tanúsítványt egy elfogadott kibocsátótól, sem a kibocsátónak, sem a webhely tulajdonosának nem kell minden választ aláírnia. A webhely szabályait ismerő csomópontok közvetlenül elfogadhatják a szerző új fájlját. A webhely módosításairól továbbra is a tulajdonos dönt, így a megbízható kibocsátók köréről is.
 
 A Bitsocialban a szerző aláírja a választ és elküldi a közösség csomópontjának. A csomópont ellenőrzi a bejegyzést, lefuttatja a közösség ellenőrzési eljárását, majd dönt a válasz befogadásáról. Más csomópontok terjeszthetik az eredményt, de a tartalom megosztása nem jogosítja fel őket arra, hogy a közösség nevében bejegyzéseket fogadjanak el. Lásd a [peer-to-peer protokollt](/peer-to-peer-protocol/).

@@ -24,6 +24,8 @@ zakonshme me internetin, përfshirë edhe nga një skedë shfletuesi, dhe përca
 publikimet dhe sfidat kundër spamit për secilin komunitet. Shihni
 [Protokolli Peer-to-Peer](/peer-to-peer-protocol/) dhe [Peer-to-Peer në shfletues](/browser-p2p/).
 
+![Shtresa e aplikacionit — Bitsocial, Aplikacione të tjera. Shtresa e rrjetit — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Në grumbullin e Bitsocial, Reticulum do të zinte përafërsisht vendin e libp2p-së, jo vendin e
 protokollit Bitsocial.
 

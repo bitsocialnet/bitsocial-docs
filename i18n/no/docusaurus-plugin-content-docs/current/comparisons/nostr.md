@@ -47,6 +47,8 @@ vokter porten.
 
 ### Hvem som lagrer og serverer innlegg
 
+![Nostr — Signert hendelse → Relé → Leser. Bitsocial — Godtatt innlegg → Delende noder → Leser.](/img/diagrams/nostr.svg)
+
 I Nostr er reléene lagrings- og leveringslaget: en server må holde hvert innlegg tilgjengelig. I
 Bitsocial hjelper HTTP-rutere bare klientene med å finne peers. De lagrer verken innlegg, profiler,
 fellesskapsmetadata eller modereringstilstand; klientene henter innhold fra fellesskapets node og fra

@@ -20,6 +20,8 @@ Den vollständigen Ablauf in Klartext von Community-Adressen bis hin zu herausfo
 - Eine Zulassungsliste
 - Jede andere Richtlinie, die im Code ausgedrückt werden kann
 
+![Gleicher Autor — Community A → Captcha lösen, Community B → Code eingeben](/img/diagrams/custom-challenges.svg)
+
 ## Warum das wichtig ist
 
 Die Spam-Resistenz bleibt lokal in der Community und wird nicht an eine protokollweite Moderationsbehörde ausgelagert. Der Knoten, der die Community hostet, kann die Herausforderung Peer-to-Peer kommunizieren, was bedeutet, dass Communities ihre Abwehrmaßnahmen anpassen können, ohne das gesamte Netzwerk einer Richtlinie zu unterwerfen.

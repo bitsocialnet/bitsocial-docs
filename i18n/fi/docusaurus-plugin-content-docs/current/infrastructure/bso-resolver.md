@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Bitsocial-nimet on tarkoitettu ihmisen luettaviksi sisäänkäynneiksi yhteisöihin ja tekijöihin. Selvitin pitää tämän nimeämiskerroksen erillään sovelluskoodista, joten asiakas voi ensin kysyä, onko nimi tuettu, ja selvittää sen sitten paketin ajoympäristökohtaisen sisääntulopisteen kautta.
 
+![.bso-nimi → TXT-tietue → Julkinen avain](/img/diagrams/bso-resolver.svg)
+
 Käytä sitä, kun rakennat Bitsocial-tietoista asiakasta, komentorivityökalua tai palvelua, jonka on hyväksyttävä `.bso`-nimiä pelkkien raakojen julkisten avainten sijaan.
 
 ## Paketin ajantasainen viitedokumentaatio

@@ -55,6 +55,8 @@ Té el seu propi parell de tecles. La clau pública proporciona a la comunitat u
 
 Això vol dir que una comunitat pot sobreviure a una interfície. Una aplicació el pot mostrar com un tauler. Una altra aplicació la pot mostrar com a fòrum. Una futura aplicació la pot mostrar en un feed basat en perfils. L'aplicació pot canviar, però l'adreça de la comunitat encara apunta a la mateixa comunitat de propietat.
 
+![Una adreça de comunitat — Vista de tauler, Vista de fòrum](/img/diagrams/shared-community.svg)
+
 ## Com funciona la lectura
 
 Quan un usuari obre una comunitat Bitsocial, l'aplicació no demana a una base de dades central per a la pàgina.

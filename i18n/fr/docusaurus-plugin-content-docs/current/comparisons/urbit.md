@@ -58,6 +58,8 @@ spam à l'écart.
 
 ### Qui doit faire tourner un serveur
 
+![Urbit — Appli Tlon → Votre vaisseau → Hôte du groupe. Bitsocial — Navigateur → Pair d’onglet → Communauté.](/img/diagrams/urbit.svg)
+
 Sur Urbit, chaque participant est un serveur. Les applications de Tlon sont des interfaces vers le
 propre vaisseau de l'utilisateur, et même la lecture d'un groupe passe par lui. Ceux qui ne font pas
 tourner de vaisseau eux-mêmes en louent un, ce qui réintroduit un hébergeur dans l'équation : Tlon

@@ -48,6 +48,8 @@ vstup.
 
 ### Kdo příspěvky ukládá a poskytuje
 
+![Nostr — Podepsaná událost → Přenosový uzel → Čtenář. Bitsocial — Přijatý příspěvek → Sdílející uzly → Čtenář.](/img/diagrams/nostr.svg)
+
 U Nostru jsou relaye vrstvou pro ukládání i doručování: každý příspěvek musí udržovat online nějaký
 server. U Bitsocialu HTTP routery klientům jen pomáhají najít peery. Neukládají příspěvky, profily,
 metadata komunit ani stav moderování; klienti stahují obsah od uzlu komunity a od peerů, kteří ji

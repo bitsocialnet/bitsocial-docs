@@ -16,6 +16,8 @@ Kjo e mban protokollin të vogël duke lënë hapësirë ​​për shumë ekspe
 
 Çdo komunitet ka një adresë të qëndrueshme që rrjedh nga çelësi i tij publik. Kur një klient e di tashmë atë adresë, ai kërkon ruterë të lehtë HTTP për të gjetur kolegë që e shpallën veten si ofrues për të.
 
+![Aplikacioni yt → Ruter → Adresat e nyjeve. Aplikacioni yt → Merr me hash → Nyje → Të dhënat e postimit](/img/diagrams/finding-posts.svg)
+
 Ruterët kthejnë vetëm adresat e ofruesit të kolegëve. Ata nuk ruajnë postime, meta të dhëna, lista përdoruesish ose një drejtori të komuniteteve të lexueshme nga njeriu. Pasi klienti të marrë adresat e kolegëve, ai lidhet me ata kolegë dhe merr meta të dhënat më të fundit të komunitetit plus treguesit e përmbajtjes, më pas merr të dhënat aktuale të postimit me hash.
 
 Kjo i përgjigjet pyetjes së protokollit: "Ku mund të marr gjendjen më të fundit për këtë komunitet?"

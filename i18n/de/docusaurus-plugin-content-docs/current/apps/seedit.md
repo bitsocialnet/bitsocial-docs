@@ -17,6 +17,16 @@ Seedit ist eine serverlose, verwaltungslose und vollständig dezentrale Alternat
 | Desktop   | Verfügbar für Mac, Windows und Linux                                                  |
 | Mobil     | Verfügbar für Android                                                                 |
 
+## Screenshots
+
+**Modern** — Im kompakten Feed findest du Verknüpfungen zu den Communitys in der Seitenleiste.
+
+[![Seedit-Feed in Modern mit Community-Seitenleiste](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Derselbe Feed nutzt kleinere Zeilen, Abstimmungspfeile und Tabs zum Sortieren.
+
+[![Seedit-Feed in Old mit Abstimmungspfeilen](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Wie Gemeinschaften funktionieren
 
 Seedit organisiert Inhalte in Communities ähnlich wie Subreddits. Jede Community ist Eigentum ihres Gründers und funktioniert ohne zentrale Verwaltung. Mehrere Communities können um dieselbe Route eines [Verzeichnisses](/directories/) konkurrieren, etwa `/s/funny`, die den aktuellen Gewinner öffnet. Abonnements und Beitragslinks verweisen immer auf die exakte Community.

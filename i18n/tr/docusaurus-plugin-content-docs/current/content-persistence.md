@@ -49,6 +49,8 @@ ya da başkası adına sahte gönderi oluşturamaz.
 Düğümü çevrimdışı olan bir topluluk silinmez, yasaklanmış da olmaz. **Salt okunur ve yeniden
 canlandırılabilir** hale gelir:
 
+![Düğüm kapalı → Yeni gönderiler durdu. Paylaşan eş → Kopyalar okunabilir](/img/diagrams/offline.svg)
+
 - **Salt okunur.** Topluluğu tohumlayan eşler en son durumunu sunmayı sürdürür, dolayısıyla insanlar
   onu okumaya devam edebilir. Kimse topluluğa gönderi yayımlayamaz, çünkü gönderileri yalnızca
   topluluğun düğümü kabul eder.

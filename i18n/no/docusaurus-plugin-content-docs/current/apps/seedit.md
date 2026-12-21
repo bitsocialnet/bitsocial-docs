@@ -17,6 +17,16 @@ Seedit er et serverløst, adminløst og fullstendig desentralisert alternativ ti
 | Desktop   | Tilgjengelig for Mac, Windows og Linux                                                |
 | Mobil     | Tilgjengelig for Android                                                              |
 
+## Skjermbilder
+
+**Modern** — Den kompakte strømmen viser snarveier til fellesskap i sidepanelet.
+
+[![Seedit Modern med fellesskap i sidepanelet](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Den samme strømmen har mindre rader, stemmepiler og sorteringsfaner.
+
+[![Seedit Old med stemmepiler](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Hvordan fellesskap fungerer
 
 Seedit organiserer innhold i fellesskap som ligner på subreddits. Hvert fellesskap eies av dets skaper og opererer uten sentralisert administrasjon. Flere fellesskap kan konkurrere om den samme [katalogruten](/directories/), for eksempel `/s/funny`, og ruten åpner den nåværende vinneren. Abonnementer og lenker til innlegg peker alltid på det eksakte fellesskapet.

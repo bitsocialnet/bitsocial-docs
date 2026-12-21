@@ -26,6 +26,8 @@ Bij Bitsocial maak je een [sleutelpaar voor de community](/identity-and-ownershi
 
 ### Wie kan spam tegenhouden?
 
+![Ongemodereerde groep — A toont reclame, B verbergt reclame. Bitsocial — Node weigert reclame, Geen reclame bij A, Geen reclame bij B.](/img/diagrams/usenet.svg)
+
 Als een Usenet-server een advertentie voor een radiowinkel wegfiltert, zien lezers op een andere server die mogelijk nog wel. In een gemodereerde groep kan de moderator de advertentie afwijzen voordat die wordt verspreid.
 
 Een Bitsocial-community kan bij elke reactie een [test](/custom-challenges/) uitvoeren, zoals een captcha voor wie voor het eerst iets plaatst. Als het knooppunt de reactie weigert, komt die nooit in de discussiedraad van de community terecht. [Moderators](/local-moderation/) kunnen berichten ook achteraf verwijderen.

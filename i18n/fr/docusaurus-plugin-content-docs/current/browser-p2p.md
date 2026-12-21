@@ -38,6 +38,8 @@ un transport direct et fiable. Les appelants qui veulent spécifiquement WebRTC 
 peuvent surcharger le gater via
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Onglet → Pair Helia → Sécurisé WebSocket → Pair WSS](/img/diagrams/browser-p2p.svg)
+
 La conséquence pratique est qu'un pair navigateur se connecte à des nœuds exposant un point d'accès
 WSS, ce qui suppose que ces nœuds disposent d'un domaine et d'un certificat signé par une autorité de
 certification. Les pairs derrière des connexions grand public qui n'en ont pas sont joints

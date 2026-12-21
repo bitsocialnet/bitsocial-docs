@@ -37,6 +37,8 @@ Fediverse กับแอป Bitsocial อย่าง [Seedit](/apps/seedit/)
 
 ### ตัวตนเป็นของโดเมน
 
+![Mastodon — บัญชีเดิม → เปลี่ยนเส้นทาง → บัญชีใหม่. Bitsocial — โฮสต์เดิม → คีย์เดิม → โฮสต์ใหม่.](/img/diagrams/activitypub.svg)
+
 บัญชี Fediverse เป็นของโดเมนของเซิร์ฟเวอร์ Mastodon เปลี่ยนเส้นทางผู้ติดตามไปยังบัญชีใหม่ได้ แต่
 [โพสต์ไม่ย้ายตามไปด้วย](https://docs.joinmastodon.org/user/moving/)
 การย้ายต้องเริ่มจากเซิร์ฟเวอร์เดิม และมีช่วงพัก 30 วัน ใน Bitsocial โปรไฟล์และชุมชนคือคู่กุญแจ

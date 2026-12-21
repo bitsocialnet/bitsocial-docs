@@ -19,6 +19,8 @@ Pour une présentation plus large en anglais simple de la propriété de la comm
 
 Si une application vous filtre, une autre application peut toujours choisir de vous montrer. Si une communauté vous rejette, une autre communauté peut vous accepter ou vous pouvez créer la vôtre.
 
+![Un message publié — Appli A → Post filtré, Appli B → Post visible](/img/diagrams/local-moderation.svg)
+
 ## Ce que Bitsocial évite
 
 Bitsocial évite le point d'étranglement familier de la plate-forme où une entreprise contrôle :

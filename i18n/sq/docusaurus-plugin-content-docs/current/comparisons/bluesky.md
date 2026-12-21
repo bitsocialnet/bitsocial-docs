@@ -42,6 +42,8 @@ si të ruajtura në serverë strehues, "në kundërshtim me një model peer-to-p
 
 ### Serverë apo homologë
 
+![Bluesky — Hosti i llogarisë → Rele → AppView. Bitsocial — Komunitet → Nyje → Shfletues.](/img/diagrams/bluesky.svg)
+
 Të dhënat e Bluesky ndodhen në serverë: një PDS strehon çdo llogari, relet bartin firehose-in dhe
 AppView-t shërbejnë atë që shfaqin klientët. Një shfletues është klient HTTP i këtyre shërbimeve,
 kurrë homolog. Te Bitsocial, përmbajtjen e shërbejnë nyja e komunitetit dhe homologët që e lexojnë,

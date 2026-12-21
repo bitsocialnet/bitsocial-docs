@@ -41,6 +41,8 @@ les communautés.
 
 ### À qui appartient une communauté
 
+![Mirage — Un nom (Vue de l’équipe A, Vue de l’équipe B). Bitsocial — Clés distinctes (Communauté A, Communauté B).](/img/diagrams/mirage.svg)
+
 Dans Seedit, le créateur d'une communauté détient sa paire de clés, exploite ou délègue son nœud, et
 la modère. Dans Mirage, une communauté n'appartient à personne : des équipes de curateurs
 concurrentes proposent des vues modérées du même nom, et la vue par défaut est celle de l'équipe

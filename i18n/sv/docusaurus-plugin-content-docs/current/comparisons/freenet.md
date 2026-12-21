@@ -7,6 +7,8 @@ description: "En jämförelse av Freenet och dess chattapp River med Bitsocial o
 
 [Freenet](https://freenet.org/) är ett peer-to-peer-nätverk för att köra appar. I dess gruppchattapp [River](https://github.com/freenet/river) har varje rum en ägare, medlemmar och regler. Freenets noder lagrar rummet och kontrollerar nya meddelanden, så medlemmarna kan fortsätta prata när den som skapat rummet är offline. Även i Bitsocial kan många noder dela en grupps inlägg, men bara gruppens egen nod kan godkänna ett nytt inlägg.
 
+![River · ägare offline — Meddelande → Noder granskar → Rum. Bitsocial — Svar → Nod offline → Svar väntar.](/img/diagrams/freenet.svg)
+
 Två projekt har använt namnet Freenet. Den här sidan gäller nätverket som ursprungligen kallades Locutus och som bytte namn till Freenet 2023. Det äldre nätverket för anonym publicering lever vidare som [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
 ## Så fungerar Freenet

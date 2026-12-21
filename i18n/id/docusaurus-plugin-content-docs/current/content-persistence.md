@@ -48,6 +48,8 @@ dijamin.
 Komunitas yang node-nya offline tidak dihapus dan tidak diblokir. Komunitas itu menjadi **hanya-baca dan
 dapat dihidupkan kembali**:
 
+![Node luring → Kiriman baru ditunda. Peer penyebar → Salinan tetap terbaca](/img/diagrams/offline.svg)
+
 - **Hanya-baca.** Peer yang men-seed komunitas terus menyajikan keadaan terbarunya, sehingga orang masih
   dapat membacanya. Tidak ada yang dapat memposting ke sana, karena hanya node komunitas yang menerima
   postingan.

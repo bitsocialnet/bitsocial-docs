@@ -57,6 +57,8 @@ ejecutar un servidor y en cómo se mantiene fuera el spam.
 
 ### Quién tiene que ejecutar un servidor
 
+![Urbit — App de Tlon → Tu nave → Servidor del grupo. Bitsocial — Navegador → Par en pestaña → Comunidad.](/img/diagrams/urbit.svg)
+
 En Urbit, cada participante es un servidor. Las aplicaciones de Tlon son interfaces para la propia
 nave del usuario, e incluso leer un grupo pasa por ella. Quienes no ejecutan una nave propia
 alquilan una, lo que vuelve a meter en escena a un proveedor de alojamiento: Tlon guarda las claves

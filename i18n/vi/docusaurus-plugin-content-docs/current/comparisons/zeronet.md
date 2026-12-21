@@ -20,6 +20,8 @@ description: "So sánh ZeroNet và diễn đàn ZeroTalk với Bitsocial về c�
 
 ### Ai chấp nhận câu trả lời?
 
+![ZeroTalk — Tác giả → Tệp đã ký → Các nút xác minh. Bitsocial — Tác giả → Phản hồi đã ký → Nút xác minh.](/img/diagrams/zeronet.svg)
+
 Chủ trang ZeroTalk đặt quy tắc từ trước. Sau khi tác giả có chứng chỉ từ một tổ chức được công nhận, tổ chức đó và chủ trang đều không cần ký từng câu trả lời. Nút có quy tắc của trang có thể nhận trực tiếp tệp mới của tác giả. Chủ trang vẫn quản lý thay đổi của chính trang đó, kể cả việc chọn tổ chức cấp chứng chỉ đáng tin cậy.
 
 Trên Bitsocial, tác giả ký câu trả lời rồi gửi tới nút cộng đồng. Nút kiểm tra nội dung, thực hiện bước xác minh của cộng đồng rồi quyết định có nhận câu trả lời hay không. Các nút khác có thể phát tán kết quả, nhưng việc chia sẻ lại dữ liệu cộng đồng không cho họ quyền thay mặt cộng đồng nhận bài. Xem [Giao thức ngang hàng](/peer-to-peer-protocol/).

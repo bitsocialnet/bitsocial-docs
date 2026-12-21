@@ -11,6 +11,8 @@ tidak memakai blockchain: media sosial tidak membutuhkan urutan global untuk set
 Bitsocial melewatkan konsensus, gas, dan staking. Lihat
 [Protokol Peer-to-Peer](/peer-to-peer-protocol/) untuk alasannya.
 
+![Blockchain · satu riwayat bersama (A1, B1, B2, A2). Bitsocial · komunitas terpisah (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Kesamaan mereka
 
 - **Ada yang membayar setiap penulisan.** Lens mengenakan gas, yang bisa disponsori aplikasi; DeSo

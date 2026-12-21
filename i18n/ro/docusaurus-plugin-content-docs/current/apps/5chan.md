@@ -17,6 +17,16 @@ sidebar_position: 1
 | Desktop   | Disponibil pentru Mac, Windows și Linux                                             |
 | Mobil     | Disponibil pentru Android                                                           |
 
+## Capturi de ecran
+
+**Catalog** — Explorează panoul Animale și natură prin miniaturi. Fiecare imagine deschide o discuție.
+
+[![Miniaturi de pe panoul de animale 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Discuție** — Urmărește postarea inițială și răspunsurile într-o discuție despre fotografie.
+
+[![Discuție despre fotografie pe 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Cum funcționează board-urile
 
 5chan organizează conținutul în board-uri, folosind o structură clasică de directoare (de exemplu, `/b/`, `/g/`). Spre deosebire de imageboard-urile tradiționale, unde un administrator central controlează fiecare board, 5chan permite oricărui utilizator să creeze și să dețină în întregime propriul board. Când mai multe board-uri vizează același slot de director, concurează pentru acea poziție; vezi [Directoare](/directories/).

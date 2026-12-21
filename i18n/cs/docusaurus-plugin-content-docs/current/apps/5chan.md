@@ -17,6 +17,16 @@ sidebar_position: 1
 | Desktop   | Dostupné pro Mac, Windows a Linux                                                    |
 | Mobil     | Dostupné pro Android                                                                 |
 
+## Snímky obrazovky
+
+**Katalog** — Procházejte nástěnku Zvířata a příroda podle náhledů. Každý obrázek otevře vlákno.
+
+[![Náhledy z nástěnky o zvířatech na 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Vlákno** — Sledujte původní příspěvek a odpovědi v diskuzi o fotografování.
+
+[![Diskuze o fotografování na 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Jak boardy fungují
 
 5chan organizuje obsah do boardů pomocí klasického adresářového rozvržení (např. `/b/`, `/g/`). Na rozdíl od tradičních imageboardů, kde každý board řídí centrální administrátor, umožňuje 5chan komukoli vytvořit vlastní board a plně jej vlastnit. Pokud na stejnou pozici v adresáři cílí více boardů, soupeří o ni; viz [Adresáře](/directories/).

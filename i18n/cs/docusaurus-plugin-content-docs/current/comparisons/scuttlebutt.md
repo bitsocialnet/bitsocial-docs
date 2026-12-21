@@ -39,6 +39,8 @@ spam.
 
 ### Co peer ukládá
 
+![Scuttlebutt — Autor → Celý kanál → Místní kopie. Bitsocial — Komunita → Poslední stav → Vaše aplikace.](/img/diagrams/scuttlebutt.svg)
+
 Peer v SSB uchovává úplnou kopii každého feedu ve svém replikačním dosahu, od první zprávy každého
 feedu, a tyto feedy poskytuje ostatním. Právě díky tomu SSB funguje offline, ale nároky na úložiště
 rostou s každou zprávou v dosahu a nová instalace musí tyto feedy stáhnout, než začne zobrazovat

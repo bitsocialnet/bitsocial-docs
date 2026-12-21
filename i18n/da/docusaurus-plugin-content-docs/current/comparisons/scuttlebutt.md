@@ -39,6 +39,8 @@ spam bliver stoppet.
 
 ### Hvad en peer gemmer
 
+![Scuttlebutt — Forfatter → Hele feedet → Lokal kopi. Bitsocial — Fællesskab → Nyeste tilstand → Din app.](/img/diagrams/scuttlebutt.svg)
+
 En SSB-peer har en fuld kopi af hvert feed inden for sin replikeringsrækkevidde, fra hvert feeds
 første besked, og leverer disse feeds til andre. Det er det, der får SSB til at fungere offline, men
 lagerforbruget vokser med hver besked inden for rækkevidden, og en ny installation skal hente disse

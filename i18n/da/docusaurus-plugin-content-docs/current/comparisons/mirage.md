@@ -36,6 +36,8 @@ hoster, ejer og modererer fællesskaber.
 
 ### Hvem ejer et fællesskab
 
+![Mirage — Ét navn (Visning hos A, Visning hos B). Bitsocial — Egne nøgler (Fællesskab A, Fællesskab B).](/img/diagrams/mirage.svg)
+
 I Seedit har den, der opretter et fællesskab, dets nøglepar, kører dets node eller uddelegerer
 driften og modererer det. I Mirage ejer ingen et fællesskab: konkurrerende kuratorhold tilbyder
 modererede visninger af det samme navn, og standardvisningen er det hold, som flest betalende

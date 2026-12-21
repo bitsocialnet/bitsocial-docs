@@ -48,6 +48,8 @@ Drugie pytanie dotyczy tego, kto przechowuje kopię, i tylko ta część nie jes
 Społeczność, której węzeł przechodzi w tryb offline, nie zostaje usunięta ani zbanowana. Staje się
 **dostępna tylko do odczytu i możliwa do wznowienia**:
 
+![Węzeł offline → Publikacja wstrzymana. Węzeł źródłowy → Kopie nadal dostępne](/img/diagrams/offline.svg)
+
 - **Tylko do odczytu.** Peery, które seedują społeczność, nadal udostępniają jej najnowszy stan, więc
   wciąż można ją czytać. Nikt nie może w niej publikować, bo posty przyjmuje wyłącznie węzeł
   społeczności.

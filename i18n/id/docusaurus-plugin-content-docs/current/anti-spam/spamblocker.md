@@ -20,6 +20,8 @@ SpamBlocker memberi skor risiko spam pada postingan, balasan, dan suara sebelum 
 3. Di antara keduanya, login penulis yang diingat digunakan kembali jika sudah cukup. Jika tidak, penulis mendapat halaman verifikasi: CAPTCHA jika CAPTCHA saja sudah bisa meloloskan publikasi, atau login. Melalui koneksi VPN, proxy, atau pusat data yang dibatasi komunitas, penulis perlu login pada skor berapa pun di bawah ambang batas tolak otomatis, kecuali berlaku pengecualian yang dijelaskan di bagian Kebijakan koneksi.
 4. Komunitas lalu memeriksa hasilnya ke layanan dan menerapkan aturannya sendiri untuk negara, risiko IP, dan jenis koneksi.
 
+![Contoh skala risiko — Lolos → Verifikasi → Tolak. Komunitas menetapkan ambang batas. Aturan koneksi bisa mewajibkan login meski risikonya rendah.](/img/diagrams/spamblocker.svg)
+
 Sebelum mengunggah berkas lampiran, klien dapat menjalankan pemeriksaan yang sama sebagai pra-pemeriksaan, sehingga sebagian besar penulis yang akan ditolak tidak perlu mengunggah. Publikasi diperiksa lagi saat dipublikasikan, jadi publikasi tetap bisa gagal meskipun pra-pemeriksaan sudah lolos.
 
 ## Skor risiko

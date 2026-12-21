@@ -43,6 +43,8 @@ mitä kukin vertainen tallentaa ja missä roskaposti pysäytetään.
 
 ### Mitä vertainen tallentaa
 
+![Scuttlebutt — Tekijä → Koko syöte → Oma kopio. Bitsocial — Yhteisö → Uusin tila → Sovelluksesi.](/img/diagrams/scuttlebutt.svg)
+
 SSB-vertainen säilyttää täyden kopion jokaisesta replikointialueensa syötteestä kunkin syötteen
 ensimmäisestä viestistä alkaen ja tarjoilee näitä syötteitä muille. Juuri tämä mahdollistaa SSB:n
 toiminnan ilman verkkoyhteyttä, mutta tallennustilan tarve kasvaa jokaisen alueella olevan viestin

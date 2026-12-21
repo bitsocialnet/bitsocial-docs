@@ -23,6 +23,8 @@ internetanslutningar, även från en webbläsarflik, och definierar communityer,
 anti-spam-utmaningar per community. Se [Peer-to-peer-protokoll](/peer-to-peer-protocol/) och
 [Peer-to-peer i webbläsaren](/browser-p2p/).
 
+![Applikationslager — Bitsocial, Andra appar. Nätverkslager — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 I Bitsocials stack skulle Reticulum hamna ungefär där libp2p ligger, inte där Bitsocial-protokollet
 ligger.
 

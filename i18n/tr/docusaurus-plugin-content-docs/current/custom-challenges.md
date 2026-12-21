@@ -20,6 +20,8 @@ Topluluk adreslerinden sorgulamaya yönelik gönderilere kadar tam bir sade İng
 - İzin verilenler listesi
 - Kodla ifade edilebilecek diğer herhangi bir politika
 
+![Aynı yazar — Topluluk A → Captcha çöz, Topluluk B → Kupon gir](/img/diagrams/custom-challenges.svg)
+
 ## Bu neden önemli?
 
 Spam direnci, protokol çapında bir denetleme otoritesine devredilmek yerine topluluk için yerel olarak kalır. Topluluğu barındıran düğüm, zorluğu eşler arası iletebilir; bu, toplulukların, tüm ağı tek bir politikaya zorlamadan savunmalarını uyarlayabilecekleri anlamına gelir.

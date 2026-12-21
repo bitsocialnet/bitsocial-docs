@@ -20,6 +20,8 @@ Bitsocial không đảm nhận một biện pháp phòng chống thư rác phổ
 - Danh sách cho phép
 - Bất kỳ chính sách nào khác có thể được thể hiện bằng mã
 
+![Cùng tác giả — Cộng đồng A → Giải captcha, Cộng đồng B → Nhập mã](/img/diagrams/custom-challenges.svg)
+
 ## Tại sao điều này lại quan trọng
 
 Khả năng chống thư rác vẫn được thực hiện cục bộ trong cộng đồng thay vì được giao cho cơ quan kiểm duyệt trên toàn giao thức. Nút lưu trữ cộng đồng có thể truyền đạt thách thức ngang hàng, có nghĩa là cộng đồng có thể điều chỉnh biện pháp phòng thủ của mình mà không buộc toàn bộ mạng phải tuân theo một chính sách.

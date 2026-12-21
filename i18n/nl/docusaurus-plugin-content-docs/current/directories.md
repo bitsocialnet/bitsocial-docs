@@ -20,6 +20,8 @@ Bitsocial-apps voorkomen dit met **directory's**. Een directory is een onderwerp
 
 Een directorycode is alleen een route om iets te ontdekken. Alles wat blijvend is, verwijst naar een exacte community:
 
+![/s/funny — Voor A, Na B. Bestaand abonnement — A.](/img/diagrams/directory-switch.svg)
+
 - Wie zich vanaf `/s/funny` abonneert, abonneert zich op het exacte adres van de huidige winnaar. De directorycode zelf wordt nooit als abonnement opgeslagen.
 - Links naar berichten gebruiken altijd het exacte adres van de community, zodat een oude link niet naar een andere community kan gaan verwijzen nadat de winnaar is veranderd.
 - Als de winnaar verandert, laat Seedit bestaande abonnementen ongemoeid en vraagt het elke abonnee of die wil overstappen naar de nieuwe winnaar, beide wil houden of de huidige community wil houden. Automatisch overstappen is een instelling per directory die je zelf moet inschakelen, en een automatische overstap toont een melding waarmee je die ongedaan kunt maken.

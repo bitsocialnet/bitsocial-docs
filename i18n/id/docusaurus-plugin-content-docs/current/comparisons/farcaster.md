@@ -39,6 +39,8 @@ produk terkait kepada Network School.
 
 ### Blockchain dan validator
 
+![Farcaster — Cast → Validator → Snapchain. Bitsocial — Kiriman → Node memeriksa → Komunitas.](/img/diagrams/farcaster.svg)
+
 Farcaster bergantung pada OP Mainnet untuk akun dan pembayaran, serta pada Snapchain, jaringan mirip
 blockchain, untuk mengurutkan semua data sosial. Set validator Snapchain bersifat permissioned:
 validator adalah kunci tepercaya yang tercantum di kontrak registri konfigurasi di Ethereum.

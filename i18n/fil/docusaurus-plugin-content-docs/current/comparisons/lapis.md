@@ -39,6 +39,8 @@ manwal na hakbang ang pagkonekta ng dalawang node, ayon sa
 
 ### Sino ang nagsasala ng spam
 
+![Lapis — Bagong post → Ipinapasa → Suri ng viewer. Bitsocial — Bagong post → Tanggap ng node → Ipinapasa.](/img/diagrams/lapis.svg)
+
 Nagsasala ang Lapis sa panig ng tumitingin. Kumakalat ang nilalaman, at pagkatapos ay ang trust
 graph ng bawat tumitingin at ang mga tuntunin sa bayad ng app na ginagamit nila ang nagpapasya kung
 ano ang lilitaw. Nagsasala ang Bitsocial sa antas ng komunidad: kailangang pumasa ang isang post sa

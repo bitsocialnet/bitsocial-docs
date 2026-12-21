@@ -20,6 +20,8 @@ Para conocer el flujo completo en inglés sencillo, desde las direcciones de la 
 - Una lista de permitidos
 - Cualquier otra política que pueda expresarse en código.
 
+![Mismo autor — Comunidad A → Resuelve un captcha, Comunidad B → Introduce un código](/img/diagrams/custom-challenges.svg)
+
 ## Por qué esto importa
 
 La resistencia al spam permanece local en la comunidad en lugar de subcontratarse a una autoridad de moderación de todo el protocolo. El nodo que alberga la comunidad puede comunicar el desafío entre pares, lo que significa que las comunidades pueden adaptar sus defensas sin obligar a toda la red a adoptar una sola política.

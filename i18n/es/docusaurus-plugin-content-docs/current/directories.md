@@ -20,6 +20,8 @@ Las aplicaciones de Bitsocial evitan esto con los **directorios**. Un directorio
 
 Un código de directorio es solo una ruta de descubrimiento. Todo lo que perdura apunta a una comunidad exacta:
 
+![/s/funny — Antes A, Después B. Suscripción actual — A.](/img/diagrams/directory-switch.svg)
+
 - Suscribirse desde `/s/funny` suscribe a la dirección exacta de la ganadora actual. El código de directorio en sí nunca se guarda como suscripción.
 - Los enlaces a publicaciones siempre usan la dirección exacta de la comunidad, así que un enlace antiguo no puede empezar a apuntar a otra comunidad cuando cambia la ganadora.
 - Cuando cambia la ganadora, Seedit no toca las suscripciones existentes y pregunta a cada suscriptor si quiere pasarse a la nueva ganadora, conservar ambas o quedarse con la comunidad actual. El cambio automático es una opción que se activa por directorio, y cada cambio automático muestra un aviso con la opción de deshacerlo.

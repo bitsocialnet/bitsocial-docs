@@ -17,6 +17,16 @@ Seedit은 Bitsocial 프로토콜을 기반으로 구축된 구식 Reddit에 대�
 | 데스크톱 | Mac, Windows 및 Linux에서 사용 가능                                                     |
 | 모바일   | Android에서 사용 가능                                                                   |
 
+## 스크린샷
+
+**Modern** — 간결한 피드에서는 사이드바에 커뮤니티 바로가기가 표시됩니다.
+
+[![커뮤니티 사이드바가 있는 Seedit Modern 피드](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — 같은 피드에 좁은 행 간격, 투표 화살표, 정렬 탭이 적용됩니다.
+
+[![투표 화살표가 있는 Seedit Old 피드](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## 커뮤니티 작동 방식
 
 Seedit는 콘텐츠를 다음과 같이 구성합니다. 하위 레딧과 유사한 커뮤니티. 각 커뮤니티는 생성자가 소유하며 중앙 집중식 관리 없이 운영됩니다. 여러 커뮤니티가 `/s/funny` 같은 동일한 [디렉터리](/directories/) 경로를 두고 경쟁할 수 있으며, 이 경로는 현재 1위 커뮤니티를 엽니다. 구독과 게시물 링크는 항상 정확한 커뮤니티를 가리킵니다.

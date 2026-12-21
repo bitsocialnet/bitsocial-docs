@@ -49,6 +49,8 @@ La segona pregunta és qui en conserva una còpia, i aquesta és l'única part n
 Una comunitat el node de la qual es desconnecta no s'esborra ni queda bandejada. Passa a ser **de
 només lectura i reactivable**:
 
+![Node fora de línia → Publicació en pausa. Parell llavor → Còpies llegibles](/img/diagrams/offline.svg)
+
 - **De només lectura.** Les parelles que fan de seeders de la comunitat continuen servint-ne l'últim
   estat, de manera que encara es pot llegir. Ningú no hi pot publicar, perquè només el node de la
   comunitat accepta publicacions.

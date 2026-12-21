@@ -49,6 +49,8 @@ dhënave dhe te pyetja se kush e kontrollon hyrjen.
 
 ### Kush i ruan dhe i shërben postimet
 
+![Nostr — Ngjarje e firmosur → Rele → Lexues. Bitsocial — Postim i pranuar → Nyje që ndajnë → Lexues.](/img/diagrams/nostr.svg)
+
 Te Nostr, relet janë shtresa e ruajtjes dhe e shpërndarjes: një server duhet ta mbajë online çdo
 postim. Te Bitsocial, ruterët HTTP vetëm i ndihmojnë klientët të gjejnë homologë. Ata nuk ruajnë
 postime, profile, meta të dhëna komunitetesh apo gjendje moderimi; klientët e marrin përmbajtjen nga

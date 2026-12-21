@@ -20,6 +20,8 @@ Aplicațiile Bitsocial evită asta prin **directoare**. Un director este un nume
 
 Un cod de director este doar o rută de descoperire. Tot ce este durabil indică spre o comunitate exactă:
 
+![/s/funny — Înainte A, După B. Abonament existent — A.](/img/diagrams/directory-switch.svg)
+
 - Abonarea din `/s/funny` te abonează la adresa exactă a câștigătoarei actuale. Codul de director în sine nu este stocat niciodată ca abonament.
 - Linkurile către postări folosesc întotdeauna adresa exactă a comunității, astfel încât un link vechi nu poate începe să indice spre o altă comunitate după ce câștigătoarea se schimbă.
 - Când câștigătoarea se schimbă, Seedit lasă neatinse abonamentele existente și îl întreabă pe fiecare abonat dacă vrea să treacă la noua câștigătoare, să le păstreze pe amândouă sau să păstreze comunitatea actuală. Comutarea automată este o setare per director care trebuie activată explicit, iar o comutare automată afișează o notificare cu opțiune de anulare.

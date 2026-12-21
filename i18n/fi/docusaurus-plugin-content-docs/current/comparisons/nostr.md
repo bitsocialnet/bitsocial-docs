@@ -51,6 +51,8 @@ datakerroksessa ja siinä, kuka hallitsee pääsyä.
 
 ### Kuka tallentaa ja tarjoilee julkaisut
 
+![Nostr — Allekirj. tapahtuma → Välitin → Lukija. Bitsocial — Hyväksytty viesti → Jakavat solmut → Lukija.](/img/diagrams/nostr.svg)
+
 Nostrissa välityspalvelimet ovat tallennus- ja jakelukerros: palvelimen on pidettävä jokainen
 julkaisu verkossa. Bitsocialissa HTTP-reitittimet vain auttavat asiakkaita löytämään vertaisia. Ne
 eivät säilytä julkaisuja, profiileja, yhteisöjen metatietoja tai moderointitilaa; asiakkaat hakevat

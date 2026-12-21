@@ -23,6 +23,8 @@ internetyhteyksien yli, myös selainvälilehdeltä, ja määrittelee yhteisöt, 
 yhteisökohtaiset roskapostin torjuntahaasteet. Katso
 [Vertaisverkkoprotokolla](/peer-to-peer-protocol/) ja [Selaimen peer-to-peer](/browser-p2p/).
 
+![Sovelluskerros — Bitsocial, Muut sovellukset. Verkkokerros — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Bitsocialin pinossa Reticulum asettuisi suunnilleen libp2p:n paikalle, ei Bitsocial-protokollan
 paikalle.
 

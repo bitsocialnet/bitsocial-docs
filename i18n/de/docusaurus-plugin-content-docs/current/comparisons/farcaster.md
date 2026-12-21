@@ -39,6 +39,8 @@ an Network School [übertragen](https://farcaster.xyz/rish/0x5d479754).
 
 ### Blockchains und Validatoren
 
+![Farcaster — Cast → Validatoren → Snapchain. Bitsocial — Beitrag → Knoten prüft → Community.](/img/diagrams/farcaster.svg)
+
 Farcaster ist für Konten und Zahlungen auf OP Mainnet angewiesen und für die Ordnung aller sozialen
 Daten auf Snapchain, ein blockchainähnliches Netzwerk. Die Validatorenmenge von Snapchain ist
 zugangsbeschränkt: Validatoren sind vertrauenswürdige Schlüssel, die in einem

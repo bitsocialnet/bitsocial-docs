@@ -20,6 +20,8 @@ O identitate controlată de cheie este diferită:
 - alegerea aplicației se poate schimba
 - proprietatea nu trebuie să se miște cu infrastructura
 
+![Aceeași cheie de comunitate — Gazdă veche → Mutare → Gazdă nouă](/img/diagrams/identity-and-ownership.svg)
+
 ## Ce ar trebui să însemne delegarea
 
 Delegarea ar trebui să însemne ajutor cu disponibilitate, nu predarea controlului.

@@ -20,6 +20,8 @@ description: 拥有链上账号、存储租金和 Snapchain 验证者网络的 F
 
 ### 区块链与验证者
 
+![Farcaster — Cast → 验证者 → Snapchain. Bitsocial — 帖子 → 节点检查 → 社区.](/img/diagrams/farcaster.svg)
+
 Farcaster 的账号和付款依赖 OP Mainnet，所有社交数据的排序则依赖类区块链网络 Snapchain。Snapchain 的验证者集合是许可制的：验证者是列在 Ethereum 上一个配置注册表合约中的受信任密钥。其白皮书称，大约有十个分布在全球的验证者时，审查就会变得困难；2026 年 12 月，它的[验证者集合](https://snapchain.farcaster.xyz/validators)有七个验证者。Bitsocial 没有链、验证者或共识。
 
 ### 为发帖付费

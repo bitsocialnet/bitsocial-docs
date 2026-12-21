@@ -55,6 +55,8 @@ Den har sitt eget nøkkelpar. Den offentlige nøkkelen gir fellesskapet en stabi
 
 Det betyr at et fellesskap kan overleve ett grensesnitt. Én app kan vise den som en tavle. En annen app kan vise den som et forum. En fremtidig app kan vise den i en profilbasert feed. Appen kan endres, men fellesskapsadressen peker fortsatt til samme fellesskap som eies.
 
+![Én fellesskapsadresse — Tavlevisning, Forumvisning](/img/diagrams/shared-community.svg)
+
 ## Hvordan lesing fungerer
 
 Når en bruker åpner et Bitsocial-fellesskap, spør ikke appen én sentral database om siden.

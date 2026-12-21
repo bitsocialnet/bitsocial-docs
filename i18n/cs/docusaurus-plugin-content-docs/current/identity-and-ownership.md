@@ -20,6 +20,8 @@ Identita řízená klíčem se liší:
 - výběr aplikace se může změnit
 - vlastnictví se nemusí hýbat s infrastrukturou
 
+![Stejný klíč komunity — Starý server → Přesun → Nový server](/img/diagrams/identity-and-ownership.svg)
+
 ## Co by delegování mělo znamenat
 
 Delegování by mělo znamenat pomoc s dostupností, nikoli vzdát se kontroly.

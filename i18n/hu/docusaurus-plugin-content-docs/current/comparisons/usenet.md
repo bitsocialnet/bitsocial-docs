@@ -26,6 +26,8 @@ A Bitsocialban létrehozod a [közösség kulcspárját](/identity-and-ownership
 
 ### Ki állíthatja meg a spamet?
 
+![Moderálatlan csoport — A mutatja a reklámot, B elrejti. Bitsocial — A csomópont kiszűri, A nem látja, B nem látja.](/img/diagrams/usenet.svg)
+
 Ha az egyik Usenet-szerver kiszűri egy rádióbolt hirdetését, egy másik szerver olvasói még láthatják. Moderált csoportban a moderátor még a terjesztés előtt elutasíthatja a hirdetést.
 
 Egy Bitsocial-közösség minden válasznál előírhat egy [ellenőrzési feladatot](/custom-challenges/), például CAPTCHA megoldását az első alkalommal hozzászólóknak. Ha a csomópont elutasítja a választ, az sosem kerül be a közösség beszélgetésszálába. A [moderátorok](/local-moderation/) később is eltávolíthatnak bejegyzéseket.

@@ -20,6 +20,8 @@ description: 以 Mastodon 做微博客、以 Lemmy 做 Reddit 式社区的 Fediv
 
 ### 身份属于域名
 
+![Mastodon — 旧账号 → 重定向 → 新账号. Bitsocial — 旧主机 → 同一密钥 → 新主机.](/img/diagrams/activitypub.svg)
+
 Fediverse 账号属于其服务器的域名。Mastodon 可以把关注者重定向到新账号，但[帖子不会迁移](https://docs.joinmastodon.org/user/moving/)，迁移必须从旧服务器发起，而且有 30 天的冷却期。在 Bitsocial 中，个人资料和社区都是密钥对，因此更换托管方或应用不会改变身份。参见[身份和社区所有权](/identity-and-ownership/)。
 
 ### 社区存在于何处

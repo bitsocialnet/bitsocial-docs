@@ -23,6 +23,8 @@ Bitsocial একটি সোশ্যাল প্রোটোকল। এট�
 চ্যালেঞ্জ সংজ্ঞায়িত করে। দেখুন [পিয়ার-টু-পিয়ার প্রোটোকল](/peer-to-peer-protocol/) এবং
 [ব্রাউজার পিয়ার-টু-পিয়ার](/browser-p2p/)।
 
+![অ্যাপ্লিকেশন স্তর — Bitsocial, অন্য অ্যাপ. নেটওয়ার্ক স্তর — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Bitsocial-এর স্ট্যাকে Reticulum মোটামুটি libp2p-এর জায়গায় বসবে, Bitsocial প্রোটোকলের জায়গায় নয়।
 
 ## Reticulum কীভাবে কাজ করে

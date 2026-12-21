@@ -24,6 +24,8 @@ akár egy böngészőfülből is, és meghatározza a közösségeket, a közzé
 spamellenes kihívásokat. Lásd a [Peer-to-peer protokoll](/peer-to-peer-protocol/) és a
 [Böngészős peer-to-peer](/browser-p2p/) oldalt.
 
+![Alkalmazási réteg — Bitsocial, Más alkalmazások. Hálózati réteg — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 A Bitsocial protokollkészletében a Reticulum nagyjából ott kapna helyet, ahol a libp2p, nem pedig
 ott, ahol maga a Bitsocial protokoll.
 

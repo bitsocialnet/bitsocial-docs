@@ -11,6 +11,8 @@ blockchain: sociale media hebben geen globale volgorde voor elke post nodig, dus
 consensus, gas en staking over. Zie [Peer-to-peer-protocol](/peer-to-peer-protocol/) voor die
 redenering.
 
+![Blockchain · gedeelde geschiedenis (A1, B1, B2, A2). Bitsocial · losse groepen (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Wat ze gemeen hebben
 
 - **Iemand betaalt voor elke schrijfactie.** Lens rekent gas, dat apps kunnen sponsoren; DeSo rekent

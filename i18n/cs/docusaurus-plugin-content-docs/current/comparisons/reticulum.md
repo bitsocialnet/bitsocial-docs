@@ -23,6 +23,8 @@ i ze záložky prohlížeče, a definuje komunity, publikace a antispamové výz
 Viz [Protokol peer-to-peer](/peer-to-peer-protocol/) a
 [Peer-to-Peer v prohlížeči](/browser-p2p/).
 
+![Aplikační vrstva — Bitsocial, Jiné aplikace. Síťová vrstva — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Ve stacku Bitsocialu by Reticulum stálo zhruba tam, kde dnes stojí libp2p, nikoli tam, kde stojí
 protokol Bitsocial.
 

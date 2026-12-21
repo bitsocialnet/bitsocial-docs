@@ -17,6 +17,16 @@ Seedit on palvelimeton, järjestelmänvalvojaton ja täysin hajautettu vaihtoeht
 | Työpöytä  | Saatavilla Macille, Windowsille ja Linuxille                                                |
 | Mobiili   | Saatavilla Androidille                                                                      |
 
+## Kuvakaappaukset
+
+**Modern** — Tiivis syöte näyttää yhteisöjen pikakuvakkeet sivupalkissa.
+
+[![Seedit Modern -syöte ja yhteisöjen sivupalkki](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Samassa syötteessä on pienemmät rivit, äänestysnuolet ja lajitteluvälilehdet.
+
+[![Seedit Old -syöte ja äänestysnuolet](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Miten yhteisöt toimivat
 
 Seedit järjestää sisällön subreddittien kaltaisiin yhteisöihin. Jokainen yhteisö on luojansa omistama ja toimii ilman keskitettyä hallintoa. Useat yhteisöt voivat kilpailla samasta [hakemiston](/directories/) reitistä, kuten `/s/funny`, joka avaa nykyisen voittajan. Tilaukset ja viestilinkit osoittavat aina tarkasti yksilöityyn yhteisöön.

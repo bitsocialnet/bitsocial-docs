@@ -17,6 +17,16 @@ Seedit este o alternativă fără server, fără administrator și complet desce
 | Desktop   | Disponibil pentru Mac, Windows și Linux                                              |
 | Mobil     | Disponibil pentru Android                                                            |
 
+## Capturi de ecran
+
+**Modern** — Fluxul compact afișează scurtături către comunități în bara laterală.
+
+[![Fluxul Modern din Seedit cu comunități în bara laterală](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Același flux folosește rânduri mai mici, săgeți de vot și file de sortare.
+
+[![Fluxul Old din Seedit cu săgeți de vot](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Cum funcționează comunitățile
 
 Seedit organizează conținutul în comunități similare subreddit-urilor. Fiecare comunitate este deținută de creatorul ei și funcționează fără administrare centralizată. Mai multe comunități pot concura pentru aceeași rută de [director](/directories/), cum ar fi `/s/funny`, care deschide câștigătoarea actuală. Abonamentele și linkurile către postări indică întotdeauna spre comunitatea exactă.

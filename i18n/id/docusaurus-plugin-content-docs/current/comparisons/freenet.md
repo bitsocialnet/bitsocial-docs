@@ -7,6 +7,8 @@ description: "Perbandingan Freenet dan aplikasi obrolannya, River, dengan Bitsoc
 
 [Freenet](https://freenet.org/) adalah jaringan peer-to-peer untuk menjalankan aplikasi. Aplikasi obrolan grupnya, [River](https://github.com/freenet/river), memberi setiap ruang pemilik, anggota dan aturan. Simpul Freenet menyimpan data ruang dan memeriksa pesan baru sehingga anggota bisa terus berbincang saat pembuatnya luring. Banyak simpul juga dapat menyediakan kiriman komunitas Bitsocial, tetapi hanya simpul komunitas itu sendiri yang bisa menerima kiriman baru.
 
+![River · pemilik luring — Pesan → Peer memeriksa → Ruang. Bitsocial — Balasan → Node luring → Balasan ditunda.](/img/diagrams/freenet.svg)
+
 Dua proyek pernah memakai nama Freenet. Halaman ini membahas jaringan yang semula bernama Locutus dan memakai nama Freenet sejak 2023. Jaringan penerbitan anonim yang lebih lama berlanjut dengan nama [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
 ## Cara kerja Freenet

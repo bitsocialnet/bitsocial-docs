@@ -55,6 +55,8 @@ Possui seu próprio par de chaves. A chave pública fornece à comunidade um end
 
 Isso significa que uma comunidade pode sobreviver a uma interface. Um aplicativo pode mostrá-lo como um quadro. Outro aplicativo pode mostrá-lo como um fórum. Um aplicativo futuro pode mostrá-lo em um feed baseado em perfil. O aplicativo pode mudar, mas o endereço da comunidade ainda aponta para a mesma comunidade de propriedade.
 
+![Um endereço de comunidade — Ver mural, Ver fórum](/img/diagrams/shared-community.svg)
+
 ## Como funciona a leitura
 
 Quando um usuário abre uma comunidade Bitsocial, o aplicativo não solicita a página a um banco de dados central.

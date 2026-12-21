@@ -26,6 +26,8 @@ Sa Bitsocial, gagawa ka ng [pares ng susi para sa komunidad](/identity-and-owner
 
 ### Sino ang makapipigil sa spam
 
+![Grupong walang moderator — Ipinakita ni A ang ad, Itinago ni B ang ad. Bitsocial — Tinanggihan ng node, Walang ad kay A, Walang ad kay B.](/img/diagrams/usenet.svg)
+
 Kung salain ng isang Usenet server ang patalastas ng tindahan ng radyo, maaari pa rin itong makita ng mga mambabasa sa ibang server. Sa grupong may moderasyon, puwedeng tanggihan ng moderator ang patalastas bago ito kumalat.
 
 Puwedeng magpatupad ang isang komunidad sa Bitsocial ng [hamon](/custom-challenges/) sa bawat tugon, gaya ng captcha para sa mga unang beses pa lang magpo-post. Kapag tinanggihan ng node ang tugon, hindi ito mapapasama sa thread ng komunidad. Puwede ring mag-alis ng mga post ang mga [moderator](/local-moderation/) matapos mailathala ang mga ito.

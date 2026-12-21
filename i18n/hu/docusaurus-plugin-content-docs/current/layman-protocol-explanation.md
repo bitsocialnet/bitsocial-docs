@@ -55,6 +55,8 @@ Saját kulcspárral rendelkezik. A nyilvános kulcs stabil hálózati címet ad 
 
 Ez azt jelenti, hogy egy közösség túlélhet egyetlen felületen. Egy alkalmazás megjelenítheti táblaként. Egy másik alkalmazás fórumként jelenítheti meg. Egy jövőbeli alkalmazás megjelenítheti ezt egy profilalapú hírfolyamban. Az alkalmazás változhat, de a közösségi cím továbbra is ugyanarra a tulajdonú közösségre mutat.
 
+![Egy közösségi cím — Táblanézet, Fórumnézet](/img/diagrams/shared-community.svg)
+
 ## Hogyan működik az olvasás
 
 Amikor a felhasználó megnyit egy Bitsocial közösséget, az alkalmazás nem kér egy központi adatbázist az oldalhoz.

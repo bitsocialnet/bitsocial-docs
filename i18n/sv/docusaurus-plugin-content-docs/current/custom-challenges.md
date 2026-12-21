@@ -20,6 +20,8 @@ För det fullständiga flödet på vanlig engelska från communityadresser till 
 - En godkännandelista
 - Alla andra policyer som kan uttryckas i kod
 
+![Samma skribent — Grupp A → Lös en captcha, Grupp B → Ange kod](/img/diagrams/custom-challenges.svg)
+
 ## Varför detta spelar roll
 
 Spammotståndet förblir lokalt för samhället istället för att läggas ut på en protokollomfattande modereringsmyndighet. Noden som är värd för gemenskapen kan kommunicera utmaningen peer-to-peer, vilket innebär att gemenskaper kan anpassa sina försvar utan att tvinga hela nätverket till en policy.

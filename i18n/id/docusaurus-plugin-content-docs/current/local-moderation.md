@@ -19,6 +19,8 @@ Untuk panduan lebih luas dalam bahasa Inggris tentang kepemilikan komunitas, pen
 
 Jika satu aplikasi memfilter Anda, aplikasi lain masih dapat memilih untuk menampilkannya kepada Anda. Jika satu komunitas menolak Anda, komunitas lain dapat menerima Anda, atau Anda dapat membuat komunitas Anda sendiri.
 
+![Satu kiriman terbit — Aplikasi A → Kiriman tersaring, Aplikasi B → Kiriman terlihat](/img/diagrams/local-moderation.svg)
+
 ## Apa yang dihindari Bitsocial
 
 Bitsocial menghindari titik hambatan platform yang lazim di mana satu perusahaan mengontrol:

@@ -20,6 +20,8 @@ Các ứng dụng Bitsocial tránh được điều này nhờ **thư mục**. T
 
 Mã thư mục chỉ là một đường dẫn để khám phá. Mọi thứ lâu dài đều trỏ tới một cộng đồng cụ thể:
 
+![/s/funny — Trước A, Sau B. Đăng ký hiện có — A.](/img/diagrams/directory-switch.svg)
+
 - Đăng ký từ `/s/funny` nghĩa là đăng ký địa chỉ chính xác của bên thắng hiện tại. Bản thân mã thư mục không bao giờ được lưu thành một lượt đăng ký.
 - Liên kết bài đăng luôn dùng địa chỉ chính xác của cộng đồng, nên một liên kết cũ không thể chuyển sang trỏ tới một cộng đồng khác sau khi bên thắng thay đổi.
 - Khi bên thắng thay đổi, Seedit giữ nguyên các lượt đăng ký hiện có và hỏi từng người đăng ký xem muốn chuyển sang bên thắng mới, giữ cả hai, hay giữ cộng đồng hiện tại. Tự động chuyển là tùy chọn phải chủ động bật cho từng thư mục, và mỗi lần tự động chuyển sẽ hiển thị một thông báo kèm nút hoàn tác.

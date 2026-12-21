@@ -42,6 +42,8 @@ Entscheidungen darüber getroffen, was jeder Peer speichert und wo Spam aufgehal
 
 ### Was ein Peer speichert
 
+![Scuttlebutt — Autor → Ganzer Feed → Lokale Kopie. Bitsocial — Community → Letzter Stand → Deine App.](/img/diagrams/scuttlebutt.svg)
+
 Ein SSB-Peer hält eine vollständige Kopie jedes Feeds in seinem Replikationsbereich vor, ab der
 ersten Nachricht jedes Feeds, und liefert diese Feeds an andere aus. Dadurch funktioniert SSB
 offline, aber der Speicherbedarf wächst mit jeder Nachricht im Bereich, und eine neue Installation

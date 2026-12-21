@@ -48,6 +48,8 @@ người gác cổng.
 
 ### Ai lưu trữ và phục vụ bài đăng
 
+![Nostr — Sự kiện đã ký → Trạm chuyển tiếp → Người đọc. Bitsocial — Bài được duyệt → Các nút chia sẻ → Người đọc.](/img/diagrams/nostr.svg)
+
 Trong Nostr, relay là lớp lưu trữ và phân phối: mỗi bài đăng đều cần một máy chủ giữ cho nó trực
 tuyến. Trong Bitsocial, router HTTP chỉ giúp client tìm ra các peer. Chúng không lưu bài đăng, hồ sơ,
 siêu dữ liệu cộng đồng hay trạng thái kiểm duyệt; client lấy nội dung từ nút của cộng đồng và các peer

@@ -19,6 +19,8 @@ For en bredere enkel engelsk gjennomgang av fellesskapseierskap, publisering, ut
 
 Hvis en app filtrerer deg, kan en annen app fortsatt velge å vise deg. Hvis ett fellesskap avviser deg, kan et annet fellesskap godta deg, eller du kan opprette ditt eget.
 
+![Ett publisert innlegg — App A → Innlegg filtrert, App B → Synlig innlegg](/img/diagrams/local-moderation.svg)
+
 ## Hva Bitsocial unngår
 
 Bitsocial unngår det velkjente chokepunktet på plattformen der ett selskap kontrollerer:

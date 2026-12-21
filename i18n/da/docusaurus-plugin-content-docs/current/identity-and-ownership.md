@@ -20,6 +20,8 @@ En nøglestyret identitet er anderledes:
 - app valg kan ændre sig
 - ejerskab behøver ikke at flytte med infrastruktur
 
+![Samme fællesskabsnøgle — Gammel vært → Flyt → Ny vært](/img/diagrams/identity-and-ownership.svg)
+
 ## Hvad delegation skal betyde
 
 Delegation bør betyde hjælp til tilgængelighed, ikke afståelse af kontrol.

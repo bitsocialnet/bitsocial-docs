@@ -49,6 +49,8 @@ porten.
 
 ### Hvem gemmer og leverer indlæg
 
+![Nostr — Signeret event → Relæ → Læser. Bitsocial — Godkendt opslag → Peers der deler → Læser.](/img/diagrams/nostr.svg)
+
 I Nostr er relæerne laget til lagring og levering: en server skal holde hvert indlæg online. I
 Bitsocial hjælper HTTP-routere kun klienter med at finde peers. De gemmer hverken indlæg, profiler,
 fællesskabsmetadata eller modereringstilstand; klienter henter indholdet fra fællesskabets node og

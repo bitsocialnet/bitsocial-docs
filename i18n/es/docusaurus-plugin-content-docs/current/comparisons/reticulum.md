@@ -23,6 +23,8 @@ desafíos antispam propios de cada comunidad. Consulta
 [Protocolo peer-to-peer](/peer-to-peer-protocol/) y
 [Peer-to-peer en el navegador](/browser-p2p/).
 
+![Capa de aplicación — Bitsocial, Otras aplicaciones. Capa de red — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 En la pila de Bitsocial, Reticulum ocuparía aproximadamente el lugar de libp2p, no el del protocolo
 Bitsocial.
 

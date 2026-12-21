@@ -41,6 +41,8 @@ ngược về việc mỗi peer lưu trữ gì và spam bị chặn ở đâu.
 
 ### Một peer lưu trữ gì
 
+![Scuttlebutt — Tác giả → Toàn bộ bảng tin → Bản sao cục bộ. Bitsocial — Cộng đồng → Trạng thái mới → Ứng dụng.](/img/diagrams/scuttlebutt.svg)
+
 Một peer SSB giữ bản sao đầy đủ của mọi feed trong phạm vi sao chép của nó, tính từ thông điệp đầu
 tiên của từng feed, và phục vụ các feed đó cho người khác. Đó là điều giúp SSB hoạt động ngoại
 tuyến, nhưng dung lượng lưu trữ tăng theo mỗi thông điệp trong phạm vi, và một bản cài đặt mới phải

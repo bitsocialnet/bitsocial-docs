@@ -16,6 +16,8 @@ Detta håller protokollet litet samtidigt som det lämnar utrymme för många up
 
 Varje gemenskap har en stabil adress som kommer från dess publika nyckel. När en klient redan känner till den adressen, frågar den lättviktiga HTTP-routrar för att hitta kamrater som tillkännagav sig själva som leverantörer för den.
 
+![Din app → Router → Nodadresser. Din app → Hämta via hash → Noder → Inläggsdata](/img/diagrams/finding-posts.svg)
+
 Routrarna returnerar endast leverantörs peer-adresser. De lagrar inte inlägg, metadata, användarlistor eller en läsbar katalog över gemenskaper. Efter att klienten tagit emot peer-adresser ansluter den till dessa peers och hämtar den senaste community-metadatan plus innehållspekare, och hämtar sedan den faktiska postdatan med hash.
 
 Detta svarar på protokollfrågan: "Var kan jag hämta det senaste tillståndet för denna grupp?"

@@ -38,6 +38,8 @@ registru de nume poate fi derivat din istoricul Ethereum L1 fără a plasa conț
 - postările, voturile, moderarea, fluxurile și conținutul comunităților rămân în afara lanțului și
   peer-to-peer
 
+![Registru de nume · demonstrație de concept — Ethereum L1 → Derivare → Registru. Conținut social în afara lanțului — Cheie publică → Noduri → Postări](/img/diagrams/bitsocial-network.svg)
+
 Această dovadă de concept nu este o lansare în producție la nivel Stage 2. Nu are încă sistem de
 dovezi, joc de contestare, cod auditat, implementare live, prețuri finale sau guvernanță finală.
 Poziția sa pe termen lung este transparentă în mod implicit și compatibilă cu confidențialitatea prin

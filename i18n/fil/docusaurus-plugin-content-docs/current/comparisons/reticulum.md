@@ -25,6 +25,8 @@ komunidad, mga publikasyon at mga anti-spam na hamon para sa bawat komunidad. Ti
 [Protokol ng Peer-to-Peer](/peer-to-peer-protocol/) at
 [Peer-to-Peer sa Browser](/browser-p2p/).
 
+![Antas ng app — Bitsocial, Iba pang app. Antas ng network — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Sa stack ng Bitsocial, mapupuwesto ang Reticulum humigit-kumulang sa kinalalagyan ng libp2p, hindi
 sa kinalalagyan ng protocol ng Bitsocial.
 

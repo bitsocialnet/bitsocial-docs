@@ -16,6 +16,8 @@ Isso mantém o protocolo pequeno e deixa espaço para a competição de muitas e
 
 Cada comunidade possui um endereço estável derivado de sua chave pública. Quando um cliente já conhece esse endereço, ele consulta roteadores HTTP leves para encontrar pares que se anunciam como provedores dele.
 
+![Seu app → Roteador → Endereços dos pares. Seu app → Busca por hash → Pares → Dados do post](/img/diagrams/finding-posts.svg)
+
 Os roteadores retornam apenas endereços de pares de provedores. Eles não armazenam postagens, metadados, listas de usuários ou um diretório de comunidades legível por humanos. Depois que o cliente recebe endereços de pares, ele se conecta a esses pares e busca os metadados mais recentes da comunidade, além de ponteiros de conteúdo, e então busca os dados reais da postagem por hash.
 
 Isto responde à pergunta do protocolo: "Onde posso obter o estado mais recente desta comunidade?"

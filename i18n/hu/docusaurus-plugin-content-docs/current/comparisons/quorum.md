@@ -73,6 +73,8 @@ mobilé a [quorum-mobile](https://github.com/QuilibriumNetwork/quorum-mobile) t�
 
 ### Privát csoportok és nyilvános közösségek
 
+![Quorum — Belépés a térbe → Kulcsok kérése → Cset olvasása. Bitsocial — Cím megnyitása → Posztok kérése → Olvasás.](/img/diagrams/quorum.svg)
+
 Egy Quorum-Space tagok csoportja: csak azok olvashatják, akiknél megvannak a kulcsai, és a
 csatlakozáshoz meghívólink kell. A nyilvános link bárkit beenged, de csak csatlakozás után. Egy
 Bitsocial-közösségnek nincs tagsága. Bárki olvashatja, bármelyik alkalmazásból, csatlakozás nélkül,

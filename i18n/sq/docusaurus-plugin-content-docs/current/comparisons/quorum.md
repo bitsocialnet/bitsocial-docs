@@ -74,6 +74,8 @@ tetor 2026.
 
 ### Grupet private dhe komunitetet publike
 
+![Quorum — Hyr në Space → Merr çelësat → Lexo bisedën. Bitsocial — Hap adresën → Merr postimet → Lexo postimet.](/img/diagrams/quorum.svg)
+
 Një Space i Quorum është një grup anëtarësh: vetëm ata që mbajnë çelësat e tij mund ta lexojnë, dhe
 bashkimi kërkon një lidhje ftese. Një lidhje publike lejon këdo të hyjë, por vetëm pasi të jetë
 bashkuar. Një komunitet Bitsocial nuk ka anëtarësi. Kushdo mund ta lexojë, nga çdo aplikacion, pa u

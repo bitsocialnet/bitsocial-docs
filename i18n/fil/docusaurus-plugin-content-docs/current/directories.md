@@ -20,6 +20,8 @@ Iniiwasan ito ng mga Bitsocial app sa pamamagitan ng **mga direktoryo**. Ang dir
 
 Ang code ng direktoryo ay isang route lamang para sa pagtuklas. Lahat ng pangmatagalan ay tumuturo sa isang eksaktong komunidad:
 
+![/s/funny — Dati A, Ngayon B. Kasalukuyang subscription — A.](/img/diagrams/directory-switch.svg)
+
 - Ang pag-subscribe mula sa `/s/funny` ay pag-subscribe sa eksaktong address ng kasalukuyang panalo. Hindi kailanman iniimbak bilang subscription ang mismong code ng direktoryo.
 - Laging ginagamit ng mga link ng post ang eksaktong address ng komunidad, kaya hindi maaaring biglang tumuro sa ibang komunidad ang isang lumang link pagkatapos magbago ang panalo.
 - Kapag nagbago ang panalo, hindi ginagalaw ng Seedit ang mga umiiral na subscription at tinatanong nito ang bawat subscriber kung lilipat sa bagong panalo, pananatilihin ang dalawa, o pananatilihin ang kasalukuyang komunidad. Ang awtomatikong paglipat ay isang opt-in na setting para sa bawat direktoryo, at bawat awtomatikong paglipat ay nagpapakita ng abiso na may opsyong i-undo.

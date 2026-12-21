@@ -46,6 +46,8 @@ Den andra frågan gäller vem som behåller en kopia, och det är den enda delen
 En community vars nod går offline raderas inte, och den bannlyses inte. Den blir **skrivskyddad och
 möjlig att återuppliva**:
 
+![Nod offline → Nya inlägg pausade. Delande nod → Kopior kan läsas](/img/diagrams/offline.svg)
+
 - **Skrivskyddad.** Peers som seedar communityn fortsätter att servera dess senaste tillstånd, så folk
   kan fortfarande läsa den. Ingen kan publicera i den, eftersom bara communityns nod tar emot inlägg.
 - **Möjlig att återuppliva.** Ägaren kan när som helst starta noden igen med samma nyckel och data, och

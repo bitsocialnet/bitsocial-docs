@@ -39,6 +39,8 @@ ja niihin liittyvät tuotteet Network Schoolille.
 
 ### Lohkoketjut ja validaattorit
 
+![Farcaster — Cast → Validoijat → Snapchain. Bitsocial — Julkaisu → Solmu tarkistaa → Yhteisö.](/img/diagrams/farcaster.svg)
+
 Farcaster on riippuvainen OP Mainnetistä tilien ja maksujen osalta ja lohkoketjun kaltaisesta
 Snapchainista kaiken sosiaalisen datan järjestämisessä. Snapchainin validaattorijoukko on
 luvanvarainen: validaattorit ovat luotettuja avaimia, jotka on lueteltu Ethereumissa olevassa

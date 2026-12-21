@@ -37,6 +37,8 @@ rete pubblica, e collegare due nodi era un'operazione manuale.
 
 ### Chi filtra lo spam
 
+![Lapis — Nuovo post → I peer inoltrano → Il lettore filtra. Bitsocial — Nuovo post → Il nodo accetta → I peer inoltrano.](/img/diagrams/lapis.svg)
+
 Lapis filtra a livello del lettore. I contenuti si propagano, poi il grafo di fiducia di ciascun
 lettore e le regole di pagamento dell'app che usa decidono cosa emerge. Bitsocial filtra a livello
 della comunità: un post deve superare la sfida della comunità prima che il nodo della comunità lo

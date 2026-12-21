@@ -20,6 +20,8 @@ Para sa buong plain-English na daloy mula sa mga address ng komunidad hanggang s
 - Isang allowlist
 - Anumang iba pang patakaran na maaaring ipahayag sa code
 
+![Iisang may-akda — Komunidad A → Lutasin ang captcha, Komunidad B → Ilagay ang code](/img/diagrams/custom-challenges.svg)
+
 ## Bakit ito mahalaga
 
 Ang paglaban sa spam ay nananatiling lokal sa komunidad sa halip na i-outsource sa isang awtoridad sa pagmo-moderate sa buong protocol. Ang node na nagho-host sa komunidad ay maaaring makipag-usap sa hamon ng peer-to-peer, na nangangahulugan na ang mga komunidad ay maaaring iakma ang kanilang mga depensa nang hindi pinipilit ang buong network sa isang patakaran.

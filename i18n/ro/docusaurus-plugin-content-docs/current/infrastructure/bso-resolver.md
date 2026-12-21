@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Numele Bitsocial sunt gândite ca puncte de intrare lizibile pentru oameni către comunități și autori. Resolverul păstrează acest strat de denumire separat de codul aplicației, astfel încât clienții pot întreba dacă un nume este acceptat și apoi îl pot rezolva prin punctul de intrare specific mediului de rulare al pachetului.
 
+![Nume .bso → Înregistrare TXT → Cheie publică](/img/diagrams/bso-resolver.svg)
+
 Folosiți-l când integrați un client, o unealtă de linie de comandă sau un serviciu compatibil Bitsocial, care trebuie să accepte nume `.bso`, nu doar chei publice brute.
 
 ## Referința pachetului curent

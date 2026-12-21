@@ -40,6 +40,8 @@ zinxhir:
 - postimet, votat, moderimi, prurjet dhe përmbajtja e komunitetit qëndrojnë jashtë zinxhirit dhe
   peer-to-peer
 
+![Regjistri i emrave · provë koncepti — Ethereum L1 → Përftimi → Regjistri. Përmbajtja sociale jashtë zinxhirit — Çelësi publik → Nyje → Postime](/img/diagrams/bitsocial-network.svg)
+
 Kjo provë koncepti nuk është një lançim prodhimi në Stage 2. Ende nuk ka sistem provash, lojë
 sfidash, kod të audituar, vendosje live, çmime përfundimtare apo qeverisje përfundimtare. Qëndrimi i
 saj afatgjatë është transparent si parazgjedhje dhe i pajtueshëm me privatësinë nga vetë dizajni:

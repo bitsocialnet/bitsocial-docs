@@ -20,6 +20,8 @@ For det fulde almindelige engelske flow fra fællesskabsadresser til udfordrings
 - En tilladelsesliste
 - Enhver anden politik, der kan udtrykkes i kode
 
+![Samme forfatter — Fællesskab A → Løs en captcha, Fællesskab B → Indtast kode](/img/diagrams/custom-challenges.svg)
+
 ## Hvorfor dette betyder noget
 
 Spamresistens forbliver lokal for fællesskabet i stedet for at blive outsourcet til en protokoldækkende moderationsmyndighed. Noden, der er vært for fællesskabet, kan kommunikere udfordringen peer-to-peer, hvilket betyder, at fællesskaber kan tilpasse deres forsvar uden at tvinge hele netværket ind i én politik.

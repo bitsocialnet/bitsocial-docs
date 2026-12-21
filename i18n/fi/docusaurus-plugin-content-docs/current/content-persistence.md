@@ -48,6 +48,8 @@ Toinen kysymys koskee sitä, kuka säilyttää kopion, ja vain sitä ei taata.
 Yhteisöä, jonka solmu poistuu verkosta, ei poisteta, eikä sitä ole estetty. Siitä tulee **vain luettava
 ja elvytettävä**:
 
+![Solmu poissa → Julkaisut tauolla. Jakava solmu → Kopiot luettavissa](/img/diagrams/offline.svg)
+
 - **Vain luettava.** Yhteisöä jakavat vertaiset tarjoilevat edelleen sen viimeisintä tilaa, joten sitä
   voi yhä lukea. Kukaan ei voi julkaista siihen, koska vain yhteisön solmu hyväksyy julkaisuja.
 - **Elvytettävä.** Omistaja voi milloin tahansa käynnistää solmun uudelleen samalla avaimella ja

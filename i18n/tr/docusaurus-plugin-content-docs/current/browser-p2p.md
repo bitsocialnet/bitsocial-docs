@@ -37,6 +37,8 @@ certhash rotasyonu — ve sayfa yüklemelerini yavaşlatır; buna karşılık We
 bir taşıma sağlar. Özellikle WebRTC veya WebTransport isteyen çağıranlar bu geçidi
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater` üzerinden geçersiz kılabilir.
 
+![Tarayıcı sekmesi → Helia eşi → Güvenli WebSocket → WSS eşi](/img/diagrams/browser-p2p.svg)
+
 Bunun pratik sonucu, bir tarayıcı eşinin WSS uç noktası sunan düğümlere bağlanmasıdır; yani o
 düğümlerin bir alan adına ve CA imzalı bir sertifikaya ihtiyacı vardır. Böyle bir uç noktası olmayan,
 ev bağlantıları arkasındaki eşlere sekmeden doğrudan bağlanmak yerine dolaylı olarak ulaşılır.

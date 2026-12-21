@@ -46,6 +46,8 @@ Ang ikalawang tanong ay kung sino ang may kopya, at iyon lamang ang hindi garant
 Ang komunidad na nag-offline ang node ay hindi nabubura, at hindi rin ito naka-ban. Nagiging **read-only at
 maaaring buhayin muli** ito:
 
+![Offline ang node → Tigil ang pag-post. Seeder → Nababasa ang kopya](/img/diagrams/offline.svg)
+
 - **Read-only.** Patuloy na inihahatid ng mga peer na nagsi-seed sa komunidad ang pinakabago nitong estado, kaya
   mababasa pa rin ito ng mga tao. Walang makakapag-publish dito, dahil ang node lamang ng komunidad ang tumatanggap
   ng mga post.

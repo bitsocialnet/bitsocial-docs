@@ -42,6 +42,8 @@ mengambil pilihan yang berlawanan soal apa yang disimpan setiap peer dan di mana
 
 ### Apa yang disimpan sebuah peer
 
+![Scuttlebutt — Penulis → Umpan penuh → Salinan lokal. Bitsocial — Komunitas → Status terkini → Aplikasi Anda.](/img/diagrams/scuttlebutt.svg)
+
 Peer SSB menyimpan salinan lengkap setiap feed dalam jangkauan replikasinya, mulai dari pesan
 pertama tiap feed, dan menyajikan feed tersebut kepada pihak lain. Itulah yang membuat SSB bisa
 bekerja secara offline, tetapi kebutuhan penyimpanan bertambah seiring setiap pesan dalam jangkauan,

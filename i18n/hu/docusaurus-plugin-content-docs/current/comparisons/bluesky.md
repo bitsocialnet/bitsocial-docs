@@ -42,6 +42,8 @@ dokumentáció szerint a fiókadatokat hosztszervereken tárolják, „szemben a
 
 ### Szerverek vagy társak
 
+![Bluesky — Fiókszerver → Átjátszó → AppView. Bitsocial — Közösség → Társak → Böngésző.](/img/diagrams/bluesky.svg)
+
 A Bluesky adatai szervereken vannak: minden fiókot egy PDS hosztol, a relayek továbbítják a
 firehose-t, az AppView-k pedig kiszolgálják azt, amit a kliensek megjelenítenek. A böngésző ezeknek
 a szolgáltatásoknak a HTTP-kliense, sosem társ. A Bitsocialban a közösség csomópontja és a

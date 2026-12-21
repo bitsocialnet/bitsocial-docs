@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Nazwy Bitsocial mają być czytelnymi dla człowieka punktami wejścia do społeczności i profili autorów. Resolver trzyma tę warstwę nazewnictwa poza kodem aplikacji, dzięki czemu klienty mogą najpierw zapytać, czy dana nazwa jest obsługiwana, a potem rozwiązać ją przez punkt wejścia właściwy dla danego środowiska uruchomieniowego.
 
+![Nazwa .bso → Rekord TXT → Klucz publiczny](/img/diagrams/bso-resolver.svg)
+
 Sięgnij po niego, gdy budujesz klienta, narzędzie wiersza poleceń lub usługę współpracującą z Bitsocial, które mają przyjmować nazwy `.bso`, a nie wyłącznie surowe klucze publiczne.
 
 ## Aktualna dokumentacja pakietu

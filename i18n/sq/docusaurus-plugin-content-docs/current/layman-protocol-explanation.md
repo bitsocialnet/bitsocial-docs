@@ -55,6 +55,8 @@ Ajo ka çiftin e vet të çelësave. Çelësi publik i jep komunitetit një adre
 
 Kjo do të thotë që një komunitet mund të jetë më i gjatë se një ndërfaqe. Një aplikacion mund ta shfaqë atë si një tabelë. Një aplikacion tjetër mund ta shfaqë atë si një forum. Një aplikacion i ardhshëm mund ta shfaqë atë në një furnizim të bazuar në profil. Aplikacioni mund të ndryshojë, por adresa e komunitetit ende tregon për të njëjtin komunitet në pronësi.
 
+![Një adresë komuniteti — Pamja e tabelës, Pamja e forumit](/img/diagrams/shared-community.svg)
+
 ## Si funksionon leximi
 
 Kur një përdorues hap një komunitet Bitsocial, aplikacioni nuk kërkon një bazë të dhënash qendrore për faqen.

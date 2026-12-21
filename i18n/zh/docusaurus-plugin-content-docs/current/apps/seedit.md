@@ -17,6 +17,16 @@ Seedit 是一种无服务器、无管理且完全去中心化的旧式 Reddit �
 | 桌面       | 适用于 Mac、Windows 和 Linux                                                        |
 | 手机       | 适用于 Android                                                                      |
 
+## 截图
+
+**Modern** — 紧凑模式的侧边栏提供社区快捷入口。
+
+[![Seedit Modern 动态流和社区侧边栏](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — 同一动态流采用更紧凑的行距、投票箭头和排序标签。
+
+[![Seedit Old 动态流和投票箭头](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## 社区如何运作
 
 Seedit 将内容组织到类似于 Reddit 子版块的社区中。每个社区均由其创建者拥有，并且在没有集中管理的情况下运作。多个社区可以竞争同一个[目录](/directories/)路径，例如 `/s/funny`，该路径会打开当前的胜出者。订阅和帖子链接始终指向确切的社区。

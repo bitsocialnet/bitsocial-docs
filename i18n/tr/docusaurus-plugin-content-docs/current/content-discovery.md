@@ -16,6 +16,8 @@ Bu, birçok keşif deneyiminin rekabet edebilmesi için alan bırakırken protok
 
 Her topluluğun genel anahtarından türetilmiş sabit bir adresi vardır. Bir istemci bu adresi zaten bildiğinde, kendisini sağlayıcı olarak ilan eden eşleri bulmak için hafif HTTP yönlendiricilerini sorgular.
 
+![Uygulamanız → Yönlendirici → Eş adresleri. Uygulamanız → Hash ile getir → Eşler → Gönderi verisi](/img/diagrams/finding-posts.svg)
+
 Yönlendiriciler yalnızca sağlayıcı eş adreslerini döndürür. Gönderileri, meta verileri, kullanıcı listelerini veya insanların okuyabileceği topluluk dizinini saklamazlar. İstemci eş adreslerini aldıktan sonra bu eşlere bağlanır ve en son topluluk meta verilerini ve içerik işaretçilerini getirir, ardından gerçek gönderi verilerini karma yoluyla getirir.
 
 Bu, protokol sorusunun yanıtını verir: "Bu topluluk için en son durumu nereden alabilirim?"

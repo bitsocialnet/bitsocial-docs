@@ -23,6 +23,8 @@ Bitsocial เป็นโปรโตคอลโซเชียล มันร
 ดู [โปรโตคอลเพียร์ทูเพียร์](/peer-to-peer-protocol/) และ
 [เพียร์ทูเพียร์ในเบราว์เซอร์](/browser-p2p/)
 
+![ชั้นแอปพลิเคชัน — Bitsocial, แอปอื่น. ชั้นเครือข่าย — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 ในสแตกของ Bitsocial นั้น Reticulum จะอยู่ในตำแหน่งราว ๆ เดียวกับ libp2p
 ไม่ใช่ตำแหน่งเดียวกับโปรโตคอล Bitsocial
 

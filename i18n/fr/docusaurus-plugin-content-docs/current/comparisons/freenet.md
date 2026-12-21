@@ -7,6 +7,8 @@ description: "Comparaison de Freenet et de sa messagerie River avec Bitsocial su
 
 [Freenet](https://freenet.org/) est un réseau pair à pair qui permet d’exécuter des applications. Dans sa messagerie de groupe, [River](https://github.com/freenet/river), chaque salon a un propriétaire, des membres et des règles. Les pairs de Freenet stockent les données du salon et vérifient les nouveaux messages. Les membres peuvent donc continuer à discuter lorsque le créateur est hors ligne. Sur Bitsocial aussi, de nombreux pairs peuvent diffuser les publications d’une communauté, mais seul le nœud de cette communauté peut en accepter une nouvelle.
 
+![River · propriétaire hors ligne — Message → Les pairs testent → Salon. Bitsocial — Réponse → Nœud hors ligne → En attente.](/img/diagrams/freenet.svg)
+
 Deux projets ont porté le nom de Freenet. Cette page présente le réseau initialement appelé Locutus, qui a pris le nom de Freenet en 2023. L’ancien réseau de publication anonyme poursuit son activité sous le nom d’[Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
 ## Fonctionnement de Freenet

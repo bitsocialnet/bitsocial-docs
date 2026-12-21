@@ -16,6 +16,8 @@ Ez kicsiben tartja a protokollt, miközben teret hagy számos felfedezési élm�
 
 Minden közösség rendelkezik egy stabil címmel, amely a nyilvános kulcsából származik. Ha egy ügyfél már ismeri ezt a címet, lekérdezi a könnyű HTTP-útválasztókat, hogy megtalálja azokat a társakat, amelyek szolgáltatóként jelentették be magukat.
 
+![Alkalmazásod → Útválasztó → Társak címei. Alkalmazásod → Kérés hash alapján → Társak → Bejegyzés adatai](/img/diagrams/finding-posts.svg)
+
 Az útválasztók csak szolgáltatói társcímeket adnak vissza. Nem tárolnak bejegyzéseket, metaadatokat, felhasználói listákat vagy a közösségek ember által olvasható könyvtárát. Miután az ügyfél megkapta a társcímeket, csatlakozik azokhoz, és lekéri a legújabb közösségi metaadatokat, valamint a tartalommutatókat, majd lekéri a tényleges bejegyzési adatokat hash segítségével.
 
 Ez megválaszolja a protokoll kérdését: "Hol szerezhetem le a közösség legfrissebb állapotát?"

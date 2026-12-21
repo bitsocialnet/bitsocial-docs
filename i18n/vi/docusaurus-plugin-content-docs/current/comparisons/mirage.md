@@ -36,6 +36,8 @@ sở hữu và kiểm duyệt cộng đồng.
 
 ### Ai sở hữu một cộng đồng
 
+![Mirage — Một tên (Góc nhìn nhóm A, Góc nhìn nhóm B). Bitsocial — Khóa riêng biệt (Cộng đồng A, Cộng đồng B).](/img/diagrams/mirage.svg)
+
 Trong Seedit, người tạo cộng đồng giữ cặp khóa của nó, tự chạy hoặc ủy thác việc chạy nút của nó, và
 kiểm duyệt nó. Trong Mirage, không ai sở hữu một cộng đồng: các nhóm tuyển chọn cạnh tranh cung cấp
 những chế độ xem đã kiểm duyệt của cùng một tên, và chế độ xem mặc định là của nhóm được nhiều người

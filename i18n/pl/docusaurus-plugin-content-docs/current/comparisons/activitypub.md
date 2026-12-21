@@ -38,6 +38,8 @@ aplikacji Bitsocial, takich jak [Seedit](/apps/seedit/).
 
 ### Tożsamość należy do domeny
 
+![Mastodon — Stare konto → Przekierowanie → Nowe konto. Bitsocial — Stary host → Ten sam klucz → Nowy host.](/img/diagrams/activitypub.svg)
+
 Konto w Fediverse należy do domeny swojego serwera. Mastodon potrafi przekierować obserwujących na
 nowe konto, ale [posty się nie przenoszą](https://docs.joinmastodon.org/user/moving/), przeprowadzkę
 trzeba rozpocząć na starym serwerze i obowiązuje 30-dniowy okres karencji. W Bitsocial profile i

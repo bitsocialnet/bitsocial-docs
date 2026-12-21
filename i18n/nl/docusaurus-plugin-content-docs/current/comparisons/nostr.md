@@ -48,6 +48,8 @@ datalaag en in wie de poort bewaakt.
 
 ### Wie posts opslaat en uitlevert
 
+![Nostr — Getekend event → Relay → Lezer. Bitsocial — Goedgekeurde post → Delende peers → Lezer.](/img/diagrams/nostr.svg)
+
 Bij Nostr zijn relays de opslag- en bezorglaag: een server moet elke post online houden. Bij
 Bitsocial helpen HTTP-routers clients alleen om peers te vinden. Ze slaan geen posts, profielen,
 communitymetadata of moderatiestatus op; clients halen inhoud op bij de node van de community en bij

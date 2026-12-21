@@ -55,6 +55,8 @@ Nó có cặp khóa riêng. Khóa công khai cung cấp cho cộng đồng một
 
 Điều đó có nghĩa là một cộng đồng có thể tồn tại lâu hơn một giao diện. Một ứng dụng có thể hiển thị nó dưới dạng bảng. Một ứng dụng khác có thể hiển thị nó dưới dạng diễn đàn. Ứng dụng trong tương lai có thể hiển thị nó trong nguồn cấp dữ liệu dựa trên hồ sơ. Ứng dụng có thể thay đổi nhưng địa chỉ cộng đồng vẫn trỏ đến cùng một cộng đồng được sở hữu.
 
+![Một địa chỉ cộng đồng — Dạng bảng, Dạng diễn đàn](/img/diagrams/shared-community.svg)
+
 ## Cách đọc hoạt động
 
 Khi người dùng mở cộng đồng Bitsocial, ứng dụng sẽ không yêu cầu một cơ sở dữ liệu trung tâm cho trang.

@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Bitsocial-navne er tænkt som læsevenlige indgange til fællesskaber og forfattere. Resolveren holder det navnelag adskilt fra applikationskoden, så klienter kan spørge, om et navn understøttes, og derefter slå det op via pakkens runtime-specifikke indgangspunkt.
 
+![.bso-navn → TXT-post → Offentlig nøgle](/img/diagrams/bso-resolver.svg)
+
 Brug den, når du integrerer en Bitsocial-bevidst klient, et kommandolinjeværktøj eller en tjeneste, der skal kunne tage imod `.bso`-navne og ikke kun rå offentlige nøgler.
 
 ## Aktuel pakkereference

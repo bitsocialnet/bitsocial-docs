@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Bitsocial 名称的用途，是为社区和作者提供人类可读的入口。解析器把这一层命名逻辑与应用代码分开，因此客户端可以先询问某个名称是否受支持，再通过该包针对具体运行时的入口去解析它。
 
+![.bso 名称 → TXT 记录 → 公钥](/img/diagrams/bso-resolver.svg)
+
 当你要集成一个支持 Bitsocial 的客户端、命令行工具或服务，并且希望它能接受 `.bso` 名称而不只是原始公钥时，就可以使用它。
 
 ## 当前包参考文档

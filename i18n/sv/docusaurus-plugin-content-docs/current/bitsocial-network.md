@@ -39,6 +39,8 @@ on-chain:
 - inlägg, röster, moderering, flöden och community-innehåll stannar utanför kedjan och förblir
   peer-to-peer
 
+![Namnregister · koncepttest — Ethereum L1 → Härledning → Register. Socialt innehåll utanför kedjan — Publik nyckel → Noder → Inlägg](/img/diagrams/bitsocial-network.svg)
+
 Detta proof of concept är ingen produktionsfärdig Stage 2-lansering. Det saknar ännu bevissystem,
 utmaningsmekanism, granskad kod, live-driftsättning, slutlig prissättning och slutlig styrning. Den
 långsiktiga hållningen är transparent som standard och förenlig med integritet redan i designen:

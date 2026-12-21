@@ -7,6 +7,8 @@ description: "Comparação da Freenet e de seu aplicativo de bate-papo River com
 
 A [Freenet](https://freenet.org/) é uma rede ponto a ponto para executar aplicativos. Em seu aplicativo de bate-papo em grupo, o [River](https://github.com/freenet/river), cada sala tem um proprietário, membros e regras. Os pares da Freenet armazenam os dados da sala e verificam as novas mensagens, por isso os membros podem continuar conversando quando o criador está offline. Uma comunidade do Bitsocial também pode ter muitos pares distribuindo suas publicações, mas só o nó da própria comunidade pode aceitar uma nova.
 
+![River · dono offline — Mensagem → Pares verificam → Sala. Bitsocial — Resposta → Nó offline → Em espera.](/img/diagrams/freenet.svg)
+
 Dois projetos já usaram o nome Freenet. Esta página trata da rede chamada originalmente de Locutus, que adotou o nome Freenet em 2023. A rede anterior de publicação anônima continua como [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
 ## Como funciona a Freenet

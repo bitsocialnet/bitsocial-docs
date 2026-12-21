@@ -39,6 +39,8 @@ repozitorët e protokollit dhe produktet përkatëse.
 
 ### Blockchain-et dhe validatorët
 
+![Farcaster — Cast → Validues → Snapchain. Bitsocial — Postim → Nyja kontrollon → Komunitet.](/img/diagrams/farcaster.svg)
+
 Farcaster varet nga OP Mainnet për llogaritë dhe pagesat, dhe nga Snapchain, një rrjet i ngjashëm me
 blockchain, për renditjen e të gjitha të dhënave sociale. Grupi i validatorëve të Snapchain është me
 leje (permissioned): validatorët janë çelësa të besuar të listuar në një kontratë regjistri

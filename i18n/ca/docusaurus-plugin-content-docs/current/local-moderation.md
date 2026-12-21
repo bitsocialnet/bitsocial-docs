@@ -19,6 +19,8 @@ Per obtenir una guia més àmplia en anglès senzill sobre la propietat de la co
 
 Si una aplicació et filtra, una altra encara pot triar mostrar-te. Si una comunitat et rebutja, una altra comunitat et pot acceptar, o pots crear la teva.
 
+![Un missatge publicat — Aplicació A → Post filtrat, Aplicació B → Post visible](/img/diagrams/local-moderation.svg)
+
 ## El que Bitsocial evita
 
 Bitsocial evita el punt d'asfixia de la plataforma familiar on una empresa controla:

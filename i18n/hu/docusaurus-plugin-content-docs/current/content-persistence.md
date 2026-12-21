@@ -50,6 +50,8 @@ A második kérdés arról szól, ki őriz meg egy másolatot, és ez az egyetle
 Az a közösség, amelynek a csomópontja offline állapotba kerül, nem törlődik, és nincs kitiltva.
 **Csak olvashatóvá és újraéleszthetővé** válik:
 
+![Csomópont offline → Nincs új bejegyzés. Megosztó társ → A másolat olvasható](/img/diagrams/offline.svg)
+
 - **Csak olvasható.** A közösséget seedelő társak továbbra is kiszolgálják a legfrissebb állapotát,
   így az emberek továbbra is olvashatják. Senki sem tud közzétenni benne, mert bejegyzéseket csak a
   közösség csomópontja fogad.

@@ -46,6 +46,8 @@ Druhá otázka se týká toho, kdo drží kopii, a jen tato část není zaruče
 Komunita, jejíž uzel přejde offline, není smazána ani zabanována. Je pak **jen pro čtení a lze ji
 oživit**:
 
+![Uzel offline → Publikování stojí. Sdílející uzel → Kopie lze stále číst](/img/diagrams/offline.svg)
+
 - **Jen pro čtení.** Peery, které komunitu seedují, dál poskytují její poslední stav, takže ji lidé
   mohou stále číst. Nikdo do ní nemůže publikovat, protože příspěvky přijímá jen uzel komunity.
 - **Lze ji oživit.** Vlastník může uzel kdykoli znovu spustit se stejným klíčem a daty a komunita

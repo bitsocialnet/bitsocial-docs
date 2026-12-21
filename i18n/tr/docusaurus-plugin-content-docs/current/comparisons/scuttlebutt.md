@@ -41,6 +41,8 @@ nerede durdurulduğu konusunda zıt seçimler yaptı.
 
 ### Bir eş neyi depolar
 
+![Scuttlebutt — Yazar → Tam akış → Yerel kopya. Bitsocial — Topluluk → Son durum → Uygulamanız.](/img/diagrams/scuttlebutt.svg)
+
 Bir SSB eşi, çoğaltma kapsamındaki her akışın, o akışın ilk mesajından başlayarak tam bir kopyasını
 tutar ve bu akışları başkalarına sunar. SSB'nin çevrimdışı çalışabilmesini sağlayan budur; ancak
 depolama, kapsamdaki her mesajla birlikte büyür ve yeni bir kurulum, ekranda pek bir şey göstermeden

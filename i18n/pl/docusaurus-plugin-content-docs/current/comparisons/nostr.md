@@ -49,6 +49,8 @@ pilnuje bramy.
 
 ### Kto przechowuje i udostępnia posty
 
+![Nostr — Podpisane zdarzenie → Przekaźnik → Czytelnik. Bitsocial — Przyjęty wpis → Węzły źródłowe → Czytelnik.](/img/diagrams/nostr.svg)
+
 W Nostr przekaźniki są warstwą przechowywania i dostarczania: jakiś serwer musi utrzymywać każdy post
 online. W Bitsocial routery HTTP jedynie pomagają klientom znaleźć peery. Nie przechowują postów,
 profili, metadanych społeczności ani stanu moderacji; klienci pobierają treść z węzła społeczności i

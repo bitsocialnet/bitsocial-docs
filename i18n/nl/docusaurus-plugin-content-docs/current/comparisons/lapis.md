@@ -37,6 +37,8 @@ van twee nodes was een handmatige stap, volgens de
 
 ### Wie spam filtert
 
+![Lapis — Nieuw bericht → Peers delen → Lezer filtert. Bitsocial — Nieuw bericht → Node keurt goed → Peers delen.](/img/diagrams/lapis.svg)
+
 Lapis filtert bij de kijker. Inhoud verspreidt zich, en daarna bepalen de vertrouwensgraaf van elke
 kijker en de betalingsregels van de app die die kijker gebruikt wat er bovenkomt. Bitsocial filtert
 bij de community: een post moet de challenge van de community doorstaan voordat de communitynode hem

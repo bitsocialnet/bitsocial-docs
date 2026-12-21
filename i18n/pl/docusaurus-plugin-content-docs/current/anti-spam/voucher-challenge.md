@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Kiedy autor próbuje opublikować treść, system wyzwań prosi go o kod vouchera.
 4. Kod zostaje zweryfikowany — jeśli jest prawdziwy i nie został jeszcze użyty, publikacja jest przyjmowana.
 
+![Autor A → Nowy kod → Wykorzystany. Autor B → Ten sam kod → Odrzucony](/img/diagrams/voucher-challenge.svg)
+
 Każdy kod vouchera po zrealizowaniu zostaje przypisany do konkretnego autora, co uniemożliwia ponowne użycie przez inne osoby.
 
 ## Aktualna dokumentacja pakietu

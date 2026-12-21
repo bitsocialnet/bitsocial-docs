@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Versucht ein Autor zu veröffentlichen, fragt das System nach einem Gutscheincode.
 4. Der Code wird geprüft. Ist er echt und noch nicht eingelöst, wird die Veröffentlichung angenommen.
 
+![Autor A → Neuer Code → Eingelöst. Autor B → Gleicher Code → Abgelehnt](/img/diagrams/voucher-challenge.svg)
+
 Jeder Gutscheincode ist nach dem Einlösen an einen bestimmten Autor gebunden, sodass andere ihn nicht erneut verwenden können.
 
 ## Aktuelle Paketreferenz

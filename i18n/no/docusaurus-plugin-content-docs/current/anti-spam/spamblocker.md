@@ -20,6 +20,8 @@ SpamBlocker gir innlegg, svar og stemmer en risikoscore for spam før et felless
 3. Mellom de to tersklene gjenbrukes forfatterens huskede innlogging når den er nok. Ellers får forfatteren en verifiseringsside: en CAPTCHA når en CAPTCHA alene kan være nok, ellers en innlogging. Via en VPN-, proxy- eller datasentertilkobling som fellesskapet begrenser, trenger forfatteren en innlogging ved enhver score under terskelen for automatisk avvisning, med mindre et unntak under Tilkoblingsregler gjelder.
 4. Fellesskapet kontrollerer deretter resultatet hos tjenesten og bruker sine egne regler for land, IP-risiko og tilkoblingstype.
 
+![Eksempel på risikoskala — Godta → Verifisering → Avvis. Fellesskapene setter grensene. Tilkoblingsregler kan kreve innlogging selv ved lav risiko.](/img/diagrams/spamblocker.svg)
+
 Før en vedlagt fil lastes opp, kan en klient kjøre den samme kontrollen som en forhåndskontroll, slik at de fleste forfattere som ville blitt avvist, slipper å laste opp. Publikasjonen kontrolleres på nytt når den publiseres, så den kan fortsatt bli avvist etter at en forhåndskontroll er bestått.
 
 ## Risikoscore

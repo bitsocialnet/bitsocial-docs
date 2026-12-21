@@ -20,6 +20,8 @@ SpamBlocker evaluează riscul de spam al postărilor, răspunsurilor și voturil
 3. Între cele două praguri, autentificarea memorată a autorului este refolosită atunci când este suficientă. Altfel, autorul primește o pagină de verificare: un CAPTCHA, când un CAPTCHA singur poate fi suficient, sau o autentificare. Printr-o conexiune VPN, proxy sau din centru de date pe care comunitatea o restricționează, autorul are nevoie de o autentificare la orice scor sub pragul de respingere automată, dacă nu se aplică o exceptare din Politici de conexiune.
 4. Apoi comunitatea verifică rezultatul la serviciu și aplică propriile reguli privind țara, riscul IP și tipul de conexiune.
 
+![Exemplu de scară de risc — Acceptă → Verificare → Respinge. Comunitățile stabilesc pragurile. Regulile de conectare pot cere autentificare chiar și la risc mic.](/img/diagrams/spamblocker.svg)
+
 Înainte de a încărca un fișier atașat, un client poate rula aceeași verificare ca verificare preliminară, ceea ce îi scutește de încărcare pe cei mai mulți autori care ar fi respinși. Publicarea este verificată din nou când este publicată, așa că poate fi totuși respinsă după ce a trecut o verificare preliminară.
 
 ## Scorul de risc

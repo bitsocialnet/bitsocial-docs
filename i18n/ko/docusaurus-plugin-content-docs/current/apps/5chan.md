@@ -17,6 +17,16 @@ sidebar_position: 1
 | 데스크톱 | Mac, Windows, Linux에서 사용 가능                                                      |
 | 모바일   | Android에서 사용 가능                                                                  |
 
+## 스크린샷
+
+**카탈로그** — 동물과 자연 게시판을 썸네일로 둘러보세요. 이미지를 누르면 해당 스레드가 열립니다.
+
+[![5chan 동물 게시판 썸네일](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**스레드** — 사진 토론에서 원글과 답글을 살펴보세요.
+
+[![5chan 사진 토론](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## 보드가 작동하는 방식
 
 5chan은 고전적인 디렉터리 구조(예: `/b/`, `/g/`)를 사용해 콘텐츠를 보드 단위로 정리합니다. 중앙 관리자가 모든 보드를 통제하는 기존 이미지보드와 달리, 5chan에서는 어떤 사용자든 자기 보드를 만들고 완전히 소유할 수 있습니다. 여러 보드가 같은 디렉터리 자리를 노릴 경우, 그 자리를 두고 경쟁합니다. 자세한 내용은 [디렉터리](/directories/)를 참고하세요.

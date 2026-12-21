@@ -12,6 +12,8 @@ social media ng pandaigdigang pagkakasunod-sunod para sa bawat post, kaya nilala
 ang consensus, gas at staking. Tingnan ang [Protokol ng Peer-to-Peer](/peer-to-peer-protocol/) para
 sa pangangatwirang iyon.
 
+![Blockchain · iisang kasaysayan (A1, B1, B2, A2). Bitsocial · hiwalay na mga komunidad (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Ang pagkakapareho nila
 
 - **May nagbabayad para sa bawat pagsulat.** Naniningil ng gas ang Lens, na maaaring sagutin ng mga

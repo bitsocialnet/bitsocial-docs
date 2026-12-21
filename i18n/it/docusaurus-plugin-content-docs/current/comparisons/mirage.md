@@ -39,6 +39,8 @@ ospita, possiede e modera le comunità.
 
 ### Chi possiede una comunità
 
+![Mirage — Un nome (Vista del team A, Vista del team B). Bitsocial — Chiavi distinte (Comunità A, Comunità B).](/img/diagrams/mirage.svg)
+
 In Seedit chi crea una comunità ne detiene la coppia di chiavi, ne gestisce o ne delega il nodo e la
 modera. In Mirage nessuno possiede una comunità: team di curatori in concorrenza offrono viste
 moderate dello stesso nome, e la vista predefinita è quella del team scelto dal maggior numero di

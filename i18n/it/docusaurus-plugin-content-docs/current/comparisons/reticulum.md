@@ -23,6 +23,8 @@ anche da una scheda del browser, e definisce comunità, pubblicazioni e sfide an
 comunità. Vedi [Protocollo peer-to-peer](/peer-to-peer-protocol/) e
 [Peer-to-peer nel browser](/browser-p2p/).
 
+![Livello applicativo — Bitsocial, Altre app. Livello di rete — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Nello stack di Bitsocial, Reticulum si collocherebbe all'incirca dove si trova libp2p, non dove si
 trova il protocollo Bitsocial.
 

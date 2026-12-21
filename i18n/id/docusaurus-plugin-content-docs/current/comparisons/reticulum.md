@@ -23,6 +23,8 @@ internet biasa, termasuk dari tab browser, dan mendefinisikan komunitas, publika
 anti-spam per komunitas. Lihat [Protokol Peer-to-Peer](/peer-to-peer-protocol/) dan
 [Peer-to-Peer di Browser](/browser-p2p/).
 
+![Lapisan aplikasi — Bitsocial, Aplikasi lain. Lapisan jaringan — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Dalam tumpukan Bitsocial, Reticulum kira-kira akan menempati posisi libp2p, bukan posisi protokol
 Bitsocial.
 

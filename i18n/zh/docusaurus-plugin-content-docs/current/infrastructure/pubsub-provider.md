@@ -20,6 +20,8 @@ Pubsub 提供方是一项运营者服务，用于运行与 Bitsocial 兼容的 p
 - 位于 `/metrics` 的 Prometheus 指标
 - 对完整 Kubo RPC API 的可选 basic-auth 访问
 
+![浏览器节点 → Pubsub. 可选备用方案 — 浏览器 → HTTP 代理 → Kubo 发布订阅](/img/diagrams/pubsub-provider.svg)
+
 ## 端口
 
 默认值的选择使得 Pubsub 提供方可以与 [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) 运行在同一台 VPS 上，而不会发生 swarm 端口冲突。

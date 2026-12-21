@@ -19,6 +19,8 @@ Aby zapoznać się z szerszym, prostym angielskim przewodnikiem na temat własno
 
 Jeśli jedna aplikacja Cię odfiltruje, inna będzie nadal mogła Cię wyświetlać. Jeśli jedna społeczność Cię odrzuci, inna może Cię zaakceptować lub możesz stworzyć własną.
 
+![Jeden opublikowany wpis — Aplikacja A → Odfiltrowany, Aplikacja B → Widoczny](/img/diagrams/local-moderation.svg)
+
 ## Czego Bitsocial unika
 
 Bitsocial unika znanego wąskiego gardła platformy, w którym jedna firma kontroluje:

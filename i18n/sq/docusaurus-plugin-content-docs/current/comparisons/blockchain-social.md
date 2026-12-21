@@ -11,6 +11,8 @@ Bitsocial nuk përdor blockchain: media sociale nuk ka nevojë për renditje glo
 prandaj Bitsocial i shmang konsensusin, gazin dhe staking-un. Shihni
 [Protokolli Peer-to-Peer](/peer-to-peer-protocol/) për këtë arsyetim.
 
+![Blockchain · histori e përbashkët (A1, B1, B2, A2). Bitsocial · komunitete të ndara (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Çfarë kanë të përbashkët
 
 - **Dikush paguan për çdo shkrim.** Lens kërkon gaz, të cilin aplikacionet mund ta sponsorizojnë;

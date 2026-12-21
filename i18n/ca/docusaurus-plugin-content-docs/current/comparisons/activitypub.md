@@ -38,6 +38,8 @@ més proper del Fediverse a aplicacions de Bitsocial com [Seedit](/apps/seedit/)
 
 ### La identitat pertany a un domini
 
+![Mastodon — Compte antic → Redirecció → Compte nou. Bitsocial — Servidor antic → Mateixa clau → Servidor nou.](/img/diagrams/activitypub.svg)
+
 Un compte del Fediverse pertany al domini del seu servidor. Mastodon pot redirigir els seguidors a
 un compte nou, però [les publicacions no es traslladen](https://docs.joinmastodon.org/user/moving/),
 el trasllat s'ha d'iniciar des del servidor antic i hi ha un període d'espera de 30 dies. A

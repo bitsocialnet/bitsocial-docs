@@ -20,6 +20,8 @@ Untuk mengetahui alur bahasa Inggris lengkap mulai dari alamat komunitas hingga 
 - Daftar yang diizinkan
 - Kebijakan lain apa pun yang dapat dinyatakan dalam kode
 
+![Penulis sama — Komunitas A → Isi captcha, Komunitas B → Masukkan kode](/img/diagrams/custom-challenges.svg)
+
 ## Mengapa ini penting
 
 Resistensi terhadap spam tetap bersifat lokal bagi komunitas dan tidak diserahkan kepada otoritas moderasi di seluruh protokol. Node yang menampung komunitas dapat mengomunikasikan tantangan tersebut secara peer-to-peer, yang berarti komunitas dapat menyesuaikan pertahanan mereka tanpa memaksa seluruh jaringan menjadi satu kebijakan.

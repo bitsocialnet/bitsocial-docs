@@ -42,6 +42,8 @@ on-chain abzulegen:
   bereits über das Peer-to-Peer-Protokoll verwenden
 - Beiträge, Votes, Moderation, Feeds und Community-Inhalte bleiben off-chain und peer-to-peer
 
+![Namensregister · Machbarkeitsnachweis — Ethereum L1 → Ableitung → Register. Soziale Inhalte außerhalb der Blockchain — Öffentl. Schlüssel → Peers → Beiträge](/img/diagrams/bitsocial-network.svg)
+
 Dieser Proof of Concept ist kein produktiver Stage-2-Start. Es gibt bisher weder ein Proof-System
 noch ein Challenge-Game, auditierten Code, ein Live-Deployment, endgültige Preise oder eine
 endgültige Governance. Die langfristige Ausrichtung ist standardmäßig transparent und von Grund auf

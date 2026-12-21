@@ -21,6 +21,8 @@ Bitsocial הוא פרוטוקול חברתי. הוא רץ על מחסנית IPFS
 לשונית דפדפן, ומגדיר קהילות, פרסומים ואתגרי אנטי-ספאם נפרדים לכל קהילה. ראו את
 [פרוטוקול עמית לעמית](/peer-to-peer-protocol/) ואת [עמית לעמית בדפדפן](/browser-p2p/).
 
+![שכבת היישום — Bitsocial, יישומים אחרים. שכבת הרשת — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 במחסנית של Bitsocial, Reticulum הייתה ממוקמת בערך במקום שבו נמצא libp2p, ולא במקום שבו נמצא
 פרוטוקול Bitsocial.
 

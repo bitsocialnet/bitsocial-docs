@@ -21,6 +21,8 @@ Bitsocial은 소셜 프로토콜입니다. 일반 인터넷 연결을 통해 IPF
 탭에서도 실행되며, 커뮤니티와 게시물, 그리고 커뮤니티별 스팸 방지 챌린지를 정의합니다.
 [P2P 프로토콜](/peer-to-peer-protocol/)과 [브라우저 피어 투 피어](/browser-p2p/)를 참고하세요.
 
+![응용 계층 — Bitsocial, 다른 앱. 네트워크 계층 — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Bitsocial의 스택에 대입하면 Reticulum은 Bitsocial 프로토콜의 자리가 아니라 대략 libp2p의 자리에
 들어갑니다.
 

@@ -23,6 +23,8 @@ internetverbindingen, ook vanuit een browsertabblad, en definieert communities, 
 anti-spam-challenges per community. Zie [Peer-to-peer-protocol](/peer-to-peer-protocol/) en
 [Peer-to-peer in de browser](/browser-p2p/).
 
+![Applicatielaag — Bitsocial, Andere apps. Netwerklaag — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 In de stack van Bitsocial zou Reticulum ongeveer op de plek van libp2p zitten, niet op die van het
 Bitsocial-protocol.
 

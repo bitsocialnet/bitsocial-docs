@@ -23,6 +23,8 @@ internet, inclusive a partir de uma aba do navegador, e define comunidades, publ
 antispam por comunidade. Veja [Protocolo peer-to-peer](/peer-to-peer-protocol/) e
 [Peer-to-Peer no navegador](/browser-p2p/).
 
+![Camada de aplicação — Bitsocial, Outros apps. Camada de rede — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Na pilha do Bitsocial, o Reticulum ficaria mais ou menos onde está o libp2p, e não onde está o
 protocolo Bitsocial.
 

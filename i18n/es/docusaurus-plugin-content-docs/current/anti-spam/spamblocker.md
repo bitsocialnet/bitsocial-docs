@@ -20,6 +20,8 @@ SpamBlocker asigna a las publicaciones, respuestas y votos una puntuación de ri
 3. Entre ambos umbrales, se reutiliza el inicio de sesión recordado del autor cuando basta. De lo contrario, el autor recibe una página de verificación: un CAPTCHA cuando un CAPTCHA por sí solo puede bastar para aprobar, o un inicio de sesión. A través de una conexión VPN, proxy o de centro de datos que la comunidad restringe, el autor necesita un inicio de sesión con cualquier puntuación inferior al umbral de rechazo automático, salvo que se aplique alguna exención descrita en Políticas de conexión.
 4. Después, la comunidad comprueba el resultado con el servicio y aplica sus propias reglas de país, riesgo de IP y tipo de conexión.
 
+![Ejemplo de escala de riesgo — Aceptar → Verificación → Rechazar. Cada comunidad fija sus umbrales. Las reglas de conexión pueden exigir iniciar sesión incluso con riesgo bajo.](/img/diagrams/spamblocker.svg)
+
 Antes de subir un archivo adjunto, un cliente puede ejecutar la misma comprobación como verificación previa, lo que ahorra la subida a la mayoría de los autores que serían rechazados. La publicación se vuelve a comprobar al publicarse, así que aún puede rechazarse después de haber superado una verificación previa.
 
 ## Puntuación de riesgo

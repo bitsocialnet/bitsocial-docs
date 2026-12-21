@@ -20,6 +20,8 @@ Një identitet i kontrolluar me çelës është i ndryshëm:
 - Zgjedhja e aplikacionit mund të ndryshojë
 - pronësia nuk ka nevojë të lëvizë me infrastrukturë
 
+![I njëjti çelës komuniteti — Hosti i vjetër → Zhvendos → Hosti i ri](/img/diagrams/identity-and-ownership.svg)
+
 ## Çfarë duhet të nënkuptojë delegacioni
 
 Delegimi duhet të nënkuptojë ndihmë me disponueshmërinë, jo dorëzim të kontrollit.

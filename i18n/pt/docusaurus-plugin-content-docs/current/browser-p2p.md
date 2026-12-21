@@ -36,6 +36,8 @@ certhash — que deixam o carregamento das páginas mais lento, enquanto o WebSo
 transporte direto e confiável. Quem quiser especificamente WebRTC ou WebTransport pode sobrescrever
 o gater por meio de `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Aba → Par Helia → Seguro WebSocket → Par WSS](/img/diagrams/browser-p2p.svg)
+
 A consequência prática é que um peer de navegador se conecta a nós que expõem um endpoint WSS, o que
 significa que esses nós precisam de um domínio e de um certificado assinado por uma CA. Peers atrás
 de conexões domésticas sem isso são alcançados de forma indireta, em vez de contatados diretamente

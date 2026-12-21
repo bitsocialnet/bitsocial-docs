@@ -19,6 +19,8 @@ Per una guida più ampia in inglese semplice su proprietà della comunità, pubb
 
 Se un'app ti filtra, un'altra app può comunque scegliere di mostrartelo. Se una comunità ti rifiuta, un'altra comunità può accettarti oppure puoi crearne una tua.
 
+![Un post pubblicato — App A → Post filtrato, App B → Post visibile](/img/diagrams/local-moderation.svg)
+
 ## Cosa evita Bitsocial
 
 Bitsocial evita il familiare punto di strozzatura della piattaforma in cui un'azienda controlla:

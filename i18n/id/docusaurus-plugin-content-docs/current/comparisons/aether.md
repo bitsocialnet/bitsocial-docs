@@ -20,6 +20,8 @@ Keputusan moderator berdampak berbeda di kedua sistem. Di Aether, dua orang bisa
 
 ### Ketika moderator menghapus balasan
 
+![Aether — Pembaca memilih (A lihat balasan, B sembunyikan balasan). Bitsocial — Penghapusan disetujui (A lihat penghapusan, B lihat penghapusan).](/img/diagrams/aether.svg)
+
 Misalkan moderator menghapus balasan karena melenceng dari topik. Aether menyebarkan tindakan moderasi itu bersama diskusinya. Balasan tersembunyi bagi pembaca yang memercayai moderator tersebut. Pembaca yang menonaktifkannya tetap bisa melihat balasan dalam salinannya. Keduanya tetap bisa di papan yang sama.
 
 Di Bitsocial, simpul komunitas mencocokkan permintaan bertanda tangan moderator dengan peran yang diberikan pemilik. Jika penghapusan diterima, komunitas menyebarkan perubahan itu kepada semua orang. Orang yang sudah menyimpan balasan asli mungkin masih memiliki salinannya. Tiap aplikasi juga bisa menyaring tampilannya. Lihat [Moderasi lokal](/local-moderation/).

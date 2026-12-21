@@ -55,6 +55,8 @@ Ma własną parę kluczy. Klucz publiczny zapewnia społeczności stabilny adres
 
 Oznacza to, że społeczność może przetrwać jeden interfejs. Jedna aplikacja może pokazać to jako tablicę. Inna aplikacja może wyświetlić to jako forum. Przyszła aplikacja będzie mogła wyświetlać to w kanale opartym na profilu. Aplikacja może się zmienić, ale adres społeczności nadal wskazuje na tę samą społeczność, której właścicielem jest ta sama społeczność.
 
+![Jeden adres społeczności — Widok tablicy, Widok forum](/img/diagrams/shared-community.svg)
+
 ## Jak działa czytanie
 
 Kiedy użytkownik otwiera społeczność Bitsocial, aplikacja nie pyta jednej centralnej bazy danych o stronę.

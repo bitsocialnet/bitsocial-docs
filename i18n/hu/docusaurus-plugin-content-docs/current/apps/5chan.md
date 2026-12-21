@@ -17,6 +17,16 @@ Az 5chan egy szerver nélküli, adminisztrátor nélküli, teljesen decentraliz�
 | Asztali   | Elérhető Mac, Windows és Linux rendszerekre                                                         |
 | Mobil     | Elérhető Androidra                                                                                  |
 
+## Képernyőképek
+
+**Katalógus** — Böngéssz az Állatok és természet tábla bélyegképei között. Minden kép egy témát nyit meg.
+
+[![Az 5chan állatos táblájának bélyegképei](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Téma** — Kövesd az eredeti bejegyzést és a válaszokat egy fotós beszélgetésben.
+
+[![Fotós beszélgetés az 5chanen](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Hogyan működnek a táblák
 
 Az 5chan klasszikus könyvtárelrendezés szerint (például `/b/`, `/g/`) rendezi táblákba a tartalmat. A hagyományos imageboardokkal ellentétben, ahol egy központi adminisztrátor felügyel minden táblát, itt bármelyik felhasználó létrehozhat saját táblát, amely teljes egészében az övé marad. Ha több tábla ugyanarra a könyvtárhelyre pályázik, versenyeznek az adott pozícióért; lásd: [Címtárak](/directories/).

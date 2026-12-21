@@ -17,6 +17,16 @@ Seedit is een serverloos, beheerdersloos en volledig gedecentraliseerd alternati
 | Desktop   | Beschikbaar voor Mac, Windows en Linux                                             |
 | Mobiel    | Beschikbaar voor Android                                                           |
 
+## Schermafbeeldingen
+
+**Modern** — De compacte feed toont snelkoppelingen naar groepen in de zijbalk.
+
+[![Seedit Modern met groepen in de zijbalk](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Dezelfde feed gebruikt kleinere rijen, stempijlen en sorteertabbladen.
+
+[![Seedit Old met stempijlen](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Hoe communities werken
 
 Seedit organiseert inhoud in vergelijkbare communities naar subreddits. Elke community is eigendom van de maker ervan en werkt zonder gecentraliseerd beheer. Meerdere community's kunnen strijden om dezelfde route van een [directory](/directories/), zoals `/s/funny`, en die route opent de huidige winnaar. Abonnementen en links naar berichten verwijzen altijd naar de exacte community.

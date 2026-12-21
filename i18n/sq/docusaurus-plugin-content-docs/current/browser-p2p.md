@@ -37,6 +37,8 @@ WebSocket jep një transport të drejtpërdrejtë dhe të besueshëm. Thirrësit
 WebTransport mund ta anashkalojnë filtrin përmes
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Skeda e uebit → Nyje Helia → I sigurt WebSocket → Nyje WSS](/img/diagrams/browser-p2p.svg)
+
 Pasoja praktike është se një homolog në shfletues lidhet me nyje që ekspozojnë një pikë WSS, çka do të thotë se
 ato nyje kanë nevojë për një domen dhe për një certifikatë të nënshkruar nga një CA. Homologët që rrinë pas
 lidhjesh konsumatore pa një të tillë arrihen tërthorazi, në vend që të kontaktohen drejtpërdrejt nga skeda.

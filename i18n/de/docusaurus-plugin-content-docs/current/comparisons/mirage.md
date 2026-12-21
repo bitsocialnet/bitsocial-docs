@@ -41,6 +41,8 @@ hosten, besitzen und moderieren.
 
 ### Wem eine Community gehört
 
+![Mirage — Ein Name (Sicht von Team A, Sicht von Team B). Bitsocial — Getrennte Schlüssel (Community A, Community B).](/img/diagrams/mirage.svg)
+
 In Seedit hält der Ersteller einer Community deren Schlüsselpaar, betreibt ihren Node oder delegiert
 ihn und moderiert sie. In Mirage gehört eine Community niemandem: Konkurrierende Kuratorenteams
 bieten moderierte Ansichten desselben Namens an, und die Standardansicht ist die des Teams, das die

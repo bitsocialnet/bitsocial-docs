@@ -20,6 +20,8 @@ Os aplicativos Bitsocial evitam isso com **diretórios**. Um diretório é um no
 
 Um código de diretório é apenas uma rota de descoberta. Tudo o que é duradouro aponta para o endereço exato de uma comunidade:
 
+![/s/funny — Antes A, Depois B. Inscrição atual — A.](/img/diagrams/directory-switch.svg)
+
 - Inscrever-se a partir de `/s/funny` inscreve você no endereço exato da vencedora atual. O código de diretório em si nunca é armazenado como inscrição.
 - Links de publicações sempre usam o endereço exato da comunidade, então um link antigo não pode passar a apontar para outra comunidade depois que a vencedora muda.
 - Quando a vencedora muda, o Seedit não mexe nas inscrições existentes e pergunta a cada inscrito se quer mudar para a nova vencedora, manter as duas ou manter a comunidade atual. A troca automática é uma configuração por diretório que precisa ser ativada manualmente, e uma troca automática exibe um aviso com opção de desfazer.

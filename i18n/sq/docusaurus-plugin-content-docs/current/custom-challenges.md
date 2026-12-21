@@ -20,6 +20,8 @@ Për rrjedhën e plotë të thjeshtë në anglisht nga adresat e komunitetit te 
 - Një listë lejesh
 - Çdo politikë tjetër që mund të shprehet në kod
 
+![I njëjti autor — Komuniteti A → Zgjidh captcha, Komuniteti B → Fut kuponin](/img/diagrams/custom-challenges.svg)
+
 ## Pse kjo ka rëndësi
 
 Rezistenca ndaj mesazheve të padëshiruara mbetet lokale për komunitetin në vend që t'i jepet një autoriteti moderator në të gjithë protokollin. Nyja që pret komunitetin mund të komunikojë sfidën peer-to-peer, që do të thotë se komunitetet mund të përshtatin mbrojtjen e tyre pa e detyruar të gjithë rrjetin në një politikë.

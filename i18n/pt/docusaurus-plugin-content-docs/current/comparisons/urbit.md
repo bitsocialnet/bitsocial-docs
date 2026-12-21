@@ -55,6 +55,8 @@ como o spam é mantido do lado de fora.
 
 ### Quem precisa rodar um servidor
 
+![Urbit — App Tlon → Sua nave → Host do grupo. Bitsocial — Navegador → Par na aba → Comunidade.](/img/diagrams/urbit.svg)
+
 No Urbit, todo participante é um servidor. Os apps da Tlon são front-ends para a própria nave do
 usuário, e até ler um grupo passa por ela. Quem não roda uma nave por conta própria aluga uma, o que
 traz de volta um provedor de hospedagem: a Tlon guarda as chaves dos usuários hospedados e mantém

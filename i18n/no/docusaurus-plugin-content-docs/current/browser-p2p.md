@@ -35,6 +35,8 @@ STUN/ICE-forhandling, rotasjon av certhash – som gjør sideinnlastingen treger
 og pålitelig transport. Kallere som spesifikt ønsker WebRTC eller WebTransport, kan overstyre gateren gjennom
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Nettleserfane → Helia-node → Sikker WebSocket → WSS-node](/img/diagrams/browser-p2p.svg)
+
 Den praktiske konsekvensen er at en nettleser-peer kobler seg til noder som eksponerer et WSS-endepunkt, og
 slike noder trenger dermed et domene og et CA-signert sertifikat. Peers bak vanlige forbrukertilkoblinger uten
 dette nås indirekte i stedet for å kobles til direkte fra fanen.

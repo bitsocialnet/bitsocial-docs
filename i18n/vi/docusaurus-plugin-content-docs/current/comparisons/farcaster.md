@@ -38,6 +38,8 @@ giao thức và các sản phẩm liên quan cho Network School.
 
 ### Blockchain và validator
 
+![Farcaster — Cast → Nút xác thực → Snapchain. Bitsocial — Bài đăng → Nút kiểm tra → Cộng đồng.](/img/diagrams/farcaster.svg)
+
 Farcaster phụ thuộc vào OP Mainnet cho tài khoản và thanh toán, và vào Snapchain, một mạng giống
 blockchain, để sắp thứ tự toàn bộ dữ liệu xã hội. Tập validator của Snapchain cần được cấp phép:
 validator là các khóa đáng tin cậy được liệt kê trong một hợp đồng registry cấu hình trên Ethereum.

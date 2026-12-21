@@ -23,6 +23,8 @@ bağlantıları üzerinden IPFS/libp2p yığınında çalışır; toplulukları,
 spam önleme sınamalarını tanımlar. Bkz. [Eşler Arası Protokol](/peer-to-peer-protocol/) ve
 [Tarayıcıda Eşler Arası Ağ](/browser-p2p/).
 
+![Uygulama katmanı — Bitsocial, Diğer uygulamalar. Ağ katmanı — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Bitsocial'ın yığınında Reticulum, Bitsocial protokolünün bulunduğu yerde değil, kabaca libp2p'nin
 bulunduğu yerde konumlanırdı.
 

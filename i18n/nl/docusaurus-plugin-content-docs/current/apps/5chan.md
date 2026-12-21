@@ -17,6 +17,16 @@ sidebar_position: 1
 | Desktop   | Beschikbaar voor Mac, Windows en Linux                                            |
 | Mobiel    | Beschikbaar voor Android                                                          |
 
+## Schermafbeeldingen
+
+**Catalogus** — Blader door het bord Dieren en natuur via miniaturen. Elke afbeelding opent een discussie.
+
+[![Miniaturen van het dierenbord op 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Discussie** — Volg het oorspronkelijke bericht en de reacties in een discussie over fotografie.
+
+[![Fotografiediscussie op 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Hoe boards werken
 
 5chan ordent inhoud in boards volgens een klassieke mapindeling (bijvoorbeeld `/b/`, `/g/`). Anders dan bij traditionele imageboards, waar één centrale beheerder elk board bestuurt, kan bij 5chan elke gebruiker een eigen board aanmaken en volledig in eigendom houden. Wanneer meerdere boards dezelfde plek in de directory willen, strijden ze om die positie; zie [Directory's](/directories/).

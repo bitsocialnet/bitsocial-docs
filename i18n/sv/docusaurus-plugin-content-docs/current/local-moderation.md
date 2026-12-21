@@ -19,6 +19,8 @@ För en bredare enkel engelsk genomgång av gemenskapsägande, publicering, utma
 
 Om en app filtrerar dig kan en annan app fortfarande välja att visa dig. Om en gemenskap avvisar dig kan en annan gemenskap acceptera dig, eller så kan du skapa din egen.
 
+![Ett publicerat inlägg — App A → Inlägg filtrerat, App B → Synligt inlägg](/img/diagrams/local-moderation.svg)
+
 ## Vad Bitsocial undviker
 
 Bitsocial undviker den välbekanta plattformens chokepunkt där ett företag kontrollerar:

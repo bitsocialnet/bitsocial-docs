@@ -20,6 +20,8 @@ SpamBlocker puntua el risc de correu brossa de les publicacions, les respostes i
 3. Entre tots dos llindars, es reutilitza l'inici de sessió recordat de l'autor quan és suficient. Altrament, l'autor rep una pàgina de verificació: un CAPTCHA quan un CAPTCHA sol pot bastar per aprovar, o bé un inici de sessió. A través d'una connexió VPN, proxy o de centre de dades que la comunitat restringeix, l'autor necessita un inici de sessió amb qualsevol puntuació inferior al llindar de rebuig automàtic, tret que s'hi apliqui alguna exempció descrita a Polítiques de connexió.
 4. Després, la comunitat comprova el resultat amb el servei i aplica les seves pròpies regles de país, risc d'IP i tipus de connexió.
 
+![Exemple d’escala de risc — Accepta → Verificació → Rebutja. Les comunitats fixen els llindars. Les regles de connexió poden exigir iniciar sessió fins i tot amb risc baix.](/img/diagrams/spamblocker.svg)
+
 Abans de pujar un fitxer adjunt, un client pot executar la mateixa comprovació com a comprovació prèvia, cosa que estalvia la pujada a la majoria dels autors que serien rebutjats. La publicació es torna a comprovar quan es publica, de manera que encara es pot rebutjar després d'haver superat una comprovació prèvia.
 
 ## Puntuació de risc

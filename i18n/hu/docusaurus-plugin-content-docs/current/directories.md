@@ -20,6 +20,8 @@ A Bitsocial-alkalmazások ezt **címtárakkal** kerülik el. A címtár egy tém
 
 A címtárkód csupán felfedezési útvonal. Minden tartós dolog egy pontosan meghatározott közösségre mutat:
 
+![/s/funny — Előtte A, Utána B. Meglévő feliratkozás — A.](/img/diagrams/directory-switch.svg)
+
 - A `/s/funny` útvonalon keresztül indított feliratkozás az aktuális győztes pontos címére szól. Magát a címtárkódot a rendszer soha nem tárolja feliratkozásként.
 - A bejegyzéslinkek mindig a közösség pontos címét használják, így egy régi link nem kezdhet el egy másik közösségre mutatni, miután a győztes megváltozott.
 - Amikor a győztes megváltozik, a Seedit érintetlenül hagyja a meglévő feliratkozásokat, és minden feliratkozót megkérdez, hogy átváltson-e az új győztesre, megtartsa-e mindkettőt, vagy maradjon-e a jelenlegi közösségnél. Az automatikus váltás címtáranként külön bekapcsolható beállítás, és minden automatikus váltáskor visszavonási lehetőséget kínáló értesítés jelenik meg.

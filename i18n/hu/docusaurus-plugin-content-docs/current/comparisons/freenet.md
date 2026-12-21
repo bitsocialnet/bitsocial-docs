@@ -7,6 +7,8 @@ description: "A Freenet és a River csevegőalkalmazás összevetése a Bitsocia
 
 A [Freenet](https://freenet.org/) alkalmazások futtatására szolgáló peer-to-peer hálózat. Csoportos csevegőalkalmazásában, a [River](https://github.com/freenet/river) alkalmazásban minden szobának saját tulajdonosa, tagjai és szabályai vannak. A Freenet csomópontjai tárolják a szobát és ellenőrzik az új üzeneteket, így a tagok a létrehozó távollétében is beszélgethetnek. Egy Bitsocial-közösség bejegyzéseit is sok csomópont megoszthatja, de új bejegyzést csak a közösség saját csomópontja fogadhat el.
 
+![River · a tulajdonos offline — Üzenet → Társak ellenőrzik → Szoba. Bitsocial — Válasz → Csomópont offline → Válasz várakozik.](/img/diagrams/freenet.svg)
+
 Két projekt is használta a Freenet nevet. Ez az oldal az eredetileg Locutus néven ismert hálózatról szól, amely 2023-ban vette fel a Freenet nevet. A régebbi, névtelen közzétételt szolgáló hálózat [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html) néven működik tovább.
 
 ## Hogyan működik a Freenet?

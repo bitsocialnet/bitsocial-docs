@@ -20,6 +20,8 @@ Sowohl bei ZeroTalk als auch bei Bitsocial können Leser dazu beitragen, dass ei
 
 ### Wer nimmt eine Antwort an?
 
+![ZeroTalk — Autor → Signierte Datei → Peers prüfen. Bitsocial — Autor → Signierte Antwort → Knoten prüft.](/img/diagrams/zeronet.svg)
+
 Der Betreiber eines ZeroTalk-Forums legt die Regeln im Voraus fest. Sobald ein Autor ein Zertifikat von einem zugelassenen Aussteller hat, müssen weder der Aussteller noch der Betreiber jede einzelne Antwort signieren. Peers, denen die Regeln der Website vorliegen, können die neue Datei des Autors direkt annehmen. Der Betreiber bestimmt weiterhin über Änderungen an der Website selbst und darüber, welchen Ausstellern sie vertraut.
 
 Bei Bitsocial signiert der Autor die Antwort und sendet sie an den Community-Knoten. Dieser prüft die Veröffentlichung, führt das Prüfverfahren der Community aus und entscheidet, ob er die Antwort aufnimmt. Andere Peers können das Ergebnis verbreiten. Wer die Inhalte einer Community verteilt, ist dadurch aber nicht befugt, in ihrem Namen Beiträge anzunehmen. Siehe [Peer-to-Peer-Protokoll](/peer-to-peer-protocol/).

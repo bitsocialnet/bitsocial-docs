@@ -11,6 +11,8 @@ validateurs ordonnent et stockent. Bitsocial n'utilise aucune blockchain : les m
 pas besoin d'un ordre global pour chaque publication, si bien que Bitsocial se passe de consensus,
 de gas et de staking. Voir [Protocole peer-to-peer](/peer-to-peer-protocol/) pour ce raisonnement.
 
+![Blockchain · historique commun (A1, B1, B2, A2). Bitsocial · communautés distinctes (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Ce qu'ils ont en commun
 
 - **Quelqu'un paie pour chaque écriture.** Lens facture du gas, que les applications peuvent prendre

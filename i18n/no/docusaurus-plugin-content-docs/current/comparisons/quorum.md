@@ -70,6 +70,8 @@ oktober 2026.
 
 ### Private grupper og offentlige fellesskap
 
+![Quorum — Bli med i Space → Hent nøkler → Les chat. Bitsocial — Åpne adresse → Hent innlegg → Les innlegg.](/img/diagrams/quorum.svg)
+
 En Quorum-Space er en gruppe medlemmer: bare de som har nøklene, kan lese den, og det kreves en
 invitasjonslenke for å bli med. En offentlig lenke slipper hvem som helst inn, men først etter at de
 har blitt med. Et Bitsocial-fellesskap har ikke noe medlemskap. Alle kan lese det, fra hvilken som

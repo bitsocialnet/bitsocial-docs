@@ -50,6 +50,8 @@ Pyetja e dytë është se kush mban një kopje, dhe kjo është e vetmja pjesë 
 Një komunitet, nyja e të cilit del jashtë linje, nuk fshihet dhe nuk ndalohet. Ai bëhet **vetëm për
 lexim dhe i ringjallshëm**:
 
+![Nyja jashtë linje → Postimet në pauzë. Nyje që ndan → Kopjet ende lexohen](/img/diagrams/offline.svg)
+
 - **Vetëm për lexim.** Homologët që e seeding komunitetin vazhdojnë të shërbejnë gjendjen e tij më të
   fundit, prandaj njerëzit mund ta lexojnë ende. Askush nuk mund të publikojë në të, sepse vetëm nyja
   e komunitetit pranon postime.

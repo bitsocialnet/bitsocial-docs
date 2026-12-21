@@ -11,6 +11,8 @@ blockkedja: sociala medier behöver ingen global ordning för varje inlägg, så
 konsensus, gas och staking. Se [Peer-to-peer-protokoll](/peer-to-peer-protocol/) för det
 resonemanget.
 
+![Blockkedja · gemensam historik (A1, B1, B2, A2). Bitsocial · separata grupper (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Vad de har gemensamt
 
 - **Någon betalar för varje skrivning.** Lens tar ut gas, som appar kan sponsra; DeSo tar ut en

@@ -38,6 +38,8 @@ sosial secara on-chain:
   protokol peer-to-peer
 - postingan, suara, moderasi, feed, dan konten komunitas tetap off-chain dan peer-to-peer
 
+![Registri nama · bukti konsep — Ethereum L1 → Derivasi → Registri. Konten sosial di luar rantai — Kunci publik → Peer → Kiriman](/img/diagrams/bitsocial-network.svg)
+
 Bukti konsep itu bukan peluncuran Stage 2 tingkat produksi. Belum ada sistem pembuktian, mekanisme
 tantangan, kode yang telah diaudit, penerapan yang sudah berjalan, harga final, maupun tata kelola
 final. Sikap jangka panjangnya adalah transparan secara bawaan dan kompatibel dengan privasi sejak

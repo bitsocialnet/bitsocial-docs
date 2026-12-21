@@ -38,6 +38,8 @@ transporte directo y fiable. Quien necesite específicamente WebRTC o WebTranspo
 gater a través de
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Pestaña → Par Helia → Seguro WebSocket → Par WSS](/img/diagrams/browser-p2p.svg)
+
 La consecuencia práctica es que un par de navegador se conecta a nodos que exponen un extremo WSS, lo
 que significa que esos nodos necesitan un dominio y un certificado firmado por una CA. A los pares
 que están detrás de conexiones domésticas sin certificado se llega de forma indirecta, en lugar de

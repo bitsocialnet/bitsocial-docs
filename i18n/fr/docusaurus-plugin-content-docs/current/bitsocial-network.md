@@ -42,6 +42,8 @@ social sur la chaîne :
 - les publications, les votes, la modération, les fils et les contenus des communautés restent hors
   chaîne et peer-to-peer
 
+![Registre des noms · preuve de concept — Ethereum L1 → Dérivation → Registre. Contenu social hors chaîne — Clé publique → Pairs → Publications](/img/diagrams/bitsocial-network.svg)
+
 Cette preuve de concept n'est pas un lancement Stage 2 en production. Elle n'a encore ni système de
 preuves, ni jeu de contestation, ni code audité, ni déploiement en service, ni tarification
 définitive, ni gouvernance définitive. Sa posture de long terme est la transparence par défaut et la

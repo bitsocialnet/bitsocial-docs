@@ -39,6 +39,8 @@ privește mai ales felul în care fiecare găzduiește, deține și moderează c
 
 ### Cine deține o comunitate
 
+![Mirage — Un nume (Vederea echipei A, Vederea echipei B). Bitsocial — Chei diferite (Comunitatea A, Comunitatea B).](/img/diagrams/mirage.svg)
+
 În Seedit, creatorul unei comunități deține perechea ei de chei, îi rulează sau îi deleagă nodul și o
 moderează. În Mirage, nimeni nu deține o comunitate: echipe de curatori concurente oferă vederi
 moderate ale aceluiași nume, iar vederea implicită este cea a echipei alese de cei mai mulți abonați

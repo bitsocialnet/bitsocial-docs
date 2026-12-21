@@ -36,6 +36,8 @@ emnefællesskaber, hvilket gør den til det nærmeste modstykke i Fediverse til 
 
 ### Identiteten tilhører et domæne
 
+![Mastodon — Gammel konto → Omdirigering → Ny konto. Bitsocial — Gammel vært → Samme nøgle → Ny vært.](/img/diagrams/activitypub.svg)
+
 En Fediverse-konto tilhører sin servers domæne. Mastodon kan omdirigere følgere til en ny konto, men
 [indlæg flytter ikke med](https://docs.joinmastodon.org/user/moving/), flytningen skal startes fra
 den gamle server, og der er en karensperiode på 30 dage. I Bitsocial er profiler og fællesskaber

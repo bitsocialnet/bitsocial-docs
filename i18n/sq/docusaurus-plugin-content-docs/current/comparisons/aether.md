@@ -20,6 +20,8 @@ Vendimi i një moderatori ka kuptime të ndryshme në këto dy sisteme. Në Aeth
 
 ### Çfarë ndodh kur një moderator heq një përgjigje
 
+![Aether — Lexuesi zgjedh (A sheh përgjigjen, B fsheh përgjigjen). Bitsocial — Heqja u pranua (A sheh heqjen, B sheh heqjen).](/img/diagrams/aether.svg)
+
 Ta zëmë se një moderator heq një përgjigje sepse del jashtë teme. Aether shpërndan veprimin e moderimit bashkë me diskutimin. Për lexuesin që i beson atij moderatori, përgjigjja fshihet nga pamja. Dikush që e ka çaktivizuar moderatorin mund ta shohë ende në kopjen e vet. Të dy mund të qëndrojnë në të njëjtin forum.
 
 Në Bitsocial, nyja e komunitetit kontrollon kërkesën e nënshkruar të moderatorit sipas roleve të caktuara nga pronari. Nëse e pranon heqjen, komuniteti e publikon ndryshimin për të gjithë. Dikush që e ka ruajtur përgjigjen origjinale mund të ketë ende një kopje. Çdo aplikacion mund edhe të filtrojë atë që shfaq. Shih [moderimin lokal](/local-moderation/).

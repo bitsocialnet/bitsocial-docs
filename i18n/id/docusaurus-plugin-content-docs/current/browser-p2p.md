@@ -38,6 +38,8 @@ pemuatan halaman, sementara WebSocket memberi transport yang langsung dan andal.
 memang menginginkan WebRTC atau WebTransport dapat menimpa gater tersebut lewat
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Tab peramban → Peer Helia → Aman WebSocket → Peer WSS](/img/diagrams/browser-p2p.svg)
+
 Konsekuensi praktisnya, sebuah peer browser terhubung ke node yang mengekspos endpoint WSS, dan itu
 berarti node tersebut membutuhkan domain serta sertifikat yang ditandatangani CA. Peer di balik
 koneksi rumahan tanpa keduanya dijangkau secara tidak langsung, bukan dihubungi langsung dari tab.

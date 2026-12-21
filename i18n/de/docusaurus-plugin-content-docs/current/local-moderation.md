@@ -19,6 +19,8 @@ Eine ausführlichere Anleitung in einfacher englischer Sprache zu Community-Eige
 
 Wenn eine App Sie herausfiltert, kann eine andere App Sie dennoch anzeigen. Wenn eine Community Sie ablehnt, kann eine andere Community Sie akzeptieren oder Sie können eine eigene Community gründen.
 
+![Ein publizierter Beitrag — App A → Weggefiltert, App B → Sichtbar](/img/diagrams/local-moderation.svg)
+
 ## Was Bitsocial vermeidet
 
 Bitsocial vermeidet den bekannten Plattformengpass, an dem ein Unternehmen Folgendes kontrolliert:

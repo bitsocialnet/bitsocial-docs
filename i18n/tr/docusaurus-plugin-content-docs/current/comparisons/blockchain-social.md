@@ -11,6 +11,8 @@ hiçbir blok zinciri kullanmaz: sosyal medyanın her gönderi için küresel bir
 bu yüzden Bitsocial uzlaşıyı, gas'ı ve stake'i atlar. Bu gerekçe için bkz.
 [Eşler Arası Protokol](/peer-to-peer-protocol/).
 
+![Blokzincir · ortak geçmiş (A1, B1, B2, A2). Bitsocial · ayrı topluluklar (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Ortak noktaları
 
 - **Her yazma işleminin bedelini biri öder.** Lens, uygulamaların sponsor olabileceği gas ücreti alır;

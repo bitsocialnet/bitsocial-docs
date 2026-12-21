@@ -25,6 +25,8 @@ publications et des défis anti-spam propres à chaque communauté. Voir
 [Protocole peer-to-peer](/peer-to-peer-protocol/) et
 [Peer-to-peer dans le navigateur](/browser-p2p/).
 
+![Couche applicative — Bitsocial, Autres applis. Couche réseau — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Dans la pile de Bitsocial, Reticulum se placerait à peu près là où se trouve libp2p, et non là où
 se trouve le protocole Bitsocial.
 

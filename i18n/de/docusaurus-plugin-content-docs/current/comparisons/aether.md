@@ -20,6 +20,8 @@ Eine Moderationsentscheidung hat in den beiden Systemen unterschiedliche Folgen.
 
 ### Was passiert, wenn ein Moderator eine Antwort entfernt?
 
+![Aether — Leser wählt (A sieht Antwort, B blendet sie aus). Bitsocial — Löschung bestätigt (A sieht Löschung, B sieht Löschung).](/img/diagrams/aether.svg)
+
 Angenommen, ein Moderator entfernt eine Antwort, weil sie vom Thema abweicht. Aether verbreitet die Moderationsaktion zusammen mit der Diskussion. Wer diesem Moderator vertraut, sieht die Antwort nicht mehr. Wer ihn deaktiviert hat, kann sie in der eigenen Kopie weiterhin sehen. Beide können im selben Forum bleiben.
 
 Bei Bitsocial prüft der Community-Knoten die signierte Anfrage des Moderators anhand der vom Eigentümer vergebenen Rollen. Stimmt er der Entfernung zu, veröffentlicht die Community die Änderung für alle. Wer die ursprüngliche Antwort gespeichert hat, besitzt möglicherweise noch eine Kopie. Jede App kann zusätzlich filtern, was sie anzeigt. Siehe [Lokale Moderation](/local-moderation/).

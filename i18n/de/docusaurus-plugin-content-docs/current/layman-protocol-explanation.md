@@ -55,6 +55,8 @@ Es verfügt über ein eigenes Schlüsselpaar. Der öffentliche Schlüssel gibt d
 
 Das bedeutet, dass eine Community eine Schnittstelle überleben kann. Eine App kann es als Pinnwand anzeigen. Eine andere App kann es als Forum anzeigen. Eine zukünftige App kann es in einem profilbasierten Feed anzeigen. Die App kann sich ändern, aber die Community-Adresse verweist immer noch auf dieselbe Community, deren Eigentümer sie ist.
 
+![Eine Community-Adresse — Boardansicht, Forenansicht](/img/diagrams/shared-community.svg)
+
 ## Wie Lesen funktioniert
 
 Wenn ein Benutzer eine Bitsocial-Community öffnet, fragt die App nicht eine zentrale Datenbank nach der Seite.

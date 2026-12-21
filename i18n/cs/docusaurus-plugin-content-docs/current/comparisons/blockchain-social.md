@@ -11,6 +11,8 @@ blockchain nepoužívá: sociální média nepotřebují globální pořadí ka�
 Bitsocial obejde bez konsensu, poplatků za plyn i stakingu. Zdůvodnění najdete v části
 [Protokol peer-to-peer](/peer-to-peer-protocol/).
 
+![Blockchain · společná historie (A1, B1, B2, A2). Bitsocial · oddělené komunity (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Co mají společného
 
 - **Za každý zápis někdo platí.** Lens účtuje plyn, který mohou sponzorovat aplikace; DeSo účtuje

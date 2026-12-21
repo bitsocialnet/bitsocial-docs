@@ -16,6 +16,8 @@ Dzięki temu protokół jest niewielki, a jednocześnie pozostawia miejsce na ry
 
 Każda społeczność ma stabilny adres wywodzący się z jej klucza publicznego. Gdy klient zna już ten adres, wysyła zapytania do lekkich routerów HTTP, aby znaleźć urządzenia równorzędne, które ogłosiły się jako dostawcy tego adresu.
 
+![Twoja aplikacja → Router → Adresy węzłów. Twoja aplikacja → Pobierz po haszu → Węzły → Dane wpisu](/img/diagrams/finding-posts.svg)
+
 Routery zwracają tylko adresy równorzędne dostawcy. Nie przechowują postów, metadanych, list użytkowników ani czytelnego dla człowieka katalogu społeczności. Gdy klient otrzyma adresy równorzędne, łączy się z tymi równorzędnymi i pobiera najnowsze metadane społeczności oraz wskaźniki zawartości, a następnie pobiera rzeczywiste dane pocztowe za pomocą skrótu.
 
 To odpowiada na pytanie protokołu: „Gdzie mogę pobrać najnowszy stan dla tej społeczności?”

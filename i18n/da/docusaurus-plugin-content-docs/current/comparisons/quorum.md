@@ -69,6 +69,8 @@ Oplysningerne nedenfor stammer fra kildekoden til Quorums klienter,
 
 ### Private grupper og offentlige fællesskaber
 
+![Quorum — Deltag i Space → Hent nøgler → Læs chat. Bitsocial — Åbn adresse → Hent opslag → Læs opslag.](/img/diagrams/quorum.svg)
+
 Et Quorum-Space er en gruppe af medlemmer: kun folk, der har dets nøgler, kan læse det, og det
 kræver et invitationslink at blive medlem. Et offentligt link lukker alle ind, men først når de er
 blevet medlemmer. Et Bitsocial-fællesskab har intet medlemskab. Alle kan læse det, fra enhver app,

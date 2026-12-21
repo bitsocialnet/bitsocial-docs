@@ -20,6 +20,8 @@ Identitas yang dikontrol kunci berbeda:
 - pilihan aplikasi dapat berubah
 - kepemilikan tidak perlu berpindah dengan infrastruktur
 
+![Kunci komunitas sama — Host lama → Pindah → Host baru](/img/diagrams/identity-and-ownership.svg)
+
 ## Apa yang dimaksud dengan delegasi
 
 Pendelegasian berarti bantuan dengan ketersediaan, bukan penyerahan kendali.

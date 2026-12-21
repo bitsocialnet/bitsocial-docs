@@ -16,6 +16,8 @@ Tämä pitää protokollan pienenä jättäen samalla tilaa monille löytökokem
 
 Jokaisella yhteisöllä on vakaa osoite, joka on johdettu sen julkisesta avaimesta. Kun asiakas jo tietää kyseisen osoitteen, se kyselee kevyitä HTTP-reitittimiä löytääkseen vertaisia, jotka ovat ilmoittaneet olevansa sen palveluntarjoajia.
 
+![Sovelluksesi → Reititin → Vertaisosoitteet. Sovelluksesi → Hae tiivisteellä → Vertaiset → Julkaisutiedot](/img/diagrams/finding-posts.svg)
+
 Reitittimet palauttavat vain palveluntarjoajan vertaisosoitteet. Ne eivät tallenna viestejä, metatietoja, käyttäjäluetteloita tai ihmisten luettavissa olevaa hakemistoa yhteisöistä. Kun asiakas vastaanottaa vertaisosoitteet, se muodostaa yhteyden niihin ja hakee uusimmat yhteisön metatiedot sekä sisältöosoittimet ja hakee sitten todelliset viestitiedot hajautusmenetelmällä.
 
 Tämä vastaa protokollakysymykseen: "Mistä voin hakea tämän yhteisön uusimman tilan?"

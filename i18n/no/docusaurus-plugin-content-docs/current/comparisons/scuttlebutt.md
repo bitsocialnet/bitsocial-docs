@@ -40,6 +40,8 @@ stoppes.
 
 ### Hva en peer lagrer
 
+![Scuttlebutt — Forfatter → Hele strømmen → Lokal kopi. Bitsocial — Fellesskap → Siste tilstand → Din app.](/img/diagrams/scuttlebutt.svg)
+
 En SSB-peer har en fullstendig kopi av hver feed innenfor replikeringsrekkevidden sin, fra den
 første meldingen i hver feed, og serverer disse feedene til andre. Det er dette som lar SSB fungere
 uten nett, men lagringsbehovet vokser med hver melding innenfor rekkevidden, og en ny installasjon

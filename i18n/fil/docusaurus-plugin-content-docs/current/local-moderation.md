@@ -19,6 +19,8 @@ Para sa isang mas malawak na payak na Ingles na walkthrough ng pagmamay-ari ng k
 
 Kung sinasala ka ng isang app, maaari pa ring piliin ng isa pang app na ipakita sa iyo. Kung tatanggihan ka ng isang komunidad, maaaring tanggapin ka ng ibang komunidad, o maaari kang lumikha ng sarili mong komunidad.
 
+![Isang nailathalang post — App A → Nasala ang post, App B → Kita ang post](/img/diagrams/local-moderation.svg)
+
 ## Ang iniiwasan ng Bitsocial
 
 Iniiwasan ng Bitsocial ang pamilyar na platform choke point kung saan kinokontrol ng isang kumpanya ang:

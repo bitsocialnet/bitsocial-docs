@@ -41,6 +41,8 @@ cadena:
 - les publicacions, els vots, la moderació, els feeds i el contingut de les comunitats es mantenen
   fora de la cadena i peer-to-peer
 
+![Registre de noms · prova de concepte — Ethereum L1 → Derivació → Registre. Contingut social fora de la cadena — Clau pública → Parells → Publicacions](/img/diagrams/bitsocial-network.svg)
+
 Aquesta prova de concepte no és un llançament Stage 2 en producció. Encara no té sistema de proves,
 joc de desafiaments, codi auditat, desplegament en actiu, preus definitius ni governança definitiva.
 La seva posició a llarg termini és transparent per defecte i compatible amb la privadesa per

@@ -20,6 +20,8 @@ Una identitat controlada per clau és diferent:
 - l'elecció de l'aplicació pot canviar
 - la propietat no necessita moure's amb infraestructura
 
+![Mateixa clau de comunitat — Servidor antic → Trasllat → Servidor nou](/img/diagrams/identity-and-ownership.svg)
+
 ## Què hauria de significar delegació
 
 La delegació ha de significar ajuda amb la disponibilitat, no la cessió del control.

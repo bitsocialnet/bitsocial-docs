@@ -37,6 +37,8 @@ for, eier og modererer fellesskap.
 
 ### Hvem som eier et fellesskap
 
+![Mirage — Ett navn (Visning hos A, Visning hos B). Bitsocial — Egne nøkler (Fellesskap A, Fellesskap B).](/img/diagrams/mirage.svg)
+
 I Seedit har skaperen av et fellesskap nøkkelparet, kjører eller delegerer noden og modererer
 fellesskapet. I Mirage eier ingen et fellesskap: konkurrerende kuratorteam tilbyr modererte visninger
 av det samme navnet, og standardvisningen er den til teamet som flest betalende abonnenter har valgt.
