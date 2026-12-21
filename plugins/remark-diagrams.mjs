@@ -4,6 +4,7 @@ import { visit } from "unist-util-visit";
 
 // Product names, protocol terms, chart values and example identifiers.
 const invariant = new Set([
+  "SQLite",
   "Mastodon",
   "Bitsocial",
   "Aether",

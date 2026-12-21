@@ -88,6 +88,10 @@ const sidebars: SidebarsConfig = {
         "infrastructure/bso-resolver",
         "infrastructure/pubsub-provider",
         "infrastructure/telegram-bots",
+        "infrastructure/bitsocial-seeder",
+        "infrastructure/bitsocial-indexer",
+        "infrastructure/5archive",
+        "infrastructure/seedit-archive",
       ],
     },
     {

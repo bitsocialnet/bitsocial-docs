@@ -348,6 +348,62 @@ const infrastructureCards = [
       "Infrastructure card description for Telegram Bots.",
     ),
   },
+  {
+    to: "/infrastructure/bitsocial-seeder/",
+    eyebrow: tr(
+      "docs.home.infrastructure.card.bitsocial-seeder.eyebrow",
+      "Availability",
+      "Eyebrow for the Bitsocial Seeder card on the docs home page.",
+    ),
+    title: "Bitsocial Seeder",
+    body: tr(
+      "docs.home.infrastructure.card.bitsocial-seeder.body",
+      "Keep community pages reachable when few desktop readers are online.",
+      "Body for the Bitsocial Seeder card on the docs home page.",
+    ),
+  },
+  {
+    to: "/infrastructure/bitsocial-indexer/",
+    eyebrow: tr(
+      "docs.home.infrastructure.card.bitsocial-indexer.eyebrow",
+      "Search",
+      "Eyebrow for the Bitsocial Indexer card on the docs home page.",
+    ),
+    title: "Bitsocial Indexer",
+    body: tr(
+      "docs.home.infrastructure.card.bitsocial-indexer.body",
+      "Build a searchable archive of the communities you choose.",
+      "Body for the Bitsocial Indexer card on the docs home page.",
+    ),
+  },
+  {
+    to: "/infrastructure/5archive/",
+    eyebrow: tr(
+      "docs.home.infrastructure.card.5archive.eyebrow",
+      "Board archive",
+      "Eyebrow for the 5archive card on the docs home page.",
+    ),
+    title: "5archive",
+    body: tr(
+      "docs.home.infrastructure.card.5archive.body",
+      "Search archived 5chan threads and replies by board or keyword.",
+      "Body for the 5archive card on the docs home page.",
+    ),
+  },
+  {
+    to: "/infrastructure/seedit-archive/",
+    eyebrow: tr(
+      "docs.home.infrastructure.card.seedit-archive.eyebrow",
+      "Community archive",
+      "Eyebrow for the Seedit Archive card on the docs home page.",
+    ),
+    title: "Seedit Archive",
+    body: tr(
+      "docs.home.infrastructure.card.seedit-archive.body",
+      "Search public Seedit posts and comments, including discussions that have left the active feed.",
+      "Body for the Seedit Archive card on the docs home page.",
+    ),
+  },
 ] as const;
 
 const contributorCards = [

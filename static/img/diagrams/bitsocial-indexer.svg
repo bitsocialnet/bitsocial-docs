@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="163" viewBox="0 0 440 125">
+  <title>A crawler feeds a SQLite database that serves search results through an API.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="123" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <rect x="27" y="26" width="60" height="42" rx="6" fill="var(--face)"/>
+    <rect x="37" y="36" width="60" height="42" rx="6" fill="var(--face)"/>
+    <path d="M48 48h38m-38 9h26m-26 9h34"/>
+    <text x="63" y="108">Posts</text>
+    <path class="link" d="M107 56h73m-7-7 7 7-7 7"/>
+    <text x="143" y="36">Crawler</text>
+    <g class="link" fill="var(--tint)">
+      <path d="M190 37v38a30 9 0 0 0 60 0V37"/>
+      <ellipse cx="220" cy="37" rx="30" ry="9"/>
+      <path d="M190 50a30 9 0 0 0 60 0M190 63a30 9 0 0 0 60 0"/>
+    </g>
+    <text x="220" y="108" class="accent">SQLite</text>
+    <path d="M262 56h71m-7-7 7 7-7 7" class="link"/>
+    <rect x="345" y="32" width="67" height="48" rx="6" fill="var(--face)"/>
+    <circle cx="364" cy="51" r="9" class="link"/>
+    <path d="m371 58 8 8M383 50h19m-19 8h13"/>
+    <text x="372" y="108">Search API</text>
+  </g>
+</svg>
