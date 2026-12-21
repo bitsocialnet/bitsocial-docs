@@ -62,7 +62,7 @@ Këto veçori duhet të jenë zgjedhje shërbimi, jo kërkesa protokolli. Një R
 
 Çdo përdorues duhet të jetë në gjendje të marrë pjesë si një nyje e plotë peer-to-peer përmes RPC pa i dhënë ofruesit të RPC pronësinë mbi identitetin ose profilin e tij.
 
-Rruga e pritur ka rëndësi sepse shumica e përdoruesve nuk do të fillojnë duke ekzekutuar një server. Rruga e daljes ka po aq rëndësi: një përdorues duhet të jetë në gjendje të lëvizë në nyjen e tij të profilit në pajisje me specifika të ulëta, duke përfshirë një Raspberry Pi, kurdo që të dëshirojë.
+Rruga e pritur ka rëndësi sepse shumica e përdoruesve nuk do të fillojnë duke ekzekutuar një server. Rruga e daljes ka po aq rëndësi: një përdorues duhet të jetë në gjendje të lëvizë në nyjen e tij të profilit në pajisje me specifika të ulëta, duke përfshirë një [Raspberry Pi](/hardware-requirements/), kurdo që të dëshirojë.
 
 Ky është ndryshimi midis komoditetit dhe kujdestarisë.
 

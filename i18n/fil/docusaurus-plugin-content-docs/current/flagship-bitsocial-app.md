@@ -62,7 +62,7 @@ Dapat maging pagpipilian sa serbisyo ang mga feature na ito, hindi requirement n
 
 Dapat makalahok ang bawat user bilang ganap na peer-to-peer node sa pamamagitan ng RPC nang hindi ibinibigay sa RPC provider ang pagmamay-ari ng kanilang identity o profile.
 
-Mahalaga ang hosted na paraan dahil hindi magsisimula ang karamihan ng user sa pagpapatakbo ng server. Mahalaga rin ang paraan para makaalis: dapat makalipat ang user sa sarili nilang profile node sa low-spec na hardware, kabilang ang Raspberry Pi, anumang oras.
+Mahalaga ang hosted na paraan dahil hindi magsisimula ang karamihan ng user sa pagpapatakbo ng server. Mahalaga rin ang paraan para makaalis: dapat makalipat ang user sa sarili nilang profile node sa low-spec na hardware, kabilang ang [Raspberry Pi](/hardware-requirements/), anumang oras.
 
 Iyan ang pagkakaiba ng kaginhawaan at custody.
 

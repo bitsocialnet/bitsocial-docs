@@ -38,6 +38,8 @@ Có hai cách để tạo cộng đồng mới:
 1. **Máy khách để bàn** — Sử dụng GUI tích hợp trong ứng dụng máy tính để bàn để thiết lập và định cấu hình cộng đồng của bạn.
 2. **bitsocial-cli** — Chạy công cụ CLI để tạo và quản lý cộng đồng từ dòng lệnh.
 
+[Yêu cầu phần cứng để lưu trữ cộng đồng](/hardware-requirements/)
+
 ### Danh sách cộng đồng mặc định
 
 Tài khoản mới được đăng ký vào một danh sách mặc định gồm các cộng đồng cụ thể, được định nghĩa trong `seedit-default-subscriptions.json` thuộc kho mã [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Các ứng viên thư mục được liệt kê trong các tệp `seedit-directories/seedit-<code>-directory.json` trong cùng kho mã đó. Để thêm cộng đồng của bạn vào một trong hai danh sách, hãy gửi một pull request kèm thông tin chi tiết về cộng đồng của bạn.

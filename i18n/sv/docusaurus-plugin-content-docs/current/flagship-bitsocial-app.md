@@ -62,7 +62,7 @@ Dessa funktioner bör vara tjänsteval, inte protokollkrav. En standard-RPC kan 
 
 Varje användare bör kunna delta som en fullständig peer-to-peer-nod genom RPC utan att ge RPC-leverantören äganderätt över sin identitet eller profil.
 
-Den värdbaserade sökvägen spelar roll eftersom de flesta användare inte kommer att börja med att köra en server. Utgångsvägen spelar lika stor roll: en användare ska kunna flytta till sin egen profilnod på hårdvara med låg specifikation, inklusive en Raspberry Pi, när de vill.
+Den värdbaserade sökvägen spelar roll eftersom de flesta användare inte kommer att börja med att köra en server. Utgångsvägen spelar lika stor roll: en användare ska kunna flytta till sin egen profilnod på hårdvara med låg specifikation, inklusive en [Raspberry Pi](/hardware-requirements/), när de vill.
 
 Det är skillnaden mellan bekvämlighet och att lämna över kontrollen.
 

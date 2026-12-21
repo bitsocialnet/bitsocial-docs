@@ -35,6 +35,8 @@ sidebar_position: 1
 
 Pentru a crea un board nou, trebuie să rulezi `bitsocial-cli` ca nod peer-to-peer. Astfel, board-ul tău este găzduit în mod descentralizat, fără să depindă de vreun server central.
 
+[Cerințe hardware pentru găzduirea unei comunități](/hardware-requirements/)
+
 ### Atribuirea directoarelor
 
 Board-urile candidate ale fiecărui director sunt listate într-un fișier `5chan-directories/5chan-<code>-directory.json` din depozitul [bitsocialnet/lists](https://github.com/bitsocialnet/lists), iar un board intră într-un director printr-un pull request către acel fișier. 5chan organizează și câte un vot pentru fiecare director cu [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): fiecare deținător al unui 5chan Pass are un vot, iar votul pentru un board care nu este pe listă îl nominalizează. Voturile rulează în prezent pe testnetul Base Sepolia, unde rezultatele sunt afișate, dar nu reordonează lista.

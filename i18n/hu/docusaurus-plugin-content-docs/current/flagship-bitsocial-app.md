@@ -62,7 +62,7 @@ Ezeknek szolgáltatási választásoknak, nem pedig protokollkövetelményeknek 
 
 Minden felhasználónak teljes értékű peer-to-peer csomópontként kell tudnia részt venni RPC-n keresztül anélkül, hogy az RPC-szolgáltatónak adná identitása vagy profilja tulajdonjogát.
 
-Az üzemeltetett út azért fontos, mert a legtöbb felhasználó nem saját szerver futtatásával kezdi. A kilépési út ugyanilyen fontos: a felhasználónak bármikor át kell tudnia állni saját profilcsomópontjára alacsony teljesítményű hardveren, akár egy Raspberry Pi eszközön.
+Az üzemeltetett út azért fontos, mert a legtöbb felhasználó nem saját szerver futtatásával kezdi. A kilépési út ugyanilyen fontos: a felhasználónak bármikor át kell tudnia állni saját profilcsomópontjára alacsony teljesítményű hardveren, akár egy [Raspberry Pi](/hardware-requirements/) eszközön.
 
 Ez a kényelem és a letétkezelés közötti különbség.
 

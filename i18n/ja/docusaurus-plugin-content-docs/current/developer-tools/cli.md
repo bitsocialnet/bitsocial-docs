@@ -10,6 +10,8 @@ sidebar_position: 2
 
 共有の Bitsocial プロトコルクライアント層の上に作られており、[5chan](/apps/5chan/) と [Seedit](/apps/seedit/) がコミュニティの作成とノード管理に利用しています。
 
+[コミュニティの運営に必要なハードウェア](/hardware-requirements/)
+
 ## インストール
 
 Windows、macOS、Linux 向けにビルド済みのバイナリが用意されています。お使いのプラットフォーム向けの最新リリースを GitHub からダウンロードしてください。

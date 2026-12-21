@@ -376,7 +376,7 @@ centralizimit, por kanë ende kufizime strukturore:
 - **Kostoja** — dikush duhet të paguajë strehimin, gjë që krijon presion drejt konsolidimit
 
 Qasja peer-to-peer e Bitsocial-it e heq krejtësisht serverin nga ekuacioni. Një nyje komuniteti mund
-të funksionojë në një laptop, në një Raspberry Pi ose në një VPS të lirë. Operatori kontrollon
+të funksionojë në një laptop, në një [Raspberry Pi](/hardware-requirements/) ose në një VPS të lirë. Operatori kontrollon
 politikën e moderimit, por nuk mund t'i marrë identitetet e përdoruesve, sepse identitetet
 kontrollohen nga çifte çelësash dhe nuk jepen nga serveri.
 

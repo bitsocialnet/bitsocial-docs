@@ -62,7 +62,7 @@ Funkcje te powinny dotyczyć wyboru usług, a nie wymagań protokołu. Domyślny
 
 Każdy użytkownik powinien mieć możliwość uczestniczenia jako pełny węzeł peer-to-peer za pośrednictwem RPC bez przekazywania dostawcy RPC własności swojej tożsamości lub profilu.
 
-Ścieżka hostowana ma znaczenie, ponieważ większość użytkowników nie zacznie od uruchomienia serwera. Ścieżka wyjścia ma równie duże znaczenie: użytkownik powinien mieć możliwość przejścia do własnego węzła profilu na sprzęcie o niskiej specyfikacji, w tym Raspberry Pi, kiedy tylko chce.
+Ścieżka hostowana ma znaczenie, ponieważ większość użytkowników nie zacznie od uruchomienia serwera. Ścieżka wyjścia ma równie duże znaczenie: użytkownik powinien mieć możliwość przejścia do własnego węzła profilu na sprzęcie o niskiej specyfikacji, w tym [Raspberry Pi](/hardware-requirements/), kiedy tylko chce.
 
 Na tym polega różnica między wygodą a przekazaniem kontroli.
 

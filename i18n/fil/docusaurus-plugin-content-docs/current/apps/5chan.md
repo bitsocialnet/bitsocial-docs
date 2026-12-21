@@ -35,6 +35,8 @@ Inaayos ng 5chan ang nilalaman sa mga board gamit ang klasikong layout ng direkt
 
 Upang gumawa ng bagong board, kailangan mong patakbuhin ang `bitsocial-cli` bilang isang peer-to-peer node. Tinitiyak nito na naka-host ang iyong board sa desentralisadong paraan nang hindi umaasa sa anumang sentral na server.
 
+[Mga kinakailangan sa hardware para mag-host ng komunidad](/hardware-requirements/)
+
 ### Mga pagtatalaga sa direktoryo
 
 Nakalista ang mga kandidatong board ng bawat direktoryo sa isang file na `5chan-directories/5chan-<code>-directory.json` sa repository na [bitsocialnet/lists](https://github.com/bitsocialnet/lists), at sumasali ang isang board sa isang direktoryo sa pamamagitan ng pull request sa file na iyon. Nagpapatakbo rin ang 5chan ng paligsahan sa botohan para sa bawat direktoryo gamit ang [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): may isang boto ang bawat may-hawak ng 5chan Pass, at ang pagboto para sa isang board na wala pa sa listahan ay nagnonomina rito. Kasalukuyang tumatakbo ang mga paligsahan sa Base Sepolia testnet, kung saan ipinapakita ang mga tally ngunit hindi nito binabago ang pagkakasunod-sunod ng listahan.

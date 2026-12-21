@@ -62,7 +62,7 @@ Estas funciones deberían ser elecciones de servicio, no requisitos del protocol
 
 Cada usuario debería poder participar como un nodo peer-to-peer completo mediante RPC sin entregar al proveedor de RPC la propiedad de su identidad o perfil.
 
-La vía alojada es importante porque la mayoría de los usuarios no empezará ejecutando un servidor. La vía de salida es igual de importante: un usuario debería poder trasladarse a su propio nodo de perfil en hardware modesto, incluido un Raspberry Pi, cuando quiera.
+La vía alojada es importante porque la mayoría de los usuarios no empezará ejecutando un servidor. La vía de salida es igual de importante: un usuario debería poder trasladarse a su propio nodo de perfil en hardware modesto, incluido un [Raspberry Pi](/hardware-requirements/), cuando quiera.
 
 Esa es la diferencia entre comodidad y custodia.
 

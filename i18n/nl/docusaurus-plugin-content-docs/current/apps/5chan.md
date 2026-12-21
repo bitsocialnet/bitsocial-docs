@@ -35,6 +35,8 @@ sidebar_position: 1
 
 Om een nieuw board aan te maken, moet je `bitsocial-cli` als peer-to-peer node draaien. Zo wordt je board op gedecentraliseerde wijze gehost, zonder afhankelijk te zijn van een centrale server.
 
+[Hardwarevereisten voor het hosten van een community](/hardware-requirements/)
+
 ### Toewijzing van directoryplekken
 
 De kandidaat-boards van elke directory staan in een bestand `5chan-directories/5chan-<code>-directory.json` in de repository [bitsocialnet/lists](https://github.com/bitsocialnet/lists), en een board sluit zich bij een directory aan via een pull request op dat bestand. Daarnaast houdt 5chan voor elke directory een stemronde met [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): elke houder van een 5chan Pass krijgt één stem, en een stem op een board dat niet op de lijst staat, nomineert dat board. De stemrondes draaien momenteel op het Base Sepolia-testnet, waar de tellingen wel worden getoond maar de volgorde van de lijst niet veranderen.

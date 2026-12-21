@@ -376,7 +376,7 @@ centralizare, dar au în continuare limitări structurale:
 - **Costul** — cineva trebuie să plătească găzduirea, ceea ce creează presiune spre consolidare
 
 Abordarea peer-to-peer a Bitsocial scoate complet serverul din ecuație. Un nod de comunitate poate
-rula pe un laptop, pe un Raspberry Pi sau pe un VPS ieftin. Operatorul controlează politica de
+rula pe un laptop, pe un [Raspberry Pi](/hardware-requirements/) sau pe un VPS ieftin. Operatorul controlează politica de
 moderare, dar nu poate confisca identitățile utilizatorilor, pentru că identitățile sunt controlate
 prin perechi de chei, nu acordate de server.
 

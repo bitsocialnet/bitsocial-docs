@@ -35,6 +35,8 @@ sidebar_position: 1
 
 כדי ליצור לוח חדש צריך להריץ את `bitsocial-cli` כצומת עמית לעמית. כך הלוח שלכם מתארח באופן מבוזר, בלי להסתמך על שרת מרכזי כלשהו.
 
+[דרישות חומרה לאירוח קהילה](/hardware-requirements/)
+
 ### הקצאת משבצות ספרייה
 
 הלוחות המועמדים של כל ספרייה מופיעים בקובץ `5chan-directories/5chan-<code>-directory.json` במאגר [bitsocialnet/lists](https://github.com/bitsocialnet/lists), ולוח מצטרף לספרייה באמצעות pull request לקובץ הזה. בנוסף, 5chan מקיים תחרות הצבעה לכל ספרייה באמצעות [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): כל מחזיק 5chan Pass מקבל קול אחד, והצבעה בעד לוח שאינו ברשימה מעמידה אותו כמועמד. התחרויות רצות כרגע ברשת הבדיקה Base Sepolia, שבה תוצאות הספירה מוצגות אך אינן משנות את סדר הרשימה.

@@ -38,6 +38,8 @@ Există două moduri de a crea o nouă comunitate:
 1. **Client desktop** — Utilizați interfața grafică încorporată în aplicația desktop pentru a vă configura și configura comunitatea.
 2. **bitsocial-cli** — Rulați instrumentul CLI pentru a crea și gestiona comunități din linia de comandă.
 
+[Cerințe hardware pentru găzduirea unei comunități](/hardware-requirements/)
+
 ### Lista comunității implicită
 
 Conturile noi se abonează la o listă implicită de comunități specifice, definită în `seedit-default-subscriptions.json` din depozitul [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Candidatele pentru directoare sunt listate în fișierele `seedit-directories/seedit-<code>-directory.json` din același depozit. Pentru a adăuga comunitatea dvs. în oricare dintre liste, trimiteți o cerere de extragere cu detaliile comunității.

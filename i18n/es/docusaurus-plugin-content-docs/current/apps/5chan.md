@@ -35,6 +35,8 @@ sidebar_position: 1
 
 Para crear un tablón nuevo necesitas ejecutar `bitsocial-cli` como nodo peer-to-peer. Así te aseguras de que tu tablón se aloja de forma descentralizada, sin depender de ningún servidor central.
 
+[Requisitos de hardware para alojar una comunidad](/hardware-requirements/)
+
 ### Asignación de directorios
 
 Los tablones candidatos de cada directorio figuran en un archivo `5chan-directories/5chan-<code>-directory.json` del repositorio [bitsocialnet/lists](https://github.com/bitsocialnet/lists), y un tablón se une a un directorio mediante un pull request a ese archivo. Además, 5chan celebra una votación por cada directorio con [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): cada titular de un 5chan Pass tiene un voto, y votar por un tablón que no está en la lista lo nomina. Por ahora las votaciones se realizan en la red de pruebas Base Sepolia, donde los recuentos se muestran pero no reordenan la lista.

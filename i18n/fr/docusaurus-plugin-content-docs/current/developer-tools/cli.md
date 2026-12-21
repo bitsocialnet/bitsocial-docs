@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Il repose sur la couche cliente partagée du protocole Bitsocial et est utilisé par [5chan](/apps/5chan/) et [Seedit](/apps/seedit/) pour la création de communautés et la gestion des nœuds.
 
+[Configuration matérielle requise pour héberger une communauté](/hardware-requirements/)
+
 ## Installation
 
 Des binaires précompilés sont disponibles pour Windows, macOS et Linux. Téléchargez la dernière version pour votre plateforme depuis GitHub :

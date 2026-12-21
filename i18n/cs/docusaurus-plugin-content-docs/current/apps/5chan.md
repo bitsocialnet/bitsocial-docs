@@ -35,6 +35,8 @@ sidebar_position: 1
 
 K vytvoření nového boardu je potřeba spustit `bitsocial-cli` jako peer-to-peer uzel. Tím je zajištěno, že je váš board hostován decentralizovaně, bez spoléhání na jakýkoli centrální server.
 
+[Hardwarové požadavky pro hostování komunity](/hardware-requirements/)
+
 ### Přiřazení adresářů
 
 Kandidátské boardy každého adresáře jsou uvedeny v souboru `5chan-directories/5chan-<code>-directory.json` v repozitáři [bitsocialnet/lists](https://github.com/bitsocialnet/lists) a board se k adresáři připojí pull requestem do tohoto souboru. 5chan navíc pro každý adresář pořádá hlasování pomocí [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): každý držitel 5chan Pass má jeden hlas a kdo hlasuje pro board, který na seznamu ještě není, tím jej nominuje. Hlasování zatím probíhají na testnetu Base Sepolia, kde se výsledky zobrazují, ale pořadí seznamu nemění.

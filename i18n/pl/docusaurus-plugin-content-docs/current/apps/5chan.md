@@ -35,6 +35,8 @@ sidebar_position: 1
 
 Aby utworzyć nowy board, musisz uruchomić `bitsocial-cli` jako węzeł peer-to-peer. Dzięki temu twój board jest hostowany w sposób zdecentralizowany, bez polegania na jakimkolwiek centralnym serwerze.
 
+[Wymagania sprzętowe do prowadzenia społeczności](/hardware-requirements/)
+
 ### Przypisania miejsc w katalogu
 
 Boardy kandydujące do każdego katalogu są wymienione w pliku `5chan-directories/5chan-<code>-directory.json` w repozytorium [bitsocialnet/lists](https://github.com/bitsocialnet/lists), a board dołącza do katalogu przez pull request do tego pliku. 5chan prowadzi też głosowanie dla każdego katalogu za pomocą [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): każdy posiadacz 5chan Pass ma jeden głos, a głos na board spoza listy zgłasza go jako kandydata. Głosowania działają obecnie w sieci testowej Base Sepolia, gdzie wyniki są wyświetlane, ale nie zmieniają kolejności na liście.

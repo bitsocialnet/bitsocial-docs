@@ -10,6 +10,8 @@ sidebar_position: 2
 
 وهي مبنية فوق طبقة عميل بروتوكول Bitsocial المشتركة، ويستخدمها كل من [5chan](/apps/5chan/) و[Seedit](/apps/seedit/) لإنشاء المجتمعات وإدارة العقد.
 
+[متطلبات الأجهزة لاستضافة مجتمع](/hardware-requirements/)
+
 ## التثبيت
 
 تتوفر ملفات تنفيذية جاهزة لأنظمة Windows وmacOS وLinux. نزّل أحدث إصدار يناسب نظامك من GitHub:

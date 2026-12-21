@@ -35,6 +35,8 @@ sidebar_position: 1
 
 For at oprette et nyt board skal du køre `bitsocial-cli` som en peer-to-peer-node. Det sikrer, at dit board hostes decentraliseret uden at læne sig op ad nogen central server.
 
+[Hardwarekrav til drift af et fællesskab](/hardware-requirements/)
+
 ### Tildeling af katalogpladser
 
 Hvert katalogs kandidat-boards står i en fil `5chan-directories/5chan-<code>-directory.json` i repositoriet [bitsocialnet/lists](https://github.com/bitsocialnet/lists), og et board tilslutter sig et katalog via en pull request til den fil. 5chan afholder desuden en afstemning for hvert katalog med [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): Hver indehaver af et 5chan Pass har én stemme, og en stemme på et board, der ikke er på listen, nominerer det. Afstemningerne kører i øjeblikket på testnettet Base Sepolia, hvor resultaterne vises, men ikke ændrer listens rækkefølge.

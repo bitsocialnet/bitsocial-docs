@@ -379,7 +379,7 @@ opzichte van centralisatie, maar kennen nog steeds structurele beperkingen:
 - **Kosten** — iemand moet de hosting betalen, en dat legt druk richting consolidatie
 
 De peer-to-peer-aanpak van Bitsocial haalt de server volledig uit de vergelijking. Een community-node
-kan draaien op een laptop, een Raspberry Pi of een goedkope VPS. De beheerder bepaalt het
+kan draaien op een laptop, een [Raspberry Pi](/hardware-requirements/) of een goedkope VPS. De beheerder bepaalt het
 moderatiebeleid, maar kan geen identiteiten van gebruikers afnemen, omdat identiteiten door
 sleutelparen worden beheerd en niet door een server worden uitgegeven.
 

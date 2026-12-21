@@ -62,7 +62,7 @@ Esses recursos devem ser escolhas de serviço e não requisitos de protocolo. Um
 
 Cada usuário deve poder participar como um nó ponto a ponto completo por meio de RPC sem conceder ao provedor de RPC a propriedade sobre sua identidade ou perfil.
 
-O caminho hospedado é importante porque a maioria dos usuários não começará executando um servidor. O caminho de saída é igualmente importante: um usuário deve ser capaz de migrar para seu próprio nó de perfil em hardware de baixa especificação, incluindo um Raspberry Pi, sempre que desejar.
+O caminho hospedado é importante porque a maioria dos usuários não começará executando um servidor. O caminho de saída é igualmente importante: um usuário deve ser capaz de migrar para seu próprio nó de perfil em hardware de baixa especificação, incluindo um [Raspberry Pi](/hardware-requirements/), sempre que desejar.
 
 Essa é a diferença entre conveniência e custódia.
 

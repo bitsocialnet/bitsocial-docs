@@ -62,7 +62,7 @@ Bu özellikler protokol gereklilikleri değil, hizmet seçimleri olmalıdır. Va
 
 Her kullanıcı, RPC sağlayıcısına kendi kimliğinin veya profilinin sahipliğini vermeden, RPC aracılığıyla tam eşler arası düğüm olarak katılabilmelidir.
 
-Barındırılan yol önemlidir çünkü çoğu kullanıcı bir sunucu çalıştırarak başlamayacaktır. Çıkış yolu da aynı derecede önemlidir: Bir kullanıcı, Raspberry Pi de dahil olmak üzere düşük özellikli donanımda, istediği zaman kendi profil düğümüne geçebilmelidir.
+Barındırılan yol önemlidir çünkü çoğu kullanıcı bir sunucu çalıştırarak başlamayacaktır. Çıkış yolu da aynı derecede önemlidir: Bir kullanıcı, [Raspberry Pi](/hardware-requirements/) de dahil olmak üzere düşük özellikli donanımda, istediği zaman kendi profil düğümüne geçebilmelidir.
 
 Kolaylık ile kontrolü devretmek arasındaki fark budur.
 

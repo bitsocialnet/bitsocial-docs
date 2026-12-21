@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Công cụ này được xây dựng trên lớp máy khách giao thức Bitsocial dùng chung, và được [5chan](/apps/5chan/) cùng [Seedit](/apps/seedit/) sử dụng để tạo cộng đồng và quản lý nút.
 
+[Yêu cầu phần cứng để lưu trữ cộng đồng](/hardware-requirements/)
+
 ## Cài đặt
 
 Có sẵn các tệp nhị phân dựng trước cho Windows, macOS và Linux. Hãy tải bản phát hành mới nhất cho nền tảng của bạn từ GitHub:

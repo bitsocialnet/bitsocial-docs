@@ -371,7 +371,7 @@ sentralisering, men har fortsatt strukturelle begrensninger:
 - **Kostnad** — noen må betale for driften, og det skaper press mot konsolidering
 
 Bitsocials peer-to-peer-tilnærming fjerner serveren fra likningen helt. En fellesskapsnode kan kjøre
-på en bærbar PC, en Raspberry Pi eller en billig VPS. Operatøren styrer modereringsreglene, men kan
+på en bærbar PC, en [Raspberry Pi](/hardware-requirements/) eller en billig VPS. Operatøren styrer modereringsreglene, men kan
 ikke beslaglegge brukeridentiteter, fordi identiteter styres av nøkkelpar og ikke tildeles av en
 server.
 

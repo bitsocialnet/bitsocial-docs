@@ -38,6 +38,8 @@ Seedit는 콘텐츠를 다음과 같이 구성합니다. 하위 레딧과 유사
 1. **데스크톱 클라이언트** — 데스크톱 애플리케이션에 내장된 GUI를 사용하여 커뮤니티를 설정하고 구성합니다.
 2. **bitsocial-cli** — 명령줄에서 커뮤니티를 생성하고 관리하려면 CLI 도구를 실행하세요.
 
+[커뮤니티 호스팅에 필요한 하드웨어](/hardware-requirements/)
+
 ### 기본 커뮤니티 목록
 
 새 계정은 [bitsocialnet/lists](https://github.com/bitsocialnet/lists) 저장소의 `seedit-default-subscriptions.json`에 정의된, 정확한 주소로 지정된 커뮤니티들의 기본 목록을 구독합니다. 디렉터리 후보는 같은 저장소의 `seedit-directories/seedit-<code>-directory.json` 파일에 등록되어 있습니다. 두 목록 중 어디에든 커뮤니티를 추가하려면 커뮤니티 세부 정보와 함께 풀 요청을 제출하세요.

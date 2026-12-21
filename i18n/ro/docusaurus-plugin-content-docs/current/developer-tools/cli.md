@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Este construită peste stratul comun de client al protocolului Bitsocial și este folosită de [5chan](/apps/5chan/) și [Seedit](/apps/seedit/) pentru crearea comunităților și administrarea nodurilor.
 
+[Cerințe hardware pentru găzduirea unei comunități](/hardware-requirements/)
+
 ## Instalare
 
 Sunt disponibile binare precompilate pentru Windows, macOS și Linux. Descărcați cea mai recentă versiune pentru platforma dumneavoastră de pe GitHub:

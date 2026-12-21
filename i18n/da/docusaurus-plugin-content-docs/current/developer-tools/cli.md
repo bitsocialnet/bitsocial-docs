@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Det er bygget oven på det fælles klientlag til Bitsocial-protokollen og bruges af [5chan](/apps/5chan/) og [Seedit](/apps/seedit/) til oprettelse af fællesskaber og administration af noder.
 
+[Hardwarekrav til drift af et fællesskab](/hardware-requirements/)
+
 ## Installation
 
 Der findes færdigbyggede binærfiler til Windows, macOS og Linux. Hent den nyeste udgivelse til din platform fra GitHub:

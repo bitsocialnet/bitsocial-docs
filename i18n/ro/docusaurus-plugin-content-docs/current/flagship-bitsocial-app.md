@@ -62,7 +62,7 @@ Aceste caracteristici ar trebui să fie opțiuni de serviciu, nu cerințe de pro
 
 Fiecare utilizator ar trebui să poată participa ca un nod peer-to-peer complet prin RPC fără a acorda furnizorului RPC dreptul de proprietate asupra identității sau profilului său.
 
-Calea găzduită contează deoarece majoritatea utilizatorilor nu vor începe prin a rula un server. Calea de ieșire contează la fel de mult: un utilizator ar trebui să poată trece la propriul nod de profil pe hardware cu specificații reduse, inclusiv un Raspberry Pi, oricând dorește.
+Calea găzduită contează deoarece majoritatea utilizatorilor nu vor începe prin a rula un server. Calea de ieșire contează la fel de mult: un utilizator ar trebui să poată trece la propriul nod de profil pe hardware cu specificații reduse, inclusiv un [Raspberry Pi](/hardware-requirements/), oricând dorește.
 
 Aceasta este diferența dintre comoditate și custodie.
 

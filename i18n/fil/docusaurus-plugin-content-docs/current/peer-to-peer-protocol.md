@@ -385,7 +385,7 @@ kaysa sa sentralisasyon ngunit may mga istrukturang limitasyon pa rin:
   konsolidasyon
 
 Tuluyang inaalis ng peer-to-peer na paraan ng Bitsocial ang server sa ekwasyon. Maaaring tumakbo ang
-isang node ng komunidad sa isang laptop, sa isang Raspberry Pi, o sa isang murang VPS. Kontrolado ng
+isang node ng komunidad sa isang laptop, sa isang [Raspberry Pi](/hardware-requirements/), o sa isang murang VPS. Kontrolado ng
 operator ang patakaran sa pagmo-moderate ngunit hindi niya maaagaw ang mga identity ng user, dahil
 kontrolado ng keypair ang mga identity at hindi ipinagkakaloob ng server.
 

@@ -62,7 +62,7 @@ Những tính năng đó phải là lựa chọn dịch vụ chứ không phải
 
 Mỗi người dùng sẽ có thể tham gia với tư cách là một nút ngang hàng đầy đủ thông qua RPC mà không cấp cho nhà cung cấp RPC quyền sở hữu đối với danh tính hoặc hồ sơ của họ.
 
-Đường dẫn được lưu trữ quan trọng vì hầu hết người dùng sẽ không bắt đầu bằng cách chạy máy chủ. Đường dẫn thoát cũng quan trọng không kém: người dùng có thể di chuyển đến nút hồ sơ của riêng họ trên phần cứng có thông số kỹ thuật thấp, bao gồm Raspberry Pi, bất cứ khi nào họ muốn.
+Đường dẫn được lưu trữ quan trọng vì hầu hết người dùng sẽ không bắt đầu bằng cách chạy máy chủ. Đường dẫn thoát cũng quan trọng không kém: người dùng có thể di chuyển đến nút hồ sơ của riêng họ trên phần cứng có thông số kỹ thuật thấp, bao gồm [Raspberry Pi](/hardware-requirements/), bất cứ khi nào họ muốn.
 
 Đó là sự khác biệt giữa sự thuận tiện và việc trao quyền kiểm soát cho nhà cung cấp.
 

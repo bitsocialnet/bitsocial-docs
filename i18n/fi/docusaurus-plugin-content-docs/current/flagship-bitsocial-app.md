@@ -62,7 +62,7 @@ Näiden ominaisuuksien pitäisi olla palveluvalintoja, ei protokollavaatimuksia.
 
 Jokaisen käyttäjän pitäisi voida osallistua täydellisenä peer-to-peer-solmuna RPC:n kautta luovuttamatta RPC-palveluntarjoajalle identiteettinsä tai profiilinsa omistajuutta.
 
-Palveluntarjoajan ylläpitämä reitti on tärkeä, koska useimmat käyttäjät eivät aloita oman palvelimen ajamisesta. Poistumisreitti on yhtä tärkeä: käyttäjän pitäisi voida siirtyä omaan profiilisolmuunsa vaatimattomalla laitteistolla, myös Raspberry Pi:llä, milloin tahansa.
+Palveluntarjoajan ylläpitämä reitti on tärkeä, koska useimmat käyttäjät eivät aloita oman palvelimen ajamisesta. Poistumisreitti on yhtä tärkeä: käyttäjän pitäisi voida siirtyä omaan profiilisolmuunsa vaatimattomalla laitteistolla, myös [Raspberry Pi](/hardware-requirements/):llä, milloin tahansa.
 
 Tämä on helppokäyttöisyyden ja säilytysvallan ero.
 

@@ -38,6 +38,8 @@ Seedit 将内容组织到类似于 Reddit 子版块的社区中。每个社区�
 1. **桌面客户端** — 使用桌面应用程序中的内置 GUI 来设置和配置您的社区。
 2. **bitsocial-cli** — 运行 CLI 工具以从命令行创建和管理社区。
 
+[托管社区的硬件要求](/hardware-requirements/)
+
 ### 默认社区列表
 
 新账户会订阅一份由确切社区组成的默认列表，该列表定义在 [bitsocialnet/lists](https://github.com/bitsocialnet/lists) 仓库的 `seedit-default-subscriptions.json` 中。目录候选者列在同一仓库的 `seedit-directories/seedit-<code>-directory.json` 文件中。要将您的社区添加到其中任一列表，请提交包含您社区详细信息的 pull request。

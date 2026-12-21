@@ -35,6 +35,8 @@ sidebar_position: 1
 
 Per crear un tauler nou, cal executar `bitsocial-cli` com a node peer-to-peer. Així el vostre tauler s'allotja de manera descentralitzada, sense dependre de cap servidor central.
 
+[Requisits de maquinari per allotjar una comunitat](/hardware-requirements/)
+
 ### Assignacions de directori
 
 Els taulers candidats de cada directori figuren en un fitxer `5chan-directories/5chan-<code>-directory.json` del repositori [bitsocialnet/lists](https://github.com/bitsocialnet/lists), i un tauler s'uneix a un directori mitjançant una pull request a aquest fitxer. A més, 5chan fa una votació per a cada directori amb [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): cada titular d'un 5chan Pass té un vot, i votar per un tauler que no és a la llista el nomina. Ara per ara les votacions es fan a la xarxa de proves Base Sepolia, on els recomptes es mostren però no reordenen la llista.

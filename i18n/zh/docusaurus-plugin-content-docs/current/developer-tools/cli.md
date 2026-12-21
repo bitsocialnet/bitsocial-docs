@@ -10,6 +10,8 @@ sidebar_position: 2
 
 它构建在共享的 Bitsocial 协议客户端层之上，[5chan](/apps/5chan/) 和 [Seedit](/apps/seedit/) 也用它来创建社区和管理节点。
 
+[托管社区的硬件要求](/hardware-requirements/)
+
 ## 安装
 
 Windows、macOS 和 Linux 均提供预编译的二进制文件。请从 GitHub 下载适合你平台的最新版本：

@@ -62,7 +62,7 @@ Disse funksjonene bør være tjenestevalg, ikke protokollkrav. En standard RPC k
 
 Hver bruker skal kunne delta som en fullverdig peer-to-peer-node gjennom RPC uten å gi RPC-leverandøren eierskap over identiteten eller profilen sin.
 
-Den vertsbaserte banen er viktig fordi de fleste brukere ikke vil starte med å kjøre en server. Utgangsveien betyr like mye: en bruker skal kunne flytte til sin egen profilnode på lavspesifisert maskinvare, inkludert en Raspberry Pi, når de vil.
+Den vertsbaserte banen er viktig fordi de fleste brukere ikke vil starte med å kjøre en server. Utgangsveien betyr like mye: en bruker skal kunne flytte til sin egen profilnode på lavspesifisert maskinvare, inkludert en [Raspberry Pi](/hardware-requirements/), når de vil.
 
 Det er forskjellen mellom bekvemmelighet og å overlate kontrollen.
 

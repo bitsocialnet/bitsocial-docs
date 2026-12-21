@@ -62,7 +62,7 @@ Queste funzionalità dovrebbero essere scelte di servizio, non requisiti del pro
 
 Ogni utente dovrebbe poter partecipare come nodo peer-to-peer completo tramite RPC senza concedere al provider RPC la proprietà della propria identità o del proprio profilo.
 
-Il percorso gestito da un provider è importante perché la maggior parte degli utenti non inizierà eseguendo un server. Il percorso di uscita è altrettanto importante: un utente dovrebbe poter passare al proprio nodo di profilo su hardware con specifiche modeste, incluso un Raspberry Pi, quando vuole.
+Il percorso gestito da un provider è importante perché la maggior parte degli utenti non inizierà eseguendo un server. Il percorso di uscita è altrettanto importante: un utente dovrebbe poter passare al proprio nodo di profilo su hardware con specifiche modeste, incluso un [Raspberry Pi](/hardware-requirements/), quando vuole.
 
 Questa è la differenza tra comodità e custodia.
 

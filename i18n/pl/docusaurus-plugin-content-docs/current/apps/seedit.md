@@ -38,6 +38,8 @@ Istnieją dwa sposoby utworzenia nowej społeczności:
 1. **Klient stacjonarny** — Użyj wbudowanego interfejsu GUI w aplikacji komputerowej, aby skonfigurować i skonfigurować swoją społeczność.
 2. **bitsocial-cli** — Uruchom narzędzie CLI, aby tworzyć społeczności i zarządzać nimi z wiersza poleceń.
 
+[Wymagania sprzętowe do prowadzenia społeczności](/hardware-requirements/)
+
 ### Domyślna lista społeczności
 
 Nowe konta subskrybują domyślną listę konkretnych społeczności zdefiniowaną w `seedit-default-subscriptions.json` w repozytorium [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Kandydaci do katalogów są wymienieni w plikach `seedit-directories/seedit-<code>-directory.json` w tym samym repozytorium. Aby dodać społeczność do którejkolwiek z tych list, prześlij żądanie ściągnięcia, podając szczegóły społeczności.

@@ -35,6 +35,8 @@ O 5chan organiza o conteúdo em boards usando o layout clássico de diretórios 
 
 Para criar um novo board, você precisa executar o `bitsocial-cli` como um nó peer-to-peer. Isso garante que seu board seja hospedado de forma descentralizada, sem depender de nenhum servidor central.
 
+[Requisitos de hardware para hospedar uma comunidade](/hardware-requirements/)
+
 ### Atribuições de diretório
 
 Os boards candidatos de cada diretório ficam listados em um arquivo `5chan-directories/5chan-<code>-directory.json` no repositório [bitsocialnet/lists](https://github.com/bitsocialnet/lists), e um board entra em um diretório por meio de um pull request para esse arquivo. O 5chan também realiza uma votação para cada diretório com [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): cada titular de um 5chan Pass tem direito a um voto, e votar em um board que não está na lista o indica como candidato. As votações rodam atualmente na testnet Base Sepolia, onde as apurações são exibidas, mas não reordenam a lista.

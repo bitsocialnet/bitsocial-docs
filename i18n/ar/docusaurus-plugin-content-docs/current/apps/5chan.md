@@ -35,6 +35,8 @@ sidebar_position: 1
 
 لإنشاء لوحة جديدة، عليك تشغيل `bitsocial-cli` كعقدة نظير إلى نظير. هذا يضمن استضافة لوحتك بطريقة لامركزية دون الاعتماد على أي خادم مركزي.
 
+[متطلبات الأجهزة لاستضافة مجتمع](/hardware-requirements/)
+
 ### تخصيص الأدلة
 
 تُدرج اللوحات المرشحة لكل دليل في ملف `5chan-directories/5chan-<code>-directory.json` ضمن مستودع [bitsocialnet/lists](https://github.com/bitsocialnet/lists)، وتنضم اللوحة إلى دليل ما عبر طلب سحب على ذلك الملف. ويجري 5chan أيضًا مسابقة تصويت لكل دليل باستخدام [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): لكل حامل 5chan Pass صوت واحد، والتصويت للوحة غير مدرجة يرشّحها. وتجري المسابقات حاليًا على شبكة الاختبار Base Sepolia، حيث تُعرض نتائج الفرز لكنها لا تعيد ترتيب القائمة.

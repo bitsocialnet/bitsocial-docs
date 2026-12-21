@@ -62,7 +62,7 @@ Aquestes funcions haurien de ser opcions de servei, no requisits del protocol. U
 
 Cada usuari hauria de poder participar com un node peer-to-peer complet mitjançant RPC sense donar al proveïdor RPC la propietat de la seva identitat o del seu perfil.
 
-La via allotjada és important perquè la majoria d'usuaris no començaran executant un servidor. La via de sortida és igual d'important: un usuari hauria de poder passar al seu propi node de perfil en maquinari modest, inclòs un Raspberry Pi, sempre que vulgui.
+La via allotjada és important perquè la majoria d'usuaris no començaran executant un servidor. La via de sortida és igual d'important: un usuari hauria de poder passar al seu propi node de perfil en maquinari modest, inclòs un [Raspberry Pi](/hardware-requirements/), sempre que vulgui.
 
 Aquesta és la diferència entre comoditat i custòdia.
 

@@ -35,6 +35,8 @@ sidebar_position: 1
 
 Để tạo một bảng mới, bạn cần chạy `bitsocial-cli` với vai trò một nút ngang hàng. Cách này bảo đảm bảng của bạn được lưu trữ theo hướng phi tập trung, không phụ thuộc vào bất kỳ máy chủ trung tâm nào.
 
+[Yêu cầu phần cứng để lưu trữ cộng đồng](/hardware-requirements/)
+
 ### Gán vị trí thư mục
 
 Các bảng ứng viên của mỗi thư mục được liệt kê trong một tệp `5chan-directories/5chan-<code>-directory.json` thuộc kho mã [bitsocialnet/lists](https://github.com/bitsocialnet/lists), và một bảng tham gia thư mục bằng một pull request vào tệp đó. 5chan cũng tổ chức một cuộc bỏ phiếu cho mỗi thư mục bằng [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): mỗi người nắm giữ 5chan Pass có một phiếu, và bỏ phiếu cho một bảng chưa có trong danh sách sẽ đề cử bảng đó. Các cuộc bỏ phiếu hiện chạy trên mạng thử nghiệm Base Sepolia, nơi kết quả được hiển thị nhưng không sắp xếp lại danh sách.

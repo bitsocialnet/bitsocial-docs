@@ -62,7 +62,7 @@ Diese Funktionen sollten wählbare Dienste und keine Protokollanforderungen sein
 
 Jeder Nutzer sollte über RPC als vollständiger Peer-to-Peer-Knoten teilnehmen können, ohne dem RPC-Anbieter das Eigentum an seiner Identität oder seinem Profil zu übertragen.
 
-Der gehostete Weg ist wichtig, weil die meisten Nutzer nicht damit beginnen werden, einen Server zu betreiben. Der Ausstieg ist ebenso wichtig: Nutzer sollten jederzeit auf einen eigenen Profilknoten mit einfacher Hardware, einschließlich eines Raspberry Pi, wechseln können.
+Der gehostete Weg ist wichtig, weil die meisten Nutzer nicht damit beginnen werden, einen Server zu betreiben. Der Ausstieg ist ebenso wichtig: Nutzer sollten jederzeit auf einen eigenen Profilknoten mit einfacher Hardware, einschließlich eines [Raspberry Pi](/hardware-requirements/), wechseln können.
 
 Das ist der Unterschied zwischen Bequemlichkeit und Verwahrung.
 

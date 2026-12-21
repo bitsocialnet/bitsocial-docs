@@ -62,7 +62,7 @@ Ces fonctionnalités devraient relever du choix des services, et non des exigenc
 
 Chaque utilisateur devrait pouvoir participer en tant que nœud peer-to-peer complet par l'intermédiaire d'un RPC sans donner au fournisseur RPC la propriété de son identité ou de son profil.
 
-La voie hébergée est importante, car la plupart des utilisateurs ne commenceront pas par exploiter un serveur. La voie de sortie l'est tout autant : un utilisateur devrait pouvoir migrer vers son propre nœud de profil sur du matériel modeste, y compris un Raspberry Pi, quand il le souhaite.
+La voie hébergée est importante, car la plupart des utilisateurs ne commenceront pas par exploiter un serveur. La voie de sortie l'est tout autant : un utilisateur devrait pouvoir migrer vers son propre nœud de profil sur du matériel modeste, y compris un [Raspberry Pi](/hardware-requirements/), quand il le souhaite.
 
 C'est la différence entre commodité et garde.
 

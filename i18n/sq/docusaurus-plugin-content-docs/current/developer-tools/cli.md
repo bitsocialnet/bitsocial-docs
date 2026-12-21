@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Është ndërtuar mbi shtresën e përbashkët të klientit të protokollit Bitsocial dhe përdoret nga [5chan](/apps/5chan/) dhe [Seedit](/apps/seedit/) për krijimin e komuniteteve dhe menaxhimin e nyjeve.
 
+[Kërkesat e pajisjeve për të pritur një komunitet](/hardware-requirements/)
+
 ## Instalimi
 
 Binarë të parandërtuar janë të disponueshëm për Windows, macOS dhe Linux. Shkarkoni versionin më të fundit për platformën tuaj nga GitHub:

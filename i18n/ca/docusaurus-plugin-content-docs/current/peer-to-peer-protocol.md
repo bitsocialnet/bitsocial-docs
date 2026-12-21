@@ -375,7 +375,7 @@ centralització, però encara tenen limitacions estructurals:
 - **Cost** — algú ha de pagar l'allotjament, i això genera pressió cap a la consolidació
 
 El plantejament peer-to-peer de Bitsocial treu el servidor completament de l'equació. Un node de
-comunitat pot funcionar en un portàtil, en una Raspberry Pi o en un VPS barat. L'operador controla la
+comunitat pot funcionar en un portàtil, en una [Raspberry Pi](/hardware-requirements/) o en un VPS barat. L'operador controla la
 política de moderació, però no pot apropiar-se de les identitats dels usuaris, perquè les identitats
 es controlen amb parells de claus i no les concedeix el servidor.
 

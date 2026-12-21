@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Paylaşılan Bitsocial protokol istemci katmanı üzerine kuruludur ve topluluk oluşturma ile düğüm yönetimi için [5chan](/apps/5chan/) ve [Seedit](/apps/seedit/) tarafından kullanılır.
 
+[Topluluk barındırmak için donanım gereksinimleri](/hardware-requirements/)
+
 ## Kurulum
 
 Windows, macOS ve Linux için önceden derlenmiş ikili dosyalar mevcuttur. Platformunuza uygun en son sürümü GitHub'dan indirin:

@@ -62,7 +62,7 @@ Tyto funkce by měly být volbou služby, ne požadavkem protokolu. Výchozí RP
 
 Každý uživatel by se měl moci prostřednictvím RPC účastnit jako plnohodnotný peer-to-peer uzel, aniž by poskytovateli RPC předal vlastnictví své identity nebo profilu.
 
-Hostovaná cesta je důležitá, protože většina uživatelů nezačne provozem vlastního serveru. Stejně důležitá je možnost odejít: uživatel by měl kdykoli moci přejít na vlastní profilový uzel na nenáročném hardwaru, včetně Raspberry Pi.
+Hostovaná cesta je důležitá, protože většina uživatelů nezačne provozem vlastního serveru. Stejně důležitá je možnost odejít: uživatel by měl kdykoli moci přejít na vlastní profilový uzel na nenáročném hardwaru, včetně [Raspberry Pi](/hardware-requirements/).
 
 To je rozdíl mezi pohodlím a úschovou.
 

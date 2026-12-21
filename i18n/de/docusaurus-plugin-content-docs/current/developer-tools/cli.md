@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Es baut auf der gemeinsamen Client-Schicht des Bitsocial-Protokolls auf und wird von [5chan](/apps/5chan/) und [Seedit](/apps/seedit/) zum Erstellen von Communities und zur Knotenverwaltung genutzt.
 
+[Hardwareanforderungen für den Betrieb einer Community](/hardware-requirements/)
+
 ## Installation
 
 Für Windows, macOS und Linux stehen vorgefertigte Binärdateien bereit. Laden Sie die neueste Version für Ihre Plattform von GitHub herunter:

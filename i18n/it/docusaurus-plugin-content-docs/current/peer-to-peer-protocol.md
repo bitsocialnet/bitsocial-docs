@@ -371,7 +371,7 @@ centralizzazione, ma hanno comunque limiti strutturali:
 - **Costo** — qualcuno deve pagare l'hosting, e questo crea una pressione verso il consolidamento
 
 L'approccio peer-to-peer di Bitsocial elimina del tutto il server dall'equazione. Un nodo di comunità
-può girare su un portatile, su un Raspberry Pi o su un VPS economico. L'operatore controlla la
+può girare su un portatile, su un [Raspberry Pi](/hardware-requirements/) o su un VPS economico. L'operatore controlla la
 politica di moderazione ma non può appropriarsi delle identità degli utenti, perché le identità sono
 controllate da coppie di chiavi, non concesse da un server.
 

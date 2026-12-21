@@ -38,6 +38,8 @@ Kétféleképpen hozhat létre új közösséget:
 1. **Asztali kliens** — Használja az asztali alkalmazás beépített grafikus felhasználói felületét a közösség beállításához és konfigurálásához.
 2. **bitsocial-cli** — Futtassa a CLI eszközt a közösségek parancssorból történő létrehozásához és kezeléséhez.
 
+[Közösség üzemeltetésének hardverkövetelményei](/hardware-requirements/)
+
 ### Alapértelmezett közösséglista
 
 Az új fiókok pontosan megadott közösségek alapértelmezett listájára iratkoznak fel, amelyet a [bitsocialnet/lists](https://github.com/bitsocialnet/lists) tároló `seedit-default-subscriptions.json` fájlja határoz meg. A címtárak jelöltjei ugyanebben a tárolóban, `seedit-directories/seedit-<code>-directory.json` fájlokban szerepelnek. Ha bármelyik listához hozzá szeretné adni a közösségét, küldjön be egy pull requestet a közösség adataival.

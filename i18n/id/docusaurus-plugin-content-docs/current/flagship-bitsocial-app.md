@@ -62,7 +62,7 @@ Fitur tersebut seharusnya menjadi pilihan layanan, bukan persyaratan protokol. R
 
 Setiap pengguna seharusnya dapat berpartisipasi sebagai node peer-to-peer penuh melalui RPC tanpa memberikan kepemilikan identitas atau profil mereka kepada penyedia RPC.
 
-Jalur yang di-host penting karena sebagian besar pengguna tidak akan memulai dengan menjalankan server. Jalur keluar sama pentingnya: pengguna seharusnya dapat berpindah ke node profil mereka sendiri pada perangkat berspesifikasi rendah, termasuk Raspberry Pi, kapan pun mereka mau.
+Jalur yang di-host penting karena sebagian besar pengguna tidak akan memulai dengan menjalankan server. Jalur keluar sama pentingnya: pengguna seharusnya dapat berpindah ke node profil mereka sendiri pada perangkat berspesifikasi rendah, termasuk [Raspberry Pi](/hardware-requirements/), kapan pun mereka mau.
 
 Itulah perbedaan antara kemudahan dan kustodi.
 

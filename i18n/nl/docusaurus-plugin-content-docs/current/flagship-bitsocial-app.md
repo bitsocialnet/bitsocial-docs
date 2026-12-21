@@ -62,7 +62,7 @@ Deze functies moeten servicekeuzes zijn, geen protocolvereisten. Een standaard-R
 
 Elke gebruiker moet via RPC kunnen deelnemen als een volledig peer-to-peer-knooppunt zonder dat de RPC-provider eigenaar wordt van zijn of haar identiteit of profiel.
 
-Het gehoste pad is van belang omdat de meeste gebruikers niet beginnen met het draaien van een server. Het uitgangspad is net zo belangrijk: een gebruiker moet naar zijn eigen profielknooppunt kunnen gaan op hardware met lage specificaties, inclusief een Raspberry Pi, wanneer hij maar wil.
+Het gehoste pad is van belang omdat de meeste gebruikers niet beginnen met het draaien van een server. Het uitgangspad is net zo belangrijk: een gebruiker moet naar zijn eigen profielknooppunt kunnen gaan op hardware met lage specificaties, inclusief een [Raspberry Pi](/hardware-requirements/), wanneer hij maar wil.
 
 Dat is het verschil tussen gemak en bewaring.
 

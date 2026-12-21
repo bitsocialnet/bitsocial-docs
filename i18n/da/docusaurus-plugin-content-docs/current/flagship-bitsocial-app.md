@@ -62,7 +62,7 @@ Funktionerne bør være servicevalg, ikke protokolkrav. En standard-RPC kan konk
 
 Hver bruger bør kunne deltage som en fuld peer-to-peer-node via RPC uden at give RPC-udbyderen ejerskab over sin identitet eller profil.
 
-Den hostede vej er vigtig, fordi de fleste brugere ikke begynder med at køre en server. Udvejen er lige så vigtig: En bruger bør kunne flytte til sin egen profilnode på beskedent hardware, herunder en Raspberry Pi, når som helst.
+Den hostede vej er vigtig, fordi de fleste brugere ikke begynder med at køre en server. Udvejen er lige så vigtig: En bruger bør kunne flytte til sin egen profilnode på beskedent hardware, herunder en [Raspberry Pi](/hardware-requirements/), når som helst.
 
 Det er forskellen mellem bekvemmelighed og forvaring.
 
