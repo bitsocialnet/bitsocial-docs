@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="315" viewBox="0 0 440 242">
+  <title>Mirage teams curate different views of one name. In Bitsocial, separate community keys control separate communities.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="240" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <path d="M220 16v210" stroke-opacity=".35"/>
+    <text x="110" y="30">Mirage</text>
+    <g transform="translate(110 0)" stroke="var(--ink)" fill="var(--face)">
+      <g transform="translate(0 65)"><circle cx="-13" cy="-4" r="6"/><circle cx="13" cy="-4" r="6"/><path d="M-23 12q0-10 10-10H13q10 0 10 10Z"/><circle cy="-10" r="7"/><path d="M-12 15Q-12 0 0 0T12 15Z"/></g>
+      <text x="0" y="107">One name</text>
+      <path d="M0 118v4q0 6-6 6h-74q-8 0-8 8v70h8m-8-49h8" fill="none"/>
+      <rect x="-80" y="139" width="170" height="36" rx="8"/>
+      <text x="5" y="163">Team A’s view</text>
+      <rect x="-80" y="188" width="170" height="36" rx="8"/>
+      <text x="5" y="212">Team B’s view</text>
+    </g>
+    <text x="330" y="30" class="accent">Bitsocial</text>
+    <g transform="translate(330 0)" stroke="var(--blue)" fill="var(--tint)">
+      <g transform="translate(0 65)"><circle cx="-10" r="9"/><path d="M0 0h20v7m-7-7v5"/></g>
+      <text x="0" y="107">Separate keys</text>
+      <path d="M0 118v4q0 6-6 6h-74q-8 0-8 8v70h8m-8-49h8" fill="none"/>
+      <rect x="-80" y="139" width="170" height="36" rx="8"/>
+      <text x="5" y="163">Community A</text>
+      <rect x="-80" y="188" width="170" height="36" rx="8"/>
+      <text x="5" y="212">Community B</text>
+    </g>
+  </g>
+</svg>

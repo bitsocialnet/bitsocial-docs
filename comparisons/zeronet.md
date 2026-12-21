@@ -36,6 +36,8 @@ for the community's node.
 
 ### Who accepts a reply
 
+![ZeroTalk peers can verify an authorized author’s file themselves. A Bitsocial reply needs the community node’s approval.](/img/diagrams/zeronet.svg)
+
 A ZeroTalk owner sets the rules in advance. Once the author has a certificate from an accepted
 issuer, neither the issuer nor the site owner has to sign each reply. Peers that have the site's
 rules can accept the author's new file directly. The owner still controls changes to the site
