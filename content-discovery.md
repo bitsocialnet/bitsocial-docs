@@ -19,6 +19,8 @@ Every community has a stable address derived from its public key. When a client 
 address, it queries lightweight HTTP routers to find peers that announced themselves as providers
 for it.
 
+![The router tells your app which peers have a copy. Your app fetches the posts from those peers.](/img/diagrams/finding-posts.svg)
+
 The routers only return provider peer addresses. They do not store posts, metadata, user lists, or a
 human-readable directory of communities. After the client receives peer addresses, it connects to
 those peers and fetches the latest community metadata plus content pointers, then fetches the actual

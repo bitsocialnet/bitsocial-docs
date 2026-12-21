@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="276" viewBox="0 0 440 212">
+  <title>How your app finds posts</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="210" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <rect x="24" y="33" width="68" height="132" rx="9" fill="var(--face)"/>
+    <path d="M24 49h68M33 41h.1m6 0h.1m6 0h.1M36 78h44m-44 9h28m-28 35h44m-44 9h28" stroke-width="3"/>
+    <path d="M36 64h35m-35 44h35" class="link" stroke-width="5"/>
+    <text x="58" y="194">Your app</text>
+    <g transform="translate(361 26)">
+      <rect y="13" width="54" height="23" rx="6" fill="var(--face)"/>
+      <path d="M8 13V0m38 13V0m-22 25h21"/>
+      <circle cx="11" cy="25" r="3" class="accent" stroke="none"/>
+    </g>
+    <text x="388" y="86">Router</text>
+    <path d="M364 158l23-38 24 38z"/>
+    <g class="link" fill="var(--tint)">
+      <circle cx="387" cy="120" r="10"/>
+      <circle cx="364" cy="158" r="10"/>
+      <circle cx="411" cy="158" r="10"/>
+    </g>
+    <text x="387" y="194">Peers</text>
+    <path d="M104 49H340" stroke-dasharray="4 5"/>
+    <path d="M340 74H104m7-7-7 7 7 7" class="link"/>
+    <path d="M104 135h236" stroke-dasharray="4 5"/>
+    <path d="M333 42l7 7-7 7m0 72 7 7-7 7"/>
+    <path d="M340 160H104m7-7-7 7 7 7" class="link"/>
+    <text x="226" y="35">Who has a copy?</text>
+    <text x="226" y="96" class="accent">Peer addresses</text>
+    <text x="226" y="124">Fetch by hash</text>
+    <text x="226" y="185" class="accent">Post data</text>
+  </g>
+</svg>

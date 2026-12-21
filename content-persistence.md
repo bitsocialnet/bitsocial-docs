@@ -47,6 +47,8 @@ The second question is about who keeps a copy, and that is the only part that is
 A community whose node goes offline is not deleted, and it is not banned. It becomes **read-only and
 revivable**:
 
+![While the community node is offline, a seeding peer can serve existing posts. New posts must wait.](/img/diagrams/offline.svg)
+
 - **Read-only.** Peers that seed the community keep serving its latest state, so people can still
   read it. Nobody can publish to it, because only the community's node accepts posts.
 - **Revivable.** The owner can start the node again at any time with the same key and data, and the

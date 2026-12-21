@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="250" viewBox="0 0 440 192">
+  <title>What changes when community B wins the directory</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="190" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <defs>
+      <g id="a">
+        <circle r="19" fill="var(--tint)" class="link"/>
+        <text y="6" class="accent">A</text>
+      </g>
+    </defs>
+    <text x="227" y="34">Before</text>
+    <text x="375" y="34">After</text>
+    <path d="M20 48h400M20 111h400" stroke-opacity=".3"/>
+    <text x="88" y="86" style="font-family:monospace">/s/funny</text>
+    <text x="88" y="146">Existing</text>
+    <text x="88" y="168">subscription</text>
+    <use href="#a" x="227" y="80"/>
+    <use href="#a" x="227" y="150"/>
+    <use href="#a" x="375" y="150"/>
+    <rect x="356" y="61" width="38" height="38" rx="7" fill="var(--face)" stroke="var(--ink)"/>
+    <text x="375" y="86">B</text>
+    <path d="M256 80h90m-7-7 7 7-7 7" stroke="var(--ink)"/>
+    <path d="M256 150h90m-7-7 7 7-7 7" class="link"/>
+  </g>
+</svg>
