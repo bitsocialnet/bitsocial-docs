@@ -21,6 +21,34 @@ Bitsocial はモデレーションフリーではありません。これは、�
 
 ![公開済みの同じ投稿 — アプリ A → 投稿を除外, アプリ B → 投稿を表示](/img/diagrams/local-moderation.svg)
 
+## コミュニティの役割と権限
+
+`community.roles` の `owner`、`admin`、`moderator` は各コミュニティ内で実際の権限を与えます。pkc-js 0.0.101 では、コミュニティノードが pubsub 経由で受け取った署名付きの公開データに次のチェックを行います。
+
+| 操作                                                                 | モデレーター | 管理者 | 所有者 |
+| -------------------------------------------------------------------- | ------------ | ------ | ------ |
+| 投稿の削除、スレッドのロック、保留中の投稿の承認などのモデレーション | 可           | 可     | 可     |
+| タイトル、説明、ルール、機能などの公開属性の編集                     | 不可         | 可     | 可     |
+| `community.roles` の変更                                             | 不可         | 不可   | 可     |
+| 旧 `address` フィールドの編集                                        | 不可         | 不可   | 可     |
+| チャレンジ設定を含む非公開の `community.settings` の編集             | 不可         | 不可   | 不可   |
+
+モデレーションには `createCommentModeration()`、コミュニティの公開情報の編集には `createCommunityEdit()` を使います。どちらも署名付きで公開され、コミュニティのチャレンジのハンドシェイクを経ます。役割だけで自動的に免除されることはありません。ノード運営者は特定の役割を除外できます。
+
+役割の確認では署名者を認証します。役割の登録には鍵から導いた著者アドレスまたはドメインを使えます。ドメインは著者が申告した名前と一致し、署名鍵に解決される必要があります。アドレスを名乗るだけでは権限を得られません。
+
+### 公開された役割とホスティングの管理
+
+非公開の `community.settings` は、ホストするノード上の `community.edit()` で、ローカルまたは特権 RPC 経由で編集します。実際のチャレンジ設定もここに含まれます。公開される `community.challenges` は設定済みチャレンジを説明するだけです。`owner` のアカウントでも pubsub で非公開設定の変更を公開できません。
+
+`owner` に登録されても、コミュニティの秘密鍵やホストするノードへのアクセス権は得られません。コミュニティの起動、停止、削除もノード管理の操作です。ノード運営者のローカル編集権限は、選択したアカウントの `community.roles` の登録とは独立しています。鍵の管理モデルは[アイデンティティとコミュニティの所有権](./identity-and-ownership.md)を参照してください。
+
+所有者限定の規則はフィールドごとに適用され、破壊的になり得るすべての編集を対象にはしません。0.0.101 の明示的なチェックは `roles` と旧 `address` が対象で、新しい公開フィールド `name` は対象外です。識別に関するすべての属性が所有者限定とは限りません。
+
+### 実装と経緯
+
+[pkc-js の権限チェック](https://github.com/pkcprotocol/pkc-js/blob/d7bf2e0a8fd5f26e1d4ead27bbccea0085ea5873/src/runtime/node/community/local-community/publication-validation.ts#L490-L542)と[コミュニティ編集テスト](https://github.com/pkcprotocol/pkc-js/blob/d7bf2e0a8fd5f26e1d4ead27bbccea0085ea5873/test/node-and-browser/publications/community-edit/community.edit.publication.test.ts#L105-L265)がこの範囲を定めます。Rinse12 は [2024 年 12 月のテスト](https://github.com/pkcprotocol/pkc-js/commit/4cb3008ee8215e37bafec9717bf616b08d085d8f)で既に 3 つの役割を区別し、[課題 #39](https://github.com/pkcprotocol/pkc-js/issues/39#issuecomment-2681874445) でリモート編集が実装済みだと確認しました。
+
 ## Bitsocial が回避するもの
 
 Bitsocial は、1 つの企業が管理するおなじみのプラットフォームの難所を回避します。

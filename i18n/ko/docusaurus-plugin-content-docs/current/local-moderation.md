@@ -21,6 +21,34 @@ Bitsocial에도 모더레이션은 있습니다. 프로토콜 수준의 최고 �
 
 ![공개된 게시물 하나 — 앱 A → 게시물 걸러짐, 앱 B → 게시물 표시](/img/diagrams/local-moderation.svg)
 
+## 커뮤니티 역할과 권한
+
+`community.roles`의 `owner`, `admin`, `moderator` 값은 한 커뮤니티 안에서 실제 권한을 부여합니다. pkc-js 0.0.101에서는 커뮤니티 노드가 pubsub으로 받은 서명된 발행물에 다음 검사를 적용합니다.
+
+| 작업                                                       | 운영진 | 관리자 | 소유자 |
+| ---------------------------------------------------------- | ------ | ------ | ------ |
+| 게시물 삭제, 스레드 잠금, 대기 중인 글 승인 등 콘텐츠 관리 | 가능   | 가능   | 가능   |
+| 제목, 설명, 규칙, 기능 등 공개 속성 편집                   | 불가   | 가능   | 가능   |
+| `community.roles` 변경                                     | 불가   | 불가   | 가능   |
+| 기존 `address` 필드 편집                                   | 불가   | 불가   | 가능   |
+| 챌린지 구성을 포함한 비공개 `community.settings` 편집      | 불가   | 불가   | 불가   |
+
+콘텐츠 관리에는 `createCommentModeration()`을, 커뮤니티 공개 정보 편집에는 `createCommunityEdit()`을 씁니다. 둘 다 서명된 발행물로 커뮤니티의 챌린지 핸드셰이크를 거칩니다. 역할이 있다고 자동으로 챌린지를 건너뛰지는 않습니다. 노드 운영자는 특정 역할을 예외로 설정할 수 있습니다.
+
+역할 검사에서는 발행물의 서명자를 인증합니다. 역할 항목에는 키에서 파생한 작성자 주소나 도메인을 쓸 수 있습니다. 도메인은 작성자가 밝힌 이름과 일치하고 서명 키로 확인되어야 합니다. 주소를 주장하는 것만으로는 권한을 얻지 못합니다.
+
+### 공개 역할과 호스팅 제어
+
+비공개 `community.settings`는 호스팅 노드에서 로컬로 또는 권한 있는 RPC로 `community.edit()`을 호출해 편집합니다. 실제 챌린지 구성도 여기에 포함됩니다. 공개 `community.challenges` 레코드는 설정된 챌린지만 설명합니다. `owner` 역할을 가진 계정도 pubsub으로 비공개 설정 변경을 발행할 수 없습니다.
+
+`owner` 항목만으로 커뮤니티 개인 키나 호스팅 노드 접근 권한을 얻지는 못합니다. 호스팅한 커뮤니티의 시작, 중지, 삭제도 노드 관리 작업입니다. 노드 운영자의 로컬 편집 권한은 선택한 계정의 `community.roles` 항목과 별개입니다. 키 제어 방식은 [신원과 커뮤니티 소유권](./identity-and-ownership.md)을 참고하세요.
+
+소유자 전용 규칙은 필드별로 적용됩니다. 손상을 일으킬 수 있는 모든 편집이 대상은 아닙니다. 0.0.101은 `roles`와 기존 `address`를 명시적으로 검사하지만 새 공개 필드 `name`은 검사하지 않습니다. 모든 신원 관련 속성이 소유자 전용이라고 보장할 수 없습니다.
+
+### 구현과 이력
+
+[pkc-js 권한 검사](https://github.com/pkcprotocol/pkc-js/blob/d7bf2e0a8fd5f26e1d4ead27bbccea0085ea5873/src/runtime/node/community/local-community/publication-validation.ts#L490-L542)와 [커뮤니티 편집 테스트](https://github.com/pkcprotocol/pkc-js/blob/d7bf2e0a8fd5f26e1d4ead27bbccea0085ea5873/test/node-and-browser/publications/community-edit/community.edit.publication.test.ts#L105-L265)가 이 범위를 정합니다. Rinse12는 [2024년 12월 테스트](https://github.com/pkcprotocol/pkc-js/commit/4cb3008ee8215e37bafec9717bf616b08d085d8f)에서 이미 세 역할을 구분했고 [이슈 #39](https://github.com/pkcprotocol/pkc-js/issues/39#issuecomment-2681874445)에서 커뮤니티 원격 편집이 구현됐다고 확인했습니다.
+
 ## Bitsocial이 피하는 것
 
 Bitsocial은 한 회사가 통제하는 친숙한 플랫폼 관문을 피합니다:
