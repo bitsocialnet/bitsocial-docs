@@ -370,6 +370,31 @@ test("a query typed before Pagefind arrives keeps its text and focus", async (t)
   assert.deepEqual(page.destroyed, page.mounted);
 });
 
+test("leaving search lets Pagefind cancel a pending lookup before destroying the widget", async (t) => {
+  const page = searchPage(t);
+  const client = await loadDocsClient();
+  const search = mountSearchBox(client);
+  page.loadScript(page.scripts()[0]);
+  await settle();
+
+  let pending = true;
+  const clear = {
+    click() {
+      // Pagefind 1.4 cancels its debounce when the input change flushes.
+      queueMicrotask(() => {
+        if (!page.destroyed.length) pending = false;
+      });
+    },
+  };
+  page.mounted[0].querySelector = (selector) =>
+    selector === ".pagefind-ui__search-clear" ? clear : { value: "bitsocial community" };
+
+  search.unmount();
+  await settle();
+  assert.equal(pending, false);
+  assert.deepEqual(page.destroyed, page.mounted);
+});
+
 test("the live dev server never tries to execute its HTML fallback as Pagefind", async (t) => {
   const page = searchPage(t);
   const previous = process.env.NODE_ENV;

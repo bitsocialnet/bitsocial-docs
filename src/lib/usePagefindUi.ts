@@ -65,7 +65,8 @@ export function usePagefindUi({
   const [status, setStatus] = useState<PagefindStatus>(isDevServer ? "error" : "loading");
 
   useEffect(() => {
-    if (isDevServer) {
+    const container = containerRef.current;
+    if (isDevServer || !container) {
       return;
     }
 
@@ -79,13 +80,13 @@ export function usePagefindUi({
     }
 
     const mountSearch = (PagefindUI: PagefindConstructor) => {
-      if (cancelled || !containerRef.current) {
+      if (cancelled) {
         return;
       }
 
       const pending = pendingInputRef.current;
       ui = new PagefindUI({
-        element: containerRef.current,
+        element: container,
         bundlePath,
         resetStyles: false,
         debounceTimeoutMs: 100,
@@ -96,7 +97,7 @@ export function usePagefindUi({
         ui.triggerSearch(pending.value);
       }
       if (pending && document.activeElement === pending) {
-        containerRef.current.querySelector("input")?.focus({ preventScroll: true });
+        container.querySelector("input")?.focus({ preventScroll: true });
       }
       setStatus("ready");
     };
@@ -110,7 +111,14 @@ export function usePagefindUi({
       });
     return () => {
       cancelled = true;
-      ui?.destroy();
+      if (ui && container.querySelector("input")?.value) {
+        // Pagefind 1.4 clears its debounce on the next input update. Destroying
+        // the index first leaves the pending lookup polling for it indefinitely.
+        container.querySelector<HTMLButtonElement>(".pagefind-ui__search-clear")?.click();
+        queueMicrotask(() => ui?.destroy());
+      } else {
+        ui?.destroy();
+      }
     };
   }, [bundlePath, containerRef, pendingInputRef, scriptUrl, styleUrl, uiOptions]);
 
