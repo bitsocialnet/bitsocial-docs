@@ -33,7 +33,10 @@ const config: Config = {
   tagline: "Protocol notes, roadmap, and contributor playbooks",
   favicon: "favicon.ico",
   future: {
-    v4: true,
+    v4: {
+      removeLegacyPostBuildHeadAttribute: true,
+      useCssCascadeLayers: true,
+    },
   },
   customFields: {
     docsPreviewMode,
