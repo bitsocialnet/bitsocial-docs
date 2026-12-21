@@ -677,5 +677,29 @@
   "docs.home.contributor.body.suffix": {
     "message": "are preserved and published here for transparency. They are primarily contributor-facing, but they now live inside the docs UI like the public-facing pages do.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Developer client",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Inspect a post alongside its raw data and see which communities supply the feed.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Experimental",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Find open-weight models and compare runs of the same file on different hardware.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Early preview",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Watch videos from creator-owned channels and switch sources when a host goes offline.",
+    "description": "Body for the WeTube card on the docs home page."
   }
 }

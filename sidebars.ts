@@ -60,7 +60,7 @@ const sidebars: SidebarsConfig = {
       type: "category",
       label: "Apps",
       className: "docs-nav-apps",
-      items: ["apps/5chan", "apps/seedit"],
+      items: ["apps/5chan", "apps/seedit", "apps/bitbones", "apps/modelswarm", "apps/wetube"],
     },
     {
       type: "category",

@@ -143,6 +143,48 @@ const appCards = [
       "Apps card description for Seedit.",
     ),
   },
+  {
+    to: "/apps/bitbones/",
+    eyebrow: tr(
+      "docs.home.apps.card.bitbones.eyebrow",
+      "Developer client",
+      "Eyebrow for the bitbones card on the docs home page.",
+    ),
+    title: "bitbones",
+    body: tr(
+      "docs.home.apps.card.bitbones.body",
+      "Inspect a post alongside its raw data and see which communities supply the feed.",
+      "Body for the bitbones card on the docs home page.",
+    ),
+  },
+  {
+    to: "/apps/modelswarm/",
+    eyebrow: tr(
+      "docs.home.apps.card.modelswarm.eyebrow",
+      "Experimental",
+      "Eyebrow for the ModelSwarm card on the docs home page.",
+    ),
+    title: "ModelSwarm",
+    body: tr(
+      "docs.home.apps.card.modelswarm.body",
+      "Find open-weight models and compare runs of the same file on different hardware.",
+      "Body for the ModelSwarm card on the docs home page.",
+    ),
+  },
+  {
+    to: "/apps/wetube/",
+    eyebrow: tr(
+      "docs.home.apps.card.wetube.eyebrow",
+      "Early preview",
+      "Eyebrow for the WeTube card on the docs home page.",
+    ),
+    title: "WeTube",
+    body: tr(
+      "docs.home.apps.card.wetube.body",
+      "Watch videos from creator-owned channels and switch sources when a host goes offline.",
+      "Body for the WeTube card on the docs home page.",
+    ),
+  },
 ] as const;
 
 const developerToolCards = [
