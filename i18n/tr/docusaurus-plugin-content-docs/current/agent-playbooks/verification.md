@@ -5,7 +5,7 @@ Kontrolleri değişen davranışa ve geriye kalan belirsizliğe göre seçin. Ay
 | Değişiklik                                                                  | Uygun kontroller                                                                                                               |
 | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | Yalnızca düzyazı/yorumlar/biçimlendirme                                     | Diff, başvurular, ilgili üreteçler; uygulama derlemesi gerekmez                                                                |
-| Yapay zekâ iş akışı kaynakları/yapılandırması                               | `yarn ai-workflow:sync`, `yarn ai-workflow:check`, `yarn ai-workflow:test`; bağlam değiştiyse LLM dizinlerini yeniden üretin   |
+| Yapay zekâ iş akışı kaynakları/yapılandırması                               | `yarn ai-workflow:sync`, `yarn ai-workflow:check`, `yarn ai-workflow:test`                                                     |
 | Yalıtılmış yardımcı veya betik                                              | Etkilenen koda yönelik odaklı çağrı/fixture'lar ve sözdizimi ya da tip/lint kontrolleri                                        |
 | Paylaşılan çalışma zamanı, bağımlılık, derleme veya entegrasyon değişikliği | Etkilenen alana odaklı kontroller ve aşağıdaki ilgili derleme/tip/lint kontrolleri                                             |
 | Yalnızca CSS/tema/yerleşim                                                  | Seçilen tarayıcılarda etkilenen rotalar/görüntü alanları/temalar; içe aktarmalar, varlıklar veya CSS işleme değiştiyse derleme |
@@ -13,9 +13,10 @@ Kontrolleri değişen davranışa ve geriye kalan belirsizliğe göre seçin. Ay
 
 ## Proje kontrolleri
 
-- `yarn build:verify` etkilenen çalışma alanını seçer. Kapsam biliniyorsa `yarn build:about`, `yarn build:chain`, `yarn build:stats-monitor` veya `yarn docs:build:verify` kullanın.
-- `yarn build` bilinçli olarak, tüm belge yerel ayarları dâhil olmak üzere about/belge üretim derlemesinin tamamını çalıştırır. Bunu sürüm genelinde doğrulama için ya da bu kapsamı gerektiren değişikliklerde kullanın.
+- `yarn build:verify` — İngilizce site ve Pagefind dizini
+- `yarn build` — Tema, çeviri veya derleme ayarları değiştiğinde Pagefind dahil tüm diller için tam Vercel derlemesi
 - `yarn lint`, `yarn typecheck` ve `yarn format:check` deponun mevcut kapılarını kapsar; dar kapsamlı bir betik düzenlemesinde önce o betiğe odaklı sözdizimi/fixture/biçim kontrollerini kullanın.
+- Betik ve istemci durumu testleri — `node --test scripts/__tests__/*.node-test.mjs`
 - Manifest/kilit dosyası değişiklikleri `corepack yarn install`, `yarn deps:check-pinned` ve `yarn deps:check-hardened` gerektirir. `yarn knip`, bağımlılıklar/içe aktarmalar için tavsiye niteliğindedir.
 - Belge çevirisi kontrolleri [translations.md](translations.md) içinde yer alır; odaklı bir belge değişikliği için toplu çeviri yazıcısını çalıştırmayın.
 
@@ -29,10 +30,13 @@ Performans çalışmalarında aynı akışı eşdeğer görüntü alanı, içeri
 
 ## Nihai kanıt
 
-Ağır doğrulamanın sahibi tek bir ajandır. Etkin iş yüklerini inceleyin; kurulumları, derlemeleri/tam test paketlerini, Doctor'ı, Android/Electron işlerini ve tarayıcı profillemesini sırayla çalıştırın. Komutları/sonuçları ve belirli sınırlamaları raporlayın; eksik veri veya atlanan bir motor başarılı sonuç sayılmaz. Araç fixture'ları biçimleri ve mekaniği doğrular; uçtan uca uygulama keşfini veya modelin karar kalitesini doğrulamaz.
+Ağır doğrulamanın sahibi tek bir ajandır. Etkin iş yüklerini inceleyin; kurulumları, derlemeleri/tam test paketlerini, Doctor'ı ve tarayıcı profillemesini sırayla çalıştırın. Komutları/sonuçları ve belirli sınırlamaları raporlayın; eksik veri veya atlanan bir motor başarılı sonuç sayılmaz. Araç fixture'ları biçimleri ve mekaniği doğrular; uçtan uca uygulama keşfini veya modelin karar kalitesini doğrulamaz.
 
 ## Otomatik React kontrolleri
 
-`yarn agent:verify`, seçilen derlemeleri ve ardından `yarn doctor:check` ile `yarn perf:check` komutlarını çalıştırır. `perf:check` toplayıcı uyumluluğunu ve kasıtlı gerileme öz testini içerir; bu yüzden ne CI ne de ajan doğrulama yolu ayrı bir `perf:test` geçişine ihtiyaç duyar. Sabitlenmiş tarayıcı araçlarını bir kez `yarn perf:install` ile kurun (Linux CI'da `--with-deps`). İlgili tam geçişten sonraki odaklı yeniden çalıştırmalar için hedef/senaryo filtrelerini kullanın. Senaryo bütçeleri `scripts/react-perf/config.mjs` içinde açıkça tanımlıdır; gerekçeli bir taban çizgisi değişikliğini düşünmeden önce kanıtları koruyun ve gerilemeyi düzeltin. Sıradan üretim derlemeleri Bippy'yi içermez; resmî React profilleme enstrümantasyonunu ayrı `build:profile:*` komutları sağlar.
+`yarn agent:verify`, seçilen derlemeleri ve ardından `yarn doctor:check` ile `yarn perf:check` komutlarını çalıştırır. `perf:check` toplayıcı uyumluluğunu ve kasıtlı gerileme öz testini içerir; bu yüzden ne CI ne de ajan doğrulama yolu ayrı bir `perf:test` geçişine ihtiyaç duyar. Profilleme ve Chromium testleri sistemdeki güncel Chrome’u korumalı alanda kullanır. CI profillemeden önce kararlı sürümü günceller.
 
-About sitesinin `apps-search` senaryosu, her karakterden sonra URL ve girdi alanındaki değerin uygulanmasını bekler, ardından sonraki karakteri yazar. Başarılı sonucu bu uygulanmış sorgu dizisini kapsar, hızlı yazma sırasındaki tepkiselliği kapsamaz. Karakter kaybını veya girdi tepkiselliğini değerlendirirken ayrı bir hızlı girdi yeniden üretimi kullanın.
+- `yarn perf:install` — Chrome kurulumunu denetle
+- `yarn perf:install --force` — Sistem genelinde kur veya güncelle
+
+İlgili tam geçişten sonraki odaklı yeniden çalıştırmalar için hedef/senaryo filtrelerini kullanın. Senaryo bütçeleri `scripts/react-perf/config.mjs` içinde açıkça tanımlıdır; gerekçeli bir taban çizgisi değişikliğini düşünmeden önce kanıtları koruyun ve gerilemeyi düzeltin. Sıradan üretim derlemeleri Bippy'yi içermez; resmî React profilleme enstrümantasyonunu ayrı `build:profile` komutları sağlar.

@@ -5,7 +5,7 @@ Choisissez les vérifications en fonction du comportement modifié et de l'incer
 | Changement                                                              | Vérifications appropriées                                                                                                            |
 | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
 | Prose/commentaires/formatage uniquement                                 | Diff, références, générateurs concernés ; pas de build de l'application                                                              |
-| Sources/configuration du workflow IA                                    | `yarn ai-workflow:sync`, `yarn ai-workflow:check`, `yarn ai-workflow:test` ; régénérer les index LLM quand le contexte a changé      |
+| Sources/configuration du workflow IA                                    | `yarn ai-workflow:sync`, `yarn ai-workflow:check`, `yarn ai-workflow:test`                                                           |
 | Utilitaire ou script isolé                                              | Invocation/fixtures ciblées et vérifications de syntaxe ou de types/lint pour le code concerné                                       |
 | Changement de runtime partagé, de dépendance, de build ou d'intégration | Vérifications ciblées sur ce qui est touché, plus les vérifications de build/types/lint pertinentes ci-dessous                       |
 | CSS/thème/mise en page uniquement                                       | Routes/viewports/thèmes concernés dans les navigateurs choisis ; build quand les imports, les assets ou le traitement CSS ont changé |
@@ -13,9 +13,10 @@ Choisissez les vérifications en fonction du comportement modifié et de l'incer
 
 ## Vérifications du projet
 
-- `yarn build:verify` sélectionne l'espace de travail concerné. Pour un périmètre connu, utilisez `yarn build:about`, `yarn build:chain`, `yarn build:stats-monitor` ou `yarn docs:build:verify`.
-- `yarn build` exécute volontairement le build de production complet du site about et de la documentation, toutes les locales de la documentation comprises. Utilisez-le pour une validation à l'échelle d'une release ou pour des changements qui justifient ce périmètre.
+- `yarn build:verify` — Site anglais et index Pagefind
+- `yarn build` — Compilation complète de Vercel dans toutes les langues avec Pagefind en cas de modification du thème, des traductions ou de la configuration de compilation
 - `yarn lint`, `yarn typecheck` et `yarn format:check` couvrent les barrières existantes du dépôt ; pour une modification ciblée d'un script, commencez par ses propres vérifications de syntaxe/fixtures/format.
+- Tests des scripts et de l’état du client — `node --test scripts/__tests__/*.node-test.mjs`
 - Les changements de manifeste/lockfile exigent `corepack yarn install`, `yarn deps:check-pinned` et `yarn deps:check-hardened`. `yarn knip` est consultatif pour les dépendances/imports.
 - Les vérifications des traductions de la documentation se trouvent dans [translations.md](translations.md) ; ne lancez pas l'outil d'écriture de traductions en masse pour un changement ciblé de la documentation.
 
@@ -29,10 +30,13 @@ Pour un travail sur les performances, comparez le même parcours avec un viewpor
 
 ## Preuves finales
 
-Un seul agent prend en charge la vérification lourde. Inspectez les charges de travail actives et sérialisez les installations, les builds/suites complètes, Doctor, le travail Android/Electron et le profilage navigateur. Indiquez les commandes et leurs résultats ainsi que les limites précises ; des données manquantes ou un moteur ignoré ne constituent pas un résultat réussi. Les fixtures d'outillage vérifient les formats et les mécanismes, pas la découverte de bout en bout dans l'application ni la qualité des décisions du modèle.
+Un seul agent prend en charge la vérification lourde. Inspectez les charges de travail actives et sérialisez les installations, les builds/suites complètes, Doctor et le profilage navigateur. Indiquez les commandes et leurs résultats ainsi que les limites précises ; des données manquantes ou un moteur ignoré ne constituent pas un résultat réussi. Les fixtures d'outillage vérifient les formats et les mécanismes, pas la découverte de bout en bout dans l'application ni la qualité des décisions du modèle.
 
 ## Vérifications React automatiques
 
-`yarn agent:verify` exécute les builds sélectionnés, puis `yarn doctor:check` et `yarn perf:check`. `perf:check` inclut l'auto-test de compatibilité du collecteur et de régression délibérée, si bien que ni la CI ni le chemin de vérification de l'agent n'ont besoin d'une passe `perf:test` distincte. Installez une seule fois l'outillage navigateur épinglé avec `yarn perf:install` (`--with-deps` en CI Linux). Utilisez des filtres de cible/scénario pour les relances ciblées après la passe complète pertinente. Les budgets des scénarios sont explicites dans `scripts/react-perf/config.mjs` ; conservez les preuves et corrigez une régression avant d'envisager un changement de ligne de base justifié. Les builds de production ordinaires omettent Bippy ; des commandes `build:profile:*` distinctes fournissent l'instrumentation officielle de profilage React.
+`yarn agent:verify` exécute les builds sélectionnés, puis `yarn doctor:check` et `yarn perf:check`. `perf:check` inclut l'auto-test de compatibilité du collecteur et de régression délibérée, si bien que ni la CI ni le chemin de vérification de l'agent n'ont besoin d'une passe `perf:test` distincte. Le profilage et les tests Chromium utilisent la version à jour de Chrome du système en bac à sable. La CI actualise Chrome stable avant le profilage.
 
-Le scénario `apps-search` du site about attend, après chaque caractère, que la valeur de l'URL et du champ de saisie soit appliquée avant de taper le suivant. Son résultat positif couvre cette séquence de requêtes appliquées, pas la réactivité lors d'une frappe rapide. Utilisez une reproduction distincte avec saisie rapide pour évaluer la perte de caractères ou la réactivité de la saisie.
+- `yarn perf:install` — Vérifier la présence de Chrome
+- `yarn perf:install --force` — Installer ou mettre à jour Chrome pour tout le système
+
+Utilisez des filtres de cible/scénario pour les relances ciblées après la passe complète pertinente. Les budgets des scénarios sont explicites dans `scripts/react-perf/config.mjs` ; conservez les preuves et corrigez une régression avant d'envisager un changement de ligne de base justifié. Les builds de production ordinaires omettent Bippy ; des commandes `build:profile` distinctes fournissent l'instrumentation officielle de profilage React.

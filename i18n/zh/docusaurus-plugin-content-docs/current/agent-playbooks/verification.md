@@ -2,20 +2,21 @@
 
 根据变更的行为和剩余的不确定性来选择检查。对于同一最终状态，可以复用已经成功的证据；在相关编辑或失败之后要重新运行。CI、发布或用户明确提出的要求依然适用。
 
-| 变更                             | 合适的检查                                                                                                    |
-| -------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| 仅涉及文字/注释/格式             | diff、引用、相关生成器；不需要构建应用                                                                        |
-| AI 工作流源文件/配置             | `yarn ai-workflow:sync`、`yarn ai-workflow:check`、`yarn ai-workflow:test`；上下文发生变化时重新生成 LLM 索引 |
-| 独立的辅助工具或脚本             | 有针对性的调用/fixture，以及针对受影响代码的语法或类型/lint 检查                                              |
-| 共享运行时、依赖、构建、集成变更 | 有针对性的受影响检查，加上下文列出的相关构建/类型/lint 检查                                                   |
-| 仅涉及 CSS/主题/布局             | 在选定浏览器中检查受影响的路由/视口/主题；导入、资源或 CSS 处理发生变化时进行构建                             |
-| React 状态/副作用/性能           | 受影响的行为以及适用的 React 指南；当诊断能解答某个具体疑虑时运行 Doctor                                      |
+| 变更                             | 合适的检查                                                                        |
+| -------------------------------- | --------------------------------------------------------------------------------- |
+| 仅涉及文字/注释/格式             | diff、引用、相关生成器；不需要构建应用                                            |
+| AI 工作流源文件/配置             | `yarn ai-workflow:sync`, `yarn ai-workflow:check`, `yarn ai-workflow:test`        |
+| 独立的辅助工具或脚本             | 有针对性的调用/fixture，以及针对受影响代码的语法或类型/lint 检查                  |
+| 共享运行时、依赖、构建、集成变更 | 有针对性的受影响检查，加上下文列出的相关构建/类型/lint 检查                       |
+| 仅涉及 CSS/主题/布局             | 在选定浏览器中检查受影响的路由/视口/主题；导入、资源或 CSS 处理发生变化时进行构建 |
+| React 状态/副作用/性能           | 受影响的行为以及适用的 React 指南；当诊断能解答某个具体疑虑时运行 Doctor          |
 
 ## 项目检查
 
-- `yarn build:verify` 会选择受影响的工作区。范围已知时，使用 `yarn build:about`、`yarn build:chain`、`yarn build:stats-monitor` 或 `yarn docs:build:verify`。
-- `yarn build` 有意运行完整的 about/docs 生产构建，包括所有文档语言。在需要覆盖整个发布范围的验证，或改动确实需要这一范围时使用它。
+- `yarn build:verify` — 英文网站和 Pagefind 索引
+- `yarn build` — 主题、翻译或构建配置变更时使用的 Vercel 全语言生产构建，含 Pagefind 索引
 - `yarn lint`、`yarn typecheck` 和 `yarn format:check` 覆盖仓库现有的关卡；对于范围很窄的脚本编辑，先使用针对它的语法/fixture/格式检查。
+- 脚本和客户端状态测试 — `node --test scripts/__tests__/*.node-test.mjs`
 - 清单/锁文件变更需要运行 `corepack yarn install`、`yarn deps:check-pinned` 和 `yarn deps:check-hardened`。`yarn knip` 对依赖/导入仅作参考。
 - 文档翻译检查见 [translations.md](translations.md)；做有针对性的文档改动时，不要运行批量翻译写入器。
 
@@ -29,10 +30,13 @@
 
 ## 最终证据
 
-由一个代理负责重量级验证。检查当前活动的工作负载，并把安装、构建/完整测试套件、Doctor、Android/Electron 工作以及浏览器性能分析串行进行。报告运行过的命令/结果以及具体的局限；缺失的数据或被跳过的引擎不算通过。工具的 fixture 验证的是格式和机制，而不是端到端的应用发现或模型决策质量。
+由一个代理负责重量级验证。检查当前活动的工作负载，并把安装、构建/完整测试套件、Doctor以及浏览器性能分析串行进行。报告运行过的命令/结果以及具体的局限；缺失的数据或被跳过的引擎不算通过。工具的 fixture 验证的是格式和机制，而不是端到端的应用发现或模型决策质量。
 
 ## 自动 React 检查
 
-`yarn agent:verify` 会先运行选定的构建，然后运行 `yarn doctor:check` 和 `yarn perf:check`。`perf:check` 包含采集器兼容性和故意回归的自检，因此无论是 CI 还是代理验证路径，都不需要单独再跑一遍 `perf:test`。用 `yarn perf:install` 一次性安装固定版本的浏览器工具（在 Linux CI 中加上 `--with-deps`）。在完整的相关检查跑过一遍之后，使用目标/场景过滤器做有针对性的重跑。场景预算在 `scripts/react-perf/config.mjs` 中明确设定；在考虑有理有据地调整基线之前，先保留证据并修复回归。普通生产构建不包含 Bippy；单独的 `build:profile:*` 命令提供官方的 React 性能分析插桩。
+`yarn agent:verify` 会先运行选定的构建，然后运行 `yarn doctor:check` 和 `yarn perf:check`。`perf:check` 包含采集器兼容性和故意回归的自检，因此无论是 CI 还是代理验证路径，都不需要单独再跑一遍 `perf:test`。 性能分析和 Chromium 测试在沙盒中使用系统中已更新的 Chrome。CI 会在分析前更新 Chrome 稳定版。
 
-about 站点的 `apps-search` 场景按已提交的、逐字符的 URL/输入值控制节奏。它的通过结果只覆盖这一已提交的查询序列，并不代表快速输入时的响应能力。评估字符丢失或输入响应能力时，请使用单独的快速输入复现。
+- `yarn perf:install` — 检查是否已安装 Chrome
+- `yarn perf:install --force` — 在整个系统中安装或更新
+
+在完整的相关检查跑过一遍之后，使用目标/场景过滤器做有针对性的重跑。场景预算在 `scripts/react-perf/config.mjs` 中明确设定；在考虑有理有据地调整基线之前，先保留证据并修复回归。普通生产构建不包含 Bippy；单独的 `build:profile` 命令提供官方的 React 性能分析插桩。

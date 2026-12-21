@@ -5,7 +5,7 @@ Pilih pemeriksaan berdasarkan perilaku yang berubah dan ketidakpastian yang ters
 | Perubahan                                               | Pemeriksaan yang sesuai                                                                                                        |
 | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | Hanya prosa/komentar/pemformatan                        | Diff, referensi, generator yang relevan; tanpa build aplikasi                                                                  |
-| Sumber/konfigurasi alur kerja AI                        | `yarn ai-workflow:sync`, `yarn ai-workflow:check`, `yarn ai-workflow:test`; regenerasi indeks LLM ketika konteksnya berubah    |
+| Sumber/konfigurasi alur kerja AI                        | `yarn ai-workflow:sync`, `yarn ai-workflow:check`, `yarn ai-workflow:test`                                                     |
 | Helper atau skrip yang terisolasi                       | Pemanggilan/fixture yang terfokus serta pemeriksaan sintaks atau tipe/lint untuk kode yang terdampak                           |
 | Perubahan runtime bersama, dependensi, build, integrasi | Pemeriksaan terfokus pada bagian yang terdampak ditambah pemeriksaan build/tipe/lint yang relevan di bawah ini                 |
 | Hanya CSS/tema/tata letak                               | Rute/viewport/tema yang terdampak di browser terpilih; build ketika impor, aset, atau pemrosesan CSS berubah                   |
@@ -13,9 +13,10 @@ Pilih pemeriksaan berdasarkan perilaku yang berubah dan ketidakpastian yang ters
 
 ## Pemeriksaan proyek
 
-- `yarn build:verify` memilih workspace yang terdampak. Untuk cakupan yang sudah diketahui, gunakan `yarn build:about`, `yarn build:chain`, `yarn build:stats-monitor`, atau `yarn docs:build:verify`.
-- `yarn build` memang sengaja menjalankan build produksi about/docs secara penuh, termasuk semua locale dokumentasi. Gunakan untuk validasi tingkat rilis atau perubahan yang memang membutuhkan cakupan sebesar itu.
+- `yarn build:verify` — Situs bahasa Inggris dan indeks Pagefind
+- `yarn build` — Build Vercel lengkap untuk semua bahasa beserta Pagefind saat tema, terjemahan, atau konfigurasi build berubah
 - `yarn lint`, `yarn typecheck`, dan `yarn format:check` mencakup gerbang repositori yang sudah ada; untuk suntingan skrip yang sempit, jalankan dulu pemeriksaan sintaks/fixture/format yang terfokus pada skrip itu.
+- Pengujian skrip dan status klien — `node --test scripts/__tests__/*.node-test.mjs`
 - Perubahan manifest/lock mewajibkan `corepack yarn install`, `yarn deps:check-pinned`, dan `yarn deps:check-hardened`. `yarn knip` hanya bersifat penasihat untuk dependensi/impor.
 - Pemeriksaan terjemahan dokumentasi ada di [translations.md](translations.md); jangan jalankan penulis terjemahan massal untuk perubahan dokumentasi yang terfokus.
 
@@ -29,10 +30,13 @@ Untuk pekerjaan performa, bandingkan alur yang sama dengan viewport, konten, pen
 
 ## Bukti akhir
 
-Satu agen memegang verifikasi berat. Periksa beban kerja yang sedang aktif dan jalankan secara berurutan instalasi, build/rangkaian uji lengkap, Doctor, pekerjaan Android/Electron, dan profiling browser. Laporkan perintah/hasil serta keterbatasan yang spesifik; data yang hilang atau engine yang dilewati bukanlah hasil lulus. Fixture perkakas memverifikasi format dan mekanisme, bukan penemuan oleh aplikasi secara end-to-end atau kualitas keputusan model.
+Satu agen memegang verifikasi berat. Periksa beban kerja yang sedang aktif dan jalankan secara berurutan instalasi, build/rangkaian uji lengkap, Doctor, dan profiling browser. Laporkan perintah/hasil serta keterbatasan yang spesifik; data yang hilang atau engine yang dilewati bukanlah hasil lulus. Fixture perkakas memverifikasi format dan mekanisme, bukan penemuan oleh aplikasi secara end-to-end atau kualitas keputusan model.
 
 ## Pemeriksaan React otomatis
 
-`yarn agent:verify` menjalankan build yang dipilih, diikuti `yarn doctor:check` dan `yarn perf:check`. `perf:check` mencakup selftest kompatibilitas kolektor dan regresi yang disengaja, sehingga baik CI maupun jalur verifikasi agen tidak memerlukan putaran `perf:test` terpisah. Pasang perkakas browser yang dipatok sekali saja dengan `yarn perf:install` (`--with-deps` di CI Linux). Gunakan filter target/skenario untuk menjalankan ulang secara terfokus setelah putaran lengkap yang relevan. Anggaran skenario dinyatakan secara eksplisit di `scripts/react-perf/config.mjs`; simpan buktinya dan perbaiki regresi sebelum mempertimbangkan perubahan baseline yang beralasan. Build produksi biasa tidak menyertakan Bippy; perintah `build:profile:*` yang terpisah menyediakan instrumentasi profiling React resmi.
+`yarn agent:verify` menjalankan build yang dipilih, diikuti `yarn doctor:check` dan `yarn perf:check`. `perf:check` mencakup selftest kompatibilitas kolektor dan regresi yang disengaja, sehingga baik CI maupun jalur verifikasi agen tidak memerlukan putaran `perf:test` terpisah. Pembuatan profil dan pengujian Chromium memakai Chrome sistem terkini dalam sandbox. CI memperbarui Chrome stabil sebelum membuat profil.
 
-Skenario `apps-search` di about diberi tempo oleh nilai URL/input yang di-commit untuk setiap karakter. Hasil lulusnya mencakup urutan kueri yang di-commit itu, bukan responsivitas saat mengetik cepat. Gunakan reproduksi input cepat yang terpisah ketika menilai karakter yang hilang atau responsivitas input.
+- `yarn perf:install` — Periksa keberadaan Chrome
+- `yarn perf:install --force` — Instal atau perbarui untuk seluruh sistem
+
+Gunakan filter target/skenario untuk menjalankan ulang secara terfokus setelah putaran lengkap yang relevan. Anggaran skenario dinyatakan secara eksplisit di `scripts/react-perf/config.mjs`; simpan buktinya dan perbaiki regresi sebelum mempertimbangkan perubahan baseline yang beralasan. Build produksi biasa tidak menyertakan Bippy; perintah `build:profile` yang terpisah menyediakan instrumentasi profiling React resmi.

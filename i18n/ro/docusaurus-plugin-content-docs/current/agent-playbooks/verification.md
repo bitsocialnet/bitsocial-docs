@@ -2,20 +2,21 @@
 
 Alegeți verificările în funcție de comportamentul modificat și de incertitudinea care rămâne. Refolosiți dovezile reușite pentru aceeași stare finală; rulați din nou după editări relevante sau după eșecuri. Cerințele explicite de CI, de release sau ale utilizatorului se aplică în continuare.
 
-| Modificare                                                      | Verificări potrivite                                                                                                              |
-| --------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Doar text, comentarii sau formatare                             | Diff, referințe, generatoare relevante; fără build al aplicației                                                                  |
-| Surse/configurație ale fluxului de lucru AI                     | `yarn ai-workflow:sync`, `yarn ai-workflow:check`, `yarn ai-workflow:test`; regenerați indexurile LLM când s-a schimbat contextul |
-| Helper sau script izolat                                        | Invocare/fixture-uri țintite și verificări de sintaxă sau de tipuri/lint pentru codul afectat                                     |
-| Modificare de runtime partajat, dependențe, build sau integrare | Verificări țintite pe zonele afectate, plus verificările relevante de build/tipuri/lint de mai jos                                |
-| Doar CSS/temă/layout                                            | Rutele/viewporturile/temele afectate în browserele selectate; build când s-au schimbat importurile, resursele sau procesarea CSS  |
-| Stare/efecte/performanță React                                  | Comportamentul afectat și îndrumările React aplicabile; Doctor când diagnosticele lui lămuresc o problemă concretă                |
+| Modificare                                                      | Verificări potrivite                                                                                                             |
+| --------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Doar text, comentarii sau formatare                             | Diff, referințe, generatoare relevante; fără build al aplicației                                                                 |
+| Surse/configurație ale fluxului de lucru AI                     | `yarn ai-workflow:sync`, `yarn ai-workflow:check`, `yarn ai-workflow:test`                                                       |
+| Helper sau script izolat                                        | Invocare/fixture-uri țintite și verificări de sintaxă sau de tipuri/lint pentru codul afectat                                    |
+| Modificare de runtime partajat, dependențe, build sau integrare | Verificări țintite pe zonele afectate, plus verificările relevante de build/tipuri/lint de mai jos                               |
+| Doar CSS/temă/layout                                            | Rutele/viewporturile/temele afectate în browserele selectate; build când s-au schimbat importurile, resursele sau procesarea CSS |
+| Stare/efecte/performanță React                                  | Comportamentul afectat și îndrumările React aplicabile; Doctor când diagnosticele lui lămuresc o problemă concretă               |
 
 ## Verificări de proiect
 
-- `yarn build:verify` selectează workspace-ul afectat. Pentru un domeniu cunoscut, folosiți `yarn build:about`, `yarn build:chain`, `yarn build:stats-monitor` sau `yarn docs:build:verify`.
-- `yarn build` rulează intenționat build-ul complet de producție pentru about și documentație, inclusiv toate localele documentației. Folosiți-l pentru validarea la nivelul întregului release sau pentru modificări care justifică acest domeniu.
+- `yarn build:verify` — Site în engleză și index Pagefind
+- `yarn build` — Compilarea completă Vercel în toate limbile cu Pagefind pentru modificări ale temei, traducerilor sau configurației de compilare
 - `yarn lint`, `yarn typecheck` și `yarn format:check` acoperă barierele de verificare existente ale depozitului; pentru o editare restrânsă a unui script, folosiți mai întâi verificările lui țintite de sintaxă, fixture-uri și formatare.
+- Teste pentru scripturi și starea clientului — `node --test scripts/__tests__/*.node-test.mjs`
 - Modificările de manifest sau de lockfile necesită `corepack yarn install`, `yarn deps:check-pinned` și `yarn deps:check-hardened`. `yarn knip` are rol consultativ pentru dependențe și importuri.
 - Verificările traducerilor documentației sunt descrise în [translations.md](translations.md); nu rulați scriptul de scriere în masă a traducerilor pentru o modificare punctuală a documentației.
 
@@ -29,10 +30,13 @@ Pentru lucrul la performanță, comparați același flux cu viewport, conținut,
 
 ## Dovezi finale
 
-Un singur agent se ocupă de verificarea grea. Inspectați sarcinile active și serializați instalările, build-urile și suitele complete, Doctor, lucrul pe Android/Electron și profilarea în browser. Raportați comenzile și rezultatele lor, precum și limitările concrete; datele lipsă sau un motor omis nu reprezintă un rezultat reușit. Fixture-urile instrumentelor verifică formatele și mecanica, nu descoperirea end-to-end în aplicație sau calitatea deciziilor modelului.
+Un singur agent se ocupă de verificarea grea. Inspectați sarcinile active și serializați instalările, build-urile și suitele complete, Doctor și profilarea în browser. Raportați comenzile și rezultatele lor, precum și limitările concrete; datele lipsă sau un motor omis nu reprezintă un rezultat reușit. Fixture-urile instrumentelor verifică formatele și mecanica, nu descoperirea end-to-end în aplicație sau calitatea deciziilor modelului.
 
 ## Verificări React automate
 
-`yarn agent:verify` rulează build-urile selectate, urmate de `yarn doctor:check` și `yarn perf:check`. `perf:check` include autotestul de compatibilitate a colectorului și de regresie deliberată, așa că nici CI, nici calea de verificare a agentului nu au nevoie de o trecere separată `perf:test`. Instalați o singură dată instrumentele de browser fixate cu `yarn perf:install` (`--with-deps` în CI pe Linux). Folosiți filtre de țintă sau de scenariu pentru rulările repetate țintite, după trecerea completă relevantă. Bugetele scenariilor sunt explicite în `scripts/react-perf/config.mjs`; păstrați dovezile și remediați o regresie înainte de a lua în calcul o modificare justificată a liniei de bază. Build-urile obișnuite de producție omit Bippy; comenzile separate `build:profile:*` furnizează instrumentarea oficială de profilare React.
+`yarn agent:verify` rulează build-urile selectate, urmate de `yarn doctor:check` și `yarn perf:check`. `perf:check` include autotestul de compatibilitate a colectorului și de regresie deliberată, așa că nici CI, nici calea de verificare a agentului nu au nevoie de o trecere separată `perf:test`. Profilarea și testele Chromium folosesc versiunea actualizată de Chrome din sistem într-un mediu izolat. CI actualizează versiunea stabilă înainte de profilare.
 
-Scenariul `apps-search` din about își stabilește ritmul așteptând, după fiecare caracter, ca valoarea URL-ului și a câmpului de intrare să fie aplicată. Rezultatul lui reușit acoperă acea secvență de interogări aplicate, nu reactivitatea la tastarea rapidă. Folosiți o reproducere separată, cu introducere rapidă, atunci când evaluați pierderea de caractere sau reactivitatea la introducere.
+- `yarn perf:install` — Verificarea prezenței Chrome
+- `yarn perf:install --force` — Instalare sau actualizare în întregul sistem
+
+Folosiți filtre de țintă sau de scenariu pentru rulările repetate țintite, după trecerea completă relevantă. Bugetele scenariilor sunt explicite în `scripts/react-perf/config.mjs`; păstrați dovezile și remediați o regresie înainte de a lua în calcul o modificare justificată a liniei de bază. Build-urile obișnuite de producție omit Bippy; comenzile separate `build:profile` furnizează instrumentarea oficială de profilare React.
