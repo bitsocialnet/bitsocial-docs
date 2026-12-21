@@ -36,6 +36,8 @@ while WebSocket gives a direct and reliable transport. Callers that specifically
 WebTransport can override the gater through
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![A browser tab runs a Helia peer. It dials a reachable peer over secure WebSockets and can exchange posts and pubsub messages.](/img/diagrams/browser-p2p.svg)
+
 The practical consequence is that a browser peer connects to nodes exposing a WSS endpoint, which
 means those nodes need a domain and a CA-signed certificate. Peers behind consumer connections
 without one are reached indirectly rather than dialed from the tab.

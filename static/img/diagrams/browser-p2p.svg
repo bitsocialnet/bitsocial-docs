@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="273" viewBox="0 0 440 210">
+  <title>A browser tab runs a Helia peer. It dials a reachable peer over secure WebSockets and can exchange posts and pubsub messages.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="208" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <rect x="16" y="24" width="144" height="122" rx="10" fill="var(--face)"/>
+    <path d="M16 51h144M28 38h.1m7 0h.1m7 0h.1" stroke-width="3"/>
+    <text x="88" y="81">Web app</text>
+    <rect x="27" y="95" width="122" height="38" rx="6" class="link" fill="var(--tint)"/>
+    <text x="88" y="120" class="accent">Helia peer</text>
+    <path d="M172 91h140m-7-7 7 7-7 7M312 115H172m7-7-7 7 7 7" class="link"/>
+    <text x="242" y="47">Secure</text>
+    <text x="242" y="70">WebSocket</text>
+    <text x="88" y="181">Browser tab</text>
+    <text x="372" y="181">WSS peer</text>
+    <g stroke="var(--blue)" fill="var(--tint)" transform="translate(372 101) scale(1.65)"><rect x="-21" y="-15" width="42" height="13" rx="4"/><rect x="-21" y="2" width="42" height="13" rx="4"/><path d="M-14-9h.2m0 17h.2M-5-9H13M-5 8H13"/></g>
+  </g>
+</svg>
