@@ -1069,7 +1069,7 @@ main[class*="docMainContainer"] > .container {
 
 .docs-home__hero::before {
   inset: 0;
-  background: url("/img/polygon-mesh.svg") center / 64rem auto;
+  background: url("/img/polygon-mesh.svg") center / max(64rem, 100%) auto no-repeat;
   mask-image: linear-gradient(90deg, transparent 30%, black 85%);
 }
 
