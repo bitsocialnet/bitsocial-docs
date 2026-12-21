@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="285" viewBox="0 0 440 219">
+  <title>Bitsocial defines posts and communities above libp2p. Reticulum handles networking for apps built on it.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="217" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <text x="220" y="29">Application layer</text>
+    <rect x="20" y="44" width="192" height="46" rx="8" fill="var(--tint)" class="link"/>
+    <text x="116" y="73" class="accent">Bitsocial</text>
+    <rect x="228" y="44" width="192" height="46" rx="8" fill="var(--face)"/>
+    <text x="324" y="73">Other apps</text>
+    <path d="M116 90v33M324 90v33"/>
+    <rect x="20" y="123" width="192" height="46" rx="8" fill="var(--face)"/>
+    <text x="116" y="152">IPFS / libp2p</text>
+    <rect x="228" y="123" width="192" height="46" rx="8" fill="var(--tint)" class="link"/>
+    <text x="324" y="152" class="accent">Reticulum</text>
+    <text x="220" y="199">Networking layer</text>
+  </g>
+</svg>

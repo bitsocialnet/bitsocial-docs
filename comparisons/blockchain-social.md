@@ -10,6 +10,8 @@ around them become transactions that validators order and store. Bitsocial uses 
 social media does not need a global order for every post, so Bitsocial skips consensus, gas and
 staking. See [Peer-to-Peer Protocol](/peer-to-peer-protocol/) for that reasoning.
 
+![A blockchain orders writes from multiple communities together. Bitsocial communities accept posts independently.](/img/diagrams/blockchain-social.svg)
+
 ## What they have in common
 
 - **Someone pays for every write.** Lens charges gas, which apps can sponsor; DeSo charges a fee on
