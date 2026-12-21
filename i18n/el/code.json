@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "διατηρούνται και δημοσιεύονται εδώ για λόγους διαφάνειας. Αντιμετωπίζουν κατά κύριο λόγο τους συνεισφέροντες, αλλά πλέον ζουν μέσα στη διεπαφή χρήστη των εγγράφων, όπως κάνουν οι δημόσιες σελίδες.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Εφαρμογή για προγραμματιστές",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Δες μια ανάρτηση δίπλα στα ανεπεξέργαστα δεδομένα της και μάθε ποιες κοινότητες τροφοδοτούν τη ροή.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Πειραματικό",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Βρες μοντέλα με ανοιχτά βάρη και σύγκρινε εκτελέσεις του ίδιου αρχείου σε διαφορετικό εξοπλισμό.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Πρώτη προεπισκόπηση",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Δες βίντεο σε κανάλια που ανήκουν στους δημιουργούς τους και άλλαξε πηγή όταν ένας διακομιστής βγει εκτός σύνδεσης.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Διαθεσιμότητα",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Κράτησε τις σελίδες των κοινοτήτων προσβάσιμες όταν λίγοι αναγνώστες συνδέονται από υπολογιστή.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Αναζήτηση",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Δημιούργησε αρχείο με δυνατότητα αναζήτησης για τις κοινότητες που θα επιλέξεις.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Αρχείο πινάκων",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Αναζήτησε αρχειοθετημένα νήματα και απαντήσεις του 5chan ανά πίνακα ή λέξη-κλειδί.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Αρχείο κοινοτήτων",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Αναζήτησε δημόσιες αναρτήσεις και σχόλια του Seedit, ακόμα και συζητήσεις που έχουν φύγει από την ενεργή ροή.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

@@ -131,5 +131,9 @@
   "Peers verify": ["পিয়ার যাচাই করে", 136],
   "Signed reply": "স্বাক্ষরিত উত্তর",
   "Node verifies": "নোড যাচাই করে",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "প্রথম প্রকাশে সর্বোচ্চ মেমরি ব্যবহার — ৬২,২৯৮টি মন্তব্য (Node.js 1.66 GB, Kubo 210 MB), ১০,২০,৭১৯টি মন্তব্য (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "প্রথম প্রকাশে সর্বোচ্চ মেমরি ব্যবহার — ৬২,২৯৮টি মন্তব্য (Node.js 1.66 GB, Kubo 210 MB), ১০,২০,৭১৯টি মন্তব্য (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "পাবলিক সিডার",
+  "Owner’s node": "মালিকের নোড",
+  "Crawler": "ক্রলার",
+  "Search API": "সার্চ API"
 }

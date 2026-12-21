@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "зберігаються та публікуються тут для прозорості. Вони в основному призначені для учасників, але тепер вони живуть в інтерфейсі документів, як і загальнодоступні сторінки.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Клієнт для розробників",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Переглядайте допис поруч із його необробленими даними й дізнавайтеся, з яких спільнот формується стрічка.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Експериментальний проєкт",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Знаходьте моделі з відкритими вагами й порівнюйте запуски того самого файлу на різному обладнанні.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Рання тестова версія",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Дивіться відео на каналах, які належать їхнім авторам, і перемикайте джерела, якщо хост стає недоступним.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Доступність",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Підтримуйте доступність сторінок спільнот, навіть коли в мережі мало читачів із комп’ютерів.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Пошук",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Створіть архів вибраних спільнот із можливістю пошуку.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Архів дощок",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Шукайте архівні гілки й відповіді 5chan за дошкою або ключовим словом.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Архів спільнот",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Шукайте публічні дописи й коментарі Seedit, зокрема в обговореннях, які вже зникли з активної стрічки.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

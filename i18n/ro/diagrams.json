@@ -131,5 +131,9 @@
   "Peers verify": ["Nodurile verifică", 136],
   "Signed reply": ["Răspuns semnat", 136],
   "Node verifies": "Nodul verifică",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Vârf de memorie la prima publicare — 62.298 de comentarii (Node.js 1.66 GB, Kubo 210 MB), 1.020.719 comentarii (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Vârf de memorie la prima publicare — 62.298 de comentarii (Node.js 1.66 GB, Kubo 210 MB), 1.020.719 comentarii (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "Seeder public",
+  "Owner’s node": "Nodul titularului",
+  "Crawler": "Robot",
+  "Search API": ["API de căutare", 122]
 }

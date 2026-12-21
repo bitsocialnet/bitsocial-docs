@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "ruhen dhe publikohen këtu për transparencë. Ata janë kryesisht përballë kontribuesve, por tani jetojnë brenda ndërfaqes së përdoruesit të dokumenteve, siç bëjnë faqet me publikun.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Klient për zhvillues",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Shih një postim krahas të dhënave të papërpunuara dhe zbulo cilat komunitete furnizojnë prurjen.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Eksperimental",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Gjej modele me pesha të hapura dhe krahaso ekzekutimet e të njëjtit skedar në pajisje të ndryshme.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Version paraprak",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Shih video nga kanale që u përkasin krijuesve dhe ndërro burim kur një server del jashtë linje.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Disponueshmëria",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Mbaji faqet e komuniteteve të arritshme kur pak lexues janë në linjë nga kompjuteri.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Kërkim",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Ndërto një arkiv të kërkueshëm të komuniteteve që zgjedh.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Arkivi i tabelave",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Kërko diskutime dhe përgjigje të arkivuara të 5chan sipas tabelës ose fjalës kyçe.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Arkivi i komuniteteve",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Kërko postime dhe komente publike në Seedit, përfshirë diskutimet që nuk janë më në prurjen aktive.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

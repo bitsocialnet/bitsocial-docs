@@ -131,5 +131,9 @@
   "Peers verify": ["Suri ng mga peer", 136],
   "Signed reply": ["Nilagdaang sagot", 136],
   "Node verifies": "Suri ng node",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Pinakamataas na RAM sa unang pag-post — 62,298 komento (Node.js 1.66 GB, Kubo 210 MB), 1,020,719 komento (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Pinakamataas na RAM sa unang pag-post — 62,298 komento (Node.js 1.66 GB, Kubo 210 MB), 1,020,719 komento (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "Pampublikong seeder",
+  "Owner’s node": "Node ng may-ari",
+  "Crawler": "Crawler",
+  "Search API": ["API sa paghahanap", 122]
 }

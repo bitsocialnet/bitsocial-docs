@@ -131,5 +131,9 @@
   "Peers verify": ["Έλεγχος κόμβων", 136],
   "Signed reply": ["Ενυπ. απάντηση", 136],
   "Node verifies": ["Έλεγχος κόμβου", 136],
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Μέγιστη μνήμη στην πρώτη δημοσίευση — 62.298 σχόλια (Node.js 1.66 GB, Kubo 210 MB), 1.020.719 σχόλια (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Μέγιστη μνήμη στην πρώτη δημοσίευση — 62.298 σχόλια (Node.js 1.66 GB, Kubo 210 MB), 1.020.719 σχόλια (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "Δημόσιος seeder",
+  "Owner’s node": "Κόμβος κατόχου",
+  "Crawler": "Ρομπότ",
+  "Search API": ["API αναζήτησης", 122]
 }

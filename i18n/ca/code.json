@@ -669,5 +669,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "es conserven i es publiquen aquí per a la transparència. Principalment estan orientats als col·laboradors, però ara viuen dins de la interfície d'usuari de documents com ho fan les pàgines públiques.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Client per a desenvolupadors",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Examina una publicació al costat de les dades en brut i mira quines comunitats alimenten el canal.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Experimental",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Troba models de pesos oberts i compara execucions del mateix fitxer en maquinari diferent.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Primera vista prèvia",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Mira vídeos de canals propietat dels creadors i canvia de font si un servidor es desconnecta.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Disponibilitat",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Mantén les pàgines de les comunitats accessibles quan hi hagi pocs lectors connectats des de l’escriptori.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Cerca",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Crea un arxiu amb cercador de les comunitats que triïs.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Arxiu de taulers",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Cerca fils i respostes arxivats de 5chan per tauler o paraula clau.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Arxiu de comunitats",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Cerca publicacions i comentaris públics de Seedit, incloses les converses que han sortit del canal actiu.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

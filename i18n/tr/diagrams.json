@@ -131,5 +131,9 @@
   "Peers verify": "Eşler doğrular",
   "Signed reply": "İmzalı yanıt",
   "Node verifies": ["Düğüm doğrular", 136],
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "İlk yayında en yüksek bellek kullanımı — 62.298 yorum (Node.js 1.66 GB, Kubo 210 MB), 1.020.719 yorum (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "İlk yayında en yüksek bellek kullanımı — 62.298 yorum (Node.js 1.66 GB, Kubo 210 MB), 1.020.719 yorum (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "Açık paylaşım düğümü",
+  "Owner’s node": "Sahibin düğümü",
+  "Crawler": "Tarayıcı bot",
+  "Search API": "Arama API’si"
 }

@@ -26,20 +26,16 @@ Sau đó, mạng lưới nên mở rộng sang phần đuôi dài:
 
 Một số ứng dụng trong đó có thể là mã nguồn mở. Một số có thể là ứng dụng khách tập trung. Một số có thể do Bitsocial Forge dựng nên, và nhiều ứng dụng nên do các nhà phát triển độc lập dựng nên.
 
-## Ý tưởng đang nghiên cứu
+## Dự án và nghiên cứu
 
-Một số ý tưởng này đã có kho mã ở giai đoạn ý tưởng. Chưa có gì trong đó được xây dựng. Mỗi kho tập
-hợp thiết kế và các câu hỏi còn bỏ ngỏ để nhà phát triển và nhà tài trợ có thể tiếp nhận.
+Một số dự án đã có bản xem trước hoạt động được. Số khác vẫn là đề xuất thiết kế.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): một giải pháp thay thế YouTube, nơi mỗi kênh là
-  một cộng đồng thuộc sở hữu của người tạo ra nó.
+- [WeTube](/apps/wetube/) — Bản xem trước ứng dụng video có kênh do nhà sáng tạo sở hữu và nhiều nguồn phát.
+- [ModelSwarm](/apps/modelswarm/) — Danh mục mô hình thử nghiệm có suy luận cục bộ và các bản phát hành đã ký.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): nghiên cứu và kiến trúc cho một giải
   pháp thay thế GitHub xây dựng trên Bitsocial.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): một bách khoa toàn thư không thuộc về
   ai, nơi các nhóm biên tập xuất bản những phiên bản cạnh tranh nhau và người đọc tự chọn.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): một giải pháp thay thế Hugging Face, nơi
-  một bầy peer chia sẻ các mô hình AI trọng số mở và mọi tệp đều được kiểm tra với bản phát hành đã
-  ký của nhà phát hành.
 
 ### Đã cân nhắc và gác lại
 

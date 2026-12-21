@@ -131,5 +131,9 @@
   "Peers verify": "పీర్ల ధ్రువీకరణ",
   "Signed reply": ["సంతకంతో జవాబు", 136],
   "Node verifies": "నోడ్ ధ్రువీకరణ",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "తొలి ప్రచురణలో గరిష్ఠ మెమరీ వాడకం — 62,298 కామెంట్లు (Node.js 1.66 GB, Kubo 210 MB), 10,20,719 కామెంట్లు (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "తొలి ప్రచురణలో గరిష్ఠ మెమరీ వాడకం — 62,298 కామెంట్లు (Node.js 1.66 GB, Kubo 210 MB), 10,20,719 కామెంట్లు (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "పబ్లిక్ సీడర్",
+  "Owner’s node": "యజమాని నోడ్",
+  "Crawler": "క్రాలర్",
+  "Search API": "శోధన API"
 }

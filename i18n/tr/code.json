@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "şeffaflık amacıyla burada saklanır ve yayınlanır. Bunlar öncelikle katkıda bulunanlara yöneliktir, ancak artık herkese açık sayfalar gibi dokümanların kullanıcı arayüzünde yaşıyorlar.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Geliştirici istemcisi",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Bir gönderiyi ham verileriyle yan yana inceleyin ve akışı hangi toplulukların beslediğini görün.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Deneysel",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Ağırlıkları açık modelleri bulun ve aynı dosyanın farklı donanımlardaki çalışma sonuçlarını karşılaştırın.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Erken önizleme",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "İçerik üreticilerinin kendi kanallarındaki videoları izleyin ve sunucu çevrimdışı kalırsa kaynağı değiştirin.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Erişilebilirlik",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Masaüstünden bağlanan az sayıda okur olduğunda bile topluluk sayfalarını erişilebilir tutun.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Arama",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Seçtiğiniz topluluklar için aranabilir bir arşiv oluşturun.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Pano arşivi",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Arşivlenmiş 5chan başlıklarını ve yanıtlarını panoya veya anahtar sözcüğe göre arayın.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Topluluk arşivi",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Etkin akıştan düşen tartışmalar dahil, Seedit’teki herkese açık gönderileri ve yorumları arayın.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

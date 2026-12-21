@@ -131,5 +131,9 @@
   "Peers verify": "עמיתים מאמתים",
   "Signed reply": "תגובה חתומה",
   "Node verifies": "הצומת מאמת",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "שיא צריכת הזיכרון בפרסום הראשון — 62,298 תגובות (Node.js 1.66 GB, Kubo 210 MB), 1,020,719 תגובות (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "שיא צריכת הזיכרון בפרסום הראשון — 62,298 תגובות (Node.js 1.66 GB, Kubo 210 MB), 1,020,719 תגובות (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "מפיץ ציבורי",
+  "Owner’s node": "צומת הבעלים",
+  "Crawler": "סורק",
+  "Search API": "API לחיפוש"
 }

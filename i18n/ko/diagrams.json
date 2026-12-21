@@ -131,5 +131,9 @@
   "Peers verify": "피어가 검증",
   "Signed reply": "서명된 답글",
   "Node verifies": "노드가 검증",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "첫 게시 시 최대 메모리 사용량 — 댓글 62,298개 (Node.js 1.66 GB, Kubo 210 MB), 댓글 1,020,719개 (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "첫 게시 시 최대 메모리 사용량 — 댓글 62,298개 (Node.js 1.66 GB, Kubo 210 MB), 댓글 1,020,719개 (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "공개 시더",
+  "Owner’s node": "소유자 노드",
+  "Crawler": "크롤러",
+  "Search API": "검색 API"
 }

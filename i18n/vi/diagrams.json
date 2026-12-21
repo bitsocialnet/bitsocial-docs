@@ -131,5 +131,9 @@
   "Peers verify": ["Các nút xác minh", 136],
   "Signed reply": "Phản hồi đã ký",
   "Node verifies": "Nút xác minh",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Bộ nhớ đỉnh khi đăng lần đầu — 62.298 bình luận (Node.js 1.66 GB, Kubo 210 MB), 1.020.719 bình luận (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Bộ nhớ đỉnh khi đăng lần đầu — 62.298 bình luận (Node.js 1.66 GB, Kubo 210 MB), 1.020.719 bình luận (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "Nút chia sẻ công cộng",
+  "Owner’s node": "Nút chủ sở hữu",
+  "Crawler": ["Trình thu thập", 108],
+  "Search API": "API tìm kiếm"
 }

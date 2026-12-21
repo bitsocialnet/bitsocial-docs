@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "er bevart og publisert her for åpenhet. De er først og fremst rettet mot bidragsytere, men de lever nå inne i dokumentbrukergrensesnittet som de offentlige sidene gjør.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Utviklerklient",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Se et innlegg ved siden av rådataene og finn ut hvilke fellesskap som leverer innhold til strømmen.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Eksperimentell",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Finn modeller med åpne vekter og sammenlign kjøringer av samme fil på ulik maskinvare.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Tidlig prøveversjon",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Se videoer fra kanaler som skaperne selv eier, og bytt kilde hvis en vert kobles fra.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Tilgjengelighet",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Hold fellesskapssidene tilgjengelige selv når få lesere er på nett fra en datamaskin.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Søk",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Bygg et søkbart arkiv over fellesskapene du velger.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Tavlearkiv",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Søk i arkiverte tråder og svar fra 5chan etter tavle eller nøkkelord.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Fellesskapsarkiv",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Søk i offentlige innlegg og kommentarer på Seedit, også i diskusjoner som ikke lenger vises i den aktive strømmen.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

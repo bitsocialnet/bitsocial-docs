@@ -131,5 +131,9 @@
   "Peers verify": ["Les pairs vérifient", 136],
   "Signed reply": ["Réponse signée", 136],
   "Node verifies": "Le nœud vérifie",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Pic mémoire à la première publication — 62 298 commentaires (Node.js 1.66 GB, Kubo 210 MB), 1 020 719 commentaires (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Pic mémoire à la première publication — 62 298 commentaires (Node.js 1.66 GB, Kubo 210 MB), 1 020 719 commentaires (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "Seeder public",
+  "Owner’s node": ["Nœud du propriétaire", 184],
+  "Crawler": "Robot",
+  "Search API": ["API de recherche", 122]
 }

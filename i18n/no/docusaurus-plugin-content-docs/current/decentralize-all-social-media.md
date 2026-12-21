@@ -30,20 +30,16 @@ Deretter bør nettverket utvide seg inn i den lange halen:
 Noen av disse appene kan ha åpen kildekode. Noen kan være sentraliserte klienter. Noen kan bygges av
 Bitsocial Forge, og mange bør bygges av uavhengige utviklere.
 
-## Idéer under utforskning
+## Prosjekter og forskning
 
-Noen av disse idéene har allerede repositorier på idéstadiet. Ingenting i dem er bygget ennå. Hvert
-av dem samler designet og de åpne spørsmålene, slik at utviklere og finansiører kan ta dem videre.
+Noen prosjekter har allerede fungerende prøveversjoner. Andre er fortsatt designforslag.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): et YouTube-alternativ der hver kanal er et
-  fellesskap som eies av skaperen.
+- [WeTube](/apps/wetube/) — En prøveversjon for video med kanaler eid av skaperne og flere avspillingskilder.
+- [ModelSwarm](/apps/modelswarm/) — En eksperimentell modellkatalog med lokal inferens og signerte utgivelser.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): research og arkitektur for et
   GitHub-alternativ bygget på Bitsocial.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): et leksikon som ingen eier, der
   redaksjonelle grupper publiserer konkurrerende versjoner og leserne velger.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): et Hugging Face-alternativ der en sverm
-  av peers deler AI-modeller med åpne vekter, og hver fil kontrolleres mot utgiverens signerte
-  utgivelse.
 
 ### Vurdert og lagt til side
 

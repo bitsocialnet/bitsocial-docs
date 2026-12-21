@@ -131,5 +131,9 @@
   "Peers verify": "الأقران يتحقّقون",
   "Signed reply": "ردّ موقّع",
   "Node verifies": "العقدة تتحقّق",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "ذروة استهلاك الذاكرة عند أول نشر — 62,298 تعليقًا (Node.js 1.66 GB, Kubo 210 MB), 1,020,719 تعليقًا (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "ذروة استهلاك الذاكرة عند أول نشر — 62,298 تعليقًا (Node.js 1.66 GB, Kubo 210 MB), 1,020,719 تعليقًا (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "موزّع عام",
+  "Owner’s node": "عقدة المالك",
+  "Crawler": "الزاحف",
+  "Search API": "واجهة البحث"
 }

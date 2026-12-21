@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "säilytetään ja julkaistaan täällä avoimuuden vuoksi. Ne ovat ensisijaisesti tekijöille suunnattuja, mutta nyt ne elävät dokumenttien käyttöliittymässä kuten julkiset sivut.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Kehittäjäasiakas",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Tarkastele julkaisua ja sen raakadataa rinnakkain ja katso, mistä yhteisöistä syöte koostuu.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Kokeellinen",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Etsi malleja, joiden painot ovat avoimia, ja vertaile saman tiedoston ajoja eri laitteistoilla.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Varhainen esiversio",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Katso videoita tekijöiden omistamilta kanavilta ja vaihda lähdettä, jos palvelin poistuu verkosta.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Saatavuus",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Pidä yhteisösivut saatavilla, vaikka vain harva työpöytäsovelluksen käyttäjä olisi verkossa.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Haku",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Luo valitsemistasi yhteisöistä haettava arkisto.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Lauta-arkisto",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Hae arkistoituja 5chanin ketjuja ja vastauksia laudan tai avainsanan perusteella.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Yhteisöarkisto",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Hae julkisia Seedit-julkaisuja ja kommentteja myös keskusteluista, jotka ovat poistuneet aktiivisesta syötteestä.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

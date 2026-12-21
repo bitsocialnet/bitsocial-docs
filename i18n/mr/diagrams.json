@@ -131,5 +131,9 @@
   "Peers verify": "पीअर पडताळतात",
   "Signed reply": "स्वाक्षरीयुक्त उत्तर",
   "Node verifies": "नोड पडताळतो",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "पहिल्या प्रकाशनावेळी कमाल मेमरी वापर — ६२,२९८ टिप्पण्या (Node.js 1.66 GB, Kubo 210 MB), १०,२०,७१९ टिप्पण्या (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "पहिल्या प्रकाशनावेळी कमाल मेमरी वापर — ६२,२९८ टिप्पण्या (Node.js 1.66 GB, Kubo 210 MB), १०,२०,७१९ टिप्पण्या (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "सार्वजनिक सीडर",
+  "Owner’s node": "मालकाचा नोड",
+  "Crawler": "क्रॉलर",
+  "Search API": "शोध API"
 }

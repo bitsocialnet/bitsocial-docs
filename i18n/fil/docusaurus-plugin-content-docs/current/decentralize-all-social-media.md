@@ -32,22 +32,17 @@ Ang ilan sa mga app na ito ay maaaring open source. Ang ilan ay maaaring sentral
 ilan ay maaaring buuin ng Bitsocial Forge, at marami ang dapat buuin ng mga independiyenteng
 developer.
 
-## Mga ideyang sinasaliksik
+## Mga proyekto at pananaliksik
 
-May mga repository na sa yugto ng ideya ang ilan sa mga ideyang ito. Wala pang nabubuo sa mga ito.
-Tinitipon ng bawat isa ang disenyo at ang mga bukas na tanong para maituloy ito ng mga developer at
-tagapondo.
+May mga proyekto nang may gumaganang paunang bersiyon. Ang iba ay mga panukalang disenyo pa lang.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): alternatibo sa YouTube kung saan bawat channel
-  ay isang komunidad na pag-aari ng gumawa nito.
+- [WeTube](/apps/wetube/) — Paunang bersiyon ng video app na may mga channel na pag-aari ng mga tagalikha at maraming pinagmumulan ng video.
+- [ModelSwarm](/apps/modelswarm/) — Eksperimental na katalogo ng mga modelo na may lokal na inference at mga pirmadong release.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): pananaliksik at arkitektura para sa
   isang alternatibo sa GitHub na binuo sa Bitsocial.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): isang ensiklopedya na walang
   nagmamay-ari, kung saan naglalathala ang mga grupong editoryal ng magkakakumpitensyang bersyon at
   ang mga mambabasa ang pumipili.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): isang alternatibo sa Hugging Face kung
-  saan ibinabahagi ng isang kawan ng mga peer ang mga open-weight na AI model at sinusuri ang bawat
-  file laban sa pinirmahang release ng publisher nito.
 
 ### Pinag-aralan at isinantabi
 

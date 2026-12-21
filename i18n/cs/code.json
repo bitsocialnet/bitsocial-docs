@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "jsou zachovány a zveřejněny zde pro transparentnost. Jsou primárně určené pro přispěvatele, ale nyní žijí v uživatelském rozhraní dokumentů stejně jako veřejné stránky.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Klient pro vývojáře",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Prohlédněte si příspěvek vedle jeho nezpracovaných dat a zjistěte, ze kterých komunit pochází obsah kanálu.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Experimentální",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Najděte modely s otevřenými vahami a porovnejte běhy stejného souboru na různém hardwaru.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "První náhled",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Sledujte videa z kanálů vlastněných tvůrci a přepínejte zdroje při výpadku serveru.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Dostupnost",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Udržujte stránky komunit dostupné, i když je online jen málo čtenářů u počítače.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Vyhledávání",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Vytvořte prohledávatelný archiv vybraných komunit.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Archiv nástěnek",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Prohledávejte archivovaná vlákna a odpovědi z 5chan podle nástěnky nebo klíčového slova.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Archiv komunit",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Prohledávejte veřejné příspěvky a komentáře na Seedit včetně diskuzí, které už nejsou v aktivním kanálu.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

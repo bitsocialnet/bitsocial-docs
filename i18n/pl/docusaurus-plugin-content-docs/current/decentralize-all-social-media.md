@@ -31,20 +31,16 @@ Później sieć powinna rozszerzyć się na długi ogon:
 Część tych aplikacji może być otwartoźródłowa. Część może być scentralizowanymi klientami. Część
 może powstać w Bitsocial Forge, a wiele powinni zbudować niezależni deweloperzy.
 
-## Pomysły w fazie badań
+## Projekty i badania
 
-Niektóre z tych pomysłów mają już repozytoria na etapie pomysłu. Nic w nich jeszcze nie zbudowano.
-Każde zbiera projekt i otwarte pytania, aby twórcy i fundatorzy mogli je podjąć.
+Niektóre projekty mają już działające wersje demonstracyjne. Inne to wciąż propozycje.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): alternatywa dla YouTube'a, w której każdy kanał
-  jest społecznością należącą do jego twórcy.
+- [WeTube](/apps/wetube/) — Wersja demonstracyjna z kanałami należącymi do twórców i wieloma źródłami wideo.
+- [ModelSwarm](/apps/modelswarm/) — Eksperymentalny katalog modeli z lokalnym wnioskowaniem i podpisanymi wydaniami.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): badania i architektura alternatywy dla
   GitHuba zbudowanej na Bitsocial.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): encyklopedia, której nikt nie posiada,
   w której zespoły redakcyjne publikują konkurencyjne wersje, a czytelnicy wybierają.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): alternatywa dla Hugging Face, w której
-  rój peerów udostępnia modele AI z otwartymi wagami, a każdy plik jest sprawdzany względem
-  podpisanego wydania jego wydawcy.
 
 ### Rozważone i odłożone
 

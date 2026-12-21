@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "az átláthatóság érdekében megőrizzük és itt közzétesszük. Ezek elsősorban a közreműködőknek néznek, de most már a dokumentumok felhasználói felületén belül élnek, mint a nyilvános oldalak.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Fejlesztői kliens",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Vizsgáld meg a bejegyzést a nyers adataival együtt, és nézd meg, mely közösségekből érkezik a hírfolyam tartalma.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Kísérleti",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Keress nyílt súlyú modelleket, és hasonlítsd össze ugyanazon fájl futtatását különböző gépeken.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Korai előzetes",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Nézz videókat az alkotók saját csatornáin, és válts forrást, ha egy kiszolgáló leáll.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Elérhetőség",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Tartsd elérhetően a közösségi oldalakat akkor is, ha kevés asztali olvasó van online.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Keresés",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Hozz létre kereshető archívumot a kiválasztott közösségekről.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Táblaarchívum",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Keress az 5chan archivált témái és válaszai között tábla vagy kulcsszó szerint.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Közösségi archívum",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Keress a Seedit nyilvános bejegyzései és hozzászólásai között, a hírfolyamból már kikerült beszélgetésekben is.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

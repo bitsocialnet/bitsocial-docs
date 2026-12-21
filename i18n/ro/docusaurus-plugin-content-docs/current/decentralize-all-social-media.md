@@ -31,21 +31,16 @@ După aceea, rețeaua ar trebui să se extindă spre coada lungă:
 Unele dintre aceste aplicații pot fi open source. Unele pot fi clienți centralizați. Unele pot fi
 construite de Bitsocial Forge, iar multe ar trebui construite de dezvoltatori independenți.
 
-## Idei în cercetare
+## Proiecte și cercetare
 
-Unele dintre aceste idei au deja depozite în stadiu de idee. Nimic din ele nu este încă construit.
-Fiecare adună designul și întrebările deschise, astfel încât constructorii și finanțatorii să le
-poată prelua.
+Unele proiecte au deja versiuni preliminare funcționale. Altele sunt încă propuneri de proiectare.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): o alternativă la YouTube în care fiecare canal
-  este o comunitate deținută de creatorul său.
+- [WeTube](/apps/wetube/) — O previzualizare video cu canale deținute de creatori și mai multe surse de redare.
+- [ModelSwarm](/apps/modelswarm/) — Un catalog experimental de modele cu inferență locală și versiuni semnate.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): cercetare și arhitectură pentru o
   alternativă la GitHub construită pe Bitsocial.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): o enciclopedie pe care nu o deține
   nimeni, în care grupuri editoriale publică versiuni concurente, iar cititorii aleg.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): o alternativă la Hugging Face în care un
-  roi de peeri partajează modele AI cu ponderi deschise, iar fiecare fișier este verificat față de
-  versiunea semnată de publicatorul său.
 
 ### Analizate și lăsate deoparte
 

@@ -669,5 +669,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "يتم حفظها ونشرها هنا من أجل الشفافية. وهي تواجه المساهمين في المقام الأول، ولكنها تعيش الآن داخل واجهة مستخدم المستندات كما تفعل الصفحات العامة.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "عميل للمطوّرين",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "عاين المنشور بجوار بياناته الخام واعرف المجتمعات التي تغذّي الخلاصة.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "تجريبي",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "ابحث عن نماذج مفتوحة الأوزان وقارن تشغيل الملف نفسه على أجهزة مختلفة.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "معاينة مبكرة",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "شاهد فيديوهات من قنوات يملكها منشئوها وبدّل المصدر عند انقطاع اتصال المضيف.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "التوافر",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "أبقِ صفحات المجتمع متاحة حتى عندما يتصل عدد قليل من قرّاء سطح المكتب.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "البحث",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "أنشئ أرشيفًا قابلًا للبحث للمجتمعات التي تختارها.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "أرشيف اللوحات",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "ابحث في نقاشات 5chan وردودها المؤرشفة حسب اللوحة أو الكلمة المفتاحية.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "أرشيف المجتمعات",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "ابحث في منشورات Seedit العامة وتعليقاتها، بما فيها النقاشات التي غادرت الخلاصة النشطة.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

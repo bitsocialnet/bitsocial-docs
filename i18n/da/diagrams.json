@@ -131,5 +131,9 @@
   "Peers verify": "Peers tjekker",
   "Signed reply": "Signeret svar",
   "Node verifies": "Node tjekker",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Højeste RAM-forbrug ved første udgivelse — 62.298 kommentarer (Node.js 1.66 GB, Kubo 210 MB), 1.020.719 kommentarer (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "Højeste RAM-forbrug ved første udgivelse — 62.298 kommentarer (Node.js 1.66 GB, Kubo 210 MB), 1.020.719 kommentarer (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "Offentlig seeder",
+  "Owner’s node": "Ejerens node",
+  "Crawler": "Crawler",
+  "Search API": "Søge-API"
 }

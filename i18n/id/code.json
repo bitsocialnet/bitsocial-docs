@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "disimpan dan diterbitkan di sini untuk transparansi. Halaman-halaman tersebut terutama menghadap kontributor, namun sekarang berada di dalam UI dokumen seperti halnya halaman yang menghadap publik.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Klien pengembang",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Lihat kiriman berdampingan dengan data mentahnya dan periksa komunitas mana yang memasok umpan.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Eksperimental",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Temukan model berbobot terbuka dan bandingkan hasil menjalankan berkas yang sama di perangkat keras berbeda.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Pratinjau awal",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Tonton video dari kanal milik kreator dan ganti sumber jika host luring.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Ketersediaan",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Jaga agar halaman komunitas tetap dapat diakses saat hanya sedikit pembaca desktop yang daring.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Pencarian",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Buat arsip yang bisa ditelusuri dari komunitas pilihan Anda.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Arsip papan",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Cari utas dan balasan 5chan yang diarsipkan berdasarkan papan atau kata kunci.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Arsip komunitas",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Cari kiriman dan komentar publik Seedit, termasuk diskusi yang sudah tidak muncul di umpan aktif.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

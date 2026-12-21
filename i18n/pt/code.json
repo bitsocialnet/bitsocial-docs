@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "são preservados e publicados aqui para fins de transparência. Eles são principalmente voltados para os contribuidores, mas agora vivem dentro da interface do usuário dos documentos, assim como as páginas públicas.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Cliente para desenvolvedores",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Examine um post junto com os dados brutos e veja quais comunidades alimentam o feed.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Experimental",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Encontre modelos de pesos abertos e compare execuções do mesmo arquivo em equipamentos diferentes.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Prévia inicial",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Assista a vídeos em canais que pertencem aos criadores e troque de fonte quando um servidor ficar offline.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Disponibilidade",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Mantenha as páginas das comunidades acessíveis quando poucos leitores estiverem online pelo desktop.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Busca",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Crie um arquivo pesquisável das comunidades que escolher.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Arquivo de murais",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Busque tópicos e respostas arquivados do 5chan por mural ou palavra-chave.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Arquivo de comunidades",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Busque posts e comentários públicos do Seedit, inclusive discussões que já saíram do feed ativo.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

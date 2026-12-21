@@ -669,5 +669,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "স্বচ্ছতার জন্য এখানে সংরক্ষিত এবং প্রকাশ করা হয়। তারা প্রাথমিকভাবে অবদানকারী-মুখী, কিন্তু তারা এখন ডক্স UI-এর মধ্যে বাস করে যেমন পাবলিক-মুখী পৃষ্ঠাগুলি করে।",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "ডেভেলপার ক্লায়েন্ট",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "পোস্টের পাশে মূল ডেটা দেখুন আর কোন কমিউনিটি থেকে ফিড আসছে জানুন।",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "পরীক্ষামূলক",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "উন্মুক্ত ওজনের মডেল খুঁজুন আর একই ফাইল নানা হার্ডওয়্যারে চালিয়ে ফল তুলনা করুন।",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "প্রাথমিক প্রিভিউ",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "নির্মাতার নিজের চ্যানেলে ভিডিও দেখুন আর হোস্ট অফলাইন হলে উৎস পাল্টান।",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "প্রাপ্যতা",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "ডেস্কটপ পাঠক কম অনলাইনে থাকলেও কমিউনিটির পাতা সচল রাখুন।",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "অনুসন্ধান",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "পছন্দের কমিউনিটির জন্য অনুসন্ধানযোগ্য আর্কাইভ তৈরি করুন।",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "বোর্ড আর্কাইভ",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "বোর্ড বা কীওয়ার্ড দিয়ে সংরক্ষিত 5chan থ্রেড ও উত্তর খুঁজুন।",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "কমিউনিটি আর্কাইভ",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "সক্রিয় ফিড থেকে সরে যাওয়া আলোচনাসহ Seedit-এর প্রকাশ্য পোস্ট ও মন্তব্য খুঁজুন।",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

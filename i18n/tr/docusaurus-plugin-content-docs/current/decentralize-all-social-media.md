@@ -31,21 +31,16 @@ Bundan sonra ağın uzun kuyruğa doğru genişlemesi gerekir:
 Bu uygulamaların bazıları açık kaynak olabilir. Bazıları merkezi istemciler olabilir. Bazılarını
 Bitsocial Forge geliştirebilir, çoğunu ise bağımsız geliştiricilerin geliştirmesi gerekir.
 
-## Araştırılan fikirler
+## Projeler ve araştırma
 
-Bu fikirlerin bazılarının şimdiden fikir aşamasında depoları var. Henüz hiçbirinde bir şey inşa
-edilmedi. Her biri tasarımı ve açık soruları bir araya getirir; böylece geliştiriciler ve fon
-sağlayıcılar onu devralabilir.
+Bazı projelerin çalışan önizlemeleri var. Diğerleri ise henüz tasarım önerisi aşamasında.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): her kanalın kendi yaratıcısına ait bir topluluk
-  olduğu bir YouTube alternatifi.
+- [WeTube](/apps/wetube/) — Üreticilerin kendi kanallarına ve birden fazla oynatma kaynağına sahip bir video uygulamasının önizlemesi.
+- [ModelSwarm](/apps/modelswarm/) — Yerel çıkarım ve imzalı sürümler sunan deneysel bir model kataloğu.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): Bitsocial üzerine kurulu bir GitHub
   alternatifi için araştırma ve mimari.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): kimsenin sahibi olmadığı, editoryal
   grupların birbiriyle yarışan sürümler yayımladığı ve okurların seçtiği bir ansiklopedi.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): bir eş sürüsünün açık ağırlıklı yapay
-  zekâ modellerini paylaştığı ve her dosyanın yayıncısının imzalı sürümüne göre doğrulandığı bir
-  Hugging Face alternatifi.
 
 ### Değerlendirilip rafa kaldırılanlar
 

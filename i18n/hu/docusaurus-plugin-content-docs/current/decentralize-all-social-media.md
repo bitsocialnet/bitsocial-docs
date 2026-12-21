@@ -31,21 +31,17 @@ Ezután a hálózatnak a hosszú farok felé kell terjeszkednie:
 Ezek közül egyes alkalmazások lehetnek nyílt forráskódúak, mások központosított kliensek. Néhányat a
 Bitsocial Forge is megépíthet, sokat viszont független fejlesztőknek kellene megépíteniük.
 
-## Kutatás alatt álló ötletek
+## Projektek és kutatás
 
-Néhány ötletnek már van ötletszakaszban lévő repója. Egyikben sincs még semmi megépítve. Mindegyik
-összegyűjti a tervet és a nyitott kérdéseket, hogy a fejlesztők és a támogatók átvehessék.
+Néhány projektnek már működő előzetese van. Mások még csak tervek.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): YouTube-alternatíva, amelyben minden csatorna a
-  készítője tulajdonában lévő közösség.
+- [WeTube](/apps/wetube/) — Videós előzetes az alkotók saját csatornáival és több lejátszási forrással.
+- [ModelSwarm](/apps/modelswarm/) — Kísérleti modellkatalógus helyi következtetéssel és aláírt kiadásokkal.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): kutatás és architektúra egy Bitsocialra
   épülő GitHub-alternatívához.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): senki tulajdonában nem lévő
   enciklopédia, amelyben szerkesztői csoportok egymással versengő változatokat tesznek közzé, és az
   olvasók választanak.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): Hugging Face-alternatíva, amelyben egy
-  peerekből álló raj nyílt súlyú MI-modelleket oszt meg, és minden fájlt a kiadója által aláírt
-  kiadáshoz képest ellenőriznek.
 
 ### Megfontolt és félretett ötletek
 

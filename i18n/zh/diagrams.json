@@ -131,5 +131,9 @@
   "Peers verify": "节点验证",
   "Signed reply": "签名回复",
   "Node verifies": "节点验证",
-  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "首次发布时的内存峰值 — 62,298 条评论 (Node.js 1.66 GB, Kubo 210 MB), 1,020,719 条评论 (Node.js 6.4 GB, Kubo 914 MB)"
+  "First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.": "首次发布时的内存峰值 — 62,298 条评论 (Node.js 1.66 GB, Kubo 210 MB), 1,020,719 条评论 (Node.js 6.4 GB, Kubo 914 MB)",
+  "Public seeder": "公共做种节点",
+  "Owner’s node": "所有者节点",
+  "Crawler": "爬虫",
+  "Search API": "搜索 API"
 }

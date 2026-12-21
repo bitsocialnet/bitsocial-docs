@@ -31,21 +31,16 @@ Sen jälkeen verkon pitää laajentua pitkään häntään:
 Osa näistä sovelluksista voi olla avointa lähdekoodia. Osa voi olla keskitettyjä asiakassovelluksia.
 Osan voi rakentaa Bitsocial Forge, ja monien pitäisi syntyä itsenäisten kehittäjien käsissä.
 
-## Tutkittavat ideat
+## Projektit ja tutkimus
 
-Osalla näistä ideoista on jo ideavaiheen repositorio. Niissä ei ole vielä mitään rakennettuna.
-Jokainen kokoaa suunnitelman ja avoimet kysymykset, jotta rakentajat ja rahoittajat voivat tarttua
-niihin.
+Joistakin projekteista on jo toimivia esiversioita. Toiset ovat vasta suunnitteluehdotuksia.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): YouTube-vaihtoehto, jossa jokainen kanava on
-  tekijänsä omistama yhteisö.
+- [WeTube](/apps/wetube/) — Videosovelluksen esiversio, jossa tekijät omistavat kanavansa ja videoilla on useita toistolähteitä.
+- [ModelSwarm](/apps/modelswarm/) — Kokeellinen malliluettelo, jossa on paikallinen päättely ja allekirjoitetut julkaisut.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): tutkimus ja arkkitehtuuri Bitsocialin
   päälle rakennetulle GitHub-vaihtoehdolle.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): tietosanakirja, jota kukaan ei omista
   ja jossa toimitusryhmät julkaisevat kilpailevia versioita ja lukijat valitsevat.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): Hugging Face -vaihtoehto, jossa
-  vertaisten parvi jakaa avoimien painojen tekoälymalleja ja jokainen tiedosto tarkistetaan
-  julkaisijansa allekirjoittamaa julkaisua vasten.
 
 ### Harkittu ja sivuun jätetty
 
