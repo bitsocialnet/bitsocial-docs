@@ -46,7 +46,10 @@ Use this file as the short routing index for `https://docs.bitsocial.net/`. Use 
 ## Apps
 
 - [5chan](https://docs.bitsocial.net/apps/5chan/): A serverless, decentralized imageboard built on the Bitsocial protocol where anyone can create and own boards.
+- [bitbones](https://docs.bitsocial.net/apps/bitbones/): Inspect a post alongside its raw data and see which communities supply the feed.
+- [ModelSwarm](https://docs.bitsocial.net/apps/modelswarm/): Find open-weight models and compare runs of the same file on different hardware.
 - [Seedit](https://docs.bitsocial.net/apps/seedit/): A serverless, decentralized Reddit-style forum built on the Bitsocial protocol where anyone can create and own communities.
+- [WeTube](https://docs.bitsocial.net/apps/wetube/): Watch videos from creator-owned channels and switch sources when a host goes offline.
 
 ## Developer tools
 
@@ -62,8 +65,12 @@ Use this file as the short routing index for `https://docs.bitsocial.net/`. Use 
 
 ## Infrastructure
 
+- [5archive](https://docs.bitsocial.net/infrastructure/5archive/): Search archived 5chan threads and replies by board or keyword.
+- [Bitsocial Indexer](https://docs.bitsocial.net/infrastructure/bitsocial-indexer/): Build a searchable archive of the communities you choose.
+- [Bitsocial Seeder](https://docs.bitsocial.net/infrastructure/bitsocial-seeder/): Keep community pages reachable when few desktop readers are online.
 - [BSO Resolver](https://docs.bitsocial.net/infrastructure/bso-resolver/): Resolve .bso domain names to public keys via Bitsocial TXT records.
 - [Pubsub Provider](https://docs.bitsocial.net/infrastructure/pubsub-provider/): Fallback pubsub relay and delegated routing provider for Bitsocial operators.
+- [Seedit Archive](https://docs.bitsocial.net/infrastructure/seedit-archive/): Search public Seedit posts and comments, including discussions that have left the active feed.
 - [Telegram Bots](https://docs.bitsocial.net/infrastructure/telegram-bots/): Feed bots that monitor Bitsocial community lists and forward posts to Telegram channels.
 
 ## Contributor playbooks

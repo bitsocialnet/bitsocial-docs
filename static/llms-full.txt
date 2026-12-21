@@ -52,7 +52,10 @@ The content is biased toward inference-time lookup, not formal API reference gen
 ## Apps
 
 - [5chan](https://docs.bitsocial.net/apps/5chan/): A serverless, decentralized imageboard built on the Bitsocial protocol where anyone can create and own boards.
+- [bitbones](https://docs.bitsocial.net/apps/bitbones/): Inspect a post alongside its raw data and see which communities supply the feed.
+- [ModelSwarm](https://docs.bitsocial.net/apps/modelswarm/): Find open-weight models and compare runs of the same file on different hardware.
 - [Seedit](https://docs.bitsocial.net/apps/seedit/): A serverless, decentralized Reddit-style forum built on the Bitsocial protocol where anyone can create and own communities.
+- [WeTube](https://docs.bitsocial.net/apps/wetube/): Watch videos from creator-owned channels and switch sources when a host goes offline.
 
 ## Developer tools
 
@@ -68,8 +71,12 @@ The content is biased toward inference-time lookup, not formal API reference gen
 
 ## Infrastructure
 
+- [5archive](https://docs.bitsocial.net/infrastructure/5archive/): Search archived 5chan threads and replies by board or keyword.
+- [Bitsocial Indexer](https://docs.bitsocial.net/infrastructure/bitsocial-indexer/): Build a searchable archive of the communities you choose.
+- [Bitsocial Seeder](https://docs.bitsocial.net/infrastructure/bitsocial-seeder/): Keep community pages reachable when few desktop readers are online.
 - [BSO Resolver](https://docs.bitsocial.net/infrastructure/bso-resolver/): Resolve .bso domain names to public keys via Bitsocial TXT records.
 - [Pubsub Provider](https://docs.bitsocial.net/infrastructure/pubsub-provider/): Fallback pubsub relay and delegated routing provider for Bitsocial operators.
+- [Seedit Archive](https://docs.bitsocial.net/infrastructure/seedit-archive/): Search public Seedit posts and comments, including discussions that have left the active feed.
 - [Telegram Bots](https://docs.bitsocial.net/infrastructure/telegram-bots/): Feed bots that monitor Bitsocial community lists and forward posts to Telegram channels.
 
 ## Contributor playbooks
@@ -509,6 +516,8 @@ while WebSocket gives a direct and reliable transport. Callers that specifically
 WebTransport can override the gater through
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![A browser tab runs a Helia peer. It dials a reachable peer over secure WebSockets and can exchange posts and pubsub messages.](https://docs.bitsocial.net/img/diagrams/browser-p2p.svg)
+
 The practical consequence is that a browser peer connects to nodes exposing a WSS endpoint, which
 means those nodes need a domain and a CA-signed certificate. Peers behind consumer connections
 without one are reached indirectly rather than dialed from the tab.
@@ -597,6 +606,8 @@ For the full plain-English flow from community addresses to challenge-gated post
 - An allowlist
 - Any other policy that can be expressed in code
 
+![The same author can face a captcha in one community and an invite code in another.](https://docs.bitsocial.net/img/diagrams/custom-challenges.svg)
+
 ## Why this matters
 
 Spam resistance stays local to the community instead of being outsourced to a protocol-wide
@@ -645,6 +656,8 @@ A key-controlled identity is different:
 - app choice can change
 - ownership does not need to move with infrastructure
 
+![The same owner key controls the community before and after a move from host A to host B.](https://docs.bitsocial.net/img/diagrams/identity-and-ownership.svg)
+
 ## What delegation should mean
 
 Delegation should mean help with availability, not surrender of control.
@@ -685,6 +698,8 @@ moderator signatures, read
 
 If one app filters you, another app can still choose to show you. If one community rejects you,
 another community can accept you, or you can create your own.
+
+![Two apps can make different choices about showing the same published post. Filtering it in one app leaves it available in the other.](https://docs.bitsocial.net/img/diagrams/local-moderation.svg)
 
 ## Community roles and permissions
 
@@ -1090,7 +1105,7 @@ default bottleneck.
 
 ---
 
-## Why not a blockchain?
+## Why not a blockchain? {#why-not-a-blockchain}
 
 Blockchains solve the double-spend problem: they need to know the exact order of every transaction
 to prevent someone from spending the same coin twice.
@@ -1184,6 +1199,8 @@ registry can be derived from Ethereum L1 history without placing social content 
 - a resolver maps a `.bso` name to the Bitsocial public key that clients already use over the
   peer-to-peer protocol
 - posts, votes, moderation, feeds, and community content stay off-chain and peer-to-peer
+
+![In the proof of concept, a node derives a name registry from Ethereum history. Apps use the resulting keys to fetch social content from peers.](https://docs.bitsocial.net/img/diagrams/bitsocial-network.svg)
 
 That proof of concept is not a production Stage 2 launch. It has no proof system, challenge game,
 audited code, live deployment, final pricing, or final governance yet. Its long-term posture is
@@ -1352,20 +1369,16 @@ After that, the network should expand into the long tail:
 Some of these apps can be open source. Some can be centralized clients. Some can be built by
 Bitsocial Forge, and many should be built by independent developers.
 
-## Ideas in research
+## Projects and research
 
-Some of these ideas already have idea-stage repositories. Nothing in them is built yet. Each one
-collects the design and open questions so builders and funders can pick it up.
+Some projects already have working previews. Others are still design proposals.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): a YouTube alternative where every channel is a
-  community owned by its creator.
+- [WeTube](https://docs.bitsocial.net/apps/wetube/) — A video preview with creator-owned channels and multiple playback sources.
+- [ModelSwarm](https://docs.bitsocial.net/apps/modelswarm/) — An experimental model catalog with local inference and signed releases.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): research and architecture for a GitHub
   alternative built on Bitsocial.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): an encyclopedia nobody owns, where
   editorial groups publish competing versions and readers choose.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): a Hugging Face alternative where a swarm
-  of peers shares open-weight AI models and every file is checked against its publisher's signed
-  release.
 
 ### Considered and set aside
 
@@ -1498,7 +1511,7 @@ Those features should be service choices, not protocol requirements. A default R
 offering a richer feed, but users and competing clients should still be able to choose simpler,
 private, chronological, ad-free, or community-specific alternatives.
 
-## Non-custodial RPC
+## Non-custodial RPC {#non-custodial-rpc}
 
 Each user should be able to participate as a full peer-to-peer node through RPC without giving the
 RPC provider ownership over their identity or profile.
@@ -1593,6 +1606,16 @@ Description: A serverless, decentralized imageboard built on the Bitsocial proto
 | Desktop   | Available for Mac, Windows, and Linux                                              |
 | Mobile    | Available for Android                                                              |
 
+## Screenshots
+
+**Catalog.** Browse the Animals & Nature board by thumbnail. Each image opens a thread.
+
+[![5chan’s Animals and Nature catalog with a grid of thread thumbnails.](https://docs.bitsocial.net/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Thread.** Follow the original post and its replies in a photography discussion.
+
+[![The 5chan photography thread Random Slices of Night with photos and replies.](https://docs.bitsocial.net/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## How boards work
 
 5chan organizes content into boards using a classic directory layout (e.g., `/b/`, `/g/`). Unlike traditional imageboards where a central admin controls every board, 5chan allows any user to create and fully own their own board. When multiple boards target the same directory slot, they compete for that position; see [Directories](https://docs.bitsocial.net/directories/).
@@ -1619,6 +1642,50 @@ involves and what a browser node still cannot do.
 - **Telegram**: [t.me/fivechandev](https://t.me/fivechandev)
 - **License**: GPL-2.0-only
 
+### bitbones
+
+Source: https://docs.bitsocial.net/apps/bitbones/
+Path: docs/apps/bitbones.md
+Description: Inspect a post alongside its raw data and see which communities supply the feed.
+
+# bitbones
+
+**Developer client** — Inspect a post alongside its raw data and see which communities supply the feed.
+
+[Open bitbones](https://bitbones.app/) · [Source code](https://github.com/bitsocialnet/bitbones)
+
+Select a post in the middle column. The inspector on the right shows its fields, raw JSON and the clients loading it.
+
+[![A feed between the community list and the post inspector.](https://docs.bitsocial.net/img/apps/bitbones.png)](pathname:///img/apps/bitbones.png)
+
+The left column lists each community and the time of its last update. If a feed looks stale, check which community is still loading.
+
+[Explore the React hooks behind the feed](https://docs.bitsocial.net/developer-tools/react-hooks/)
+
+### ModelSwarm
+
+Source: https://docs.bitsocial.net/apps/modelswarm/
+Path: docs/apps/modelswarm.md
+Description: Find open-weight models and compare runs of the same file on different hardware.
+
+# ModelSwarm
+
+**Experimental** — Find open-weight models and compare runs of the same file on different hardware.
+
+Publishers sign releases with Bitsocial keys. Peers and mirrors distribute the files, and readers can discuss a release on Bitsocial.
+
+[Try Qwen in your browser](https://modelswarm.org/#/release#try)
+
+Choose **Download & run** or use a local GGUF file. The browser checks the file and runs the model on your CPU.
+
+[![Qwen answering a question locally in Chrome.](https://docs.bitsocial.net/img/apps/modelswarm-qwen.png)](pathname:///img/apps/modelswarm-qwen.png)
+
+## Compare run reports
+
+Check the hardware, app and settings before comparing speeds. Two reports can use the same model file and still have very different results.
+
+[Compare run reports](https://modelswarm.org/#/release#run-reports) · [Source code](https://github.com/bitsocialnet/modelswarm)
+
 ### Seedit
 
 Source: https://docs.bitsocial.net/apps/seedit/
@@ -1637,6 +1704,16 @@ Seedit is a serverless, adminless, and fully decentralized alternative to old-st
 | Web (ENS) | `seedit.eth` via [Freedom Browser](https://freedom.baby/), Brave, or IPFS Companion |
 | Desktop   | Available for Mac, Windows, and Linux                                               |
 | Mobile    | Available for Android                                                               |
+
+## Screenshots
+
+**Modern.** The compact feed puts community shortcuts in the sidebar.
+
+[![Seedit’s Modern home feed with compact rows and a community sidebar.](https://docs.bitsocial.net/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old.** The same feed uses smaller rows, voting arrows and sort tabs.
+
+[![The same posts in Seedit’s Old layout with voting arrows and sort tabs.](https://docs.bitsocial.net/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
 
 ## How communities work
 
@@ -1660,6 +1737,34 @@ New accounts subscribe to a default list of exact communities defined in `seedit
 - **GitHub**: [github.com/bitsocialnet/seedit](https://github.com/bitsocialnet/seedit)
 - **Telegram**: [t.me/seeditreact](https://t.me/seeditreact)
 - **License**: GPL-2.0-only
+
+### WeTube
+
+Source: https://docs.bitsocial.net/apps/wetube/
+Path: docs/apps/wetube.md
+Description: Watch videos from creator-owned channels and switch sources when a host goes offline.
+
+# WeTube
+
+**Early preview** — Watch videos from creator-owned channels and switch sources when a host goes offline.
+
+Each channel is a Bitsocial community. One video post can list several copies of the same film.
+
+You can watch, subscribe and save videos for later. Uploads, posting, view counts and monetization are still planned.
+
+[Run the preview locally](https://github.com/bitsocialnet/wetube#development) · [Roadmap](https://github.com/bitsocialnet/wetube/blob/master/roadmap.md)
+
+## What happens when a link breaks?
+
+In the Open Movies demo, the first link for Sintel is deliberately broken. WeTube switches to PeerTube and keeps the same watch page and discussion.
+
+[![Sintel playing from PeerTube after the YouTube link failed.](https://docs.bitsocial.net/img/apps/wetube-sintel.webp)](pathname:///img/apps/wetube-sintel.webp)
+
+Open the source list beside the title to check the other mirrors or switch manually.
+
+[![WeTube lists four sources for Sintel, with PeerTube selected.](https://docs.bitsocial.net/img/apps/wetube-sources.webp)](pathname:///img/apps/wetube-sources.webp)
+
+_Film artwork by Blender Foundation and Blender Studio._
 
 ### Bitsocial CLI
 
@@ -1864,6 +1969,8 @@ SpamBlocker scores posts, replies and votes for spam risk before a community acc
 3. In between, the author's remembered sign-in is reused when it is enough. Otherwise the author gets a verification page: a CAPTCHA when a CAPTCHA alone can pass, or a sign-in. Through a VPN, proxy or datacenter connection the community restricts, the author needs a sign-in at any score below the auto-reject threshold, unless an exemption under Connection policies applies.
 4. The community then checks the result with the service and applies its own rules for country, IP risk and connection type.
 
+![The service scores the publication. Between automatic pass and rejection, verification may be needed. Connection rules can also require sign-in below the rejection threshold.](https://docs.bitsocial.net/img/diagrams/spamblocker.svg)
+
 Before uploading an attached file, a client can run the same check as a pre-check, which spares most authors who would be rejected an upload. The publication is checked again when it is published, so it can still fail after a pre-check passed.
 
 ## Risk score
@@ -1956,6 +2063,8 @@ npm install @bitsocial/voucher-challenge
 3. When an author attempts to publish, the challenge system prompts them for a voucher code.
 4. The code is validated -- if it is genuine and has not already been used, the publication is accepted.
 
+![An owner gives a code to one author. Once that author redeems it, another author cannot reuse it.](https://docs.bitsocial.net/img/diagrams/voucher-challenge.svg)
+
 Each voucher code is tied to a specific author once redeemed, preventing reuse by others.
 
 ## Current Package Reference
@@ -1975,6 +2084,73 @@ Voucher Challenge is best suited for:
 - **High-trust environments** where automated spam scoring is unnecessary or undesirable.
 
 Because it requires manual code distribution, it does not scale to large open communities. For those scenarios, consider [SpamBlocker](https://docs.bitsocial.net/anti-spam/spamblocker/) or [EVM Contract Call Challenge](https://docs.bitsocial.net/anti-spam/evm-contract-call/) instead.
+
+### 5archive
+
+Source: https://docs.bitsocial.net/infrastructure/5archive/
+Path: docs/infrastructure/5archive.md
+Description: Search archived 5chan threads and replies by board or keyword.
+
+# 5archive
+
+Search archived 5chan threads and replies by board or keyword. Remember a phrase from a reply but not the thread title? Search for it on the board where you saw it.
+
+[Search for “session” on the feedback board](https://5archive.org/search?q=session&board=q)
+
+[![A search result on 5archive shows reply 44 below the original post.](https://docs.bitsocial.net/img/archives/5archive-search.png)](pathname:///img/archives/5archive-search.png)
+
+The match is in reply 44. Open the thread to read the original post and the surrounding replies.
+
+[Bitsocial Forge](https://bitsocialforge.com) runs this centralized, read-only archive using [Bitsocial Indexer](https://docs.bitsocial.net/infrastructure/bitsocial-indexer/). It follows the 5chan board directory and powers search inside 5chan.
+
+[5chan](https://docs.bitsocial.net/apps/5chan/) · [5archive.org](https://5archive.org/) · [Source code](https://github.com/bitsocialforge/5archive)
+
+### Bitsocial Indexer
+
+Source: https://docs.bitsocial.net/infrastructure/bitsocial-indexer/
+Path: docs/infrastructure/bitsocial-indexer.md
+Description: Build a searchable archive of the communities you choose.
+
+# Bitsocial Indexer
+
+Build a searchable archive of the communities you choose. The indexer starts with an empty list. Choose communities to follow and connect it to a [Bitsocial CLI](https://docs.bitsocial.net/developer-tools/cli/) daemon.
+
+## How a search works
+
+The crawler saves posts and replies in SQLite. A search queries that local copy through the API, so results depend on what the operator has indexed.
+
+![A crawler feeds a SQLite database that serves search results through an API.](https://docs.bitsocial.net/img/diagrams/bitsocial-indexer.svg)
+
+An optional web interface displays the results. Two public deployments use different lists and interfaces.
+
+- [5archive](https://docs.bitsocial.net/infrastructure/5archive/)
+- [Seedit Archive](https://docs.bitsocial.net/infrastructure/seedit-archive/)
+
+[Run your own indexer](https://github.com/bitsocialnet/bitsocial-indexer#running-your-own-instance) · [Setup guide](https://github.com/bitsocialnet/bitsocial-indexer#quickstart) · [Source code](https://github.com/bitsocialnet/bitsocial-indexer)
+
+### Bitsocial Seeder
+
+Source: https://docs.bitsocial.net/infrastructure/bitsocial-seeder/
+Path: docs/infrastructure/bitsocial-seeder.md
+Description: Keep community pages reachable when few desktop readers are online.
+
+# Bitsocial Seeder
+
+Desktop apps already share the communities they load. A dedicated seeder on a public server can keep serving copies around the clock.
+
+## Behind a home router
+
+A browser may be unable to connect directly to the owner's node. Both can connect to a public seeder, which serves pages and forwards publishing challenges.
+
+![The community node and browser connect to a public seeder.](https://docs.bitsocial.net/img/diagrams/bitsocial-seeder.svg)
+
+The owner’s node still decides which posts to accept. If it goes offline, readers can fetch seeded copies but new posts must wait.
+
+## Run a seeder
+
+The seeder reuses a local Bitsocial daemon or starts the bundled one. Docker Compose is the recommended setup for a dedicated server.
+
+[Setup guide](https://github.com/bitsocialnet/bitsocial-seeder#setup) · [Source code](https://github.com/bitsocialnet/bitsocial-seeder)
 
 ### BSO Resolver
 
@@ -1998,6 +2174,8 @@ npm install @bitsocial/bso-resolver
 ## Where It Fits
 
 Bitsocial names are meant to be human-readable entry points for communities and authors. The resolver keeps that naming layer separate from application code, so clients can ask whether a name is supported and then resolve it through the package's runtime-specific entry point.
+
+![The resolver looks up the Bitsocial TXT record for a .bso name and returns the corresponding public key.](https://docs.bitsocial.net/img/diagrams/bso-resolver.svg)
 
 Use it when you are integrating a Bitsocial-aware client, command-line tool, or service that needs to accept `.bso` names instead of only raw public keys.
 
@@ -2030,6 +2208,8 @@ Pubsub Provider is an operator service for running a Bitsocial-compatible pubsub
 - a delegated HTTP routing provider at `/routing/v1/providers`
 - Prometheus metrics at `/metrics`
 - optional basic-auth access to the full Kubo RPC API
+
+![With browser P2P enabled, the tab joins pubsub directly. With the fallback enabled, the browser uses the HTTP proxy and its bundled Kubo node.](https://docs.bitsocial.net/img/diagrams/pubsub-provider.svg)
 
 ## Ports
 
@@ -2116,6 +2296,30 @@ SOL_PROVIDER_URL=
 ```
 
 Use the provider as a fallback relay, not as a replacement for browser P2P. Keep running the tracker infrastructure separately when the network needs dedicated peer discovery capacity.
+
+### Seedit Archive
+
+Source: https://docs.bitsocial.net/infrastructure/seedit-archive/
+Path: docs/infrastructure/seedit-archive.md
+Description: Search public Seedit posts and comments, including discussions that have left the active feed.
+
+# Seedit Archive
+
+Search public Seedit posts and comments, including discussions that have left the active feed.
+
+[Search for “pancakes”](https://seeditarchive.org/search?q=pancakes)
+
+[![Seedit Archive shows a question about pancakes and waffles with a matching reply.](https://docs.bitsocial.net/img/archives/seedit-archive-search.png)](pathname:///img/archives/seedit-archive-search.png)
+
+The results include the original question and a matching comment. Open either result to read the conversation.
+
+## Which communities are included?
+
+[Bitsocial Forge](https://bitsocialforge.com) runs this centralized archive using [Bitsocial Indexer](https://docs.bitsocial.net/infrastructure/bitsocial-indexer/). It follows Seedit’s default subscriptions and directory candidates. Seedit’s search bar uses the same index.
+
+A short route in the archive groups past and present candidates. In Seedit it opens the current winner.
+
+[Browse the directories](https://seeditarchive.org/communities/directories) · [Seedit](https://docs.bitsocial.net/apps/seedit/) · [Source code](https://github.com/bitsocialforge/seeditarchive)
 
 ### Telegram Bots
 
@@ -2718,6 +2922,8 @@ communities, which makes it the closest Fediverse match for Bitsocial apps such 
 
 ### Identity belongs to a domain
 
+![Moving between Mastodon servers redirects followers to a new account. A Bitsocial community can move hosts with the same key.](https://docs.bitsocial.net/img/diagrams/activitypub.svg)
+
 A Fediverse account belongs to its server's domain. Mastodon can redirect followers to a new
 account, but [posts do not move](https://docs.joinmastodon.org/user/moving/), the move has to start
 from the old server, and there is a 30-day cooldown. In Bitsocial, profiles and communities are
@@ -2804,6 +3010,8 @@ decides which replies become part of the thread in the first place.
 
 ### What happens when a moderator removes a reply
 
+![After a removal, Aether readers may see different results. A removal accepted by the Bitsocial node changes the shared thread for both readers.](https://docs.bitsocial.net/img/diagrams/aether.svg)
+
 Suppose a moderator removes a reply as off topic. Aether distributes the moderation action along
 with the discussion. A reader who trusts that moderator sees the reply hidden. Someone who has
 disabled the moderator can still see it in their copy. Both can stay on the same board.
@@ -2879,6 +3087,8 @@ Lens, DeSo and Steem each put social activity on a blockchain. Accounts, follows
 around them become transactions that validators order and store. Bitsocial uses no blockchain:
 social media does not need a global order for every post, so Bitsocial skips consensus, gas and
 staking. See [Peer-to-Peer Protocol](https://docs.bitsocial.net/peer-to-peer-protocol/) for that reasoning.
+
+![A blockchain orders writes from multiple communities together. Bitsocial communities accept posts independently.](https://docs.bitsocial.net/img/diagrams/blockchain-social.svg)
 
 ## What they have in common
 
@@ -2993,6 +3203,8 @@ servers, "as opposed to a peer-to-peer model"
 
 ### Servers or peers
 
+![Bluesky aggregates account data through relays and AppViews. Bitsocial peers can serve community data directly to a browser.](https://docs.bitsocial.net/img/diagrams/bluesky.svg)
+
 Bluesky's data lives on servers: a PDS hosts each account, relays carry the firehose, and AppViews
 serve what clients display. A browser is an HTTP client of those services, never a peer. In
 Bitsocial, the community's node and the peers that read it serve content, and a web app can run its
@@ -3084,6 +3296,8 @@ related products to Network School.
 
 ### Blockchains and validators
 
+![Snapchain validators order Farcaster casts. A Bitsocial community node accepts posts for its own community.](https://docs.bitsocial.net/img/diagrams/farcaster.svg)
+
 Farcaster depends on OP Mainnet for accounts and payments, and on Snapchain, a blockchain-like
 network, for ordering all social data. Snapchain's validator set is permissioned: validators are trusted
 keys listed in a config registry contract on Ethereum. Its whitepaper says censorship becomes hard
@@ -3144,6 +3358,8 @@ chat app, [River](https://github.com/freenet/river), gives each room an owner, m
 Freenet peers store the room and check new messages, so members can keep talking while the
 creator is offline. A Bitsocial community can also have many peers serving its posts, but only
 the community's own node can accept a new one.
+
+![With the owner offline, River peers can check new messages. Bitsocial replies wait for the community node to return.](https://docs.bitsocial.net/img/diagrams/freenet.svg)
 
 Two projects have used the name Freenet. This page covers the network originally called Locutus,
 which took the Freenet name in 2023. The older anonymous publishing network continues as
@@ -3266,6 +3482,8 @@ nodes was a manual step, according to its
 
 ### Who filters spam
 
+![In Lapis, posts spread before viewers filter them. Bitsocial communities check posts before distributing them.](https://docs.bitsocial.net/img/diagrams/lapis.svg)
+
 Lapis filters at the viewer. Content propagates, then each viewer's trust graph and the payment
 rules of the app they use decide what surfaces. Bitsocial filters at the community: a post has to
 pass the community's challenge before the community node accepts it, so rejected spam never becomes
@@ -3352,6 +3570,8 @@ owns and moderates communities.
 ## Where they differ
 
 ### Who owns a community
+
+![Mirage teams curate different views of one name. In Bitsocial, separate community keys control separate communities.](https://docs.bitsocial.net/img/diagrams/mirage.svg)
 
 In Seedit, the creator of a community holds its keypair, runs or delegates its node, and moderates
 it. In Mirage, nobody owns a community: competing curator teams offer moderated views of the same
@@ -3451,6 +3671,8 @@ identity is cryptographic and portable. The differences are the data layer and w
 ## Where they differ
 
 ### Who stores and serves posts
+
+![Nostr relays serve signed events to readers. Bitsocial readers can get accepted posts from seeding peers.](https://docs.bitsocial.net/img/diagrams/nostr.svg)
 
 In Nostr, relays are the storage and delivery layer: a server has to keep each post online. In
 Bitsocial, HTTP routers only help clients find peers. They do not store posts, profiles, community
@@ -3573,6 +3795,8 @@ and [quorum-mobile](https://github.com/QuilibriumNetwork/quorum-mobile), as of O
 
 ### Private groups and public communities
 
+![Quorum readers join a Space and obtain keys. Anyone with a Bitsocial community address can read its public posts without joining.](https://docs.bitsocial.net/img/diagrams/quorum.svg)
+
 A Quorum Space is a group of members: only people holding its keys can read it, and joining takes an
 invite link. A public link lets anyone in, but only after joining. A Bitsocial community has no
 membership. Anyone can read it, from any app, without joining, and anyone can try to post, subject to
@@ -3694,6 +3918,8 @@ including from a browser tab, and defines communities, publications and per-comm
 challenges. See [Peer-to-Peer Protocol](https://docs.bitsocial.net/peer-to-peer-protocol/) and
 [Browser Peer-to-Peer](https://docs.bitsocial.net/browser-p2p/).
 
+![Bitsocial defines posts and communities above libp2p. Reticulum handles networking for apps built on it.](https://docs.bitsocial.net/img/diagrams/reticulum.svg)
+
 In Bitsocial's stack, Reticulum would sit roughly where libp2p sits, not where the Bitsocial
 protocol sits.
 
@@ -3794,6 +4020,8 @@ made opposite choices about what each peer stores and where spam is stopped.
 ## Where they differ
 
 ### What a peer stores
+
+![A Scuttlebutt peer replicates each feed in range from the start. A Bitsocial client can fetch the latest community state.](https://docs.bitsocial.net/img/diagrams/scuttlebutt.svg)
 
 An SSB peer keeps a full copy of every feed in its replication range, from each feed's first
 message, and serves those feeds to others. That is what lets SSB work offline, but storage grows
@@ -3938,6 +4166,8 @@ out.
 ## Where they differ
 
 ### Who has to run a server
+
+![A Tlon reader connects through a personal ship. A Bitsocial reader can run a peer inside the browser.](https://docs.bitsocial.net/img/diagrams/urbit.svg)
 
 On Urbit, every participant is a server. Tlon's apps are front ends for the user's own ship, and
 even reading a group goes through it. People who do not run a ship themselves rent one, which brings
@@ -4089,6 +4319,8 @@ and share its address. Readers can open it directly, even if no app lists it in 
 
 ### Who can stop spam
 
+![In an unmoderated group, one news server can show an ad while another hides it. If a Bitsocial community rejects the ad, it stays out of the thread.](https://docs.bitsocial.net/img/diagrams/usenet.svg)
+
 If one Usenet server filters out an advertisement for a radio shop, readers on another server may
 still see it. In a moderated group, the moderator can reject the ad before it circulates.
 
@@ -4158,6 +4390,8 @@ for the community's node.
 ## Where they differ
 
 ### Who accepts a reply
+
+![ZeroTalk peers can verify an authorized author’s file themselves. A Bitsocial reply needs the community node’s approval.](https://docs.bitsocial.net/img/diagrams/zeronet.svg)
 
 A ZeroTalk owner sets the rules in advance. Once the author has a certificate from an accepted
 issuer, neither the issuer nor the site owner has to sign each reply. Peers that have the site's
@@ -4240,6 +4474,8 @@ Every community has a stable address derived from its public key. When a client 
 address, it queries lightweight HTTP routers to find peers that announced themselves as providers
 for it.
 
+![The router tells your app which peers have a copy. Your app fetches the posts from those peers.](https://docs.bitsocial.net/img/diagrams/finding-posts.svg)
+
 The routers only return provider peer addresses. They do not store posts, metadata, user lists, or a
 human-readable directory of communities. After the client receives peer addresses, it connects to
 those peers and fetches the latest community metadata plus content pointers, then fetches the actual
@@ -4314,7 +4550,7 @@ someone else without the check failing.
 
 The second question is about who keeps a copy, and that is the only part that is not guaranteed.
 
-## Who keeps posts online
+## Who keeps posts online {#who-keeps-posts-online}
 
 - **The community's node.** The owner's node accepts posts and keeps them in its database for as long
   as the community keeps them. This is the one copy that always exists while the community is
@@ -4332,6 +4568,8 @@ The second question is about who keeps a copy, and that is the only part that is
 
 A community whose node goes offline is not deleted, and it is not banned. It becomes **read-only and
 revivable**:
+
+![While the community node is offline, a seeding peer can serve existing posts. New posts must wait.](https://docs.bitsocial.net/img/diagrams/offline.svg)
 
 - **Read-only.** Peers that seed the community keep serving its latest state, so people can still
   read it. Nobody can publish to it, because only the community's node accepts posts.
@@ -4431,6 +4669,8 @@ ranks first, so a better community can take over the name without anyone's permi
 ## The name is a front door, not an identity
 
 A directory code is only a discovery route. Everything durable points at an exact community:
+
+![When B replaces A at /s/funny, existing subscribers stay with A by default.](https://docs.bitsocial.net/img/diagrams/directory-switch.svg)
 
 - Subscribing from `/s/funny` subscribes to the current winner's exact address. The directory code
   itself is never stored as a subscription.
@@ -4540,6 +4780,8 @@ and disk figures.
 | Main node, 75 communities, three days after a restart           | about 630 MB, plus about 115 MB in swap | about 205 MB | not measured                                     |
 | Benchmark, 2,000 threads and 62,298 comments, first publish     | 1.66 GB peak                            | 210 MB peak  | not measured                                     |
 | Benchmark, 33,000 threads and 1,020,719 comments, first publish | 6.4 GB peak                             | 914 MB peak  | 1.9 GB SQLite, Kubo repo up to 15.5 GB before GC |
+
+![First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.](https://docs.bitsocial.net/img/diagrams/hardware-requirements.svg)
 
 The benchmark used Kubo 0.43.1 and Node.js 22 in October 2026. In the 62,298-comment run, the first
 publish cycle took 19.7 seconds and the next one 3.7 seconds. In the million-comment run they took
@@ -4697,6 +4939,8 @@ configuration, and the pointers to the latest accepted content.
 That means a community can outlive one interface. One app can show it as a board. Another app can
 show it as a forum. A future app can show it in a profile-based feed. The app can change, but the
 community address still points to the same owned community.
+
+![A board and a forum display the same post from one community address.](https://docs.bitsocial.net/img/diagrams/shared-community.svg)
 
 ## How reading works
 
