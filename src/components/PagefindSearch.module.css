@@ -1,107 +1,28 @@
-.searchShell {
-  display: grid;
-  gap: 1rem;
-}
-
-.header {
-  display: grid;
-  gap: 0.55rem;
-}
-
-.header h2 {
-  margin: 0;
-  font-family: var(--ifm-heading-font-family);
-  font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
-  font-weight: 500;
-  line-height: 1.25;
-  letter-spacing: -0.015em;
-}
-
-.header p:last-child {
-  margin: 0;
-  max-width: 68ch;
-  color: var(--ifm-font-color-base);
-  font-size: 0.95rem;
-  line-height: 1.7;
+.searchPage {
+  max-width: 47rem;
 }
 
 .surface {
-  border: 1px solid var(--bitsocial-glass-border);
-  border-radius: 1.5rem;
-  background: var(--bitsocial-glass-fill);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
-  padding: 1rem;
-  /* Result list styles live in custom.css; this surface reads at page size */
-  --docs-search-title-size: 1.0625rem;
-  --docs-search-sub-title-size: 0.9375rem;
-  --docs-search-excerpt-size: 0.875rem;
+  --docs-field-height: 2.875rem;
+  --docs-field-size: 1rem;
+  --docs-field-inset: 2.75rem;
+  --docs-search-title-size: 1.125rem;
+  --docs-search-sub-title-size: 0.975rem;
+  --docs-search-excerpt-size: 0.9375rem;
   --docs-search-excerpt-lines: none;
-  --docs-search-result-padding: 1rem;
+  --docs-search-result-padding: 1.25rem;
 }
 
-.status {
-  margin: 0.9rem 0 0;
-  color: var(--ifm-color-emphasis-700);
-  font-size: 0.95rem;
-}
-
-.surface :global(.pagefind-ui) {
-  color: inherit;
-  --pagefind-ui-scale: 1;
-  --pagefind-ui-primary: var(--ifm-heading-color);
-  --pagefind-ui-text: var(--ifm-font-color-base);
-  --pagefind-ui-background: color-mix(in srgb, var(--bitsocial-surface) 92%, transparent);
-  --pagefind-ui-border: var(--bitsocial-glass-border);
-  --pagefind-ui-tag: color-mix(in srgb, var(--bitsocial-surface) 82%, transparent);
-  --pagefind-ui-border-width: 1px;
-  --pagefind-ui-border-radius: 1.5rem;
-  --pagefind-ui-image-border-radius: 0.9rem;
-  --pagefind-ui-font: var(--ifm-font-family-base);
-}
-
-.surface :global(.pagefind-ui__form) {
-  margin: 0;
-}
-
-.surface :global(.pagefind-ui__search-input) {
-  width: 100%;
-  border-radius: 999px;
-  border: 1px solid var(--bitsocial-glass-border);
-  background: color-mix(in srgb, var(--bitsocial-surface) 88%, transparent);
-  color: var(--ifm-font-color-base);
-  font-family: var(--ifm-font-family-base);
-  font-weight: 500 !important;
-  padding: 0.95rem 1.1rem;
-  box-shadow: none;
-}
-
-.surface :global(.pagefind-ui__search-input::placeholder) {
-  color: var(--bitsocial-muted) !important;
-  opacity: 1 !important;
-}
-
-.surface :global(.pagefind-ui__search-input:focus-visible) {
-  outline: none;
-  border-color: var(--bitsocial-blue-core);
-  box-shadow:
-    0 0 0 2px rgba(37, 99, 235, 0.18),
-    0 0 18px rgba(37, 99, 235, 0.18);
-}
-
-/* Doubled class: Pagefind's runtime stylesheet loads later at equal specificity */
-.surface :global(.pagefind-ui__search-clear.pagefind-ui__search-clear) {
-  border: 0;
-  background: transparent;
-  color: var(--bitsocial-muted);
-  font-size: 0.8rem;
-}
-
-.surface :global(.pagefind-ui__search-clear.pagefind-ui__search-clear:hover) {
-  color: var(--ifm-heading-color);
+.surface :global(.pagefind-ui__form.pagefind-ui__form)::before {
+  width: 1.125rem;
+  height: 1.125rem;
+  inset-inline-start: 1rem;
+  inset-inline-end: auto;
+  top: 0.875rem;
+  opacity: 1;
+  background-color: var(--bitsocial-muted);
 }
 
 .surface :global(.pagefind-ui__drawer) {
-  margin-top: 1rem;
+  margin-top: 1.5rem;
 }

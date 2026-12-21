@@ -1,7 +1,6 @@
 import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import { translate } from "@docusaurus/Translate";
-import PagefindSearch from "./PagefindSearch";
 
 function tr(id: string, message: string, description: string) {
   return translate({ id, message, description });
@@ -348,44 +347,78 @@ const contributorCards = [
   },
 ] as const;
 
-function CardGrid({
-  cards,
-}: {
-  cards: ReadonlyArray<{ to: string; eyebrow: string; title: string; body: string }>;
-}) {
-  return (
-    <div className={clsx("docs-home__grid", cards.length % 2 === 0 && "docs-home__grid--pairs")}>
-      {cards.map((card) => (
-        <Link key={card.to} className="docs-card" to={card.to}>
-          <span className="docs-card__eyebrow">{card.eyebrow}</span>
-          <strong>{card.title}</strong>
-          <span>{card.body}</span>
-        </Link>
-      ))}
-    </div>
-  );
-}
+const sections = [
+  {
+    title: tr(
+      "docs.home.protocol.kicker",
+      "Protocol notes",
+      "Section kicker for the protocol notes section on the docs home page.",
+    ),
+    cards: protocolCards,
+  },
+  {
+    title: tr(
+      "docs.home.roadmap.kicker",
+      "Roadmap detail",
+      "Section kicker for the roadmap section.",
+    ),
+    cards: roadmapCards,
+  },
+  {
+    title: tr(
+      "docs.home.apps.kicker",
+      "Apps",
+      "Section kicker for the apps section on the docs home page.",
+    ),
+    cards: appCards,
+  },
+  {
+    title: tr(
+      "docs.home.devtools.kicker",
+      "Developer tools",
+      "Section kicker for the developer tools section on the docs home page.",
+    ),
+    cards: developerToolCards,
+  },
+  {
+    title: tr(
+      "docs.home.antispam.kicker",
+      "Anti-spam challenges",
+      "Section kicker for the anti-spam challenges section on the docs home page.",
+    ),
+    cards: antiSpamCards,
+  },
+  {
+    title: tr(
+      "docs.home.infrastructure.kicker",
+      "Infrastructure",
+      "Section kicker for the infrastructure section on the docs home page.",
+    ),
+    cards: infrastructureCards,
+  },
+  {
+    title: tr(
+      "docs.home.contributor.kicker",
+      "Contributor reference",
+      "Section kicker for the contributor reference section on the docs home page.",
+    ),
+    cards: contributorCards,
+  },
+] as const;
 
 export default function DocsHome() {
   return (
     <div className="docs-home">
-      <section className="docs-home__hero glass-card">
-        <p className="docs-kicker">Bitsocial Docs</p>
-        <h1>
+      <section className="docs-home__hero">
+        <h1>Bitsocial Docs</h1>
+        <p className="docs-home__lede">
           {tr(
             "docs.home.hero.heading",
             "Protocol notes, roadmap detail, and contributor playbooks.",
             "Main heading on the docs home hero section.",
           )}
-        </h1>
-        <p className="docs-home__lede">
-          {tr(
-            "docs.home.hero.lede",
-            "This is the source of truth for the ideas the landing page points at. It starts with the protocol-level concepts Bitsocial is built around, then expands into roadmap proposals and the workflow docs currently used inside this repository.",
-            "Lead paragraph on the docs home hero section.",
-          )}
         </p>
-        <div className="docs-home__actions">
+        <div className="docs-home__actions" data-pagefind-ignore>
           <Link className="docs-button docs-button--solid" to="/local-moderation/">
             {tr(
               "docs.home.hero.action.localModeration",
@@ -403,202 +436,23 @@ export default function DocsHome() {
         </div>
       </section>
 
-      <PagefindSearch className="docs-home__search" />
-
-      <section className="docs-home__section">
-        <div className="docs-home__section-header">
-          <p className="docs-kicker">
-            {tr(
-              "docs.home.protocol.kicker",
-              "Protocol notes",
-              "Section kicker for the protocol notes section on the docs home page.",
-            )}
-          </p>
-          <h2>
-            {tr(
-              "docs.home.protocol.heading",
-              "Explain the core claims from the front page.",
-              "Section heading for the protocol notes section on the docs home page.",
-            )}
-          </h2>
-          <p>
-            {tr(
-              "docs.home.protocol.body",
-              "These pages replace the old single-page notes view with separate routes, so the landing page can link directly to the idea it is talking about.",
-              "Section description for the protocol notes section on the docs home page.",
-            )}
-          </p>
-        </div>
-        <CardGrid cards={protocolCards} />
-      </section>
-
-      <section className="docs-home__section">
-        <div className="docs-home__section-header">
-          <p className="docs-kicker">
-            {tr(
-              "docs.home.roadmap.kicker",
-              "Roadmap detail",
-              "Section kicker for the roadmap section.",
-            )}
-          </p>
-          <h2>
-            {tr(
-              "docs.home.roadmap.heading",
-              "Expand the master plan into pages people can actually read.",
-              "Section heading for the roadmap section on the docs home page.",
-            )}
-          </h2>
-          <p>
-            {tr(
-              "docs.home.roadmap.body",
-              "The roadmap cards on the landing page now have destination pages instead of generic docs links or an outdated GitHub issue.",
-              "Section description for the roadmap section on the docs home page.",
-            )}
-          </p>
-        </div>
-        <CardGrid cards={roadmapCards} />
-      </section>
-
-      <section className="docs-home__section">
-        <div className="docs-home__section-header">
-          <p className="docs-kicker">
-            {tr(
-              "docs.home.apps.kicker",
-              "Apps",
-              "Section kicker for the apps section on the docs home page.",
-            )}
-          </p>
-          <h2>
-            {tr(
-              "docs.home.apps.heading",
-              "Clients built on the Bitsocial protocol.",
-              "Section heading for the apps section on the docs home page.",
-            )}
-          </h2>
-          <p>
-            {tr(
-              "docs.home.apps.body",
-              "Each app provides a different interface to the same decentralized network. Communities and content are interoperable across all of them.",
-              "Section description for the apps section on the docs home page.",
-            )}
-          </p>
-        </div>
-        <CardGrid cards={appCards} />
-      </section>
-
-      <section className="docs-home__section">
-        <div className="docs-home__section-header">
-          <p className="docs-kicker">
-            {tr(
-              "docs.home.devtools.kicker",
-              "Developer tools",
-              "Section kicker for the developer tools section on the docs home page.",
-            )}
-          </p>
-          <h2>
-            {tr(
-              "docs.home.devtools.heading",
-              "Build on the protocol with hooks and CLI tooling.",
-              "Section heading for the developer tools section on the docs home page.",
-            )}
-          </h2>
-          <p>
-            {tr(
-              "docs.home.devtools.body",
-              "Libraries and tools for developers building Bitsocial clients, bots, or community management workflows.",
-              "Section description for the developer tools section on the docs home page.",
-            )}
-          </p>
-        </div>
-        <CardGrid cards={developerToolCards} />
-      </section>
-
-      <section className="docs-home__section">
-        <div className="docs-home__section-header">
-          <p className="docs-kicker">
-            {tr(
-              "docs.home.antispam.kicker",
-              "Anti-spam challenges",
-              "Section kicker for the anti-spam challenges section on the docs home page.",
-            )}
-          </p>
-          <h2>
-            {tr(
-              "docs.home.antispam.heading",
-              "Modular challenges communities can mix and match.",
-              "Section heading for the anti-spam challenges section on the docs home page.",
-            )}
-          </h2>
-          <p>
-            {tr(
-              "docs.home.antispam.body",
-              "Each challenge type is a standalone package that communities can enable, configure, and combine to fit their moderation needs.",
-              "Section description for the anti-spam challenges section on the docs home page.",
-            )}
-          </p>
-        </div>
-        <CardGrid cards={antiSpamCards} />
-      </section>
-
-      <section className="docs-home__section">
-        <div className="docs-home__section-header">
-          <p className="docs-kicker">
-            {tr(
-              "docs.home.infrastructure.kicker",
-              "Infrastructure",
-              "Section kicker for the infrastructure section on the docs home page.",
-            )}
-          </p>
-          <h2>
-            {tr(
-              "docs.home.infrastructure.heading",
-              "Supporting services and protocol-level tooling.",
-              "Section heading for the infrastructure section on the docs home page.",
-            )}
-          </h2>
-          <p>
-            {tr(
-              "docs.home.infrastructure.body",
-              "Name resolution, identity verification, and cross-platform integrations that underpin the Bitsocial ecosystem.",
-              "Section description for the infrastructure section on the docs home page.",
-            )}
-          </p>
-        </div>
-        <CardGrid cards={infrastructureCards} />
-      </section>
-
-      <section className="docs-home__section">
-        <div className="docs-home__section-header">
-          <p className="docs-kicker">
-            {tr(
-              "docs.home.contributor.kicker",
-              "Contributor reference",
-              "Section kicker for the contributor reference section on the docs home page.",
-            )}
-          </p>
-          <h2>
-            {tr(
-              "docs.home.contributor.heading",
-              "Keep the repo workflow docs visible instead of hiding them in a raw markdown folder.",
-              "Section heading for the contributor reference section on the docs home page.",
-            )}
-          </h2>
-          <p>
-            {tr(
-              "docs.home.contributor.body.prefix",
-              "The existing docs under",
-              "Prefix text for the contributor reference section description.",
-            )}{" "}
-            <code>/agent-playbooks</code>{" "}
-            {tr(
-              "docs.home.contributor.body.suffix",
-              "are preserved and published here for transparency. They are primarily contributor-facing, but they now live inside the docs UI like the public-facing pages do.",
-              "Suffix text for the contributor reference section description.",
-            )}
-          </p>
-        </div>
-        <CardGrid cards={contributorCards} />
-      </section>
+      {sections.map(({ title, cards }) => (
+        <section key={cards[0].to} className="docs-home__section">
+          <h2>{title}</h2>
+          <div
+            className={clsx("docs-home__grid", cards.length === 3 && "docs-home__grid--trio")}
+            data-pagefind-ignore
+          >
+            {cards.map((card) => (
+              <Link key={card.to} className="docs-card" to={card.to}>
+                <span className="docs-card__eyebrow">{card.eyebrow}</span>
+                <strong>{card.title}</strong>
+                <span>{card.body}</span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ))}
     </div>
   );
 }

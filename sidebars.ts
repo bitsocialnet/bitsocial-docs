@@ -2,11 +2,12 @@ import type { SidebarsConfig } from "@docusaurus/plugin-content-docs";
 
 const sidebars: SidebarsConfig = {
   docsSidebar: [
-    "index",
-    "search",
+    { type: "doc", id: "index", className: "docs-nav-home" },
+    { type: "doc", id: "search", className: "docs-nav-search" },
     {
       type: "category",
       label: "Protocol notes",
+      className: "docs-nav-protocol",
       items: [
         "layman-protocol-explanation",
         "peer-to-peer-protocol",
@@ -23,6 +24,7 @@ const sidebars: SidebarsConfig = {
     {
       type: "category",
       label: "Comparisons",
+      className: "docs-nav-comparisons",
       items: [
         "comparisons/nostr",
         "comparisons/bluesky",
@@ -44,6 +46,7 @@ const sidebars: SidebarsConfig = {
     {
       type: "category",
       label: "Master plan",
+      className: "docs-nav-plan",
       items: [
         "flagship-bitsocial-app",
         "bitsocial-network",
@@ -56,16 +59,19 @@ const sidebars: SidebarsConfig = {
     {
       type: "category",
       label: "Apps",
+      className: "docs-nav-apps",
       items: ["apps/5chan", "apps/seedit"],
     },
     {
       type: "category",
       label: "Developer tools",
+      className: "docs-nav-tools",
       items: ["developer-tools/react-hooks", "developer-tools/cli"],
     },
     {
       type: "category",
       label: "Anti-spam challenges",
+      className: "docs-nav-shield",
       items: [
         "custom-challenges",
         "anti-spam/spamblocker",
@@ -77,6 +83,7 @@ const sidebars: SidebarsConfig = {
     {
       type: "category",
       label: "Infrastructure",
+      className: "docs-nav-infrastructure",
       items: [
         "infrastructure/bso-resolver",
         "infrastructure/pubsub-provider",
@@ -86,6 +93,7 @@ const sidebars: SidebarsConfig = {
     {
       type: "category",
       label: "Contributor playbooks",
+      className: "docs-nav-playbooks",
       link: {
         type: "generated-index",
         slug: "/agent-playbooks/",

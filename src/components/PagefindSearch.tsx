@@ -1,29 +1,11 @@
-import clsx from "clsx";
 import { translate } from "@docusaurus/Translate";
 import { useMemo, useRef } from "react";
 import { usePagefindPaths } from "../lib/pagefindPaths";
 import { usePagefindUi } from "../lib/usePagefindUi";
 import styles from "./PagefindSearch.module.css";
 
-interface PagefindSearchProps {
-  className?: string;
-  description?: string;
-  heading?: string;
-}
-
-export default function PagefindSearch({
-  className,
-  description = translate({
-    id: "docs.pagefindSearch.description",
-    message: "Full-text search across the live docs. The index appears after the docs build runs.",
-    description: "Default description shown above the full-page docs search widget.",
-  }),
-  heading = translate({
-    id: "docs.pagefindSearch.heading",
-    message: "Search the docs",
-    description: "Heading shown above the full-page docs search widget.",
-  }),
-}: PagefindSearchProps) {
+export default function PagefindSearch({ description }: { description: string }) {
+  const pendingInputRef = useRef<HTMLInputElement>(null);
   const { bundlePath, scriptUrl, styleUrl } = usePagefindPaths();
   const containerRef = useRef<HTMLDivElement>(null);
   const uiOptions = useMemo(
@@ -50,40 +32,31 @@ export default function PagefindSearch({
     }),
     [],
   );
-  const { isClient, status } = usePagefindUi({
+  const status = usePagefindUi({
     bundlePath,
     scriptUrl,
     styleUrl,
     containerRef,
+    pendingInputRef,
     uiOptions,
   });
 
   return (
-    <section className={clsx(styles.searchShell, className)}>
-      <div className={styles.header}>
-        <p className="docs-kicker">
-          {translate({
-            id: "docs.pagefindSearch.kicker",
-            message: "Pagefind",
-            description: "Kicker label shown above the full-page docs search block.",
-          })}
-        </p>
-        <h2>{heading}</h2>
-        <p>{description}</p>
-      </div>
-      <div className={styles.surface}>
-        {isClient ? <div ref={containerRef} /> : null}
-        {!isClient || status === "loading" ? (
-          <p className={styles.status}>
-            {translate({
-              id: "docs.pagefindSearch.loading",
-              message: "Loading search UI…",
-              description: "Status shown while the full-page Pagefind UI is booting.",
-            })}
-          </p>
+    <div className={styles.searchPage}>
+      <p>{description}</p>
+      <div className={`docs-search ${styles.surface}`}>
+        <div ref={containerRef} />
+        {status === "loading" ? (
+          <input
+            className="docs-search__fallback"
+            ref={pendingInputRef}
+            placeholder={uiOptions.translations.placeholder}
+            aria-label={uiOptions.translations.placeholder}
+            aria-busy="true"
+          />
         ) : null}
         {status === "error" ? (
-          <p className={styles.status}>
+          <p role="status">
             {translate({
               id: "docs.pagefindSearch.error",
               message:
@@ -94,6 +67,6 @@ export default function PagefindSearch({
           </p>
         ) : null}
       </div>
-    </section>
+    </div>
   );
 }

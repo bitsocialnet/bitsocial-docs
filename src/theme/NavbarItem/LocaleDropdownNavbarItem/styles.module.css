@@ -198,7 +198,7 @@
   border-radius: 999px;
   background: color-mix(in srgb, var(--bitsocial-surface) 90%, transparent);
   color: var(--ifm-font-color-base);
-  font-size: 0.92rem;
+  font-size: 1rem;
   padding: 0 1rem 0 2.65rem;
 }
 
@@ -331,8 +331,10 @@
    its room. The label stays in the accessibility tree as the button name. */
 @media (max-width: 480px) {
   .triggerDesktop {
-    width: 2.35rem;
-    min-height: 2.35rem;
+    width: 2.75rem;
+    min-height: 2.75rem;
+    border-color: transparent;
+    background: transparent;
     justify-content: center;
     padding: 0;
   }

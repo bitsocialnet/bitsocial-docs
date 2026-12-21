@@ -1,4 +1,6 @@
 import React, { useEffect, useMemo, useRef } from "react";
+import Link from "@docusaurus/Link";
+import useIsBrowser from "@docusaurus/useIsBrowser";
 import { translate } from "@docusaurus/Translate";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import { usePagefindPaths } from "../../lib/pagefindPaths";
@@ -14,14 +16,39 @@ function SearchGlyph() {
   );
 }
 
+function navigateResults(event: KeyboardEvent, container: HTMLDivElement) {
+  const target = event.target;
+  if (!(target instanceof HTMLElement)) {
+    return;
+  }
+
+  const input = container.querySelector("input");
+  if (event.key === "Escape" && target !== input) {
+    container.querySelector<HTMLButtonElement>(".pagefind-ui__search-clear")?.click();
+    input?.focus();
+    return;
+  }
+  if (event.key !== "ArrowDown" && event.key !== "ArrowUp") {
+    return;
+  }
+
+  const links = Array.from(container.querySelectorAll<HTMLElement>(".pagefind-ui__result-link"));
+  if (links.length && (target === input || target === container || links.includes(target))) {
+    event.preventDefault();
+    const next = links.indexOf(target) + (event.key === "ArrowDown" ? 1 : -1);
+    (links[next] ?? input)?.focus();
+  }
+}
+
 export default function SearchBar() {
   const { bundlePath, scriptUrl, styleUrl } = usePagefindPaths();
   const searchPageHref = useBaseUrl("/search/");
   const containerRef = useRef<HTMLDivElement>(null);
+  const pendingInputRef = useRef<HTMLInputElement>(null);
+  const isBrowser = useIsBrowser();
   const shortcutLabel =
-    typeof navigator !== "undefined" &&
-    /Mac|iPhone|iPad|iPod/.test(navigator.platform || navigator.userAgent)
-      ? "Cmd K"
+    isBrowser && /Mac|iPhone|iPad|iPod/.test(navigator.platform || navigator.userAgent)
+      ? "⌘ K"
       : "Ctrl K";
   const uiOptions = useMemo(
     () => ({
@@ -48,40 +75,38 @@ export default function SearchBar() {
     }),
     [],
   );
-  const { isClient, status } = usePagefindUi({
+  const status = usePagefindUi({
     bundlePath,
     scriptUrl,
     styleUrl,
     containerRef,
+    pendingInputRef,
     uiOptions,
   });
 
   useEffect(() => {
-    if (typeof window === "undefined") {
-      return;
-    }
-
-    const focusSearchInput = () => {
-      const input = containerRef.current?.querySelector<HTMLInputElement>(
-        ".pagefind-ui__search-input",
-      );
-      if (!input) {
-        return false;
-      }
-
-      input.focus();
-      input.select();
-      return true;
-    };
-
+    const container = containerRef.current;
     const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.defaultPrevented || event.isComposing) {
+        return;
+      }
       const isShortcut = (event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k";
       if (!isShortcut) {
+        if (event.target instanceof Node && container?.contains(event.target)) {
+          navigateResults(event, container);
+        }
         return;
       }
 
       event.preventDefault();
-      if (!focusSearchInput()) {
+      const input =
+        document.querySelector<HTMLInputElement>("main .docs-search input") ??
+        pendingInputRef.current ??
+        container?.querySelector("input");
+      if (input?.getClientRects().length) {
+        input.focus();
+        input.select();
+      } else {
         window.location.assign(searchPageHref);
       }
     };
@@ -93,30 +118,30 @@ export default function SearchBar() {
   }, [searchPageHref]);
 
   return (
-    <div className={styles.searchShell} data-status={status}>
-      <span className={styles.icon}>
-        <SearchGlyph />
-      </span>
-      <div className={styles.mount}>{isClient ? <div ref={containerRef} /> : null}</div>
-      {status !== "ready" ? (
-        <a
-          href={searchPageHref}
-          className={styles.placeholder}
-          aria-label={translate({
-            id: "docs.navbarSearch.linkAriaLabel",
-            message: "Search docs",
-            description: "ARIA label for the fallback navbar docs search link.",
-          })}
-        >
-          {translate({
-            id: "docs.navbarSearch.linkLabel",
-            message: "Search docs",
-            description: "Label for the fallback navbar docs search link.",
-          })}
-        </a>
-      ) : null}
-      <a
-        href={searchPageHref}
+    <div>
+      <div className={`docs-search ${styles.field}`}>
+        <span className={styles.icon}>
+          <SearchGlyph />
+        </span>
+        {/* Keep focus inside the drawer on clicks between results without adding a tab stop. */}
+        <div ref={containerRef} tabIndex={-1} />
+        {!isBrowser || status === "error" ? (
+          <a className="docs-search__fallback" href={searchPageHref}>
+            {uiOptions.translations.placeholder}
+          </a>
+        ) : status === "loading" ? (
+          <input
+            className="docs-search__fallback"
+            ref={pendingInputRef}
+            aria-busy="true"
+            placeholder={uiOptions.translations.placeholder}
+            aria-label={uiOptions.translations.placeholder}
+          />
+        ) : null}
+        <kbd className={styles.shortcut}>{shortcutLabel}</kbd>
+      </div>
+      <Link
+        to="/search/"
         className={styles.mobileLink}
         aria-label={translate({
           id: "docs.navbarSearch.mobileLinkAriaLabel",
@@ -125,8 +150,7 @@ export default function SearchBar() {
         })}
       >
         <SearchGlyph />
-      </a>
-      <kbd className={styles.shortcut}>{shortcutLabel}</kbd>
+      </Link>
     </div>
   );
 }
