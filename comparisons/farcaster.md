@@ -36,6 +36,8 @@ related products to Network School.
 
 ### Blockchains and validators
 
+![Snapchain validators order Farcaster casts. A Bitsocial community node accepts posts for its own community.](/img/diagrams/farcaster.svg)
+
 Farcaster depends on OP Mainnet for accounts and payments, and on Snapchain, a blockchain-like
 network, for ordering all social data. Snapchain's validator set is permissioned: validators are trusted
 keys listed in a config registry contract on Ethereum. Its whitepaper says censorship becomes hard

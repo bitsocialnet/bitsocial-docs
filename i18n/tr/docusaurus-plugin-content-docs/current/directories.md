@@ -20,6 +20,8 @@ Bitsocial uygulamaları bu sorunu **dizinlerle** önler. Dizin, toplulukların u
 
 Dizin kodu yalnızca bir keşif rotasıdır. Kalıcı olan her şey belirli bir topluluğu işaret eder:
 
+![/s/funny — Önce A, Sonra B. Mevcut abonelik — A.](/img/diagrams/directory-switch.svg)
+
 - `/s/funny` üzerinden abone olmak, mevcut kazananın tam adresine abone olmak demektir. Dizin kodunun kendisi hiçbir zaman abonelik olarak saklanmaz.
 - Gönderi bağlantıları her zaman topluluğun tam adresini kullanır; bu nedenle eski bir bağlantı, kazanan değiştikten sonra başka bir topluluğu göstermeye başlayamaz.
 - Kazanan değiştiğinde Seedit mevcut aboneliklere dokunmaz ve her aboneye yeni kazanana geçmek mi, ikisini birden tutmak mı yoksa mevcut topluluğu korumak mı istediğini sorar. Otomatik geçiş, her dizin için ayrı ayrı açılan isteğe bağlı bir ayardır ve otomatik bir geçiş, geri alma seçeneği sunan bir bildirim gösterir.

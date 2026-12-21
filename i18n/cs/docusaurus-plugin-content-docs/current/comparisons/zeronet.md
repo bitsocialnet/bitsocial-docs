@@ -20,6 +20,8 @@ V ZeroTalku i v síti Bitsocial mohou čtenáři pomáhat udržet diskusi dostup
 
 ### Kdo přijímá odpovědi
 
+![ZeroTalk — Autor → Podepsaný soubor → Uzly ověřují. Bitsocial — Autor → Podepsaná odpověď → Uzel ověřuje.](/img/diagrams/zeronet.svg)
+
 Vlastník fóra ZeroTalk stanoví pravidla předem. Jakmile má autor certifikát od uznávaného vydavatele, nemusí každou odpověď podepisovat vydavatel ani vlastník webu. Uzly, které znají pravidla webu, mohou nový soubor autora přijmout přímo. O změnách samotného webu včetně výběru důvěryhodných vydavatelů dál rozhoduje vlastník.
 
 V síti Bitsocial autor odpověď podepíše a odešle uzlu komunity. Uzel příspěvek zkontroluje, spustí ověřovací postup komunity a rozhodne, zda odpověď zařadí. Ostatní uzly mohou výsledek šířit, ale sdílení obsahu komunity jim nedává právo přijímat za ni příspěvky. Viz [protokol peer-to-peer](/peer-to-peer-protocol/).

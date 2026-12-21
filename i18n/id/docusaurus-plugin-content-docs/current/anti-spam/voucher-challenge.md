@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Ketika seorang penulis hendak menerbitkan konten, sistem tantangan meminta kode voucher kepadanya.
 4. Kode itu divalidasi -- jika asli dan belum pernah dipakai, publikasinya diterima.
 
+![Penulis A → Kode baru → Ditukarkan. Penulis B → Kode sama → Ditolak](/img/diagrams/voucher-challenge.svg)
+
 Setiap kode voucher terikat pada satu penulis tertentu begitu ditukarkan, sehingga tidak dapat dipakai ulang oleh orang lain.
 
 ## Rujukan Paket Terkini

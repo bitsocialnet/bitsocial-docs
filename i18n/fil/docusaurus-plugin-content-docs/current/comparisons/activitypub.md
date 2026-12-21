@@ -39,6 +39,8 @@ pinakamalapit na katapat sa Fediverse ng mga Bitsocial app gaya ng [Seedit](/app
 
 ### Pag-aari ng isang domain ang identity
 
+![Mastodon — Lumang account → Paglipat → Bagong account. Bitsocial — Lumang host → Parehong susi → Bagong host.](/img/diagrams/activitypub.svg)
+
 Pag-aari ng domain ng server nito ang isang account sa Fediverse. Maaaring i-redirect ng Mastodon
 ang mga tagasunod sa isang bagong account, ngunit
 [hindi lumilipat ang mga post](https://docs.joinmastodon.org/user/moving/), kailangang simulan ang

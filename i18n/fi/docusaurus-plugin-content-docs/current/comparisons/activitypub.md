@@ -40,6 +40,8 @@ vastineen [Seeditin](/apps/seedit/) kaltaisille Bitsocial-sovelluksille.
 
 ### Identiteetti kuuluu verkkotunnukselle
 
+![Mastodon — Vanha tili → Uudelleenohjaus → Uusi tili. Bitsocial — Vanha palvelin → Sama avain → Uusi palvelin.](/img/diagrams/activitypub.svg)
+
 Fediverse-tili kuuluu palvelimensa verkkotunnukselle. Mastodon voi ohjata seuraajat uudelle tilille,
 mutta [julkaisut eivät siirry](https://docs.joinmastodon.org/user/moving/), siirto on käynnistettävä
 vanhalta palvelimelta, ja sen jälkeen on 30 päivän odotusaika. Bitsocialissa profiilit ja yhteisöt

@@ -38,6 +38,8 @@ en gerelateerde producten over aan Network School.
 
 ### Blockchains en validators
 
+![Farcaster — Cast → Validators → Snapchain. Bitsocial — Bericht → Node toetst → Groep.](/img/diagrams/farcaster.svg)
+
 Farcaster is afhankelijk van OP Mainnet voor accounts en betalingen, en van Snapchain, een
 blockchainachtig netwerk, voor het ordenen van alle sociale data. De validatorset van Snapchain is
 besloten (permissioned): validators zijn vertrouwde sleutels die in een config-registercontract op

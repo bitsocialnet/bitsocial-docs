@@ -38,6 +38,8 @@ Lapis ist ein funktionierender Prototyp. Laut seinem
 
 ### Wer Spam filtert
 
+![Lapis — Neuer Beitrag → Peers verteilen → Leser filtert. Bitsocial — Neuer Beitrag → Knoten erlaubt → Peers verteilen.](/img/diagrams/lapis.svg)
+
 Lapis filtert beim Betrachter. Inhalte verbreiten sich, dann entscheiden der Vertrauensgraph jedes
 Betrachters und die Zahlungsregeln der genutzten App, was sichtbar wird. Bitsocial filtert bei der
 Community: Ein Beitrag muss die Challenge der Community bestehen, bevor der Community-Node ihn

@@ -20,6 +20,8 @@ SpamBlocker pisteyttää viestien, vastausten ja äänten roskapostiriskin ennen
 3. Näiden välillä käytetään uudelleen kirjoittajan muistettua kirjautumista, jos se riittää. Muuten kirjoittaja saa vahvistussivun: CAPTCHAn, kun pelkkä CAPTCHA voi riittää läpäisyyn, tai kirjautumisen. Jos kirjoittaja käyttää VPN-, välityspalvelin- tai datakeskusyhteyttä, jota yhteisö rajoittaa, hän tarvitsee kirjautumisen millä tahansa automaattisen hylkäyksen kynnyksen alittavalla pistemäärällä, ellei jokin kohdassa Yhteyskäytännöt kuvattu poikkeus päde.
 4. Lopuksi yhteisö tarkistaa tuloksen palvelulta ja soveltaa omia sääntöjään maan, IP-riskin ja yhteystyypin osalta.
 
+![Esimerkki riskiasteikosta — Hyväksy → Vahvistus → Hylkää. Yhteisöt asettavat rajat. Yhteyssäännöt voivat vaatia kirjautumista myös pienellä riskillä.](/img/diagrams/spamblocker.svg)
+
 Ennen liitetiedoston lähettämistä asiakasohjelma voi suorittaa saman tarkistuksen esitarkistuksena, jolloin useimmat kirjoittajat, jotka hylättäisiin, välttyvät tiedoston lähettämiseltä. Julkaisu tarkistetaan uudelleen, kun se julkaistaan, joten se voidaan silti hylätä, vaikka esitarkistus olisi läpäisty.
 
 ## Riskipisteet

@@ -20,6 +20,8 @@ Aby zapoznać się z pełnym opisem przepływu informacji w prostym języku angi
 - Lista dozwolonych
 - Wszelkie inne zasady, które można wyrazić w kodzie
 
+![Ten sam autor — Społeczność A → Rozwiąż captcha, Społeczność B → Podaj kod](/img/diagrams/custom-challenges.svg)
+
 ## Dlaczego to ma znaczenie
 
 Odporność na spam pozostaje lokalna dla społeczności, a nie zlecana organowi moderującemu obejmującemu cały protokół. Węzeł hostujący społeczność może komunikować się z wyzwaniem w trybie peer-to-peer, co oznacza, że ​​społeczności mogą dostosowywać swoje zabezpieczenia bez konieczności stosowania jednej polityki w całej sieci.

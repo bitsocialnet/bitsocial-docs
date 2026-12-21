@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. När en författare försöker publicera ber utmaningssystemet om en voucherkod.
 4. Koden valideras – om den är äkta och inte redan har använts accepteras publikationen.
 
+![Skribent A → Ny kod → Inlöst. Skribent B → Samma kod → Avvisad](/img/diagrams/voucher-challenge.svg)
+
 Varje voucherkod knyts till en specifik författare när den lösts in, vilket hindrar andra från att återanvända den.
 
 ## Aktuell paketreferens

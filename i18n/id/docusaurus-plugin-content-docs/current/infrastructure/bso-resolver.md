@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Nama Bitsocial dimaksudkan sebagai titik masuk yang mudah dibaca manusia untuk komunitas dan penulis. Resolver menjaga lapisan penamaan itu tetap terpisah dari kode aplikasi, sehingga klien dapat menanyakan apakah sebuah nama didukung, lalu menyelesaikannya lewat titik masuk paket yang sesuai dengan runtime-nya.
 
+![Nama .bso → Rekaman TXT → Kunci publik](/img/diagrams/bso-resolver.svg)
+
 Gunakan resolver ini ketika Anda mengintegrasikan klien, perkakas baris perintah, atau layanan berbasis Bitsocial yang perlu menerima nama `.bso`, bukan hanya kunci publik mentah.
 
 ## Rujukan Paket Terkini

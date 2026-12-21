@@ -39,6 +39,8 @@ peer-to-peer“ ([přehled](https://atproto.com/guides/overview)).
 
 ### Servery, nebo peeři
 
+![Bluesky — Server účtu → Přenosový uzel → AppView. Bitsocial — Komunita → Uzly → Prohlížeč.](/img/diagrams/bluesky.svg)
+
 Data Bluesky žijí na serverech: PDS hostuje každý účet, relaye přenášejí firehose a služby AppView
 poskytují to, co klienti zobrazují. Prohlížeč je HTTP klientem těchto služeb, nikdy peerem. U
 Bitsocialu obsah poskytuje uzel komunity a peeři, kteří ji čtou, a webová aplikace může provozovat

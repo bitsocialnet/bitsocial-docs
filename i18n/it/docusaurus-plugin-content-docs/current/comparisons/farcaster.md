@@ -40,6 +40,8 @@ protocollo e i prodotti correlati a Network School.
 
 ### Blockchain e validatori
 
+![Farcaster — Cast → Validatori → Snapchain. Bitsocial — Post → Il nodo verifica → Comunità.](/img/diagrams/farcaster.svg)
+
 Farcaster dipende da OP Mainnet per account e pagamenti, e da Snapchain, una rete simile a una
 blockchain, per ordinare tutti i dati social. L'insieme dei validatori di Snapchain è permissioned:
 i validatori sono chiavi fidate elencate in un contratto di registro della configurazione su

@@ -55,6 +55,8 @@ Tiene su propio par de claves. La clave pública le da a la comunidad una direcc
 
 Eso significa que una comunidad puede sobrevivir a una interfaz. Una aplicación puede mostrarlo como un tablero. Otra aplicación puede mostrarlo como un foro. Una aplicación futura puede mostrarlo en un feed basado en perfil. La aplicación puede cambiar, pero la dirección de la comunidad aún apunta a la misma comunidad de propiedad.
 
+![Una dirección de comunidad — Vista de tablón, Vista de foro](/img/diagrams/shared-community.svg)
+
 ## como funciona la lectura
 
 Cuando un usuario abre una comunidad Bitsocial, la aplicación no solicita la página a una base de datos central.

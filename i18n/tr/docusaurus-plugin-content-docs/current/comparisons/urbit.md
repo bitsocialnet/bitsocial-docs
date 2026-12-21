@@ -56,6 +56,8 @@ sahibinin düğümünde yaşar ve içeri neyin gireceğine o düğüm karar veri
 
 ### Kimin sunucu çalıştırması gerekir
 
+![Urbit — Tlon uygulaması → Geminiz → Grup sunucusu. Bitsocial — Tarayıcı → Sekmedeki eş → Topluluk.](/img/diagrams/urbit.svg)
+
 Urbit'te her katılımcı bir sunucudur. Tlon'un uygulamaları kullanıcının kendi gemisinin ön
 yüzleridir ve bir grubu okumak bile o gemi üzerinden geçer. Kendi gemisini çalıştırmayanlar bir gemi
 kiralar; bu da bir barındırma sağlayıcısını yeniden işin içine sokar: Tlon, barındırdığı

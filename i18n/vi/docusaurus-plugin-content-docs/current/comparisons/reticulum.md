@@ -23,6 +23,8 @@ thường, kể cả từ một tab trình duyệt, và định nghĩa cộng đ
 spam riêng cho từng cộng đồng. Xem [Giao thức ngang hàng](/peer-to-peer-protocol/) và
 [Ngang hàng trong trình duyệt](/browser-p2p/).
 
+![Tầng ứng dụng — Bitsocial, Ứng dụng khác. Tầng mạng — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Trong ngăn xếp của Bitsocial, Reticulum sẽ nằm gần đúng ở vị trí của libp2p, chứ không phải ở vị trí
 của giao thức Bitsocial.
 

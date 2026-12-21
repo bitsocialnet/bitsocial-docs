@@ -16,6 +16,8 @@ Ciò mantiene il protocollo piccolo lasciando spazio a molte esperienze di scope
 
 Ogni comunità ha un indirizzo stabile derivato dalla sua chiave pubblica. Quando un client conosce già quell'indirizzo, interroga i router HTTP leggeri per trovare peer che si sono annunciati come fornitori per quello.
 
+![La tua app → Router → Indirizzi dei peer. La tua app → Cerca per hash → Peer → Dati del post](/img/diagrams/finding-posts.svg)
+
 I router restituiscono solo gli indirizzi peer del provider. Non memorizzano post, metadati, elenchi di utenti o una directory di comunità leggibile dall'uomo. Dopo che il client ha ricevuto gli indirizzi dei peer, si connette a tali peer e recupera i metadati della community più recenti più i puntatori al contenuto, quindi recupera i dati effettivi dei post tramite hash.
 
 Ciò risponde alla domanda del protocollo: "Dove posso recuperare lo stato più recente per questa comunità?"

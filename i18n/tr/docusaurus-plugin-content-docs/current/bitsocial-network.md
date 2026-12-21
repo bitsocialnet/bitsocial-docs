@@ -37,6 +37,8 @@ bir ad kaydının Ethereum L1 geçmişinden türetilebileceğini gösterir:
   anahtarına eşler
 - gönderiler, oylar, moderasyon, akışlar ve topluluk içeriği zincir dışında ve eşler arası kalır
 
+![Ad kaydı · kavram kanıtı — Ethereum L1 → Türetme → Sicil. Sosyal içerik zincir dışında — Açık anahtar → Eşler → Gönderiler](/img/diagrams/bitsocial-network.svg)
+
 Bu kavram kanıtı, üretime hazır bir Stage 2 lansmanı değildir. Henüz bir kanıt sistemi, itiraz
 oyunu, denetlenmiş kod, canlı dağıtım, nihai fiyatlandırma veya nihai yönetişim modeli yoktur.
 Uzun vadeli duruşu varsayılan olarak şeffaf ve tasarım gereği gizlilikle uyumludur: çekirdek zincir

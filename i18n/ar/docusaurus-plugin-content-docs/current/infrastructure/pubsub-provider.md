@@ -20,6 +20,8 @@ sidebar_position: 3
 - مقاييس Prometheus على `/metrics`
 - وصول اختياري بمصادقة أساسية إلى واجهة Kubo RPC الكاملة
 
+![قرين المتصفح ← Pubsub. مسار احتياطي اختياري — المتصفح ← وكيل HTTP ← نشر واشتراك Kubo](/img/diagrams/pubsub-provider.svg)
+
 ## المنافذ
 
 اختيرت القيم الافتراضية بحيث يمكن تشغيل مزوّد Pubsub إلى جانب [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) على الخادم الافتراضي (VPS) نفسه دون تعارض في منفذ swarm.

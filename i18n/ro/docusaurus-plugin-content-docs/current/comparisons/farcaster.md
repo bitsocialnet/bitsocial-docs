@@ -39,6 +39,8 @@ produsele conexe către Network School.
 
 ### Blockchainuri și validatori
 
+![Farcaster — Cast → Validatori → Snapchain. Bitsocial — Postare → Nodul verifică → Comunitate.](/img/diagrams/farcaster.svg)
+
 Farcaster depinde de OP Mainnet pentru conturi și plăți, și de Snapchain, o rețea asemănătoare unui
 blockchain, pentru ordonarea tuturor datelor sociale. Setul de validatori Snapchain este
 permisionat: validatorii sunt chei de încredere listate într-un contract de registru de configurare

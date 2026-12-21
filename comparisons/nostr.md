@@ -45,6 +45,8 @@ identity is cryptographic and portable. The differences are the data layer and w
 
 ### Who stores and serves posts
 
+![Nostr relays serve signed events to readers. Bitsocial readers can get accepted posts from seeding peers.](/img/diagrams/nostr.svg)
+
 In Nostr, relays are the storage and delivery layer: a server has to keep each post online. In
 Bitsocial, HTTP routers only help clients find peers. They do not store posts, profiles, community
 metadata or moderation state; clients fetch content from the community's node and the peers that

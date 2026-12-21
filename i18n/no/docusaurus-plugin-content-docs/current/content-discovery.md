@@ -16,6 +16,8 @@ Dette holder protokollen liten samtidig som det gir rom for mange oppdagelsesopp
 
 Hvert fellesskap har en stabil adresse hentet fra den offentlige nøkkelen. Når en klient allerede vet den adressen, spør den etter lette HTTP-rutere for å finne jevnaldrende som annonserte seg som leverandører for den.
 
+![Din app → Ruter → Nodeadresser. Din app → Hent via hash → Noder → Innleggsdata](/img/diagrams/finding-posts.svg)
+
 Ruterne returnerer bare leverandørens peer-adresser. De lagrer ikke innlegg, metadata, brukerlister eller en menneskelig lesbar katalog over fellesskap. Etter at klienten mottar peer-adresser, kobler den seg til disse peerne og henter de siste fellesskapsmetadataene pluss innholdspekere, og henter deretter de faktiske postdataene med hash.
 
 Dette svarer på protokollspørsmålet: "Hvor kan jeg hente den siste tilstanden for dette fellesskapet?"

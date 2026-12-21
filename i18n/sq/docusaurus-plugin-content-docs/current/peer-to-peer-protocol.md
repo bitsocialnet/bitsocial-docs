@@ -339,7 +339,7 @@ jo si pikë e ngushtë e parazgjedhur.
 
 ---
 
-## Pse jo një blockchain?
+## Pse jo një blockchain? {#why-not-a-blockchain}
 
 Blockchain-et zgjidhin problemin e shpenzimit të dyfishtë: ato duhet të dinë renditjen e saktë të çdo
 transaksioni, që askush të mos e shpenzojë dy herë të njëjtën monedhë.

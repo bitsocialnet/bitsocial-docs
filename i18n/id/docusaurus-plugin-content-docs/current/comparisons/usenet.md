@@ -26,6 +26,8 @@ Di Bitsocial, Anda membuat [pasangan kunci komunitas](/identity-and-ownership/),
 
 ### Siapa yang bisa menghentikan spam
 
+![Grup tanpa moderasi — A tampilkan iklan, B sembunyikan iklan. Bitsocial — Node menolak iklan, A tanpa iklan, B tanpa iklan.](/img/diagrams/usenet.svg)
+
 Jika satu server Usenet menyaring iklan toko radio, pembaca di server lain mungkin masih melihatnya. Dalam grup yang dimoderasi, moderator dapat menolak iklan itu sebelum beredar.
 
 Komunitas Bitsocial dapat menerapkan [tantangan](/custom-challenges/) pada setiap balasan, misalnya meminta orang yang baru pertama kali memposting untuk mengisi captcha. Jika node menolak balasan itu, balasan tersebut tidak akan masuk ke utas komunitas. [Moderator](/local-moderation/) juga dapat menghapus kiriman di kemudian hari.

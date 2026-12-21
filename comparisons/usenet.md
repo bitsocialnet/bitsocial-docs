@@ -44,6 +44,8 @@ and share its address. Readers can open it directly, even if no app lists it in 
 
 ### Who can stop spam
 
+![In an unmoderated group, one news server can show an ad while another hides it. If a Bitsocial community rejects the ad, it stays out of the thread.](/img/diagrams/usenet.svg)
+
 If one Usenet server filters out an advertisement for a radio shop, readers on another server may
 still see it. In a moderated group, the moderator can reject the ad before it circulates.
 

@@ -37,6 +37,8 @@ principalmente de como cada um hospeda, possui e modera comunidades.
 
 ### Quem é dono de uma comunidade
 
+![Mirage — Um nome (Visão da equipe A, Visão da equipe B). Bitsocial — Chaves distintas (Comunidade A, Comunidade B).](/img/diagrams/mirage.svg)
+
 No Seedit, quem cria uma comunidade detém o par de chaves dela, roda ou delega o nó dela e a modera.
 No Mirage, ninguém é dono de uma comunidade: equipes de curadores concorrentes oferecem visões
 moderadas do mesmo nome, e a visão padrão é a da equipe escolhida pelo maior número de assinantes

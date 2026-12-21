@@ -37,6 +37,8 @@ Bitsocial, jako je [Seedit](/apps/seedit/).
 
 ### Identita patří doméně
 
+![Mastodon — Starý účet → Přesměrování → Nový účet. Bitsocial — Starý server → Stejný klíč → Nový server.](/img/diagrams/activitypub.svg)
+
 Účet ve Fediverse patří doméně svého serveru. Mastodon umí přesměrovat sledující na nový účet, ale
 [příspěvky se nepřesouvají](https://docs.joinmastodon.org/user/moving/), přesun musí začít na starém
 serveru a platí 30denní ochranná lhůta. U Bitsocialu jsou profily a komunity páry klíčů, takže změna

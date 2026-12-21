@@ -41,6 +41,8 @@ archiviati su server host, "anziché secondo un modello peer-to-peer"
 
 ### Server o peer
 
+![Bluesky — Host account → Relay → AppView. Bitsocial — Comunità → Peer → Browser.](/img/diagrams/bluesky.svg)
+
 I dati di Bluesky risiedono su server: un PDS ospita ogni account, i relay trasportano il firehose e
 le AppView forniscono ciò che i client mostrano. Un browser è un client HTTP di quei servizi, mai un
 peer. In Bitsocial i contenuti sono serviti dal nodo della comunità e dai peer che la leggono, e

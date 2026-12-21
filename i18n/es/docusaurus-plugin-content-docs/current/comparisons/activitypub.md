@@ -39,6 +39,8 @@ Fediverse a aplicaciones de Bitsocial como [Seedit](/apps/seedit/).
 
 ### La identidad pertenece a un dominio
 
+![Mastodon — Cuenta previa → Redirección → Nueva cuenta. Bitsocial — Servidor previo → Misma clave → Nuevo servidor.](/img/diagrams/activitypub.svg)
+
 Una cuenta del Fediverse pertenece al dominio de su servidor. Mastodon puede redirigir a los
 seguidores a una cuenta nueva, pero
 [las publicaciones no se trasladan](https://docs.joinmastodon.org/user/moving/), la mudanza tiene

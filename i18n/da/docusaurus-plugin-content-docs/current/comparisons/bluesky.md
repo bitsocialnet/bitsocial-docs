@@ -38,6 +38,8 @@ værtsservere, "i modsætning til en peer-to-peer-model"
 
 ### Servere eller peers
 
+![Bluesky — Kontovært → Relæ → AppView. Bitsocial — Fællesskab → Peers → Browser.](/img/diagrams/bluesky.svg)
+
 Blueskys data ligger på servere: en PDS hoster hver konto, relæer bærer firehosen, og AppViews
 leverer det, klienterne viser. En browser er en HTTP-klient til de tjenester, aldrig en peer. I
 Bitsocial leveres indholdet af fællesskabets node og de peers, der læser det, og en webapp kan køre

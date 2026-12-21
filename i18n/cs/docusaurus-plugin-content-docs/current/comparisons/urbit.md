@@ -53,6 +53,8 @@ drží venku spam.
 
 ### Kdo musí provozovat server
 
+![Urbit — Aplikace Tlon → Vaše loď → Server skupiny. Bitsocial — Prohlížeč → Uzel na kartě → Komunita.](/img/diagrams/urbit.svg)
+
 Na Urbitu je serverem každý účastník. Aplikace Tlonu jsou frontendy pro vlastní loď uživatele a přes
 ni prochází i samotné čtení skupiny. Kdo sám loď neprovozuje, pronajme si nějakou, čímž se do hry
 vrací poskytovatel hostingu: Tlon drží klíče hostovaných uživatelů a ponechává si omezený přístup

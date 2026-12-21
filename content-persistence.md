@@ -28,7 +28,7 @@ someone else without the check failing.
 
 The second question is about who keeps a copy, and that is the only part that is not guaranteed.
 
-## Who keeps posts online
+## Who keeps posts online {#who-keeps-posts-online}
 
 - **The community's node.** The owner's node accepts posts and keeps them in its database for as long
   as the community keeps them. This is the one copy that always exists while the community is
@@ -46,6 +46,8 @@ The second question is about who keeps a copy, and that is the only part that is
 
 A community whose node goes offline is not deleted, and it is not banned. It becomes **read-only and
 revivable**:
+
+![While the community node is offline, a seeding peer can serve existing posts. New posts must wait.](/img/diagrams/offline.svg)
 
 - **Read-only.** Peers that seed the community keep serving its latest state, so people can still
   read it. Nobody can publish to it, because only the community's node accepts posts.

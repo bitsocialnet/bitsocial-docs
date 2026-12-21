@@ -35,6 +35,8 @@ description: 마이크로블로깅의 Mastodon과 Reddit 스타일 커뮤니티�
 
 ### 신원은 도메인에 속한다
 
+![Mastodon — 기존 계정 → 리디렉션 → 새 계정. Bitsocial — 기존 호스트 → 같은 키 → 새 호스트.](/img/diagrams/activitypub.svg)
+
 Fediverse 계정은 그 서버의 도메인에 속합니다. Mastodon은 팔로워를 새 계정으로 넘길 수 있지만,
 [게시물은 옮겨지지 않고](https://docs.joinmastodon.org/user/moving/) 이전은 기존 서버에서 시작해야
 하며 30일의 대기 기간이 있습니다. Bitsocial에서는 프로필과 커뮤니티가 키페어이므로 호스트나 앱을

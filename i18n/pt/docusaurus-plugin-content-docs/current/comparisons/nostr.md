@@ -48,6 +48,8 @@ controla a porta de entrada.
 
 ### Quem armazena e serve os posts
 
+![Nostr — Evento assinado → Retransmissor → Leitor. Bitsocial — Post aceito → Pares semeadores → Leitor.](/img/diagrams/nostr.svg)
+
 No Nostr, os relays são a camada de armazenamento e entrega: um servidor precisa manter cada post
 online. No Bitsocial, os roteadores HTTP só ajudam os clientes a encontrar peers. Eles não armazenam
 posts, perfis, metadados de comunidades nem estado de moderação; os clientes buscam o conteúdo no nó

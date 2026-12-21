@@ -26,6 +26,8 @@ A Bitsocial, crees un [parell de claus per a la comunitat](/identity-and-ownersh
 
 ### Qui pot frenar el contingut brossa
 
+![Grup sense moderar — A mostra l’anunci, B l’amaga. Bitsocial — Node rebutja l’anunci, A sense anunci, B sense anunci.](/img/diagrams/usenet.svg)
+
 Si un servidor d’Usenet filtra un anunci d’una botiga de ràdios, els lectors d’un altre servidor encara el poden veure. En un grup moderat, el moderador pot rebutjar l’anunci abans que circuli.
 
 Una comunitat de Bitsocial pot aplicar una [prova](/custom-challenges/) a cada resposta, com ara un captcha per a qui publica per primera vegada. Si el node rebutja la resposta, aquesta no arriba a formar part del fil de la comunitat. Els [moderadors](/local-moderation/) també poden eliminar publicacions més endavant.

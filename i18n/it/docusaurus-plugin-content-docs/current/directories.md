@@ -20,6 +20,8 @@ Le app Bitsocial evitano questo problema con le **directory**. Una directory è 
 
 Un codice di directory è solo un percorso di scoperta. Tutto ciò che è duraturo punta a una comunità precisa:
 
+![/s/funny — Prima A, Dopo B. Iscrizione esistente — A.](/img/diagrams/directory-switch.svg)
+
 - Iscriversi da `/s/funny` significa iscriversi all'indirizzo esatto della vincitrice attuale. Il codice di directory in sé non viene mai salvato come iscrizione.
 - I link ai post usano sempre l'indirizzo esatto della comunità, quindi un vecchio link non può iniziare a puntare a una comunità diversa dopo che la vincitrice è cambiata.
 - Quando la vincitrice cambia, Seedit lascia invariate le iscrizioni esistenti e chiede a ogni iscritto se passare alla nuova vincitrice, tenere entrambe o mantenere la comunità attuale. Il passaggio automatico è un'impostazione facoltativa da attivare per ogni directory, e ogni passaggio automatico mostra un avviso con la possibilità di annullarlo.

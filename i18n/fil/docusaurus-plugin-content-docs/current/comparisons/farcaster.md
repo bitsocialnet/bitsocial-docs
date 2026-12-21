@@ -40,6 +40,8 @@ ang mga repository ng protocol at ang mga kaugnay na produkto sa Network School.
 
 ### Mga blockchain at validator
 
+![Farcaster — Cast → Mga validator → Snapchain. Bitsocial — Post → Suri ng node → Komunidad.](/img/diagrams/farcaster.svg)
+
 Nakadepende ang Farcaster sa OP Mainnet para sa mga account at bayad, at sa Snapchain, isang network
 na kahawig ng blockchain, para sa pagsasaayos ng lahat ng social data. Permissioned ang hanay ng mga
 validator ng Snapchain: ang mga validator ay mga pinagkakatiwalaang key na nakalista sa isang config

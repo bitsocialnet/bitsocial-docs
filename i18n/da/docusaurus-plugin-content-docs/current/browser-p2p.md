@@ -36,6 +36,8 @@ langsommere, mens WebSocket giver en direkte og pålidelig transport. Kaldere, d
 WebRTC eller WebTransport, kan tilsidesætte denne gater via
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Browserfane → Helia-peer → Sikker WebSocket → WSS-peer](/img/diagrams/browser-p2p.svg)
+
 Den praktiske konsekvens er, at en browser-peer forbinder til noder, der eksponerer et WSS-endpoint,
 og de noder skal derfor have et domæne og et CA-signeret certifikat. Peers bag forbrugerforbindelser
 uden et sådant nås indirekte i stedet for at blive kontaktet direkte fra fanen.

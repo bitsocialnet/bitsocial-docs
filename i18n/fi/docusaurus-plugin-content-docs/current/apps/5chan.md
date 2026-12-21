@@ -17,6 +17,16 @@ sidebar_position: 1
 | Työpöytä  | Saatavilla Macille, Windowsille ja Linuxille                                               |
 | Mobiili   | Saatavilla Androidille                                                                     |
 
+## Kuvakaappaukset
+
+**Luettelo** — Selaa Eläimet ja luonto -lautaa pikkukuvien avulla. Jokainen kuva avaa ketjun.
+
+[![5chanin eläinlaudan pikkukuvat](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Ketju** — Seuraa aloitusviestiä ja vastauksia valokuvauskeskustelussa.
+
+[![Valokuvauskeskustelu 5chanissa](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Miten laudat toimivat
 
 5chan järjestää sisällön laudoiksi klassisen hakemistorakenteen avulla (esimerkiksi `/b/`, `/g/`). Toisin kuin perinteisillä kuvalaudoilla, joissa keskitetty ylläpitäjä hallitsee jokaista lautaa, 5chanissa kuka tahansa käyttäjä voi luoda oman lautansa ja omistaa sen kokonaan. Kun useampi lauta tavoittelee samaa hakemistopaikkaa, ne kilpailevat siitä; katso [Hakemistot](/directories/).

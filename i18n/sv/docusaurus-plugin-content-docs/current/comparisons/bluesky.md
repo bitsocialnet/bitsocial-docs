@@ -39,6 +39,8 @@ som lagrade på värdservrar, ”i motsats till en peer-to-peer-modell”
 
 ### Servrar eller peers
 
+![Bluesky — Kontovärd → Relä → AppView. Bitsocial — Grupp → Noder → Webbläsare.](/img/diagrams/bluesky.svg)
+
 Blueskys data finns på servrar: en PDS är värd för varje konto, reläer för vidare firehose-strömmen
 och AppViews levererar det som klienterna visar. En webbläsare är en HTTP-klient till de tjänsterna,
 aldrig en peer. I Bitsocial levereras innehållet av communityns nod och de peers som läser den, och

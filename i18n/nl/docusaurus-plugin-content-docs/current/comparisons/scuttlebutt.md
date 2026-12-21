@@ -41,6 +41,8 @@ keuzes over wat elke peer opslaat en waar spam wordt tegengehouden.
 
 ### Wat een peer opslaat
 
+![Scuttlebutt — Auteur → Hele feed → Lokale kopie. Bitsocial — Groep → Laatste status → Je app.](/img/diagrams/scuttlebutt.svg)
+
 Een SSB-peer bewaart een volledige kopie van elke feed binnen zijn replicatiebereik, vanaf het
 eerste bericht van die feed, en levert die feeds uit aan anderen. Daardoor werkt SSB offline, maar
 de opslag groeit met elk bericht binnen het bereik, en een nieuwe installatie moet die feeds eerst

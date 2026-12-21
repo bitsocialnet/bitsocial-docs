@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. When an author attempts to publish, the challenge system prompts them for a voucher code.
 4. The code is validated -- if it is genuine and has not already been used, the publication is accepted.
 
+![An owner gives a code to one author. Once that author redeems it, another author cannot reuse it.](/img/diagrams/voucher-challenge.svg)
+
 Each voucher code is tied to a specific author once redeemed, preventing reuse by others.
 
 ## Current Package Reference

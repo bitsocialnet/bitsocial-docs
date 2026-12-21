@@ -336,7 +336,7 @@ stedet for en flaskehals som standard.
 
 ---
 
-## Hvorfor ikke en blokkjede?
+## Hvorfor ikke en blokkjede? {#why-not-a-blockchain}
 
 Blokkjeder løser problemet med dobbeltbruk: de må kjenne den nøyaktige rekkefølgen på hver
 transaksjon for å hindre at noen bruker den samme mynten to ganger.

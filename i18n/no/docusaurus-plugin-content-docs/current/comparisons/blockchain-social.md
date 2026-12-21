@@ -10,6 +10,8 @@ reglene rundt dem blir transaksjoner som validatorer ordner og lagrer. Bitsocial
 blokkjede: sosiale medier trenger ikke en global rekkefølge for hvert innlegg, så Bitsocial dropper
 konsensus, gass og staking. Se [Peer-to-peer-protokoll](/peer-to-peer-protocol/) for begrunnelsen.
 
+![Blokkjede · felles historikk (A1, B1, B2, A2). Bitsocial · separate fellesskap (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Hva de har til felles
 
 - **Noen betaler for hver skriving.** Lens krever gass, som apper kan sponse; DeSo krever et gebyr

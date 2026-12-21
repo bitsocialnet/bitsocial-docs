@@ -41,6 +41,8 @@ social a la cadena:
 - las publicaciones, los votos, la moderación, los feeds y el contenido de las comunidades se quedan
   fuera de la cadena y en peer-to-peer
 
+![Registro de nombres · prueba de concepto — Ethereum L1 → Derivación → Registro. Contenido social fuera de la cadena — Clave pública → Pares → Publicaciones](/img/diagrams/bitsocial-network.svg)
+
 Esa prueba de concepto no es un lanzamiento en producción de Stage 2. Todavía no tiene sistema de
 pruebas, juego de desafíos, código auditado, despliegue en vivo, precios definitivos ni gobernanza
 definitiva. Su postura a largo plazo es transparente por defecto y compatible con la privacidad por

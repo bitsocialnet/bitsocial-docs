@@ -20,6 +20,8 @@ Sa ZeroTalk at Bitsocial, makakatulong ang mga mambabasa para patuloy na mabasa 
 
 ### Sino ang tumatanggap ng tugon?
 
+![ZeroTalk — May-akda → Nilagdaang file → Suri ng mga peer. Bitsocial — May-akda → Nilagdaang sagot → Suri ng node.](/img/diagrams/zeronet.svg)
+
 Maagang itinatakda ng may-ari ng ZeroTalk ang mga patakaran. Kapag may sertipiko na ang may-akda mula sa kinikilalang tagapagbigay, hindi na kailangang lagdaan ng tagapagbigay o ng may-ari ng site ang bawat tugon. Direktang matatanggap ng mga peer na may kopya ng mga patakaran ang bagong file ng may-akda. Hawak pa rin ng may-ari ang mga pagbabago sa site, kabilang ang pagpili ng mga pinagkakatiwalaang tagapagbigay.
 
 Sa Bitsocial, nilalagdaan ng may-akda ang tugon at ipinapadala ito sa node ng komunidad. Sinusuri ng node ang isinumite, pinapatakbo ang hamon ng komunidad at pinagpapasyahan kung isasama ang tugon. Maipapasa ng ibang peer ang resulta, pero ang pagse-seed ng nilalaman ay hindi nagbibigay ng kapangyarihang tumanggap ng mga post para sa komunidad. Tingnan ang [Protokol na peer-to-peer](/peer-to-peer-protocol/).

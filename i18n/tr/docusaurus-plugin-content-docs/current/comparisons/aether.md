@@ -20,6 +20,8 @@ Moderatörün kararı iki sistemde farklı sonuçlar doğurur. Aether'da aynı t
 
 ### Moderatör bir yanıtı kaldırırsa ne olur?
 
+![Aether — Okur seçer (A yanıtı görür, B yanıtı gizler). Bitsocial — Kaldırma onaylandı (A silindiğini görür, B silindiğini görür).](/img/diagrams/aether.svg)
+
 Moderatörün konu dışı bir yanıtı kaldırdığını düşünün. Aether moderasyon işlemini tartışmayla birlikte dağıtır. Bu moderatöre güvenen okurdan yanıt gizlenir. Moderatörü devre dışı bırakan okur kendi kopyasında yanıtı görmeye devam eder. İkisi de aynı panoda kalabilir.
 
 Bitsocial'da topluluk düğümü, moderatörün imzalı isteğini topluluk sahibinin verdiği rollere göre denetler. Kaldırmayı kabul ederse topluluk bu değişikliği herkese duyurur. Yanıtın aslını kaydeden kişinin elinde bir kopya kalabilir. Uygulamalar da gösterdikleri içeriği filtreleyebilir. Bkz. [Yerel moderasyon](/local-moderation/).

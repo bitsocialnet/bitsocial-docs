@@ -20,6 +20,8 @@ Binibigyan ng SpamBlocker ng marka ng panganib sa spam ang mga post, reply at bo
 3. Sa pagitan ng dalawang ito, muling ginagamit ang naaalalang pag-sign in ng may-akda kapag sapat na ito. Kung hindi, makakatanggap ang may-akda ng pahina ng pag-verify: isang CAPTCHA kapag kayang makapasa sa CAPTCHA lamang, o isang pag-sign in. Sa pamamagitan ng koneksyong VPN, proxy o datacenter na hinihigpitan ng komunidad, kailangan ng may-akda ng pag-sign in sa anumang marka na mas mababa sa auto-reject threshold, maliban kung may nalalapat na exemption sa ilalim ng Mga patakaran sa koneksyon.
 4. Pagkatapos, sinusuri ng komunidad ang resulta sa serbisyo at inilalapat ang sarili nitong mga panuntunan para sa bansa, IP risk at uri ng koneksyon.
 
+![Halimbawa ng antas ng panganib — Pasado → Beripikasyon → Tanggihan. Komunidad ang nagtatakda ng hangganan. Maaaring kailangan ang login sa koneksiyon kahit mababa ang panganib.](/img/diagrams/spamblocker.svg)
+
 Bago mag-upload ng naka-attach na file, maaaring patakbuhin ng isang client ang parehong pagsusuri bilang paunang pagsusuri, para hindi na kailangang mag-upload ang karamihan sa mga may-akdang tatanggihan. Muling sinusuri ang publikasyon kapag na-publish na ito, kaya maaari pa rin itong bumagsak kahit pumasa ang paunang pagsusuri.
 
 ## Marka ng panganib

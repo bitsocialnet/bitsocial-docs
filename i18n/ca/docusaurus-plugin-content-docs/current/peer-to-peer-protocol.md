@@ -341,7 +341,7 @@ no com a coll d'ampolla per defecte.
 
 ---
 
-## Per què no una cadena de blocs?
+## Per què no una cadena de blocs? {#why-not-a-blockchain}
 
 Les cadenes de blocs resolen el problema de la doble despesa: necessiten saber l'ordre exacte de cada
 transacció per evitar que algú gasti dues vegades la mateixa moneda.

@@ -23,6 +23,8 @@ IPFS/libp2p स्टॅकवर चालतो, आणि समुदाय,
 चॅलेंजेस परिभाषित करतो. [पीअर-टू-पीअर प्रोटोकॉल](/peer-to-peer-protocol/) आणि
 [ब्राउझर पीअर-टू-पीअर](/browser-p2p/) पाहा.
 
+![अ‍ॅप्लिकेशन स्तर — Bitsocial, इतर अ‍ॅप्स. नेटवर्क स्तर — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Bitsocial च्या स्टॅकमध्ये Reticulum साधारणपणे libp2p च्या जागी बसेल, Bitsocial प्रोटोकॉलच्या
 जागी नाही.
 

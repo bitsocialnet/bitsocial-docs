@@ -31,14 +31,14 @@ Bitsocial Chain、プロフィールノード、フェーズ 2 の Twitter/X 代
 これらのアプリはオープンソースでもかまいませんし、中央集権型のクライアントでもかまいません。
 Bitsocial Forge が作るものもあれば、多くは独立した開発者が作るべきものです。
 
-## 研究中のアイデア
+## プロジェクトと研究
 
-これらのアイデアの一部には、すでにアイデア段階のリポジトリがあります。まだ何も実装されていません。各リポジトリは設計と未解決の問いをまとめており、開発者や出資者が引き継げるようにしています。
+一部のプロジェクトには動くプレビューがあり、まだ設計案の段階にあるものもあります。
 
-- [WeTube](https://github.com/bitsocialnet/wetube)：すべてのチャンネルが作成者の所有するコミュニティになる YouTube の代替。
+- [WeTube](/apps/wetube/) — 制作者所有のチャンネルと複数の配信元に対応した動画アプリのプレビュー。
+- [ModelSwarm](/apps/modelswarm/) — ローカル推論と署名付きリリースに対応した実験的なモデルカタログ。
 - [GitCommons](https://github.com/bitsocialnet/gitcommons)：Bitsocial 上に構築する GitHub の代替に向けた調査とアーキテクチャ。
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia)：誰のものでもない百科事典。編集グループが競合するバージョンを公開し、読者が選びます。
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm)：ピアの群れがオープンウェイトの AI モデルを共有し、すべてのファイルを公開者の署名済みリリースと照合する Hugging Face の代替。
 
 ### 検討のうえ見送ったもの
 

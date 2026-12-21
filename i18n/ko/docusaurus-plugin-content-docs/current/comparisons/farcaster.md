@@ -36,6 +36,8 @@ description: 온체인 계정, 스토리지 임대료, Snapchain 검증자 네�
 
 ### 블록체인과 검증자
 
+![Farcaster — Cast → 검증자 → Snapchain. Bitsocial — 게시물 → 노드가 확인 → 커뮤니티.](/img/diagrams/farcaster.svg)
+
 Farcaster는 계정과 결제를 OP Mainnet에, 모든 소셜 데이터의 순서 결정을 블록체인과 비슷한 네트워크인
 Snapchain에 의존합니다. Snapchain의 검증자 집합은 허가형으로, 검증자는 이더리움의 설정 레지스트리
 컨트랙트에 등록된 신뢰받는 키입니다. 백서는 전 세계에 분산된 검증자가 10개 정도 있으면 검열이

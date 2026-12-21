@@ -24,6 +24,8 @@ IPFS/libp2p స్టాక్‌పై నడుస్తుంది; కమ�
 యాంటీ-స్పామ్ ఛాలెంజ్‌లను ఇది నిర్వచిస్తుంది. [పీర్-టు-పీర్ ప్రోటోకాల్](/peer-to-peer-protocol/)
 మరియు [బ్రౌజర్ పీర్-టు-పీర్](/browser-p2p/) చూడండి.
 
+![అప్లికేషన్ పొర — Bitsocial, ఇతర యాప్‌లు. నెట్‌వర్క్ పొర — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Bitsocial స్టాక్‌లో Reticulum స్థానం సుమారుగా libp2p ఉండే చోటే ఉంటుంది, Bitsocial ప్రోటోకాల్ ఉండే
 చోట కాదు.
 

@@ -46,6 +46,8 @@ spam.
 
 ### Ano ang iniimbak ng isang peer
 
+![Scuttlebutt — May-akda → Buong feed → Lokal na kopya. Bitsocial — Komunidad → Huling estado → App mo.](/img/diagrams/scuttlebutt.svg)
+
 Nag-iingat ang isang SSB peer ng buong kopya ng bawat feed sa saklaw ng replication nito, mula sa
 unang mensahe ng bawat feed, at inihahatid nito ang mga feed na iyon sa iba. Iyon ang
 nagbibigay-daan sa SSB na gumana nang offline, ngunit lumalaki ang imbakan sa bawat mensaheng nasa

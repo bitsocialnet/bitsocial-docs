@@ -331,7 +331,7 @@ för standardflaskhalsen.
 
 ---
 
-## Varför inte en blockkedja?
+## Varför inte en blockkedja? {#why-not-a-blockchain}
 
 Blockkedjor löser problemet med dubbelspendering: de måste känna till den exakta ordningen för varje
 transaktion för att hindra någon från att spendera samma mynt två gånger.

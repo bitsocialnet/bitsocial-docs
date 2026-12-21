@@ -27,7 +27,7 @@ ang teksto o makagagawa ng post para sa ibang tao nang hindi nabibigo ang pagsus
 
 Ang ikalawang tanong ay kung sino ang may kopya, at iyon lamang ang hindi garantisado.
 
-## Sino ang nagpapanatiling online sa mga post
+## Sino ang nagpapanatiling online sa mga post {#who-keeps-posts-online}
 
 - **Node ng komunidad.** Tumatanggap ang node ng may-ari ng mga post at itinatago ang mga ito sa database habang
   pinananatili ng komunidad ang mga ito. Ito ang kopyang laging umiiral habang tumatakbo ang komunidad. Tingnan ang
@@ -45,6 +45,8 @@ Ang ikalawang tanong ay kung sino ang may kopya, at iyon lamang ang hindi garant
 
 Ang komunidad na nag-offline ang node ay hindi nabubura, at hindi rin ito naka-ban. Nagiging **read-only at
 maaaring buhayin muli** ito:
+
+![Offline ang node → Tigil ang pag-post. Seeder → Nababasa ang kopya](/img/diagrams/offline.svg)
 
 - **Read-only.** Patuloy na inihahatid ng mga peer na nagsi-seed sa komunidad ang pinakabago nitong estado, kaya
   mababasa pa rin ito ng mga tao. Walang makakapag-publish dito, dahil ang node lamang ng komunidad ang tumatanggap

@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Amikor egy szerző közzé akar tenni valamit, a kihívásrendszer bekéri tőle a kuponkódot.
 4. A rendszer ellenőrzi a kódot – ha valódi, és még nem használták fel, a közzététel elfogadásra kerül.
 
+![A szerző → Új kód → Beváltva. B szerző → Azonos kód → Elutasítva](/img/diagrams/voucher-challenge.svg)
+
 Minden kuponkód a beváltás pillanatában egy adott szerzőhöz kötődik, így mások nem használhatják fel újra.
 
 ## A csomag aktuális dokumentációja

@@ -20,6 +20,8 @@ Le decisioni dei moderatori hanno effetti diversi nei due sistemi. Su Aether due
 
 ### Cosa succede quando un moderatore rimuove una risposta
 
+![Aether — Sceglie chi legge (A vede la risposta, B la nasconde). Bitsocial — Rimozione accolta (A vede la rimozione, B vede la rimozione).](/img/diagrams/aether.svg)
+
 Supponiamo che un moderatore rimuova una risposta perché fuori tema. Aether distribuisce l'azione di moderazione insieme alla discussione. Per chi si fida di quel moderatore la risposta risulta nascosta. Chi lo ha disattivato può ancora vederla nella propria copia. Entrambi possono continuare a frequentare la stessa bacheca.
 
 Su Bitsocial il nodo della comunità verifica la richiesta firmata dal moderatore in base ai ruoli assegnati dal proprietario. Se il nodo accetta la rimozione, la comunità pubblica la modifica per tutti. Chi ha salvato la risposta originale potrebbe averne ancora una copia. Ogni app può anche filtrare ciò che mostra. Vedi [Moderazione locale](/local-moderation/).

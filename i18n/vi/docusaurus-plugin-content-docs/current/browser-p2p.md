@@ -37,6 +37,8 @@ trình tải trang, trong khi WebSocket cho một phương thức truyền tải
 gọi nào thực sự muốn dùng WebRTC hoặc WebTransport có thể ghi đè bộ chặn này qua
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Thẻ trình duyệt → Nút Helia → Bảo mật WebSocket → Nút WSS](/img/diagrams/browser-p2p.svg)
+
 Hệ quả thực tế là một máy ngang hàng trong trình duyệt chỉ kết nối được tới những nút có điểm cuối
 WSS, nghĩa là các nút đó cần một tên miền và một chứng chỉ do CA ký. Những máy ngang hàng nằm sau
 đường truyền gia dụng mà không có chứng chỉ sẽ được tiếp cận gián tiếp thay vì được gọi trực tiếp từ

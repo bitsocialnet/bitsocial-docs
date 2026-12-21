@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Emrat e Bitsocial janë menduar si pika hyrëse të lexueshme nga njeriu për komunitetet dhe autorët. Zgjidhësi e mban atë shtresë emërtimi të ndarë nga kodi i aplikacionit, kështu që klientët mund të pyesin nëse një emër mbështetet dhe më pas ta zgjidhin atë përmes pikës hyrëse të paketës që i përgjigjet mjedisit të ekzekutimit.
 
+![Emër .bso → Regjistrim TXT → Çelësi publik](/img/diagrams/bso-resolver.svg)
+
 Përdoreni kur po integroni një klient, një mjet të linjës së komandës ose një shërbim që njeh Bitsocial-in dhe që duhet të pranojë emra `.bso`, jo vetëm çelësa publikë të papërpunuar.
 
 ## Referenca Aktuale e Paketës

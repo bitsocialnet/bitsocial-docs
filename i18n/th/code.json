@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "ได้รับการเก็บรักษาและเผยแพร่ที่นี่เพื่อความโปร่งใส โดยหลักแล้วพวกเขาจะพบปะกับผู้ร่วมให้ข้อมูล แต่ตอนนี้พวกเขาอาศัยอยู่ภายใน UI ของเอกสารเหมือนกับที่เพจสาธารณะทำ",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "ไคลเอนต์สำหรับนักพัฒนา",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "ตรวจโพสต์คู่กับข้อมูลดิบและดูว่าฟีดมาจากชุมชนใดบ้าง",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "ขั้นทดลอง",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "ค้นหาโมเดลที่เปิดเผยค่าน้ำหนักและเปรียบเทียบผลการรันไฟล์เดียวกันบนฮาร์ดแวร์ต่างกัน",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "รุ่นตัวอย่างช่วงแรก",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "ดูวิดีโอจากช่องที่ผู้สร้างเป็นเจ้าของและสลับแหล่งเมื่อโฮสต์ออฟไลน์",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "ความพร้อมใช้งาน",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "ทำให้เข้าถึงหน้าชุมชนได้แม้มีผู้อ่านออนไลน์จากเดสก์ท็อปน้อย",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "ค้นหา",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "สร้างคลังข้อมูลที่ค้นหาได้สำหรับชุมชนที่เลือก",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "คลังบอร์ด",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "ค้นหากระทู้และคำตอบของ 5chan ที่เก็บไว้ตามบอร์ดหรือคำสำคัญ",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "คลังชุมชน",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "ค้นหาโพสต์และความคิดเห็นสาธารณะใน Seedit รวมถึงการสนทนาที่หลุดจากฟีดที่เคลื่อนไหวอยู่",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

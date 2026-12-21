@@ -38,6 +38,8 @@ sebagian besar menyangkut cara masing-masing menampung, memiliki, dan memoderasi
 
 ### Siapa yang memiliki komunitas
 
+![Mirage — Satu nama (Tampilan tim A, Tampilan tim B). Bitsocial — Kunci terpisah (Komunitas A, Komunitas B).](/img/diagrams/mirage.svg)
+
 Di Seedit, pembuat komunitas memegang pasangan kunci komunitas itu, menjalankan atau mendelegasikan
 node-nya, dan memoderasinya. Di Mirage, tidak ada yang memiliki komunitas: tim-tim kurator yang
 bersaing menawarkan tampilan termoderasi untuk nama yang sama, dan tampilan bawaannya adalah tim

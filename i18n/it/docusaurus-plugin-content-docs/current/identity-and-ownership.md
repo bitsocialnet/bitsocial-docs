@@ -20,6 +20,8 @@ Un'identità controllata da chiave è diversa:
 - la scelta dell'app può cambiare
 - la proprietà non deve necessariamente spostarsi con l'infrastruttura
 
+![Stessa chiave della comunità — Vecchio host → Trasferimento → Nuovo host](/img/diagrams/identity-and-ownership.svg)
+
 ## Cosa dovrebbe significare delega
 
 Delega dovrebbe significare aiuto con la disponibilità, non rinuncia a controllo.

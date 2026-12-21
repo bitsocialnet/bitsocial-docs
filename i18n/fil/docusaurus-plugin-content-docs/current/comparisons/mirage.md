@@ -42,6 +42,8 @@ nagho-host, nagmamay-ari at nagmo-moderate ng mga komunidad ang bawat isa.
 
 ### Sino ang nagmamay-ari ng isang komunidad
 
+![Mirage — Iisang pangalan (Pananaw ng team A, Pananaw ng team B). Bitsocial — Hiwalay na susi (Komunidad A, Komunidad B).](/img/diagrams/mirage.svg)
+
 Sa Seedit, hawak ng lumikha ng isang komunidad ang keypair nito, pinapatakbo o idinedelegate niya
 ang node nito, at siya ang nagmo-moderate dito. Sa Mirage, walang nagmamay-ari ng isang komunidad:
 nag-aalok ang magkakakumpitensyang pangkat ng curator ng mga moderated na tanaw ng iisang pangalan,

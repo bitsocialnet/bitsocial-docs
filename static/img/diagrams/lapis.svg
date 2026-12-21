@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="307" viewBox="0 0 440 236">
+  <title>In Lapis, posts spread before viewers filter them. Bitsocial communities check posts before distributing them.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="234" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <text x="220" y="27">Lapis</text>
+    <g stroke="var(--ink)" fill="var(--face)">
+      <g transform="translate(76 63)"><path d="M-16-16h32v26H-5l-8 7v-7h-3z"/><path d="M-9-7H9M-9 1H3"/></g>
+      <text x="76" y="104">New post</text>
+      <g transform="translate(220 63)"><path fill="none" d="M0-12 17 11H-17Z"/><circle cy="-12" r="6"/><circle cx="17" cy="11" r="6"/><circle cx="-17" cy="11" r="6"/></g>
+      <text x="220" y="104">Peers share</text>
+      <g transform="translate(364 63)"><path d="M-19-14h38L5 2v10l-10 5V2Z"/></g>
+      <text x="364" y="104">Viewer filters</text>
+      <path fill="none" d="M110 0h75m-7-7 7 7-7 7M254 0h75m-7-7 7 7-7 7" transform="translate(0 63)"/>
+    </g>
+    <path d="M20 116h400" stroke-opacity=".35"/>
+    <text x="220" y="143" class="accent">Bitsocial</text>
+    <g stroke="var(--blue)" fill="var(--tint)">
+      <g transform="translate(76 179)"><path d="M-16-16h32v26H-5l-8 7v-7h-3z"/><path d="M-9-7H9M-9 1H3"/></g>
+      <text x="76" y="220">New post</text>
+      <g transform="translate(220 179)"><path d="M0-18 16-12V-1Q16 10 0 18Q-16 10-16-1V-12Z"/><path d="m-7-1 5 5 9-10"/></g>
+      <text x="220" y="220">Node accepts</text>
+      <g transform="translate(364 179)"><path fill="none" d="M0-12 17 11H-17Z"/><circle cy="-12" r="6"/><circle cx="17" cy="11" r="6"/><circle cx="-17" cy="11" r="6"/></g>
+      <text x="364" y="220">Peers share</text>
+      <path fill="none" d="M110 0h75m-7-7 7 7-7 7M254 0h75m-7-7 7 7-7 7" transform="translate(0 179)"/>
+    </g>
+  </g>
+</svg>

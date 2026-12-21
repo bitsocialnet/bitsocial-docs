@@ -11,6 +11,8 @@ stochează. Bitsocial nu folosește blockchain: rețelele sociale nu au nevoie d
 pentru fiecare postare, așa că Bitsocial renunță la consens, gas și staking. Consultați
 [Protocolul peer-to-peer](/peer-to-peer-protocol/) pentru acest raționament.
 
+![Blockchain · istoric comun (A1, B1, B2, A2). Bitsocial · comunități separate (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Ce au în comun
 
 - **Cineva plătește pentru fiecare scriere.** Lens percepe gas, pe care aplicațiile îl pot

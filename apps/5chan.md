@@ -17,6 +17,16 @@ sidebar_position: 1
 | Desktop   | Available for Mac, Windows, and Linux                                              |
 | Mobile    | Available for Android                                                              |
 
+## Screenshots
+
+**Catalog.** Browse the Animals & Nature board by thumbnail. Each image opens a thread.
+
+[![5chan’s Animals and Nature catalog with a grid of thread thumbnails.](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Thread.** Follow the original post and its replies in a photography discussion.
+
+[![The 5chan photography thread Random Slices of Night with photos and replies.](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## How boards work
 
 5chan organizes content into boards using a classic directory layout (e.g., `/b/`, `/g/`). Unlike traditional imageboards where a central admin controls every board, 5chan allows any user to create and fully own their own board. When multiple boards target the same directory slot, they compete for that position; see [Directories](/directories/).

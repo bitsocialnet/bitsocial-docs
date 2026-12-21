@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Nilayon ang mga pangalan sa Bitsocial bilang nababasa-ng-tao na pasukan para sa mga komunidad at may-akda. Pinananatili ng resolver na hiwalay sa application code ang naming layer na iyon, kaya matatanong ng mga client kung suportado ba ang isang pangalan at pagkatapos ay maire-resolve ito sa pamamagitan ng runtime-specific na entry point ng package.
 
+![Pangalang .bso → Tala ng TXT → Pampublikong susi](/img/diagrams/bso-resolver.svg)
+
 Gamitin ito kapag nag-i-integrate ka ng isang Bitsocial-aware na client, command-line tool, o serbisyo na kailangang tumanggap ng mga `.bso` name at hindi lamang ng hilaw na public key.
 
 ## Kasalukuyang Reference ng Package

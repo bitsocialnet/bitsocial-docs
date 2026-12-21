@@ -29,7 +29,7 @@ postare a altcuiva fără ca verificarea să eșueze.
 
 A doua întrebare privește cine păstrează o copie, iar aceasta este singura parte care nu este garantată.
 
-## Cine ține postările online
+## Cine ține postările online {#who-keeps-posts-online}
 
 - **Nodul comunității.** Nodul proprietarului acceptă postări și le păstrează în baza sa de date atât
   timp cât comunitatea le păstrează. Aceasta este copia care există mereu cât timp comunitatea rulează.
@@ -49,6 +49,8 @@ A doua întrebare privește cine păstrează o copie, iar aceasta este singura p
 
 O comunitate al cărei nod devine offline nu este ștearsă și nu este interzisă. Ea devine **doar în
 citire și reactivabilă**:
+
+![Nod offline → Publicare suspendată. Nod sursă → Copii încă lizibile](/img/diagrams/offline.svg)
 
 - **Doar în citire.** Nodurile care seedează comunitatea continuă să îi servească cea mai recentă
   stare, așa că oamenii o pot citi în continuare. Nimeni nu poate publica în ea, deoarece numai nodul

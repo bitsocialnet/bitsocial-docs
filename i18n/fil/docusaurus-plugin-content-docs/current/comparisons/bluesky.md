@@ -43,6 +43,8 @@ peer-to-peer na modelo" ([overview](https://atproto.com/guides/overview)).
 
 ### Mga server o mga peer
 
+![Bluesky — Host ng account → Relay → AppView. Bitsocial — Komunidad → Mga peer → Browser.](/img/diagrams/bluesky.svg)
+
 Nasa mga server ang data ng Bluesky: nagho-host ng bawat account ang isang PDS, dinadala ng mga
 relay ang firehose, at inihahatid ng mga AppView ang ipinapakita ng mga kliyente. Ang browser ay
 isang HTTP client ng mga serbisyong iyon, hindi kailanman isang peer. Sa Bitsocial, ang node ng

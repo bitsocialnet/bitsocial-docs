@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Jména Bitsocial mají být čitelné vstupní body ke komunitám a autorům. Resolver drží tuto pojmenovací vrstvu odděleně od kódu aplikace, takže se klient může nejdřív zeptat, zda je jméno podporované, a pak ho přeložit přes vstupní bod odpovídající danému běhovému prostředí.
 
+![Jméno .bso → Záznam TXT → Veřejný klíč](/img/diagrams/bso-resolver.svg)
+
 Sáhněte po něm, když integrujete klienta, nástroj příkazové řádky nebo službu, které mají rozumět Bitsocial a přijímat jména `.bso`, ne jen holé veřejné klíče.
 
 ## Aktuální dokumentace balíčku

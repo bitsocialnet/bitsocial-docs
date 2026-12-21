@@ -38,6 +38,8 @@ połączenie dwóch węzłów wymagało ręcznego kroku, według jego
 
 ### Kto filtruje spam
 
+![Lapis — Nowy wpis → Węzły rozsyłają → Czytelnik filtruje. Bitsocial — Nowy wpis → Węzeł przyjmuje → Węzły rozsyłają.](/img/diagrams/lapis.svg)
+
 Lapis filtruje po stronie odbiorcy. Treść się rozchodzi, a potem graf zaufania każdego odbiorcy i
 reguły płatności aplikacji, z której korzysta, decydują, co wypływa na wierzch. Bitsocial filtruje na
 poziomie społeczności: post musi przejść wyzwanie społeczności, zanim węzeł społeczności go przyjmie,

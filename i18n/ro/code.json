@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "sunt păstrate și publicate aici pentru transparență. Aceștia se adresează în primul rând colaboratorilor, dar acum locuiesc în interfața de utilizare a documentelor, așa cum fac paginile publice.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Client pentru dezvoltatori",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Examinează o postare alături de datele brute și vezi ce comunități alimentează fluxul.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Experimental",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Găsește modele cu ponderi deschise și compară rulări ale aceluiași fișier pe echipamente diferite.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Previzualizare inițială",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Urmărește clipuri de pe canalele deținute de creatori și schimbă sursa când un server devine indisponibil.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Disponibilitate",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Menține paginile comunităților accesibile când puțini cititori sunt conectați de pe calculator.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Căutare",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Creează o arhivă în care poți căuta în comunitățile alese.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Arhiva panourilor",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Caută discuții și răspunsuri arhivate de pe 5chan după panou sau cuvânt-cheie.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Arhiva comunităților",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Caută postări și comentarii publice Seedit, inclusiv discuții ieșite din fluxul activ.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

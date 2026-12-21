@@ -55,6 +55,8 @@ Kendi anahtar çifti vardır. Genel anahtar topluluğa sabit bir ağ adresi veri
 
 Bu, bir topluluğun bir arayüzden daha uzun süre yaşayabileceği anlamına gelir. Bir uygulama bunu bir pano olarak gösterebilir. Başka bir uygulama bunu bir forum olarak gösterebilir. Gelecekteki bir uygulama bunu profil tabanlı bir akışta gösterebilir. Uygulama değişebilir ancak topluluk adresi hâlâ aynı sahip olunan topluluğa işaret ediyor.
 
+![Tek topluluk adresi — Pano görünümü, Forum görünümü](/img/diagrams/shared-community.svg)
+
 ## Okuma nasıl çalışır?
 
 Bir kullanıcı bir Bitsocial topluluğunu açtığında uygulama, sayfa için merkezi bir veritabanı istemez.

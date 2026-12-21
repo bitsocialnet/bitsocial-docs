@@ -36,6 +36,8 @@ et navneregister kan utledes fra historikken på Ethereum L1 uten å legge sosia
   bruker over peer-to-peer-protokollen
 - innlegg, stemmer, moderering, feeder og fellesskapsinnhold forblir utenfor kjeden og peer-to-peer
 
+![Navneregister · konsepttest — Ethereum L1 → Utledning → Register. Sosialt innhold utenfor kjeden — Offentlig nøkkel → Noder → Innlegg](/img/diagrams/bitsocial-network.svg)
+
 Det konseptbeviset er ingen Stage 2-lansering i produksjon. Det har foreløpig verken bevissystem,
 utfordringsmekanisme, revidert kode, live utrulling, endelig prising eller endelig styring. Den
 langsiktige holdningen er transparent som standard og personvernkompatibel av design: kjernekjeden

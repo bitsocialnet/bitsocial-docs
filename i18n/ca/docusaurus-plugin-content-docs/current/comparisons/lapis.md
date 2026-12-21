@@ -37,6 +37,8 @@ nodes era un pas manual, segons el seu [repositori](https://github.com/lapisproj
 
 ### Qui filtra l'spam
 
+![Lapis — Nou post → Els parells difonen → El lector filtra. Bitsocial — Nou post → El node accepta → Els parells difonen.](/img/diagrams/lapis.svg)
+
 Lapis filtra a l'extrem del lector. El contingut es propaga, i després el graf de confiança de cada
 lector i les normes de pagament de l'aplicació que fa servir decideixen què surt a la superfície.
 Bitsocial filtra a la comunitat: una publicació ha de superar el repte de la comunitat abans que el

@@ -19,6 +19,8 @@ Pentru o prezentare mai amplă în limba engleză a proprietății comunității
 
 Dacă o aplicație vă filtrează, o altă aplicație poate alege în continuare să vă arate. Dacă o comunitate vă respinge, o altă comunitate vă poate accepta sau vă puteți crea propria comunitate.
 
+![O postare publicată — Aplicația A → Postare filtrată, Aplicația B → Postare vizibilă](/img/diagrams/local-moderation.svg)
+
 ## Ce evită Bitsocial
 
 Bitsocial evită punctul de sufocare familiar al platformei în care o companie controlează:

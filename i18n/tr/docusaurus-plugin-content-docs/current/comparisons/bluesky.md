@@ -40,6 +40,8 @@ verilerinin "eşler arası bir modelin aksine" barındırıcı sunucularda depol
 
 ### Sunucular mı, eşler mi
 
+![Bluesky — Hesap sunucusu → Aktarıcı → AppView. Bitsocial — Topluluk → Eşler → Tarayıcı.](/img/diagrams/bluesky.svg)
+
 Bluesky'nin verileri sunucularda bulunur: her hesabı bir PDS barındırır, röleler firehose'u taşır ve
 istemcilerin gösterdiklerini AppView'lar sunar. Tarayıcı bu hizmetlerin bir HTTP istemcisidir, asla
 bir eş değildir. Bitsocial'da içeriği topluluğun düğümü ve onu okuyan eşler sunar; bir web uygulaması

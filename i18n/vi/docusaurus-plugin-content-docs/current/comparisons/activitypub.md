@@ -38,6 +38,8 @@ dựng từ các cộng đồng theo chủ đề, điều khiến nó trở thà
 
 ### Danh tính thuộc về một tên miền
 
+![Mastodon — Tài khoản cũ → Chuyển hướng → Tài khoản mới. Bitsocial — Máy chủ cũ → Cùng khóa → Máy chủ mới.](/img/diagrams/activitypub.svg)
+
 Một tài khoản Fediverse thuộc về tên miền của máy chủ của nó. Mastodon có thể chuyển hướng người theo
 dõi sang tài khoản mới, nhưng [bài đăng không được chuyển theo](https://docs.joinmastodon.org/user/moving/),
 việc chuyển phải bắt đầu từ máy chủ cũ, và có thời gian chờ 30 ngày. Trong Bitsocial, hồ sơ và cộng

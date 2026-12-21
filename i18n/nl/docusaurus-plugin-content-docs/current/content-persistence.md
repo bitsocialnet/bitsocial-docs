@@ -28,7 +28,7 @@ niet wijzigen of namens iemand anders een bericht vervalsen zonder dat die contr
 
 De tweede vraag gaat over wie een kopie bewaart, en dat is het enige deel dat niet wordt gegarandeerd.
 
-## Wie berichten online houdt
+## Wie berichten online houdt {#who-keeps-posts-online}
 
 - **De node van de community.** De node van de eigenaar accepteert berichten en bewaart ze in zijn
   database zolang de community ze bewaart. Dit is de ene kopie die altijd bestaat zolang de community
@@ -46,6 +46,8 @@ De tweede vraag gaat over wie een kopie bewaart, en dat is het enige deel dat ni
 
 Een community waarvan de node offline gaat, wordt niet verwijderd en is niet verbannen. Ze is dan
 **alleen-lezen en weer tot leven te wekken**:
+
+![Node offline → Plaatsen gepauzeerd. Delende peer → Kopieën leesbaar](/img/diagrams/offline.svg)
 
 - **Alleen-lezen.** Peers die de community seeden, blijven de nieuwste toestand serveren, zodat mensen
   haar nog steeds kunnen lezen. Niemand kan erin posten, omdat alleen de node van de community berichten

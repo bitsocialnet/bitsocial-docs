@@ -19,6 +19,8 @@ For en bredere almindelig engelsk gennemgang af fællesskabsejerskab, udgivelse,
 
 Hvis en app filtrerer dig, kan en anden app stadig vælge at vise dig. Hvis et fællesskab afviser dig, kan et andet fællesskab acceptere dig, eller du kan oprette dit eget.
 
+![Et udgivet opslag — App A → Opslag filtreret, App B → Synligt opslag](/img/diagrams/local-moderation.svg)
+
 ## Hvad Bitsocial undgår
 
 Bitsocial undgår det velkendte platforms-chokepunkt, hvor én virksomhed kontrollerer:

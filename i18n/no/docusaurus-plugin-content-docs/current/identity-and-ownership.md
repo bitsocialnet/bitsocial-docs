@@ -20,6 +20,8 @@ En nøkkelkontrollert identitet er annerledes:
 - appvalg kan endres
 - eierskap trenger ikke flytte med infrastruktur
 
+![Samme fellesskapsnøkkel — Gammel vert → Flytt → Ny vert](/img/diagrams/identity-and-ownership.svg)
+
 ## Hva delegasjon skal bety
 
 Delegering skal bety hjelp med tilgjengelighet, ikke overgivelse av kontroll.

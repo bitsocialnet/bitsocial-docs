@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Quando un autore prova a pubblicare, il sistema di sfida gli chiede un codice voucher.
 4. Il codice viene convalidato -- se è autentico e non è già stato usato, la pubblicazione viene accettata.
 
+![Autore A → Nuovo codice → Riscattato. Autore B → Stesso codice → Rifiutato](/img/diagrams/voucher-challenge.svg)
+
 Una volta riscattato, ogni codice voucher resta legato a un autore specifico e non può essere riutilizzato da altri.
 
 ## Riferimento al pacchetto attuale

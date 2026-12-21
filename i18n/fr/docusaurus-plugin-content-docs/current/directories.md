@@ -20,6 +20,8 @@ Les applications Bitsocial évitent ce problème grâce aux **répertoires**. Un
 
 Un code de répertoire n'est qu'une route de découverte. Tout ce qui est durable pointe vers une communauté précise :
 
+![/s/funny — Avant A, Après B. Abonnement actuel — A.](/img/diagrams/directory-switch.svg)
+
 - S'abonner depuis `/s/funny` revient à s'abonner à l'adresse exacte de la gagnante actuelle. Le code de répertoire lui-même n'est jamais enregistré comme abonnement.
 - Les liens vers les publications utilisent toujours l'adresse exacte de la communauté, de sorte qu'un ancien lien ne peut pas se mettre à pointer vers une autre communauté quand la gagnante change.
 - Quand la gagnante change, Seedit ne touche pas aux abonnements existants et demande à chaque abonné s'il veut passer à la nouvelle gagnante, garder les deux ou conserver la communauté actuelle. Le basculement automatique est un réglage facultatif, à activer répertoire par répertoire, et chaque basculement automatique affiche une notification permettant de l'annuler.

@@ -20,6 +20,8 @@ SpamBlocker ocenia ryzyko spamu we wpisach, odpowiedziach i głosach, zanim spo�
 3. Pomiędzy tymi progami ponownie wykorzystywane jest zapamiętane logowanie autora, jeśli wystarcza. W przeciwnym razie autor dostaje stronę weryfikacji: CAPTCHA, jeśli sama CAPTCHA może wystarczyć, albo logowanie. Przy połączeniu przez VPN, proxy lub z centrum danych, które społeczność ogranicza, autor potrzebuje logowania przy każdej punktacji poniżej progu automatycznego odrzucenia, chyba że obowiązuje zwolnienie z sekcji Zasady dotyczące połączeń.
 4. Następnie społeczność sprawdza wynik w usłudze i stosuje własne reguły dotyczące kraju, ryzyka IP i typu połączenia.
 
+![Przykładowa skala ryzyka — Przyjmij → Weryfikacja → Odrzuć. Społeczności ustalają progi. Reguły połączenia mogą wymagać logowania nawet przy małym ryzyku.](/img/diagrams/spamblocker.svg)
+
 Przed przesłaniem załączonego pliku klient może uruchomić tę samą kontrolę jako kontrolę wstępną, dzięki czemu większość autorów, którzy zostaliby odrzuceni, nie musi przesyłać pliku. Publikacja jest sprawdzana ponownie, gdy zostaje opublikowana, więc może zostać odrzucona nawet po zaliczeniu kontroli wstępnej.
 
 ## Punktacja ryzyka

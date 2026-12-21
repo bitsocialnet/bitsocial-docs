@@ -36,6 +36,8 @@ samantalang nagbibigay ang WebSocket ng direkta at maaasahang transport. Ang mga
 WebTransport ay maaaring i-override ang gater sa pamamagitan ng
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Tab ng browser → Peer ng Helia → Ligtas na WebSocket → WSS peer](/img/diagrams/browser-p2p.svg)
+
 Ang praktikal na resulta ay kumokonekta ang isang browser peer sa mga node na may nakalantad na WSS endpoint, na
 nangangahulugang kailangan ng mga node na iyon ng domain at sertipikong nilagdaan ng CA. Ang mga peer na nasa likod ng consumer
 connection na walang ganoon ay naaabot nang hindi tuwiran sa halip na i-dial mula sa tab.

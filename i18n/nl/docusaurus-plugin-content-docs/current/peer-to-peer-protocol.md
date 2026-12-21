@@ -342,7 +342,7 @@ in plaats van als standaardknelpunt.
 
 ---
 
-## Waarom geen blockchain?
+## Waarom geen blockchain? {#why-not-a-blockchain}
 
 Blockchains lossen het double-spend-probleem op: ze moeten de exacte volgorde van elke transactie
 kennen om te voorkomen dat iemand dezelfde munt twee keer uitgeeft.

@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Kun kirjoittaja yrittää julkaista, haastejärjestelmä pyytää häneltä kuponkikoodia.
 4. Koodi tarkistetaan -- jos se on aito eikä sitä ole vielä käytetty, julkaisu hyväksytään.
 
+![Tekijä A → Uusi koodi → Lunastettu. Tekijä B → Sama koodi → Hylätty](/img/diagrams/voucher-challenge.svg)
+
 Jokainen kuponkikoodi sidotaan lunastuksen yhteydessä tiettyyn kirjoittajaan, mikä estää muita käyttämästä sitä uudelleen.
 
 ## Paketin ajantasainen dokumentaatio

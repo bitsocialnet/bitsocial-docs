@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="315" viewBox="0 0 440 242">
+  <title>A blockchain orders writes from multiple communities together. Bitsocial communities accept posts independently.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="240" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <text x="220" y="30">Blockchain · one shared history</text>
+    <path d="M76 68h288" stroke="var(--ink)"/>
+    <g stroke="var(--ink)" fill="var(--face)">
+      <rect x="43" y="48" width="66" height="40" rx="6"/>
+      <rect x="139" y="48" width="66" height="40" rx="6"/>
+      <rect x="235" y="48" width="66" height="40" rx="6"/>
+      <rect x="331" y="48" width="66" height="40" rx="6"/>
+    </g>
+    <text x="76" y="74">A1</text>
+    <text x="172" y="74">B1</text>
+    <text x="268" y="74">B2</text>
+    <text x="364" y="74">A2</text>
+    <path d="M20 108h400" stroke-opacity=".35"/>
+    <text x="220" y="139" class="accent">Bitsocial · separate communities</text>
+    <g class="link" fill="var(--tint)">
+      <path d="M76 180h96m96 0h96"/>
+      <rect x="43" y="160" width="66" height="40" rx="6"/>
+      <rect x="139" y="160" width="66" height="40" rx="6"/>
+      <rect x="235" y="160" width="66" height="40" rx="6"/>
+      <rect x="331" y="160" width="66" height="40" rx="6"/>
+    </g>
+    <text x="76" y="186">A1</text>
+    <text x="172" y="186">A2</text>
+    <text x="268" y="186">B1</text>
+    <text x="364" y="186">B2</text>
+    <text x="124" y="226">Community A</text>
+    <text x="316" y="226">Community B</text>
+  </g>
+</svg>

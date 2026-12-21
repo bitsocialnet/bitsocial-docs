@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. 当作者尝试发布内容时，挑战系统会提示他们输入兑换码。
 4. 系统校验该兑换码——如果它真实且尚未被使用，这次发布就会被接受。
 
+![作者 A → 新兑换码 → 已兑换. 作者 B → 同一兑换码 → 被拒绝](/img/diagrams/voucher-challenge.svg)
+
 每个兑换码一经兑换就会与特定作者绑定，防止被他人重复使用。
 
 ## 当前软件包参考

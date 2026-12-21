@@ -49,6 +49,8 @@ vaktar porten.
 
 ### Vem som lagrar och levererar inlägg
 
+![Nostr — Signerad händelse → Relä → Läsare. Bitsocial — Godkänt inlägg → Delande noder → Läsare.](/img/diagrams/nostr.svg)
+
 I Nostr är reläerna lagrings- och leveranslagret: en server måste hålla varje inlägg online. I
 Bitsocial hjälper HTTP-routrar bara klienter att hitta peers. De lagrar varken inlägg, profiler,
 community-metadata eller modereringstillstånd; klienterna hämtar innehållet från communityns nod och

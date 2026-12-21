@@ -11,6 +11,8 @@ ordenen i emmagatzemen. Bitsocial no fa servir cap cadena de blocs: les xarxes s
 un ordre global per a cada publicació, així que Bitsocial s'estalvia el consens, el gas i l'staking.
 Consulta [Protocol peer-to-peer](/peer-to-peer-protocol/) per veure'n el raonament.
 
+![Cadena de blocs · historial comú (A1, B1, B2, A2). Bitsocial · comunitats separades (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Què tenen en comú
 
 - **Algú paga cada escriptura.** Lens cobra gas, que les aplicacions poden patrocinar; DeSo cobra

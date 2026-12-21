@@ -20,6 +20,8 @@ Bitsocial-Apps vermeiden das mit **Verzeichnissen**. Ein Verzeichnis ist ein The
 
 Ein Verzeichniscode ist nur eine Route zum Entdecken. Alles Dauerhafte verweist auf eine exakte Community:
 
+![/s/funny — Vorher A, Nachher B. Bestehendes Abo — A.](/img/diagrams/directory-switch.svg)
+
 - Wer über `/s/funny` abonniert, abonniert die exakte Adresse des aktuellen Gewinners. Der Verzeichniscode selbst wird nie als Abonnement gespeichert.
 - Beitragslinks verwenden immer die exakte Adresse der Community, sodass ein alter Link nach einem Gewinnerwechsel nicht plötzlich auf eine andere Community zeigen kann.
 - Wechselt der Gewinner, lässt Seedit bestehende Abonnements unangetastet und fragt jeden Abonnenten, ob er zum neuen Gewinner wechseln, beide behalten oder bei der aktuellen Community bleiben möchte. Automatisches Wechseln lässt sich pro Verzeichnis optional aktivieren, und ein automatischer Wechsel zeigt einen Hinweis mit Rückgängig-Option an.

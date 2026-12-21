@@ -30,7 +30,7 @@ làm cho việc kiểm tra thất bại.
 
 Câu hỏi thứ hai là về việc ai giữ một bản sao, và đó là phần duy nhất không được bảo đảm.
 
-## Ai giữ bài đăng trực tuyến
+## Ai giữ bài đăng trực tuyến {#who-keeps-posts-online}
 
 - **Node của cộng đồng.** Node của người sở hữu chấp nhận bài đăng và giữ chúng trong cơ sở dữ liệu của nó chừng
   nào cộng đồng còn giữ chúng. Đây là bản sao luôn tồn tại khi cộng đồng còn đang hoạt động. Xem
@@ -47,6 +47,8 @@ Câu hỏi thứ hai là về việc ai giữ một bản sao, và đó là ph�
 ## Khi node của một cộng đồng ngoại tuyến
 
 Một cộng đồng có node ngoại tuyến không bị xóa, cũng không bị cấm. Nó trở thành **chỉ đọc và có thể hồi sinh**:
+
+![Nút ngoại tuyến → Tạm dừng đăng bài. Nút chia sẻ → Vẫn đọc được bản sao](/img/diagrams/offline.svg)
 
 - **Chỉ đọc.** Các peer đang seed cộng đồng vẫn tiếp tục phục vụ trạng thái mới nhất của nó, nên mọi người vẫn
   đọc được. Không ai có thể đăng bài vào đó, vì chỉ node của cộng đồng mới chấp nhận bài đăng.

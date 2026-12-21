@@ -48,6 +48,8 @@ de date și de cine păzește poarta.
 
 ### Cine stochează și servește postările
 
+![Nostr — Eveniment semnat → Releu → Cititor. Bitsocial — Postare admisă → Noduri sursă → Cititor.](/img/diagrams/nostr.svg)
+
 În Nostr, releele sunt stratul de stocare și livrare: un server trebuie să țină fiecare postare
 online. În Bitsocial, routerele HTTP doar ajută clienții să găsească peeri. Ele nu stochează postări,
 profiluri, metadate de comunitate sau stare de moderare; clienții preiau conținutul de la nodul

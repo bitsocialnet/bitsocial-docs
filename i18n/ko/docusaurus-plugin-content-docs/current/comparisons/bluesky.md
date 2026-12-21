@@ -36,6 +36,8 @@ description: 개인 데이터 서버, 릴레이, AppView로 이루어진 Bluesky
 
 ### 서버인가, 피어인가
 
+![Bluesky — 계정 호스트 → 릴레이 → AppView. Bitsocial — 커뮤니티 → 피어 → 브라우저.](/img/diagrams/bluesky.svg)
+
 Bluesky의 데이터는 서버에 있습니다. PDS가 각 계정을 호스팅하고, 릴레이가 파이어호스를 나르며,
 AppView가 클라이언트에 표시될 내용을 제공합니다. 브라우저는 이 서비스들의 HTTP 클라이언트일 뿐
 피어가 되지는 않습니다. Bitsocial에서는 커뮤니티의 노드와 그 커뮤니티를 읽는 피어가 콘텐츠를

@@ -39,6 +39,8 @@ două noduri era un pas manual, potrivit
 
 ### Cine filtrează spamul
 
+![Lapis — Postare nouă → Nodurile trimit → Cititorul filtrează. Bitsocial — Postare nouă → Nodul acceptă → Nodurile trimit.](/img/diagrams/lapis.svg)
+
 Lapis filtrează la nivelul cititorului. Conținutul se propagă, apoi graful de încredere al fiecărui
 cititor și regulile de plată ale aplicației pe care o folosește decid ce iese la suprafață.
 Bitsocial filtrează la nivelul comunității: o postare trebuie să treacă de provocarea comunității

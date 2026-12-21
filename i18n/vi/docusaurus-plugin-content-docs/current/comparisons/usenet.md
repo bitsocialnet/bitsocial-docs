@@ -26,6 +26,8 @@ Trên Bitsocial, bạn tạo một [cặp khóa cộng đồng](/identity-and-ow
 
 ### Ai có thể chặn thư rác
 
+![Nhóm không kiểm duyệt — A hiện quảng cáo, B ẩn quảng cáo. Bitsocial — Nút chặn quảng cáo, A không thấy QC, B không thấy QC.](/img/diagrams/usenet.svg)
+
 Nếu một máy chủ Usenet lọc bỏ quảng cáo của cửa hàng bán máy thu thanh, người đọc trên máy chủ khác vẫn có thể thấy quảng cáo đó. Trong nhóm có kiểm duyệt, kiểm duyệt viên có thể từ chối quảng cáo trước khi nó được phát tán.
 
 Cộng đồng Bitsocial có thể áp dụng [thử thách](/custom-challenges/) cho từng phản hồi, chẳng hạn yêu cầu người đăng bài lần đầu giải mã captcha. Nếu nút từ chối một phản hồi thì phản hồi đó không bao giờ xuất hiện trong luồng thảo luận của cộng đồng. [Kiểm duyệt viên](/local-moderation/) cũng có thể gỡ bài sau khi đăng.

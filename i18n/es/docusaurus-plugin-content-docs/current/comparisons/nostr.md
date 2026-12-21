@@ -50,6 +50,8 @@ datos y en quién controla el acceso.
 
 ### Quién almacena y sirve las publicaciones
 
+![Nostr — Evento firmado → Relé → Lector. Bitsocial — Post aceptado → Pares semilla → Lector.](/img/diagrams/nostr.svg)
+
 En Nostr, los relés son la capa de almacenamiento y entrega: un servidor tiene que mantener cada
 publicación en línea. En Bitsocial, los enrutadores HTTP solo ayudan a los clientes a encontrar
 pares. No almacenan publicaciones, perfiles, metadatos de comunidad ni estado de moderación; los

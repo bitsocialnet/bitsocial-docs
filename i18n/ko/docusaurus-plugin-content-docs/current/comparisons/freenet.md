@@ -7,6 +7,8 @@ description: "Freenet과 채팅 앱 River를 Bitsocial과 비교합니다. 호�
 
 [Freenet](https://freenet.org/)은 앱을 실행하는 P2P 네트워크입니다. 그룹 채팅 앱 [River](https://github.com/freenet/river)의 각 방에는 소유자와 구성원, 규칙이 있습니다. Freenet 피어가 방을 저장하고 새 메시지를 확인하므로 개설자가 오프라인이어도 대화를 이어 갈 수 있습니다. Bitsocial도 여러 피어가 커뮤니티의 게시물을 제공할 수 있지만 새 글은 커뮤니티의 자체 노드만 승인할 수 있습니다.
 
+![River · 소유자 오프라인 — 메시지 → 피어가 확인 → 대화방. Bitsocial — 답글 → 노드 오프라인 → 답글 대기.](/img/diagrams/freenet.svg)
+
 Freenet이라는 이름을 쓴 프로젝트는 두 개입니다. 여기서는 원래 Locutus라고 불리다가 2023년에 Freenet으로 이름을 바꾼 네트워크를 다룹니다. 기존 익명 게시 네트워크는 [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html)이라는 이름으로 계속 운영됩니다.
 
 ## Freenet의 작동 방식

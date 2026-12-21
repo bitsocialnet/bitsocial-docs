@@ -26,6 +26,8 @@ W Bitsocial tworzysz [parę kluczy społeczności](/identity-and-ownership/), ur
 
 ### Kto może zatrzymać spam
 
+![Grupa bez moderacji — A pokazuje reklamę, B ją ukrywa. Bitsocial — Węzeł odrzuca reklamę, A bez reklamy, B bez reklamy.](/img/diagrams/usenet.svg)
+
 Jeśli jeden serwer Usenetu odfiltruje reklamę sklepu z radioodbiornikami, czytelnicy na innym serwerze nadal mogą ją zobaczyć. W grupie moderowanej moderator może odrzucić reklamę, zanim trafi ona do obiegu.
 
 Społeczność Bitsocial może stosować [weryfikację](/custom-challenges/) przy każdej odpowiedzi, na przykład test CAPTCHA dla osób piszących po raz pierwszy. Jeśli węzeł odrzuci odpowiedź, nigdy nie trafi ona do wątku społeczności. [Moderatorzy](/local-moderation/) mogą też usuwać wpisy później.

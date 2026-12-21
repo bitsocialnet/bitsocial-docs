@@ -7,6 +7,8 @@ description: "对比 Freenet 及其聊天应用 River 与 Bitsocial 的托管、
 
 [Freenet](https://freenet.org/) 是运行应用的点对点网络。它的群聊应用 [River](https://github.com/freenet/river) 为每个房间设置所有者、成员和规则。Freenet 节点保存房间数据并检查新消息，所以即使创建者离线，成员仍可继续讨论。Bitsocial 社区也可以有多个节点提供帖子，但只有社区自己的节点能接受新帖。
 
+![River · 所有者离线 — 消息 → 节点检查 → 聊天室. Bitsocial — 回复 → 节点离线 → 回复待发.](/img/diagrams/freenet.svg)
+
 有两个项目曾使用 Freenet 这个名字。本文讨论的网络原名 Locutus，2023 年更名为 Freenet。较早的匿名发布网络现以 [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html) 的名称继续发展。
 
 ## Freenet 的工作原理

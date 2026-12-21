@@ -20,6 +20,8 @@ Voor de volledige, duidelijke Engelse stroom van community-adressen naar uitdagi
 - Een toelatingslijst
 - Elk ander beleid dat in code kan worden uitgedrukt
 
+![Zelfde auteur — Groep A → Los captcha op, Groep B → Voer code in](/img/diagrams/custom-challenges.svg)
+
 ## Waarom dit belangrijk is
 
 Spamresistentie blijft lokaal binnen de gemeenschap in plaats van te worden uitbesteed aan een protocolbrede moderatie-autoriteit. Het knooppunt dat de community host, kan de uitdaging peer-to-peer communiceren, wat betekent dat communities hun verdediging kunnen aanpassen zonder het hele netwerk in één beleid te dwingen.

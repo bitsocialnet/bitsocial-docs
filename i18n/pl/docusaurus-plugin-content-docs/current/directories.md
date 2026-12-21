@@ -20,6 +20,8 @@ Aplikacje Bitsocial unikają tego dzięki **katalogom**. Katalog to nazwa tematu
 
 Kod katalogu jest tylko ścieżką do odkrywania treści. Wszystko, co trwałe, wskazuje na konkretną społeczność:
 
+![/s/funny — Przed A, Po B. Obecna subskrypcja — A.](/img/diagrams/directory-switch.svg)
+
 - Subskrypcja z poziomu `/s/funny` dotyczy dokładnego adresu aktualnego zwycięzcy. Sam kod katalogu nigdy nie jest zapisywany jako subskrypcja.
 - Linki do postów zawsze używają dokładnego adresu społeczności, więc stary link nie może zacząć wskazywać innej społeczności po zmianie zwycięzcy.
 - Gdy zwycięzca się zmienia, Seedit nie rusza istniejących subskrypcji i pyta każdego subskrybenta, czy przejść do nowego zwycięzcy, zachować obie społeczności, czy zostać przy obecnej. Automatyczne przełączanie to ustawienie dla każdego katalogu, które trzeba samodzielnie włączyć, a automatyczne przełączenie wyświetla powiadomienie z opcją cofnięcia.

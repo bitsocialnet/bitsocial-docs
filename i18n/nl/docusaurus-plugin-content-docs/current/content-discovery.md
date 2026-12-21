@@ -16,6 +16,8 @@ Hierdoor blijft het protocol klein, terwijl er ruimte overblijft voor veel ontde
 
 Elke community heeft een stabiel adres dat is afgeleid van de publieke sleutel. Wanneer een client dat adres al kent, ondervraagt ​​hij lichtgewicht HTTP-routers om peers te vinden die zichzelf hebben aangekondigd als providers ervoor.
 
+![Je app → Router → Peeradressen. Je app → Haal op via hash → Peers → Berichtdata](/img/diagrams/finding-posts.svg)
+
 De routers retourneren alleen peer-adressen van providers. Ze slaan geen berichten, metagegevens, gebruikerslijsten of een voor mensen leesbare directory met communities op. Nadat de client peer-adressen heeft ontvangen, maakt deze verbinding met die peers en haalt de nieuwste community-metagegevens plus inhoudsaanwijzers op, en haalt vervolgens de daadwerkelijke berichtgegevens op via hash.
 
 Dit beantwoordt de protocolvraag: "Waar kan ik de laatste status voor deze community ophalen?"

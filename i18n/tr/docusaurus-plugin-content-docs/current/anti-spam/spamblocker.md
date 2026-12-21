@@ -20,6 +20,8 @@ SpamBlocker, bir topluluk kabul etmeden önce gönderileri, yanıtları ve oylar
 3. İkisinin arasındaysa, yazarın hatırlanan oturum açması yeterliyse yeniden kullanılır. Aksi hâlde yazara bir doğrulama sayfası gösterilir: tek başına bir CAPTCHA yetebiliyorsa CAPTCHA, yetmiyorsa oturum açma. Topluluğun kısıtladığı bir VPN, proxy veya veri merkezi bağlantısı üzerinden yazar, Bağlantı politikaları altındaki bir muafiyet geçerli olmadıkça, otomatik ret eşiğinin altındaki her puanda oturum açmak zorundadır.
 4. Ardından topluluk sonucu hizmetle denetler ve ülke, IP riski ve bağlantı türü için kendi kurallarını uygular.
 
+![Örnek risk ölçeği — Onayla → Doğrulama → Reddet. Eşikleri topluluklar belirler. Bağlantı kuralları düşük riskte bile oturum açmayı gerektirebilir.](/img/diagrams/spamblocker.svg)
+
 Ekli bir dosya yüklenmeden önce istemci aynı denetimi bir ön kontrol olarak çalıştırabilir; bu, reddedilecek yazarların çoğunu bir yükleme yapmaktan kurtarır. Yayın, yayımlandığında yeniden denetlenir; bu yüzden bir ön kontrolü geçtikten sonra bile reddedilebilir.
 
 ## Risk puanı

@@ -49,6 +49,8 @@ dan di tangan siapa gerbangnya dipegang.
 
 ### Siapa yang menyimpan dan menyajikan postingan
 
+![Nostr — Event ber-TTD → Relai → Pembaca. Bitsocial — Kiriman diterima → Peer penyebar → Pembaca.](/img/diagrams/nostr.svg)
+
 Di Nostr, relay adalah lapisan penyimpanan dan pengiriman: sebuah server harus menjaga setiap
 postingan tetap online. Di Bitsocial, router HTTP hanya membantu klien menemukan peer. Router tidak
 menyimpan postingan, profil, metadata komunitas, atau status moderasi; klien mengambil konten dari

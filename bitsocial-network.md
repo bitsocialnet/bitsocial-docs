@@ -35,6 +35,8 @@ registry can be derived from Ethereum L1 history without placing social content 
   peer-to-peer protocol
 - posts, votes, moderation, feeds, and community content stay off-chain and peer-to-peer
 
+![In the proof of concept, a node derives a name registry from Ethereum history. Apps use the resulting keys to fetch social content from peers.](/img/diagrams/bitsocial-network.svg)
+
 That proof of concept is not a production Stage 2 launch. It has no proof system, challenge game,
 audited code, live deployment, final pricing, or final governance yet. Its long-term posture is
 transparent by default and privacy-compatible by design: the core chain is public, while future

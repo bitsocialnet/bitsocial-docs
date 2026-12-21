@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="255" viewBox="0 0 440 196">
+  <title>Reading from a peer while the community node is offline</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="194" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <g transform="translate(41 40)">
+      <rect width="66" height="22" rx="5" fill="var(--face)"/>
+      <rect y="27" width="66" height="22" rx="5" fill="var(--face)"/>
+      <path d="M11 11h.1m0 27h.1M26 11h30M26 38h30" stroke-width="3"/>
+      <path d="M2 56 64-7" stroke="var(--paper)" stroke-width="9"/>
+      <path d="M2 56 64-7" stroke="var(--ink)" stroke-width="3"/>
+    </g>
+    <rect x="186" y="32" width="68" height="65" rx="7" fill="var(--face)"/>
+    <path d="M186 47h68M195 40h.1m6 0h.1m6 0h.1M199 73h41m-41 10h24" stroke-width="3"/>
+    <path d="M199 60h34" class="link" stroke-width="4"/>
+    <rect x="338" y="36" width="56" height="46" rx="6" fill="var(--face)"/>
+    <path d="M366 82v11m-16 0h32"/>
+    <path d="M350 49h26m-26 9h32m-32 9h20" class="link" stroke-width="3"/>
+    <path d="M185 65h-66" stroke-dasharray="4 5"/>
+    <path d="M145 58l14 14m0-14-14 14" stroke="var(--ink)" stroke-width="3"/>
+    <path d="M337 65h-71m8-8-8 8 8 8" class="link" stroke-width="3"/>
+    <text x="74" y="123">Node offline</text>
+    <text x="220" y="123">Your app</text>
+    <text x="366" y="123">Seeding peer</text>
+    <path d="M220 145v32" stroke-opacity=".5"/>
+    <text x="110" y="168">New posts paused</text>
+    <text x="330" y="168" class="accent">Copies still readable</text>
+  </g>
+</svg>

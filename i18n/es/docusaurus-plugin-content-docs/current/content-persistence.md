@@ -29,7 +29,7 @@ una publicación de otra persona sin que falle la comprobación.
 
 La segunda pregunta trata de quién conserva una copia, y esa es la única parte que no está garantizada.
 
-## Quién mantiene las publicaciones en línea
+## Quién mantiene las publicaciones en línea {#who-keeps-posts-online}
 
 - **El nodo de la comunidad.** El nodo del propietario acepta las publicaciones y las mantiene en su
   base de datos mientras la comunidad las conserve. Es la copia que siempre existe mientras la
@@ -49,6 +49,8 @@ La segunda pregunta trata de quién conserva una copia, y esa es la única parte
 
 Una comunidad cuyo nodo se desconecta no se elimina ni queda vetada. Pasa a ser **de solo lectura y
 reactivable**:
+
+![Nodo sin red → Publicación en pausa. Par semilla → Copias aún legibles](/img/diagrams/offline.svg)
 
 - **De solo lectura.** Los pares que siembran la comunidad siguen sirviendo su estado más reciente,
   así que se puede seguir leyendo. Nadie puede publicar en ella, porque solo el nodo de la comunidad

@@ -37,6 +37,8 @@ forbinde to noder var et manuelt trin, ifølge projektets
 
 ### Hvem filtrerer spam
 
+![Lapis — Nyt opslag → Peers deler → Læser filtrerer. Bitsocial — Nyt opslag → Node godkender → Peers deler.](/img/diagrams/lapis.svg)
+
 Lapis filtrerer hos læseren. Indholdet spredes, og derefter afgør hver læsers tillidsgraf og
 betalingsreglerne i den app, læseren bruger, hvad der kommer frem. Bitsocial filtrerer i
 fællesskabet: et indlæg skal bestå fællesskabets udfordring, før fællesskabsnoden accepterer det, så

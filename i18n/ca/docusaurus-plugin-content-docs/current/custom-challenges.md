@@ -20,6 +20,8 @@ Per obtenir el flux complet en anglès senzill, des de les adreces de la comunit
 - Una llista de permisos
 - Qualsevol altra política que es pugui expressar en codi
 
+![Mateix autor — Comunitat A → Resol un captcha, Comunitat B → Introdueix un codi](/img/diagrams/custom-challenges.svg)
+
 ## Per què això importa
 
 La resistència al correu brossa es manté local a la comunitat en lloc de subcontractar-se a una autoritat de moderació de tot el protocol. El node que allotja la comunitat pot comunicar el repte peer-to-peer, el que significa que les comunitats poden adaptar les seves defenses sense forçar tota la xarxa a una sola política.

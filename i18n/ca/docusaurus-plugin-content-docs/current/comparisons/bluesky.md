@@ -41,6 +41,8 @@ servidors amfitrions, «a diferència d'un model peer-to-peer»
 
 ### Servidors o iguals
 
+![Bluesky — Host del compte → Relé → AppView. Bitsocial — Comunitat → Parells → Navegador.](/img/diagrams/bluesky.svg)
+
 Les dades de Bluesky viuen en servidors: un PDS allotja cada compte, els relés transporten el
 firehose i les AppViews serveixen el que mostren els clients. Un navegador és un client HTTP
 d'aquests serveis, mai un igual. A Bitsocial, el contingut el serveixen el node de la comunitat i

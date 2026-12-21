@@ -53,6 +53,8 @@ og hvordan spam holdes ude.
 
 ### Hvem der skal køre en server
 
+![Urbit — Tlon-app → Dit skib → Gruppevært. Bitsocial — Browser → Peer i fanen → Fællesskab.](/img/diagrams/urbit.svg)
+
 På Urbit er hver deltager en server. Tlons apps er frontends til brugerens eget skib, og selv det at
 læse en gruppe går gennem det. Folk, der ikke selv kører et skib, lejer et, og dermed kommer en
 hostingudbyder ind i billedet igen: Tlon har hostede brugeres nøgler og bevarer en begrænset adgang

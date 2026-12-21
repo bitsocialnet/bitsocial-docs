@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "worden hier bewaard en gepubliceerd voor transparantie. Ze zijn voornamelijk gericht op bijdragers, maar ze bevinden zich nu in de gebruikersinterface van Documenten, net als de openbare pagina's.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Client voor ontwikkelaars",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Bekijk een bericht naast de ruwe gegevens en zie welke groepen de feed vullen.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Experimenteel",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Vind modellen met open gewichten en vergelijk hoe hetzelfde bestand op verschillende hardware draait.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Vroege testversie",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Bekijk video's van kanalen die eigendom zijn van de makers en wissel van bron als een host offline gaat.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Beschikbaarheid",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Houd groepspagina's bereikbaar als er weinig desktopgebruikers online zijn.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Zoeken",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Bouw een doorzoekbaar archief van de groepen die je kiest.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Bordarchief",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Doorzoek gearchiveerde discussies en reacties van 5chan op bord of trefwoord.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Groepsarchief",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Doorzoek openbare berichten en reacties op Seedit, ook in discussies die niet meer in de actieve feed staan.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

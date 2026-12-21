@@ -40,6 +40,8 @@ viedään ketjuun:
 - julkaisut, äänet, moderointi, syötteet ja yhteisösisältö pysyvät ketjun ulkopuolella ja
   vertaisverkossa
 
+![Nimirekisteri · kokeilu — Ethereum L1 → Johtaminen → Rekisteri. Sisältö ketjun ulkopuolella — Julkinen avain → Vertaiset → Julkaisut](/img/diagrams/bitsocial-network.svg)
+
 Tämä konseptitodistus ei ole tuotantovalmis Stage 2 -julkaisu. Siinä ei vielä ole
 todistusjärjestelmää, haastepeliä, auditoitua koodia, tuotantokäyttöönottoa, lopullista hinnoittelua
 eikä lopullista hallintomallia. Pitkän aikavälin linja on oletusarvoisesti läpinäkyvä ja

@@ -38,6 +38,8 @@ repozytoria protokołu i powiązane produkty.
 
 ### Blockchainy i walidatorzy
 
+![Farcaster — Cast → Walidatorzy → Snapchain. Bitsocial — Wpis → Węzeł sprawdza → Społeczność.](/img/diagrams/farcaster.svg)
+
 Farcaster zależy od OP Mainnet w kwestii kont i płatności oraz od Snapchain, sieci przypominającej
 blockchain, w kwestii porządkowania wszystkich danych społecznościowych. Zestaw walidatorów
 Snapchain jest zamknięty (permissioned): walidatorzy to zaufane klucze wpisane do kontraktu rejestru

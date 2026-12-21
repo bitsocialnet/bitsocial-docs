@@ -16,6 +16,8 @@ Dette holder protokollen lille, samtidig med at der er plads til mange opdagelse
 
 Ethvert fællesskab har en stabil adresse, der stammer fra dens offentlige nøgle. Når en klient allerede kender denne adresse, forespørger den letvægts HTTP-routere for at finde peers, der annoncerede sig selv som udbydere af den.
 
+![Din app → Router → Peer-adresser. Din app → Hent via hash → Peers → Opslagsdata](/img/diagrams/finding-posts.svg)
+
 Routerne returnerer kun udbyderens peer-adresser. De gemmer ikke indlæg, metadata, brugerlister eller en menneskelig læselig mappe over fællesskaber. Efter at klienten har modtaget peer-adresser, opretter den forbindelse til disse peers og henter de seneste fællesskabsmetadata plus indholdspointere, hvorefter de faktiske postdata hentes med hash.
 
 Dette besvarer protokolspørgsmålet: "Hvor kan jeg hente den seneste tilstand for dette fællesskab?"

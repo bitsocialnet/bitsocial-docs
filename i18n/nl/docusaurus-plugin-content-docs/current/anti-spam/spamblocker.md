@@ -20,6 +20,8 @@ SpamBlocker kent berichten, reacties en stemmen een spamrisicoscore toe voordat 
 3. Daartussen wordt de onthouden aanmelding van de auteur hergebruikt als die volstaat. Anders krijgt de auteur een verificatiepagina: een CAPTCHA als een CAPTCHA alleen kan volstaan, en anders een aanmelding. Via een VPN-, proxy- of datacenterverbinding die de community beperkt, heeft de auteur bij elke score onder de drempel voor automatisch afwijzen een aanmelding nodig, tenzij een vrijstelling onder Verbindingsbeleid van toepassing is.
 4. Daarna controleert de community het resultaat bij de dienst en past ze haar eigen regels toe voor land, IP-risico en verbindingstype.
 
+![Voorbeeld van een risicoschaal — Toelaten → Verificatie → Weigeren. Groepen stellen de grenzen in. Verbindingsregels kunnen inloggen eisen zelfs bij laag risico.](/img/diagrams/spamblocker.svg)
+
 Voordat een bijgevoegd bestand wordt geüpload, kan een client dezelfde controle als voorcontrole uitvoeren, waardoor de meeste auteurs die afgewezen zouden worden een upload bespaard blijft. De publicatie wordt opnieuw gecontroleerd wanneer ze wordt gepubliceerd, dus ze kan alsnog worden afgewezen nadat een voorcontrole is geslaagd.
 
 ## Risicoscore

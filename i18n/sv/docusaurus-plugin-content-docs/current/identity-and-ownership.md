@@ -20,6 +20,8 @@ En nyckelkontrollerad identitet är annorlunda:
 - appval kan ändras
 - ägande behöver inte flyttas med infrastruktur
 
+![Samma gruppnyckel — Gammal värd → Flytta → Ny värd](/img/diagrams/identity-and-ownership.svg)
+
 ## Vad delegering ska betyda
 
 Delegering ska innebära hjälp med tillgänglighet, inte att överlämna kontrollen.

@@ -36,6 +36,8 @@ zpomalují načítání stránky, zatímco WebSocket nabízí přímý a spolehl
 WebRTC nebo WebTransport výslovně chtějí, mohou gater přepsat přes
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Karta → Uzel Helia → Zabezpečený WebSocket → Uzel WSS](/img/diagrams/browser-p2p.svg)
+
 Praktickým důsledkem je, že peer v prohlížeči se připojuje k uzlům vystavujícím WSS endpoint,
 a takové uzly tedy potřebují doménu a certifikát podepsaný certifikační autoritou. Peery za běžnými
 domácími připojeními, které nic z toho nemají, se dosahuje nepřímo, ne přímým spojením ze záložky.

@@ -24,6 +24,8 @@ moderator signatures, read
 If one app filters you, another app can still choose to show you. If one community rejects you,
 another community can accept you, or you can create your own.
 
+![Two apps can make different choices about showing the same published post. Filtering it in one app leaves it available in the other.](/img/diagrams/local-moderation.svg)
+
 ## Community roles and permissions
 
 The `owner`, `admin`, and `moderator` values in `community.roles` grant real permissions within

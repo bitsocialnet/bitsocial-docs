@@ -10,6 +10,8 @@ torno deles viram transações que validadores ordenam e armazenam. O Bitsocial 
 redes sociais não precisam de uma ordem global para cada post, então o Bitsocial dispensa consenso,
 gás e staking. Veja [Protocolo peer-to-peer](/peer-to-peer-protocol/) para entender esse raciocínio.
 
+![Blockchain · histórico comum (A1, B1, B2, A2). Bitsocial · comunidades separadas (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## O que eles têm em comum
 
 - **Alguém paga por cada escrita.** O Lens cobra gás, que os apps podem patrocinar; o DeSo cobra uma

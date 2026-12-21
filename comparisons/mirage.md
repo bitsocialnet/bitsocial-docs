@@ -34,6 +34,8 @@ owns and moderates communities.
 
 ### Who owns a community
 
+![Mirage teams curate different views of one name. In Bitsocial, separate community keys control separate communities.](/img/diagrams/mirage.svg)
+
 In Seedit, the creator of a community holds its keypair, runs or delegates its node, and moderates
 it. In Mirage, nobody owns a community: competing curator teams offer moderated views of the same
 name, and the default view is the team chosen by the most paying subscribers.

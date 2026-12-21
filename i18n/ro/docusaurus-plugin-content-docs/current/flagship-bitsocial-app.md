@@ -58,7 +58,7 @@ Dacă economia funcționează, serviciile de feed susținute de RPC ar putea ad�
 
 Aceste caracteristici ar trebui să fie opțiuni de serviciu, nu cerințe de protocol. Un RPC implicit poate concura oferind un feed mai bogat, dar utilizatorii și clienții concurenți ar trebui să poată alege în continuare alternative mai simple, private, cronologice, fără anunțuri sau specifice comunității.
 
-## RPC fără custodie
+## RPC fără custodie {#non-custodial-rpc}
 
 Fiecare utilizator ar trebui să poată participa ca un nod peer-to-peer complet prin RPC fără a acorda furnizorului RPC dreptul de proprietate asupra identității sau profilului său.
 

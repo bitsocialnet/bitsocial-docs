@@ -22,6 +22,8 @@ including from a browser tab, and defines communities, publications and per-comm
 challenges. See [Peer-to-Peer Protocol](/peer-to-peer-protocol/) and
 [Browser Peer-to-Peer](/browser-p2p/).
 
+![Bitsocial defines posts and communities above libp2p. Reticulum handles networking for apps built on it.](/img/diagrams/reticulum.svg)
+
 In Bitsocial's stack, Reticulum would sit roughly where libp2p sits, not where the Bitsocial
 protocol sits.
 

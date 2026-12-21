@@ -20,6 +20,8 @@ Las decisiones de moderación tienen efectos distintos en cada sistema. En Aethe
 
 ### Qué ocurre cuando un moderador elimina una respuesta
 
+![Aether — El lector elige (A ve la respuesta, B la oculta). Bitsocial — Retirada aceptada (A ve la retirada, B ve la retirada).](/img/diagrams/aether.svg)
+
 Supongamos que un moderador elimina una respuesta por salirse del tema. Aether distribuye la acción de moderación junto con la conversación. Para quien confía en ese moderador, la respuesta queda oculta. Quien lo haya desactivado aún puede verla en su copia. Ambos pueden permanecer en el mismo foro.
 
 En Bitsocial, el nodo de la comunidad comprueba la solicitud firmada del moderador según los roles que ha asignado el propietario. Si acepta la eliminación, la comunidad publica el cambio para todos. Quien haya guardado la respuesta original puede conservar una copia. Cada aplicación también puede filtrar lo que muestra. Consulta [Moderación local](/local-moderation/).

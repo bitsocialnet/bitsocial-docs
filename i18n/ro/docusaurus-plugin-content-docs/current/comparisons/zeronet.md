@@ -20,6 +20,8 @@ Atât în ZeroTalk, cât și în Bitsocial, cititorii pot contribui la menținer
 
 ### Cine acceptă un răspuns
 
+![ZeroTalk — Autor → Fișier semnat → Nodurile verifică. Bitsocial — Autor → Răspuns semnat → Nodul verifică.](/img/diagrams/zeronet.svg)
+
 Proprietarul unui forum ZeroTalk stabilește regulile dinainte. Odată ce autorul are un certificat de la un emitent acceptat, nici emitentul, nici proprietarul site-ului nu trebuie să semneze fiecare răspuns. Nodurile care cunosc regulile site-ului pot accepta direct noul fișier al autorului. Proprietarul controlează în continuare modificările site-ului propriu-zis, inclusiv alegerea emitenților de încredere.
 
 În Bitsocial, autorul semnează răspunsul și îl trimite nodului comunității. Acesta verifică postarea, rulează testul stabilit de comunitate și decide dacă include răspunsul. Alte noduri pot distribui rezultatul, dar faptul că distribuie conținutul comunității nu le dă dreptul să accepte postări în numele ei. Vezi [protocolul peer-to-peer](/peer-to-peer-protocol/).

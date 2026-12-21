@@ -37,6 +37,8 @@ et navneregister kan udledes af Ethereum L1-historikken, uden at socialt indhold
   bruger over peer-to-peer-protokollen
 - opslag, stemmer, moderation, feeds og fællesskabsindhold forbliver off-chain og peer-to-peer
 
+![Navneregister · koncepttest — Ethereum L1 → Udledning → Register. Socialt indhold uden for kæden — Offentlig nøgle → Peers → Opslag](/img/diagrams/bitsocial-network.svg)
+
 Dette proof of concept er ikke en Stage 2-lancering i produktion. Der findes endnu hverken
 bevissystem, udfordringsmekanisme, auditeret kode, live-udrulning, endelig prissætning eller endelig
 styringsmodel. Den langsigtede holdning er gennemsigtighed som udgangspunkt og et design, der er

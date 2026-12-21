@@ -58,7 +58,7 @@ Ekonomi işe yararsa, RPC destekli yayın hizmetleri, ana akım platformların y
 
 Bu özellikler protokol gereklilikleri değil, hizmet seçimleri olmalıdır. Varsayılan bir RPC, daha zengin bir yayın sunarak rekabet edebilir, ancak kullanıcılar ve rakip istemciler yine de daha basit, özel, kronolojik, reklamsız veya topluluğa özgü alternatifleri seçebilmelidir.
 
-## Kullanıcı kontrolünü devralmayan RPC
+## Kullanıcı kontrolünü devralmayan RPC {#non-custodial-rpc}
 
 Her kullanıcı, RPC sağlayıcısına kendi kimliğinin veya profilinin sahipliğini vermeden, RPC aracılığıyla tam eşler arası düğüm olarak katılabilmelidir.
 

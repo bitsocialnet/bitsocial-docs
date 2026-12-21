@@ -20,6 +20,8 @@ SpamBlocker bedömer spamrisken i inlägg, svar och röster innan en community g
 3. Däremellan återanvänds författarens ihågkomna inloggning om den räcker. Annars får författaren en verifieringssida: en CAPTCHA när enbart en CAPTCHA kan räcka, annars en inloggning. Via en VPN-, proxy- eller datacenteranslutning som communityn begränsar behöver författaren en inloggning vid varje poäng under tröskeln för automatiskt avslag, om inte ett undantag under Anslutningspolicyer gäller.
 4. Communityn kontrollerar sedan resultatet med tjänsten och tillämpar sina egna regler för land, IP-risk och anslutningstyp.
 
+![Exempel på riskskala — Godkänn → Verifiering → Avvisa. Grupperna sätter gränserna. Anslutningsregler kan kräva inloggning även vid låg risk.](/img/diagrams/spamblocker.svg)
+
 Innan en bifogad fil laddas upp kan en klient köra samma kontroll som en förkontroll, vilket besparar de flesta författare som skulle avvisas en uppladdning. Publikationen kontrolleras igen när den publiceras, så den kan fortfarande avvisas trots att en förkontroll klarades.
 
 ## Riskpoäng

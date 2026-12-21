@@ -16,6 +16,8 @@ Pinapanatili nitong maliit ang protocol habang nag-iiwan ng puwang para sa maram
 
 Ang bawat komunidad ay may matatag na address na nagmula sa pampublikong susi nito. Kapag alam na ng isang kliyente ang address na iyon, nagtatanong ito ng mga magaan na HTTP router upang maghanap ng mga kapantay na nag-anunsyo sa kanilang sarili bilang mga provider para dito.
 
+![App mo → Router → Address ng mga peer. App mo → Kunin gamit ang hash → Mga peer → Datos ng post](/img/diagrams/finding-posts.svg)
+
 Ang mga router ay nagbabalik lamang ng mga peer address ng provider. Hindi sila nag-iimbak ng mga post, metadata, mga listahan ng user, o isang nababasa ng tao na direktoryo ng mga komunidad. Pagkatapos matanggap ng kliyente ang mga peer address, kumokonekta ito sa mga peer na iyon at kinukuha ang pinakabagong metadata ng komunidad at mga pointer ng nilalaman, pagkatapos ay kinukuha ang aktwal na data ng post sa pamamagitan ng hash.
 
 Sinasagot nito ang tanong sa protocol: "Saan ko makukuha ang pinakabagong estado para sa komunidad na ito?"

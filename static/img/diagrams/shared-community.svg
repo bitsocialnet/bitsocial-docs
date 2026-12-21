@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="289" viewBox="0 0 440 222">
+  <title>One community in two apps</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="220" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <defs>
+      <g id="window">
+        <rect width="144" height="82" rx="9" fill="var(--face)"/>
+        <path d="M0 17h144M10 9h.1m6 0h.1m6 0h.1"/>
+      </g>
+      <g id="photo" class="link">
+        <rect width="34" height="32" rx="4" fill="var(--tint)"/>
+        <circle cx="24" cy="9" r="3" class="accent"/>
+        <path d="m1 25 11-12 10 11 5-5 6 6"/>
+      </g>
+    </defs>
+    <text x="114" y="29">Board view</text>
+    <text x="326" y="29">Forum view</text>
+    <use href="#window" x="42" y="42"/>
+    <use href="#photo" x="54" y="68"/>
+    <rect x="97" y="68" width="34" height="32" rx="4"/>
+    <rect x="140" y="68" width="34" height="32" rx="4"/>
+    <path d="M55 111h23m20 0h28m15 0h19" stroke-width="3"/>
+    <use href="#window" x="254" y="42"/>
+    <use href="#photo" x="266" y="68"/>
+    <path d="M311 76h73" class="link" stroke-width="4"/>
+    <path d="M311 89h49m-93 22h18m12 0h80" stroke-width="3"/>
+    <path d="M114 124v13q0 12 12 12h188q12 0 12-12v-13M220 149v18" class="link"/>
+    <circle cx="220" cy="149" r="4" class="accent" stroke="none"/>
+    <rect x="79" y="167" width="282" height="40" rx="20" fill="var(--tint)" class="link"/>
+    <circle cx="105" cy="187" r="7" class="link"/>
+    <path d="M112 187h15v5m-6-5v4" class="link"/>
+    <text x="238" y="193" class="accent">One community address</text>
+  </g>
+</svg>

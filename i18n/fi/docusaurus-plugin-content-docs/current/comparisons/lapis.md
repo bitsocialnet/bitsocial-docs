@@ -39,6 +39,8 @@ käsin tehtävä vaihe.
 
 ### Kuka suodattaa roskapostin
 
+![Lapis — Uusi julkaisu → Vertaiset jakavat → Lukija suodattaa. Bitsocial — Uusi julkaisu → Solmu hyväksyy → Vertaiset jakavat.](/img/diagrams/lapis.svg)
+
 Lapis suodattaa katsojan päässä. Sisältö leviää, ja sen jälkeen kunkin katsojan luottamusgraafi ja
 hänen käyttämänsä sovelluksen maksusäännöt ratkaisevat, mikä nousee esiin. Bitsocial suodattaa
 yhteisön tasolla: julkaisun on läpäistävä yhteisön haaste ennen kuin yhteisön solmu hyväksyy sen,

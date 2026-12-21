@@ -28,7 +28,7 @@ il testo di un post o falsificare un post a nome di qualcun altro senza che la v
 
 La seconda domanda riguarda chi conserva una copia, ed è l'unica parte che non è garantita.
 
-## Chi mantiene i post online
+## Chi mantiene i post online {#who-keeps-posts-online}
 
 - **Il nodo della comunità.** Il nodo del proprietario accetta i post e li conserva nel suo database
   finché la comunità li mantiene. È l'unica copia che esiste sempre finché la comunità è attiva. Vedi
@@ -48,6 +48,8 @@ La seconda domanda riguarda chi conserva una copia, ed è l'unica parte che non 
 
 Una comunità il cui nodo va offline non viene eliminata e non viene bannata. Diventa **in sola
 lettura e riattivabile**:
+
+![Nodo offline → Nuovi post in pausa. Peer in seeding → Copie ancora leggibili](/img/diagrams/offline.svg)
 
 - **In sola lettura.** I peer che fanno da seed per la comunità continuano a servire il suo stato
   più recente, quindi si può ancora leggerla. Nessuno può pubblicarvi, perché solo il nodo della

@@ -55,6 +55,8 @@ Má svůj vlastní klíčový pár. Veřejný klíč poskytuje komunitě stabiln
 
 To znamená, že komunita může přežít jedno rozhraní. Jedna aplikace to může zobrazit jako nástěnku. Jiná aplikace jej může zobrazit jako fórum. Budoucí aplikace jej může zobrazit ve zdroji založeném na profilu. Aplikace se může změnit, ale adresa komunity stále odkazuje na stejnou vlastněnou komunitu.
 
+![Jedna adresa komunity — Nástěnka, Fórum](/img/diagrams/shared-community.svg)
+
 ## Jak funguje čtení
 
 Když uživatel otevře komunitu Bitsocial, aplikace nepožádá jednu centrální databázi o stránku.

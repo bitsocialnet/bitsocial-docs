@@ -34,6 +34,8 @@ communities, which makes it the closest Fediverse match for Bitsocial apps such 
 
 ### Identity belongs to a domain
 
+![Moving between Mastodon servers redirects followers to a new account. A Bitsocial community can move hosts with the same key.](/img/diagrams/activitypub.svg)
+
 A Fediverse account belongs to its server's domain. Mastodon can redirect followers to a new
 account, but [posts do not move](https://docs.joinmastodon.org/user/moving/), the move has to start
 from the old server, and there is a 30-day cooldown. In Bitsocial, profiles and communities are

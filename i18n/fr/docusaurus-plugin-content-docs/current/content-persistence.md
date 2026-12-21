@@ -27,7 +27,7 @@ passerelle ou archive ne peut modifier son texte ni fabriquer une publication d'
 
 La seconde question concerne qui en conserve une copie, et c'est la seule partie non garantie.
 
-## Qui maintient les publications en ligne
+## Qui maintient les publications en ligne {#who-keeps-posts-online}
 
 - **Le nœud de la communauté.** Le nœud du propriétaire accepte les publications et les garde dans sa base de
   données tant que la communauté les conserve. Cette copie existe toujours tant que la communauté fonctionne.
@@ -46,6 +46,8 @@ La seconde question concerne qui en conserve une copie, et c'est la seule partie
 
 Une communauté dont le nœud passe hors ligne n'est ni supprimée ni bannie. Elle devient **en lecture seule et
 réactivable** :
+
+![Nœud hors ligne → Envoi suspendu. Pair source → Copies lisibles](/img/diagrams/offline.svg)
 
 - **En lecture seule.** Les pairs qui seedent la communauté continuent de servir son dernier état, si bien qu'on
   peut toujours la lire. Personne ne peut y publier, car seul le nœud de la communauté accepte les publications.

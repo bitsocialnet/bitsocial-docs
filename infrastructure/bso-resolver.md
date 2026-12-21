@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Bitsocial names are meant to be human-readable entry points for communities and authors. The resolver keeps that naming layer separate from application code, so clients can ask whether a name is supported and then resolve it through the package's runtime-specific entry point.
 
+![The resolver looks up the Bitsocial TXT record for a .bso name and returns the corresponding public key.](/img/diagrams/bso-resolver.svg)
+
 Use it when you are integrating a Bitsocial-aware client, command-line tool, or service that needs to accept `.bso` names instead of only raw public keys.
 
 ## Current Package Reference

@@ -37,6 +37,8 @@ certhash-rotatie — die het laden van pagina's vertragen, terwijl WebSocket een
 betrouwbaar transport biedt. Aanroepers die uitdrukkelijk WebRTC of WebTransport willen, kunnen de
 gater overschrijven via `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Browsertab → Helia-peer → Beveiligde WebSocket → WSS-peer](/img/diagrams/browser-p2p.svg)
+
 Het praktische gevolg is dat een browser-peer verbinding maakt met nodes die een WSS-eindpunt
 aanbieden, wat betekent dat die nodes een domein en een door een CA ondertekend certificaat nodig
 hebben. Peers achter consumentenverbindingen zonder die twee dingen worden indirect bereikt in

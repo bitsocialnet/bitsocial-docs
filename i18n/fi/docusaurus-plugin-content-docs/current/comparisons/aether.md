@@ -20,6 +20,8 @@ Moderaattorin päätöksellä on eri merkitys näissä järjestelmissä. Aetheri
 
 ### Mitä tapahtuu, kun moderaattori poistaa vastauksen?
 
+![Aether — Lukija valitsee (A näkee vastauksen, B piilottaa vastauksen). Bitsocial — Poisto hyväksytty (A näkee poiston, B näkee poiston).](/img/diagrams/aether.svg)
+
 Oletetaan, että moderaattori poistaa vastauksen aiheeseen kuulumattomana. Aether välittää moderointitoimen tiedot keskustelun mukana. Moderaattoriin luottavalta lukijalta vastaus piilotetaan. Moderaattorin käytöstä poistanut lukija näkee sen edelleen omassa kopiossaan. Molemmat voivat jatkaa samalla foorumilla.
 
 Bitsocialissa yhteisön solmu tarkistaa moderaattorin allekirjoittaman pyynnön omistajan määräämien roolien perusteella. Jos solmu hyväksyy poiston, yhteisö julkaisee muutoksen kaikille. Alkuperäisen vastauksen tallentaneella voi yhä olla siitä kopio. Kukin sovellus voi lisäksi suodattaa näyttämäänsä sisältöä. Katso [paikallinen moderointi](/local-moderation/).

@@ -55,6 +55,8 @@ Are propria pereche de taste. Cheia publică oferă comunității o adresă de r
 
 Asta înseamnă că o comunitate poate supraviețui unei singure interfețe. O aplicație o poate afișa ca panou. O altă aplicație o poate afișa ca forum. O aplicație viitoare o poate afișa într-un feed bazat pe profil. Aplicația se poate schimba, dar adresa comunității indică în continuare aceeași comunitate deținută.
 
+![O adresă de comunitate — Panou, Forum](/img/diagrams/shared-community.svg)
+
 ## Cum funcționează lectura
 
 Când un utilizator deschide o comunitate Bitsocial, aplicația nu solicită o bază de date centrală pentru pagină.

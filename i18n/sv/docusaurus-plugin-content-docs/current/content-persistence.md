@@ -28,7 +28,7 @@ misslyckas.
 
 Den andra frågan gäller vem som behåller en kopia, och det är den enda delen som inte garanteras.
 
-## Vem håller inlägg online
+## Vem håller inlägg online {#who-keeps-posts-online}
 
 - **Communityns nod.** Ägarens nod tar emot inlägg och behåller dem i sin databas så länge communityn
   behåller dem. Detta är kopian som alltid finns medan communityn körs. Se [Peer-to-peer-protokoll](/peer-to-peer-protocol/).
@@ -45,6 +45,8 @@ Den andra frågan gäller vem som behåller en kopia, och det är den enda delen
 
 En community vars nod går offline raderas inte, och den bannlyses inte. Den blir **skrivskyddad och
 möjlig att återuppliva**:
+
+![Nod offline → Nya inlägg pausade. Delande nod → Kopior kan läsas](/img/diagrams/offline.svg)
 
 - **Skrivskyddad.** Peers som seedar communityn fortsätter att servera dess senaste tillstånd, så folk
   kan fortfarande läsa den. Ingen kan publicera i den, eftersom bara communityns nod tar emot inlägg.

@@ -11,6 +11,8 @@ Freenet peers store the room and check new messages, so members can keep talking
 creator is offline. A Bitsocial community can also have many peers serving its posts, but only
 the community's own node can accept a new one.
 
+![With the owner offline, River peers can check new messages. Bitsocial replies wait for the community node to return.](/img/diagrams/freenet.svg)
+
 Two projects have used the name Freenet. This page covers the network originally called Locutus,
 which took the Freenet name in 2023. The older anonymous publishing network continues as
 [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).

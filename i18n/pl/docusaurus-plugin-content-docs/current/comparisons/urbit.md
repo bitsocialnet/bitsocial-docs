@@ -58,6 +58,8 @@ projekty różnią się tym, kto musi utrzymywać serwer, i tym, w jaki sposób 
 
 ### Kto musi utrzymywać serwer
 
+![Urbit — Aplikacja Tlon → Twój statek → Host grupy. Bitsocial — Przeglądarka → Węzeł w karcie → Społeczność.](/img/diagrams/urbit.svg)
+
 W Urbit każdy uczestnik jest serwerem. Aplikacje Tlon są interfejsami do własnego statku użytkownika
 i nawet czytanie grupy odbywa się przez ten statek. Ci, którzy nie uruchamiają statku samodzielnie,
 wynajmują go, co ponownie wprowadza do gry dostawcę hostingu: Tlon przechowuje klucze hostowanych

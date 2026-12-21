@@ -20,6 +20,8 @@ Uma identidade controlada por chave é diferente:
 - a escolha do aplicativo pode mudar
 - a propriedade não precisa se mover com a infraestrutura
 
+![Mesma chave da comunidade — Servidor antigo → Mudança → Novo servidor](/img/diagrams/identity-and-ownership.svg)
+
 ## O que delegação deve significar
 
 Delegar deve significar ajuda com disponibilidade e não renúncia ao controle.

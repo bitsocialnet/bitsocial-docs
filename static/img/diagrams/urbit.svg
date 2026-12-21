@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="307" viewBox="0 0 440 236">
+  <title>A Tlon reader connects through a personal ship. A Bitsocial reader can run a peer inside the browser.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="234" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <text x="220" y="27">Urbit</text>
+    <g stroke="var(--ink)" fill="var(--face)">
+      <g transform="translate(76 63)"><rect x="-21" y="-16" width="42" height="32" rx="5"/><path d="M-21-6h42M-15-11h.2m5 0h.2M-13 1h26m-26 7H2"/></g>
+      <text x="76" y="104">Tlon app</text>
+      <g transform="translate(220 63)"><rect x="-21" y="-15" width="42" height="13" rx="4"/><rect x="-21" y="2" width="42" height="13" rx="4"/><path d="M-14-9h.2m0 17h.2M-5-9H13M-5 8H13"/></g>
+      <text x="220" y="104">Your ship</text>
+      <g transform="translate(364 63)"><circle cx="-13" cy="-4" r="6"/><circle cx="13" cy="-4" r="6"/><path d="M-23 12q0-10 10-10H13q10 0 10 10Z"/><circle cy="-10" r="7"/><path d="M-12 15Q-12 0 0 0T12 15Z"/></g>
+      <text x="364" y="104">Group host</text>
+      <path fill="none" d="M110 0h75m-7-7 7 7-7 7M254 0h75m-7-7 7 7-7 7" transform="translate(0 63)"/>
+    </g>
+    <path d="M20 116h400" stroke-opacity=".35"/>
+    <text x="220" y="143" class="accent">Bitsocial</text>
+    <g stroke="var(--blue)" fill="var(--tint)">
+      <g transform="translate(76 179)"><rect x="-21" y="-16" width="42" height="32" rx="5"/><path d="M-21-6h42M-15-11h.2m5 0h.2M-13 1h26m-26 7H2"/></g>
+      <text x="76" y="220">Browser</text>
+      <g transform="translate(220 179)"><path fill="none" d="M0-12 17 11H-17Z"/><circle cy="-12" r="6"/><circle cx="17" cy="11" r="6"/><circle cx="-17" cy="11" r="6"/></g>
+      <text x="220" y="220">In-tab peer</text>
+      <g transform="translate(364 179)"><circle cx="-13" cy="-4" r="6"/><circle cx="13" cy="-4" r="6"/><path d="M-23 12q0-10 10-10H13q10 0 10 10Z"/><circle cy="-10" r="7"/><path d="M-12 15Q-12 0 0 0T12 15Z"/></g>
+      <text x="364" y="220">Community</text>
+      <path fill="none" d="M110 0h75m-7-7 7 7-7 7M254 0h75m-7-7 7 7-7 7" transform="translate(0 179)"/>
+    </g>
+  </g>
+</svg>

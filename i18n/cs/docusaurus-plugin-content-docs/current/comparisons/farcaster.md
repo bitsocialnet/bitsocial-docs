@@ -38,6 +38,8 @@ související produkty organizaci Network School.
 
 ### Blockchainy a validátoři
 
+![Farcaster — Cast → Validátoři → Snapchain. Bitsocial — Příspěvek → Uzel kontroluje → Komunita.](/img/diagrams/farcaster.svg)
+
 Farcaster závisí na OP Mainnet kvůli účtům a platbám a na Snapchainu, síti podobné blockchainu,
 kvůli řazení všech sociálních dat. Do sady validátorů Snapchainu se lze dostat jen se svolením:
 validátoři jsou důvěryhodné klíče uvedené v kontraktu konfiguračního registru na Ethereu. Jeho

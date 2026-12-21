@@ -55,6 +55,8 @@ Het heeft een eigen sleutelpaar. De publieke sleutel geeft de community een stab
 
 Dat betekent dat een community één interface kan overleven. Eén app kan het als een bord weergeven. Een andere app kan het als forum weergeven. Een toekomstige app kan dit weergeven in een op profielen gebaseerde feed. De app kan veranderen, maar het communityadres verwijst nog steeds naar dezelfde community.
 
+![Eén groepsadres — Bordweergave, Forumweergave](/img/diagrams/shared-community.svg)
+
 ## Hoe lezen werkt
 
 Wanneer een gebruiker een Bitsocial-community opent, vraagt de app niet om één centrale database voor de pagina.

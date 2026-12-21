@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "투명성을 위해 여기에 보존 및 게시됩니다. 주로 기여자를 대상으로 하지만 이제는 공개 대상 페이지처럼 문서 UI 내부에 있습니다.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "개발자용 클라이언트",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "게시물과 원본 데이터를 나란히 보고 어느 커뮤니티에서 피드를 가져오는지 확인하세요.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "실험 단계",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "가중치가 공개된 모델을 찾고 같은 파일을 여러 하드웨어에서 실행한 결과를 비교하세요.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "초기 미리보기",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "창작자 소유 채널에서 동영상을 보고 호스트가 오프라인이 되면 재생 소스를 바꿀 수 있습니다.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "가용성",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "온라인 상태인 데스크톱 독자가 적어도 커뮤니티 페이지에 접근할 수 있도록 합니다.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "검색",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "선택한 커뮤니티의 검색 가능한 아카이브를 만드세요.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "게시판 아카이브",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "보관된 5chan 스레드와 답글을 게시판이나 키워드로 검색하세요.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "커뮤니티 아카이브",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "활성 피드에서 사라진 토론까지 포함해 Seedit 공개 게시물과 댓글을 검색하세요.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

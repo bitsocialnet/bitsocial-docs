@@ -23,6 +23,8 @@ Bitsocial — это социальный протокол. Он работае�
 антиспам-проверки, которые задаёт каждое сообщество. См. [P2P-протокол](/peer-to-peer-protocol/) и
 [P2P в браузере](/browser-p2p/).
 
+![Прикладной уровень — Bitsocial, Другие приложения. Сетевой уровень — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 В стеке Bitsocial Reticulum занял бы примерно место libp2p, а не место протокола Bitsocial.
 
 ## Как работает Reticulum

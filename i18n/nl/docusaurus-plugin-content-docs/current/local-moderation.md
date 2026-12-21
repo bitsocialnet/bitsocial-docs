@@ -19,6 +19,8 @@ Voor een breder, duidelijk Engels overzicht van community-eigendom, publicatie, 
 
 Als de ene app je filtert, kan een andere app er nog steeds voor kiezen om je dat te laten zien. Als de ene community je afwijst, kan een andere community je accepteren, of je kunt je eigen community creëren.
 
+![Eén geplaatst bericht — App A → Bericht gefilterd, App B → Bericht zichtbaar](/img/diagrams/local-moderation.svg)
+
 ## Wat Bitsocial vermijdt
 
 Bitsocial vermijdt het vertrouwde knelpunt op het platform waar één bedrijf de controle heeft:

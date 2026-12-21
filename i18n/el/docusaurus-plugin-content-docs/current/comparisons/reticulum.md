@@ -25,6 +25,8 @@ radio, σειριακές ζεύξεις, Wi-Fi, Ethernet, TCP, UDP ή I2P. Αν
 [Πρωτόκολλο Peer-to-Peer](/peer-to-peer-protocol/) και το
 [Peer-to-Peer στο πρόγραμμα περιήγησης](/browser-p2p/).
 
+![Επίπεδο εφαρμογής — Bitsocial, Άλλες εφαρμογές. Επίπεδο δικτύου — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Στη στοίβα του Bitsocial, το Reticulum θα έπιανε περίπου τη θέση του libp2p, όχι τη θέση του
 πρωτοκόλλου Bitsocial.
 

@@ -24,6 +24,8 @@ A key-controlled identity is different:
 - app choice can change
 - ownership does not need to move with infrastructure
 
+![The same owner key controls the community before and after a move from host A to host B.](/img/diagrams/identity-and-ownership.svg)
+
 ## What delegation should mean
 
 Delegation should mean help with availability, not surrender of control.

@@ -27,7 +27,7 @@ změnit text příspěvku ani podvrhnout příspěvek jiného člověka, aniž b
 
 Druhá otázka se týká toho, kdo drží kopii, a jen tato část není zaručena.
 
-## Kdo drží příspěvky online
+## Kdo drží příspěvky online {#who-keeps-posts-online}
 
 - **Uzel komunity.** Uzel vlastníka přijímá příspěvky a drží je v databázi, dokud je drží komunita.
   Je to kopie, která existuje vždy, když komunita běží. Viz
@@ -45,6 +45,8 @@ Druhá otázka se týká toho, kdo drží kopii, a jen tato část není zaruče
 
 Komunita, jejíž uzel přejde offline, není smazána ani zabanována. Je pak **jen pro čtení a lze ji
 oživit**:
+
+![Uzel offline → Publikování stojí. Sdílející uzel → Kopie lze stále číst](/img/diagrams/offline.svg)
 
 - **Jen pro čtení.** Peery, které komunitu seedují, dál poskytují její poslední stav, takže ji lidé
   mohou stále číst. Nikdo do ní nemůže publikovat, protože příspěvky přijímá jen uzel komunity.

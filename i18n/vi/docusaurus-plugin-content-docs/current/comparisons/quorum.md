@@ -71,6 +71,8 @@ và [quorum-mobile](https://github.com/QuilibriumNetwork/quorum-mobile).
 
 ### Nhóm riêng tư và cộng đồng công khai
 
+![Quorum — Vào Space → Lấy khóa → Đọc trò chuyện. Bitsocial — Mở địa chỉ → Tải bài đăng → Đọc bài đăng.](/img/diagrams/quorum.svg)
+
 Một Space của Quorum là một nhóm thành viên: chỉ những người giữ khóa của nó mới đọc được, và muốn
 tham gia cần có liên kết mời. Liên kết công khai cho phép bất kỳ ai vào, nhưng chỉ sau khi đã tham
 gia. Một cộng đồng Bitsocial không có tư cách thành viên. Ai cũng có thể đọc nó, từ bất kỳ ứng dụng

@@ -20,6 +20,8 @@ Les aplicacions de Bitsocial ho eviten amb els **directoris**. Un directori és 
 
 Un codi de directori és només una ruta de descobriment. Tot allò que perdura apunta a una comunitat exacta:
 
+![/s/funny — Abans A, Després B. Subscripció actual — A.](/img/diagrams/directory-switch.svg)
+
 - Subscriure's des de `/s/funny` subscriu a l'adreça exacta de la guanyadora actual. El codi de directori en si mai no es desa com a subscripció.
 - Els enllaços a publicacions sempre fan servir l'adreça exacta de la comunitat, de manera que un enllaç antic no pot començar a apuntar a una altra comunitat quan canvia la guanyadora.
 - Quan canvia la guanyadora, Seedit deixa intactes les subscripcions existents i pregunta a cada subscriptor si vol passar a la nova guanyadora, mantenir-les totes dues o quedar-se amb la comunitat actual. El canvi automàtic és una opció que s'activa per a cada directori, i cada canvi automàtic mostra un avís amb l'opció de desfer-lo.

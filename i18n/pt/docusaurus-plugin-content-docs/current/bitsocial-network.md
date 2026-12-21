@@ -40,6 +40,8 @@ social on-chain:
   protocolo peer-to-peer
 - posts, votos, moderação, feeds e conteúdo de comunidade continuam off-chain e peer-to-peer
 
+![Registro de nomes · prova de conceito — Ethereum L1 → Derivação → Registro. Conteúdo social fora da blockchain — Chave pública → Pares → Posts](/img/diagrams/bitsocial-network.svg)
+
 Essa prova de conceito não é um lançamento Stage 2 em produção. Ela ainda não tem sistema de provas,
 jogo de contestação, código auditado, implantação ao vivo, precificação final nem governança final.
 Sua postura de longo prazo é transparente por padrão e compatível com privacidade por design: a

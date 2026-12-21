@@ -36,6 +36,8 @@ projektów hostuje społeczności, kto jest ich właścicielem i jak są moderow
 
 ### Kto jest właścicielem społeczności
 
+![Mirage — Jedna nazwa (Widok grupy A, Widok grupy B). Bitsocial — Osobne klucze (Społeczność A, Społeczność B).](/img/diagrams/mirage.svg)
+
 W Seedit twórca społeczności trzyma jej parę kluczy, uruchamia jej węzeł lub go deleguje i ją
 moderuje. W Mirage nikt nie jest właścicielem społeczności: konkurujące zespoły kuratorów oferują
 moderowane widoki tej samej nazwy, a domyślnym widokiem jest widok zespołu wybranego przez

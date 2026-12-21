@@ -11,6 +11,8 @@ usa alcuna blockchain: i social media non hanno bisogno di un ordine globale per
 Bitsocial fa a meno di consenso, gas e staking. Vedi
 [Protocollo peer-to-peer](/peer-to-peer-protocol/) per le ragioni di questa scelta.
 
+![Blockchain · cronologia condivisa (A1, B1, B2, A2). Bitsocial · comunità separate (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Cosa hanno in comune
 
 - **Qualcuno paga ogni scrittura.** Lens fa pagare il gas, che le app possono sponsorizzare; DeSo

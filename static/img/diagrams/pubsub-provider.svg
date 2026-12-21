@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="299" viewBox="0 0 440 230">
+  <title>With browser P2P enabled, the tab joins pubsub directly. With the fallback enabled, the browser uses the HTTP proxy and its bundled Kubo node.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="228" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <text x="220" y="28">Browser P2P</text>
+    <g transform="translate(76 62)" stroke="var(--blue)" fill="var(--tint)"><rect x="-21" y="-16" width="42" height="32" rx="5"/><path d="M-21-6h42M-15-11h.2m5 0h.2M-13 1h26m-26 7H2"/></g>
+    <g transform="translate(364 62)" stroke="var(--blue)" fill="var(--tint)"><path fill="none" d="M0-12 17 11H-17Z"/><circle cy="-12" r="6"/><circle cx="17" cy="11" r="6"/><circle cx="-17" cy="11" r="6"/></g>
+    <text x="76" y="99">Browser peer</text>
+    <text x="364" y="99">Pubsub</text>
+    <path class="link" d="M110 62h218m-7-7 7 7-7 7"/>
+    <path d="M20 116h400" stroke-opacity=".4"/>
+    <text x="220" y="144">Optional fallback</text>
+    <g transform="translate(76 177)" stroke="var(--blue)" fill="var(--tint)"><rect x="-21" y="-16" width="42" height="32" rx="5"/><path d="M-21-6h42M-15-11h.2m5 0h.2M-13 1h26m-26 7H2"/></g>
+    <text x="76" y="218">Browser</text>
+    <g transform="translate(220 177)" stroke="var(--blue)" fill="var(--tint)"><rect x="-21" y="-15" width="42" height="13" rx="4"/><rect x="-21" y="2" width="42" height="13" rx="4"/><path d="M-14-9h.2m0 17h.2M-5-9H13M-5 8H13"/></g>
+    <text x="220" y="218">HTTP proxy</text>
+    <g transform="translate(364 177)" stroke="var(--blue)" fill="var(--tint)"><path fill="none" d="M0-12 17 11H-17Z"/><circle cy="-12" r="6"/><circle cx="17" cy="11" r="6"/><circle cx="-17" cy="11" r="6"/></g>
+    <text x="364" y="218">Kubo pubsub</text>
+    <path class="link" transform="translate(0 177)" d="M110 0h75m-7-7 7 7-7 7M254 0h75m-7-7 7 7-7 7"/>
+  </g>
+</svg>

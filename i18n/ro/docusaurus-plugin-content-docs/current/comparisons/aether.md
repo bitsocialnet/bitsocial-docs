@@ -20,6 +20,8 @@ Decizia unui moderator are semnificații diferite în cele două sisteme. În Ae
 
 ### Ce se întâmplă când un moderator elimină un răspuns
 
+![Aether — Cititorul alege (A vede răspunsul, B îl ascunde). Bitsocial — Ștergere aprobată (A vede ștergerea, B vede ștergerea).](/img/diagrams/aether.svg)
+
 Să presupunem că un moderator elimină un răspuns care nu are legătură cu subiectul. Aether distribuie acțiunea de moderare împreună cu discuția. Pentru un cititor care are încredere în acel moderator, răspunsul este ascuns. Cine a dezactivat moderatorul îl poate vedea în continuare în propria copie. Amândoi pot rămâne pe același forum.
 
 În Bitsocial, nodul comunității verifică cererea semnată a moderatorului în raport cu rolurile atribuite de proprietar. Dacă acceptă eliminarea, comunitatea publică modificarea pentru toată lumea. Cine a salvat răspunsul original poate avea încă o copie. Fiecare aplicație poate și să filtreze ce afișează. Vezi [moderarea locală](/local-moderation/).

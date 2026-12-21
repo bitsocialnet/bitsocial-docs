@@ -57,6 +57,8 @@ and disk figures.
 | Benchmark, 2,000 threads and 62,298 comments, first publish     | 1.66 GB peak                            | 210 MB peak  | not measured                                     |
 | Benchmark, 33,000 threads and 1,020,719 comments, first publish | 6.4 GB peak                             | 914 MB peak  | 1.9 GB SQLite, Kubo repo up to 15.5 GB before GC |
 
+![First publish peak memory for 62,298 versus 1,020,719 comments. Node.js rose from 1.66 to 6.4 GB and Kubo from 210 to 914 MB.](/img/diagrams/hardware-requirements.svg)
+
 The benchmark used Kubo 0.43.1 and Node.js 22 in October 2026. In the 62,298-comment run, the first
 publish cycle took 19.7 seconds and the next one 3.7 seconds. In the million-comment run they took
 18.9 minutes and about 5 minutes. The first publish after a start is the peak because the node

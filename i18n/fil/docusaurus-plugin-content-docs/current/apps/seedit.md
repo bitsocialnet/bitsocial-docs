@@ -17,6 +17,16 @@ Ang Seedit ay isang walang server, walang admin, at ganap na desentralisadong al
 | Desktop   | Available para sa Mac, Windows, at Linux                                                         |
 | Mobile    | Available para sa Android                                                                        |
 
+## Mga screenshot
+
+**Modern** — Nasa sidebar ng compact na feed ang mga shortcut papunta sa mga komunidad.
+
+[![Feed ng Seedit Modern na may sidebar ng mga komunidad](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Mas maliit ang mga hilera sa parehong feed, na may mga arrow sa pagboto at mga tab sa pag-uuri.
+
+[![Feed ng Seedit Old na may mga arrow sa pagboto](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Paano gumagana ang mga komunidad
 
 Ang Seedit ay nag-aayos ng nilalaman sa mga komunidad na katulad ng mga subreddits. Ang bawat komunidad ay pagmamay-ari ng lumikha nito at nagpapatakbo nang walang sentralisadong pangangasiwa. Maaaring makipagkumpitensya ang maraming komunidad para sa iisang route ng [direktoryo](/directories/), tulad ng `/s/funny`, na nagbubukas ng kasalukuyang panalo. Laging tumuturo sa eksaktong komunidad ang mga subscription at link ng post.

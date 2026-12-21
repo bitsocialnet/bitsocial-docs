@@ -28,7 +28,7 @@ että tarkistus epäonnistuu.
 
 Toinen kysymys koskee sitä, kuka säilyttää kopion, ja vain sitä ei taata.
 
-## Kuka pitää julkaisut verkossa
+## Kuka pitää julkaisut verkossa {#who-keeps-posts-online}
 
 - **Yhteisön solmu.** Omistajan solmu hyväksyy julkaisut ja säilyttää ne tietokannassaan niin kauan
   kuin yhteisö niitä säilyttää. Se on kopio, joka on aina olemassa yhteisön käydessä. Katso
@@ -47,6 +47,8 @@ Toinen kysymys koskee sitä, kuka säilyttää kopion, ja vain sitä ei taata.
 
 Yhteisöä, jonka solmu poistuu verkosta, ei poisteta, eikä sitä ole estetty. Siitä tulee **vain luettava
 ja elvytettävä**:
+
+![Solmu poissa → Julkaisut tauolla. Jakava solmu → Kopiot luettavissa](/img/diagrams/offline.svg)
 
 - **Vain luettava.** Yhteisöä jakavat vertaiset tarjoilevat edelleen sen viimeisintä tilaa, joten sitä
   voi yhä lukea. Kukaan ei voi julkaista siihen, koska vain yhteisön solmu hyväksyy julkaisuja.

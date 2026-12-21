@@ -38,6 +38,8 @@ app i Reddit-stil på Bitsocial-nätverket, så jämförelsen handlar mest om hu
 
 ### Vem som äger en community
 
+![Mirage — Ett namn (Vy för lag A, Vy för lag B). Bitsocial — Olika nycklar (Grupp A, Grupp B).](/img/diagrams/mirage.svg)
+
 I Seedit har den som skapar en community dess nyckelpar, kör eller delegerar dess nod och modererar
 den. I Mirage äger ingen en community: konkurrerande kuratorteam erbjuder modererade vyer av samma
 namn, och standardvyn är det team som flest betalande prenumeranter har valt.

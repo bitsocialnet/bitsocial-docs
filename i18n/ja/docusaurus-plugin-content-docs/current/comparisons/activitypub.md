@@ -20,6 +20,8 @@ description: マイクロブログの Mastodon や Reddit 型コミュニティ�
 
 ### アイデンティティはドメインに属する
 
+![Mastodon — 旧アカウント → 転送 → 新アカウント. Bitsocial — 旧ホスト → 同じ鍵 → 新ホスト.](/img/diagrams/activitypub.svg)
+
 Fediverse のアカウントは、そのサーバーのドメインに属します。Mastodon ではフォロワーを新しいアカウントへ移すことはできますが、[投稿は移せず](https://docs.joinmastodon.org/user/moving/)、移行は元のサーバーから始める必要があり、30 日間のクールダウンもあります。Bitsocial では、プロフィールもコミュニティも鍵ペアなので、ホストやアプリを変えてもアイデンティティは変わりません。[アイデンティティとコミュニティの所有権](/identity-and-ownership/) を参照してください。
 
 ### コミュニティがどこにあるか

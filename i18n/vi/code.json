@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "đều được bảo tồn và công bố tại đây để minh bạch. Chúng chủ yếu hướng tới cộng tác viên nhưng hiện tại chúng nằm trong giao diện người dùng tài liệu giống như các trang hướng tới công chúng.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Ứng dụng cho nhà phát triển",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Xem bài đăng bên cạnh dữ liệu thô và tìm hiểu những cộng đồng nào cung cấp nội dung cho bảng tin.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Thử nghiệm",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Tìm mô hình có trọng số mở và so sánh các lần chạy cùng một tệp trên phần cứng khác nhau.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Bản xem trước ban đầu",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Xem video từ các kênh do nhà sáng tạo sở hữu và đổi nguồn khi máy chủ ngoại tuyến.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Khả năng truy cập",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Giữ các trang cộng đồng luôn truy cập được khi có ít người đọc trực tuyến trên máy tính.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Tìm kiếm",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Tạo kho lưu trữ có thể tìm kiếm cho các cộng đồng bạn chọn.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Kho lưu trữ bảng",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Tìm chủ đề và phản hồi 5chan đã lưu trữ theo bảng hoặc từ khóa.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Kho lưu trữ cộng đồng",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Tìm bài đăng và bình luận công khai trên Seedit, kể cả những cuộc thảo luận đã rời bảng tin đang hoạt động.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

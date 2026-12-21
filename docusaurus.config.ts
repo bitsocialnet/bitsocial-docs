@@ -2,6 +2,7 @@ import { themes as prismThemes } from "prism-react-renderer";
 import type { Config } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 import remarkPele from "./plugins/remark-pele.mjs";
+import remarkDiagrams, { diagramOptions } from "./plugins/remark-diagrams.mjs";
 import {
   DEFAULT_LANGUAGE_CODE,
   SUPPORTED_LANGUAGES,
@@ -81,7 +82,10 @@ const config: Config = {
           breadcrumbs: false,
           showLastUpdateTime: showDocsGitMetadata,
           showLastUpdateAuthor: false,
-          beforeDefaultRemarkPlugins: [remarkPele],
+          beforeDefaultRemarkPlugins: [
+            remarkPele,
+            [remarkDiagrams, diagramOptions(__dirname, process.env.DOCUSAURUS_CURRENT_LOCALE)],
+          ],
           exclude: [
             ".docusaurus/**",
             "build/**",

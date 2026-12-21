@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "برای شفافیت در اینجا حفظ و منتشر می شوند. آنها عمدتاً رو به مشارکت‌کننده هستند، اما اکنون مانند صفحات عمومی در داخل رابط کاربری اسناد زندگی می‌کنند.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "کلاینت توسعه‌دهندگان",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "پست و داده‌های خامش را کنار هم ببینید و بفهمید خوراک از کدام انجمن‌ها می‌آید.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "آزمایشی",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "مدل‌های با وزن باز را بیابید و اجرای یک فایل را روی سخت‌افزارهای مختلف مقایسه کنید.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "پیش‌نمایش اولیه",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "ویدئوهای کانال‌های متعلق به سازندگان را ببینید و هنگام قطع میزبان منبع را عوض کنید.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "دسترس‌پذیری",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "حتی با شمار اندک خوانندگان آنلاین دسکتاپ، صفحات انجمن را در دسترس نگه دارید.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "جستجو",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "از انجمن‌های دلخواهتان بایگانی قابل جستجو بسازید.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "بایگانی بردها",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "رشته‌ها و پاسخ‌های بایگانی‌شدهٔ 5chan را بر اساس برد یا کلیدواژه جستجو کنید.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "بایگانی انجمن‌ها",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "پست‌ها و نظرات عمومی Seedit را حتی در بحث‌هایی که از خوراک فعال خارج شده‌اند جستجو کنید.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

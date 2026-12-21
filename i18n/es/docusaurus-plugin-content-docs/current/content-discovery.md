@@ -16,6 +16,8 @@ Esto mantiene el protocolo pequeño y deja espacio para que compitan muchas expe
 
 Cada comunidad tiene una dirección estable derivada de su clave pública. Cuando un cliente ya conoce esa dirección, consulta enrutadores HTTP livianos para encontrar pares que se hayan anunciado como proveedores para ella.
 
+![Tu aplicación → Enrutador → Direcciones de pares. Tu aplicación → Buscar por hash → Pares → Datos del post](/img/diagrams/finding-posts.svg)
+
 Los enrutadores solo devuelven direcciones de pares del proveedor. No almacenan publicaciones, metadatos, listas de usuarios ni un directorio de comunidades legible por humanos. Después de que el cliente recibe las direcciones de los pares, se conecta con esos pares y obtiene los últimos metadatos de la comunidad más punteros de contenido, luego recupera los datos de publicación reales mediante hash.
 
 Esto responde a la pregunta del protocolo: "¿Dónde puedo obtener el estado más reciente de esta comunidad?"

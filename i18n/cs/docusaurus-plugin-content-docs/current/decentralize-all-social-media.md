@@ -30,20 +30,16 @@ Poté by se síť měla rozšířit do dlouhého ocasu:
 Některé z těchto aplikací mohou být open source. Některé mohou být centralizovanými klienty. Některé
 může postavit Bitsocial Forge a mnoho by jich měli postavit nezávislí vývojáři.
 
-## Nápady ve fázi výzkumu
+## Projekty a výzkum
 
-Některé z těchto nápadů už mají repozitáře ve fázi nápadu. Zatím v nich nic není postavené. Každý
-shromažďuje návrh a otevřené otázky, aby se jich mohli ujmout vývojáři i investoři.
+Některé projekty už mají funkční ukázky. Jiné jsou zatím ve fázi návrhu.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): alternativa k YouTube, kde je každý kanál
-  komunitou, kterou vlastní její tvůrce.
+- [WeTube](/apps/wetube/) — Ukázka videa s kanály vlastněnými tvůrci a více zdroji přehrávání.
+- [ModelSwarm](/apps/modelswarm/) — Experimentální katalog modelů s místní inferencí a podepsanými verzemi.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): výzkum a architektura alternativy ke
   GitHubu postavené na Bitsocialu.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): encyklopedie, kterou nikdo nevlastní,
   kde redakční skupiny zveřejňují konkurenční verze a čtenáři si vybírají.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): alternativa k Hugging Face, kde roj
-  peerů sdílí AI modely s otevřenými vahami a každý soubor se ověřuje proti podepsanému vydání svého
-  vydavatele.
 
 ### Zvážené a odložené
 

@@ -28,7 +28,7 @@ pessoa sem que a verificação falhe.
 
 A segunda pergunta diz respeito a quem mantém uma cópia, e essa é a única parte que não é garantida.
 
-## Quem mantém os posts online
+## Quem mantém os posts online {#who-keeps-posts-online}
 
 - **O nó da comunidade.** O nó do dono aceita os posts e os mantém em seu banco de dados enquanto a
   comunidade os retiver. Esta é a cópia que sempre existe enquanto a comunidade estiver funcionando.
@@ -48,6 +48,8 @@ A segunda pergunta diz respeito a quem mantém uma cópia, e essa é a única pa
 
 Uma comunidade cujo nó fica offline não é excluída nem banida. Ela se torna **somente leitura e
 reativável**:
+
+![Nó offline → Novos posts em pausa. Par semeador → Cópias ainda legíveis](/img/diagrams/offline.svg)
 
 - **Somente leitura.** Os peers que fazem seed da comunidade continuam servindo seu estado mais
   recente, então as pessoas ainda conseguem lê-la. Ninguém consegue publicar nela, porque só o nó da

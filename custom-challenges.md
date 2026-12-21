@@ -22,6 +22,8 @@ For the full plain-English flow from community addresses to challenge-gated post
 - An allowlist
 - Any other policy that can be expressed in code
 
+![The same author can face a captcha in one community and an invite code in another.](/img/diagrams/custom-challenges.svg)
+
 ## Why this matters
 
 Spam resistance stays local to the community instead of being outsourced to a protocol-wide

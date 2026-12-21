@@ -40,6 +40,8 @@ w łańcuchu:
 - posty, głosy, moderacja, kanały i treści społeczności pozostają poza łańcuchem i w trybie
   peer-to-peer
 
+![Rejestr nazw · test koncepcji — Ethereum L1 → Wyliczanie → Rejestr. Treści społecznościowe poza łańcuchem — Klucz publiczny → Węzły → Wpisy](/img/diagrams/bitsocial-network.svg)
+
 Ten proof of concept nie jest produkcyjnym uruchomieniem w standardzie Stage 2. Nie ma jeszcze
 systemu dowodów, mechanizmu podważania, zaudytowanego kodu, działającego wdrożenia, ostatecznych
 cen ani ostatecznego modelu zarządzania. Docelowo ma być domyślnie przejrzysty i z założenia zgodny

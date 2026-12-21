@@ -16,6 +16,8 @@ Dies hält das Protokoll klein und lässt gleichzeitig Raum für die Konkurrenz 
 
 Jede Community verfügt über eine stabile Adresse, die aus ihrem öffentlichen Schlüssel abgeleitet wird. Wenn ein Client diese Adresse bereits kennt, fragt er leichtgewichtige HTTP-Router ab, um Peers zu finden, die sich als Anbieter dafür angemeldet haben.
 
+![Deine App → Router → Peer-Adressen. Deine App → Per Hash laden → Peers → Beitragsdaten](/img/diagrams/finding-posts.svg)
+
 Die Router geben nur Provider-Peer-Adressen zurück. Sie speichern keine Beiträge, Metadaten, Benutzerlisten oder ein für Menschen lesbares Community-Verzeichnis. Nachdem der Client Peer-Adressen erhalten hat, stellt er eine Verbindung zu diesen Peers her und ruft die neuesten Community-Metadaten sowie Inhaltszeiger ab und ruft dann die tatsächlichen Beitragsdaten per Hash ab.
 
 Dies beantwortet die Protokollfrage: „Wo kann ich den neuesten Status für diese Community abrufen?“

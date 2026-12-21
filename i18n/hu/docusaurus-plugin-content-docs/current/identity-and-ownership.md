@@ -20,6 +20,8 @@ A kulccsal vezérelt identitás más:
 - Az alkalmazás kiválasztása változhat
 - a tulajdonnak nem kell az infrastruktúrával együtt mozognia
 
+![Azonos közösségi kulcs — Régi szerver → Költözés → Új szerver](/img/diagrams/identity-and-ownership.svg)
+
 ## Mit jelent a delegáció
 
 A delegálásnak a rendelkezésre állás segítését kell jelentenie, nem pedig az irányítás feladását.

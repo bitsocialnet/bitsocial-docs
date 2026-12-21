@@ -38,6 +38,8 @@ vertsservere, «i motsetning til en peer-to-peer-modell»
 
 ### Servere eller peers
 
+![Bluesky — Kontovert → Relé → AppView. Bitsocial — Fellesskap → Noder → Nettleser.](/img/diagrams/bluesky.svg)
+
 Blueskys data ligger på servere: en PDS er vert for hver konto, reléer bærer firehosen, og AppViews
 serverer det klientene viser. En nettleser er en HTTP-klient for disse tjenestene, aldri en peer. I
 Bitsocial serverer fellesskapets node og peerne som leser det, innholdet, og en webapp kan kjøre sin

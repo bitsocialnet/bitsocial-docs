@@ -75,6 +75,8 @@ uitzag.
 
 ### Privégroepen en openbare communities
 
+![Quorum — Word lid van Space → Haal sleutels op → Lees chat. Bitsocial — Open adres → Haal posts op → Lees posts.](/img/diagrams/quorum.svg)
+
 Een Quorum-Space is een groep leden: alleen wie de sleutels ervan heeft, kan hem lezen, en toetreden
 vereist een uitnodigingslink. Met een openbare link kan iedereen erin, maar pas na het toetreden.
 Een Bitsocial-community heeft geen lidmaatschap. Iedereen kan haar lezen, vanuit elke app, zonder

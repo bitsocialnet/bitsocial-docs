@@ -11,6 +11,8 @@ verwendet keine Blockchain: Soziale Medien brauchen keine globale Reihenfolge f�
 deshalb verzichtet Bitsocial auf Konsens, Gas und Staking. Die Begründung steht unter
 [Peer-to-Peer-Protokoll](/peer-to-peer-protocol/).
 
+![Blockchain · gemeinsamer Verlauf (A1, B1, B2, A2). Bitsocial · getrennte Communitys (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Was sie gemeinsam haben
 
 - **Für jeden Schreibvorgang zahlt jemand.** Lens verlangt Gas, das Apps sponsern können; DeSo

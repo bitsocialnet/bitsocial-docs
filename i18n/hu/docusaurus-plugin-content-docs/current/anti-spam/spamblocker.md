@@ -20,6 +20,8 @@ A SpamBlocker pontozza a bejegyzések, válaszok és szavazatok spamkockázatát
 3. A kettő között a rendszer újra felhasználja a szerző megjegyzett bejelentkezését, ha az elegendő. Ellenkező esetben a szerző ellenőrző oldalt kap: CAPTCHA-t, ha egy CAPTCHA önmagában elég lehet az átjutáshoz, különben bejelentkezést. Ha a szerző olyan VPN-, proxy- vagy adatközponti kapcsolatot használ, amelyet a közösség korlátoz, az automatikus elutasítási küszöb alatti bármely pontszámnál bejelentkezésre van szüksége, kivéve, ha a Kapcsolati szabályok részben leírt mentességek valamelyike vonatkozik rá.
 4. Ezután a közösség ellenőrzi az eredményt a szolgáltatásnál, és alkalmazza a saját szabályait az országra, az IP-kockázatra és a kapcsolattípusra.
 
+![Példa kockázati skálára — Elfogadás → Ellenőrzés → Elutasítás. A küszöböket a közösségek adják meg. A kapcsolat szabályai kis kockázatnál is kérhetnek bejelentkezést.](/img/diagrams/spamblocker.svg)
+
 Csatolt fájl feltöltése előtt a kliens ugyanezt az ellenőrzést előzetes ellenőrzésként is lefuttathatja, ami a legtöbb szerzőt, akit elutasítanának, megkíméli a feltöltéstől. A rendszer a közzétételt közzétételkor újra ellenőrzi, ezért az akkor is elbukhat, ha az előzetes ellenőrzésen átment.
 
 ## Kockázati pontszám

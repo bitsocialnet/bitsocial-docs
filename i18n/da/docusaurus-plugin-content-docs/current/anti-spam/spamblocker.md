@@ -20,6 +20,8 @@ SpamBlocker vurderer spamrisikoen for opslag, svar og stemmer, før et fællessk
 3. Imellem de to genbruges forfatterens huskede login, når det er nok. Ellers får forfatteren en verifikationsside: en CAPTCHA, når en CAPTCHA alene kan være nok til at bestå, eller ellers et login. Via en VPN-, proxy- eller datacenterforbindelse, som fællesskabet begrænser, skal forfatteren logge ind ved enhver score under tærsklen for automatisk afvisning, medmindre en undtagelse under Forbindelsespolitikker gælder.
 4. Derefter tjekker fællesskabet resultatet hos tjenesten og anvender sine egne regler for land, IP-risiko og forbindelsestype.
 
+![Eksempel på risikoskala — Godkend → Verifikation → Afvis. Fællesskaberne sætter grænserne. Forbindelsesregler kan kræve login selv ved lav risiko.](/img/diagrams/spamblocker.svg)
+
 Før en vedhæftet fil uploades, kan en klient køre det samme tjek som et forhåndstjek, hvilket sparer de fleste forfattere, der ville blive afvist, for en upload. Publikationen tjekkes igen, når den publiceres, så den kan stadig blive afvist, selvom et forhåndstjek er bestået.
 
 ## Risikoscore

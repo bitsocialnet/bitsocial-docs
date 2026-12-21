@@ -20,6 +20,8 @@ Tożsamość kontrolowana kluczem jest inna:
 - wybór aplikacji może się zmienić
 - własność nie musi się przemieszczać wraz z infrastrukturą
 
+![Ten sam klucz społeczności — Stary host → Migracja → Nowy host](/img/diagrams/identity-and-ownership.svg)
+
 ## Co powinna oznaczać delegacja
 
 Delegowanie powinno oznaczać pomoc w dostępności, a nie oddanie kontroli.

@@ -17,6 +17,16 @@ sidebar_position: 1
 | Desktop   | Tilgjengelig for Mac, Windows og Linux                                               |
 | Mobil     | Tilgjengelig for Android                                                             |
 
+## Skjermbilder
+
+**Katalog** — Bla gjennom tavlen Dyr og natur via miniatyrbilder. Hvert bilde åpner en tråd.
+
+[![Miniatyrbilder fra dyretavlen på 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Tråd** — Følg det opprinnelige innlegget og svarene i en diskusjon om fotografering.
+
+[![Fotodiskusjon på 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Slik fungerer tavler
 
 5chan organiserer innhold i tavler med et klassisk katalogoppsett (f.eks. `/b/`, `/g/`). I motsetning til tradisjonelle bildetavler, der én sentral administrator styrer hver tavle, lar 5chan hvilken som helst bruker opprette og eie sin egen tavle fullt ut. Når flere tavler sikter mot den samme katalogplassen, konkurrerer de om plasseringen; se [Kataloger](/directories/).

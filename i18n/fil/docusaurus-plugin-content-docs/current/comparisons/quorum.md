@@ -76,6 +76,8 @@ app at ang [quorum-mobile](https://github.com/QuilibriumNetwork/quorum-mobile), 
 
 ### Mga pribadong grupo at mga pampublikong komunidad
 
+![Quorum — Sumali sa Space → Kunin ang susi → Basahin ang chat. Bitsocial — Buksan ang address → Kunin ang mga post → Basahin ang post.](/img/diagrams/quorum.svg)
+
 Ang isang Space ng Quorum ay isang grupo ng mga miyembro: ang mga may hawak lamang ng mga key nito
 ang makababasa nito, at kailangan ng invite link para makasali. Pinapapasok ng isang pampublikong
 link ang sinuman, ngunit pagkatapos lamang sumali. Walang pagiging miyembro sa isang komunidad ng

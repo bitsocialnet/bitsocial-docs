@@ -338,7 +338,7 @@ standardmäßigem Engpass.
 
 ---
 
-## Warum keine Blockchain?
+## Warum keine Blockchain? {#why-not-a-blockchain}
 
 Blockchains lösen das Double-Spending-Problem: Sie müssen die genaue Reihenfolge jeder Transaktion
 kennen, um zu verhindern, dass jemand dieselbe Münze zweimal ausgibt.

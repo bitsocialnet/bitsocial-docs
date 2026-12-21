@@ -56,6 +56,8 @@ su chi deve far girare un server e su come si tiene fuori lo spam.
 
 ### Chi deve far girare un server
 
+![Urbit — App Tlon → La tua nave → Host del gruppo. Bitsocial — Browser → Peer in scheda → Comunità.](/img/diagrams/urbit.svg)
+
 Su Urbit ogni partecipante è un server. Le app di Tlon sono front end per la nave dell'utente, e
 perfino leggere un gruppo passa attraverso di essa. Chi non fa girare una nave in proprio ne
 affitta una, il che riporta in gioco un fornitore di hosting: Tlon detiene le chiavi degli utenti

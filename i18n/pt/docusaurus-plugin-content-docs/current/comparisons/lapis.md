@@ -39,6 +39,8 @@ dois nós era um passo manual, segundo seu
 
 ### Quem filtra o spam
 
+![Lapis — Novo post → Pares divulgam → Leitor filtra. Bitsocial — Novo post → Nó aceita → Pares divulgam.](/img/diagrams/lapis.svg)
+
 O Lapis filtra no leitor. O conteúdo se propaga e, depois, o grafo de confiança de cada leitor e as
 regras de pagamento do app que ele usa decidem o que aparece. O Bitsocial filtra na comunidade: um
 post precisa passar no desafio da comunidade antes que o nó da comunidade o aceite, então o spam

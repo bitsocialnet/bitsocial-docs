@@ -36,6 +36,8 @@ servers, "as opposed to a peer-to-peer model"
 
 ### Servers or peers
 
+![Bluesky aggregates account data through relays and AppViews. Bitsocial peers can serve community data directly to a browser.](/img/diagrams/bluesky.svg)
+
 Bluesky's data lives on servers: a PDS hosts each account, relays carry the firehose, and AppViews
 serve what clients display. A browser is an HTTP client of those services, never a peer. In
 Bitsocial, the community's node and the peers that read it serve content, and a web app can run its

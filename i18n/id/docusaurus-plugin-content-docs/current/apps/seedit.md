@@ -17,6 +17,16 @@ Seedit adalah alternatif tanpa server, tanpa admin, dan terdesentralisasi sepenu
 | Desktop   | Tersedia untuk Mac, Windows, dan Linux                                                    |
 | Seluler   | Tersedia untuk Android                                                                    |
 
+## Tangkapan layar
+
+**Modern** — Umpan ringkas menampilkan pintasan komunitas di bilah sisi.
+
+[![Umpan Seedit Modern dengan bilah sisi komunitas](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — Umpan yang sama menggunakan baris lebih kecil, panah suara, dan tab pengurutan.
+
+[![Umpan Seedit Old dengan panah suara](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Bagaimana komunitas bekerja
 
 Seedit mengatur konten ke dalam komunitas yang mirip dengan subreddits. Setiap komunitas dimiliki oleh penciptanya dan beroperasi tanpa administrasi terpusat. Beberapa komunitas dapat bersaing memperebutkan rute [direktori](/directories/) yang sama, seperti `/s/funny`, yang membuka pemenang saat ini. Langganan dan tautan postingan selalu mengarah ke alamat persis komunitas.

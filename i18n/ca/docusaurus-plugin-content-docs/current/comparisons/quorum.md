@@ -75,6 +75,8 @@ de 2026.
 
 ### Grups privats i comunitats públiques
 
+![Quorum — Entra a l’espai → Obtén les claus → Llegeix el xat. Bitsocial — Obre l’adreça → Carrega posts → Llegeix posts.](/img/diagrams/quorum.svg)
+
 Un Space de Quorum és un grup de membres: només qui té les seves claus el pot llegir, i per
 unir-s'hi cal un enllaç d'invitació. Un enllaç públic deixa entrar qualsevol, però només després
 d'unir-s'hi. Una comunitat de Bitsocial no té membres. Qualsevol la pot llegir, des de qualsevol

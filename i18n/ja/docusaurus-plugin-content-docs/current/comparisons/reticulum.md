@@ -13,6 +13,8 @@ Reticulum はネットワーク層を置き換えます。IP アドレスも DNS
 
 Bitsocial はソーシャルプロトコルです。ブラウザのタブからの利用も含め、通常のインターネット接続上の IPFS/libp2p スタックで動作し、コミュニティ、パブリケーション、コミュニティごとのスパム対策チャレンジを定義します。[ピアツーピアプロトコル](/peer-to-peer-protocol/) と [ブラウザ ピアツーピア](/browser-p2p/) を参照してください。
 
+![アプリケーション層 — Bitsocial, 他のアプリ. ネットワーク層 — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 Bitsocial のスタックに当てはめると、Reticulum が収まるのはおおよそ libp2p の位置であり、Bitsocial プロトコルの位置ではありません。
 
 ## Reticulum の仕組み

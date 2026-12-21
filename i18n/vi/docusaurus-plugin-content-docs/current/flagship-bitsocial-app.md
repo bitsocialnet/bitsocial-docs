@@ -58,7 +58,7 @@ Nếu xét về mặt kinh tế, các dịch vụ nguồn cấp dữ liệu đư
 
 Những tính năng đó phải là lựa chọn dịch vụ chứ không phải yêu cầu về giao thức. RPC mặc định có thể cạnh tranh bằng cách cung cấp nguồn cấp dữ liệu phong phú hơn, nhưng người dùng và các ứng dụng khách cạnh tranh vẫn có thể chọn các lựa chọn thay thế đơn giản hơn, riêng tư, theo trình tự thời gian, không có quảng cáo hoặc dành riêng cho cộng đồng.
 
-## RPC không kiểm soát danh tính hoặc hồ sơ của người dùng
+## RPC không kiểm soát danh tính hoặc hồ sơ của người dùng {#non-custodial-rpc}
 
 Mỗi người dùng sẽ có thể tham gia với tư cách là một nút ngang hàng đầy đủ thông qua RPC mà không cấp cho nhà cung cấp RPC quyền sở hữu đối với danh tính hoặc hồ sơ của họ.
 

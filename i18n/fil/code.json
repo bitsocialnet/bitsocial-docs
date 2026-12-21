@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "ay pinapanatili at nai-publish dito para sa transparency. Pangunahin silang nakaharap sa contributor, ngunit nakatira na sila ngayon sa loob ng docs UI tulad ng ginagawa ng mga page na nakaharap sa publiko.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "Client para sa developer",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "Suriin ang post katabi ng hilaw na datos nito at tingnan kung aling mga komunidad ang pinagmumulan ng feed.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "Eksperimental",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "Maghanap ng mga modelong bukas ang mga weight at ihambing ang pagpapatakbo ng iisang file sa iba’t ibang hardware.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "Paunang bersiyon",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "Manood ng mga video mula sa mga channel na pag-aari ng mga tagalikha at magpalit ng pinagmulan kapag nag-offline ang host.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "Pagiging available",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "Panatilihing naaabot ang mga pahina ng komunidad kahit iilan lang ang mambabasang online sa desktop.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "Paghahanap",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "Bumuo ng archive na mahahanapan ng mga post mula sa mga komunidad na pipiliin mo.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "Archive ng mga board",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "Maghanap ng naka-archive na mga talakayan at sagot sa 5chan ayon sa board o keyword.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "Archive ng mga komunidad",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Maghanap ng mga pampublikong post at komento sa Seedit, pati mga talakayang wala na sa aktibong feed.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

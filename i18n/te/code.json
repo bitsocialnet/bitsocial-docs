@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "పారదర్శకత కోసం ఇక్కడ భద్రపరచబడి ప్రచురించబడ్డాయి. వారు ప్రధానంగా కంట్రిబ్యూటర్-ఫేసింగ్‌గా ఉన్నారు, కానీ వారు ఇప్పుడు పబ్లిక్-ఫేసింగ్ పేజీల వలె డాక్స్ UI లోపల నివసిస్తున్నారు.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "డెవలపర్ క్లయింట్",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "పోస్ట్ పక్కన ముడి డేటా చూడండి. ఫీడ్ ఏ కమ్యూనిటీల నుంచి వస్తోందో తెలుసుకోండి.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "ప్రయోగాత్మకం",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "వెయిట్లు అందుబాటులో ఉన్న మోడళ్లను వెతికి, ఒకే ఫైల్ వేర్వేరు హార్డ్‌వేర్‌పై ఇచ్చే ఫలితాలను పోల్చండి.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "తొలి ప్రివ్యూ",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "సృష్టికర్తల సొంత ఛానళ్లలో వీడియోలు చూసి హోస్ట్ ఆఫ్‌లైన్ అయితే మూలం మార్చండి.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "లభ్యత",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "ఆన్‌లైన్‌లో డెస్క్‌టాప్ పాఠకులు తక్కువైనా కమ్యూనిటీ పేజీలు అందుబాటులో ఉంచండి.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "శోధన",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "ఎంచుకున్న కమ్యూనిటీల కోసం శోధించగల ఆర్కైవ్‌ను నిర్మించండి.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "బోర్డు ఆర్కైవ్",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "ఆర్కైవ్ చేసిన 5chan థ్రెడ్‌లు, జవాబులను బోర్డు లేదా కీవర్డ్‌తో వెతకండి.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "కమ్యూనిటీ ఆర్కైవ్",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "యాక్టివ్ ఫీడ్‌లో లేని చర్చలతో సహా Seedit పబ్లిక్ పోస్ట్‌లు, కామెంట్లు వెతకండి.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

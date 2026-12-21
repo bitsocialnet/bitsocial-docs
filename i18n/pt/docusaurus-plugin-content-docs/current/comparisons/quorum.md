@@ -72,6 +72,8 @@ Os detalhes abaixo vêm do código-fonte dos clientes do Quorum,
 
 ### Grupos privados e comunidades públicas
 
+![Quorum — Entrar no espaço → Obter chaves → Ler conversa. Bitsocial — Abrir endereço → Buscar posts → Ler posts.](/img/diagrams/quorum.svg)
+
 Um Space do Quorum é um grupo de membros: só quem tem as chaves dele pode lê-lo, e entrar exige um
 link de convite. Um link público deixa qualquer pessoa entrar, mas só mediante o ingresso. Uma
 comunidade Bitsocial não tem o conceito de membro. Qualquer pessoa pode lê-la, de qualquer app, sem

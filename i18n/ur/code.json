@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "شفافیت کے لیے یہاں محفوظ اور شائع کیے گئے ہیں۔ وہ بنیادی طور پر تعاون کرنے والے کا سامنا کرتے ہیں، لیکن اب وہ دستاویزات کے UI کے اندر رہتے ہیں جیسے عوام کا سامنا کرنے والے صفحات کرتے ہیں۔",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "ڈویلپر کلائنٹ",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "پوسٹ کے ساتھ اس کا اصل ڈیٹا دیکھیں اور جانیں کہ فیڈ کن کمیونٹیز سے آتی ہے۔",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "تجرباتی",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "کھلے ویٹس والے ماڈل تلاش کریں اور ایک ہی فائل مختلف ہارڈویئر پر چلانے کے نتائج کا موازنہ کریں۔",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "ابتدائی جھلک",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "تخلیق کاروں کے اپنے چینلوں پر ویڈیوز دیکھیں اور میزبان آف لائن ہو تو ذریعہ بدلیں۔",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "دستیابی",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "کم ڈیسک ٹاپ قارئین آن لائن ہوں تب بھی کمیونٹی کے صفحات دستیاب رکھیں۔",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "تلاش",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "منتخب کمیونٹیز کا قابل تلاش آرکائیو بنائیں۔",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "بورڈ آرکائیو",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "بورڈ یا کلیدی لفظ سے محفوظ شدہ 5chan تھریڈ اور جوابات تلاش کریں۔",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "کمیونٹی آرکائیو",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "Seedit کی عوامی پوسٹس اور تبصرے تلاش کریں، بشمول فعال فیڈ سے نکل جانے والی گفتگو۔",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

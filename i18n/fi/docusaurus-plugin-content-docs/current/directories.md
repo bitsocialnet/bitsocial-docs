@@ -20,6 +20,8 @@ Bitsocial-sovellukset välttävät tämän **hakemistojen** avulla. Hakemisto on
 
 Hakemistokoodi on vain löytämisen reitti. Kaikki pysyvä viittaa tarkasti yksilöityyn yhteisöön:
 
+![/s/funny — Ennen A, Jälkeen B. Nykyinen tilaus — A.](/img/diagrams/directory-switch.svg)
+
 - Kun tilaat `/s/funny`-reitin kautta, tilaus kohdistuu nykyisen voittajan tarkkaan osoitteeseen. Itse hakemistokoodia ei koskaan tallenneta tilaukseksi.
 - Viestilinkit käyttävät aina yhteisön tarkkaa osoitetta, joten vanha linkki ei voi alkaa osoittaa eri yhteisöön voittajan vaihduttua.
 - Kun voittaja vaihtuu, Seedit jättää olemassa olevat tilaukset ennalleen ja kysyy jokaiselta tilaajalta, vaihdetaanko uuteen voittajaan, pidetäänkö molemmat vai säilytetäänkö nykyinen yhteisö. Automaattinen vaihto on hakemistokohtainen asetus, joka on otettava erikseen käyttöön, ja automaattisen vaihdon yhteydessä näytetään ilmoitus, josta vaihdon voi perua.

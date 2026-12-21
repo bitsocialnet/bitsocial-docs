@@ -17,6 +17,16 @@ Seedit is a serverless, adminless, and fully decentralized alternative to old-st
 | Desktop   | Available for Mac, Windows, and Linux                                               |
 | Mobile    | Available for Android                                                               |
 
+## Screenshots
+
+**Modern.** The compact feed puts community shortcuts in the sidebar.
+
+[![Seedit’s Modern home feed with compact rows and a community sidebar.](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old.** The same feed uses smaller rows, voting arrows and sort tabs.
+
+[![The same posts in Seedit’s Old layout with voting arrows and sort tabs.](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## How communities work
 
 Seedit organizes content into communities similar to subreddits. Each community is owned by its creator and operates without centralized administration. Multiple communities can compete for the same [directory](/directories/) route, such as `/s/funny`, which opens the current winner. Subscriptions and post links always point to the exact community.

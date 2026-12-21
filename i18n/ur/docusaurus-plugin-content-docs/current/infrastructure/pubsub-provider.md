@@ -20,6 +20,8 @@ Pubsub Provider ایک آپریٹر سروس ہے جو بنڈل شدہ Kubo نو
 - `/metrics` پر Prometheus میٹرکس
 - مکمل Kubo RPC API تک اختیاری بیسک آتھ رسائی
 
+![براؤزر پیئر ← Pubsub. اختیاری متبادل — براؤزر ← HTTP پراکسی ← Kubo پب سب](/img/diagrams/pubsub-provider.svg)
+
 ## پورٹس
 
 ڈیفالٹ اقدار اس طرح چنی گئی ہیں کہ Pubsub Provider اسی VPS پر [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) کے ساتھ swarm پورٹ کے ٹکراؤ کے بغیر چل سکے۔

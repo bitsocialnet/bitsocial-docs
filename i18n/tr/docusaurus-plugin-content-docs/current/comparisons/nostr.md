@@ -48,6 +48,8 @@ kimlik kriptografik ve taşınabilirdir. Farklar veri katmanında ve kapı bekç
 
 ### Gönderileri kim depolar ve sunar
 
+![Nostr — İmzalı olay → Aktarıcı → Okur. Bitsocial — Onaylı gönderi → Paylaşan eşler → Okur.](/img/diagrams/nostr.svg)
+
 Nostr'da röleler depolama ve dağıtım katmanıdır: her gönderiyi bir sunucunun çevrimiçi tutması
 gerekir. Bitsocial'da HTTP yönlendiricileri yalnızca istemcilerin eş bulmasına yardım eder.
 Gönderileri, profilleri, topluluk meta verilerini veya moderasyon durumunu saklamazlar; istemciler

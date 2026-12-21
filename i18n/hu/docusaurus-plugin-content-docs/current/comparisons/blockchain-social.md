@@ -12,6 +12,8 @@ nincs szüksége minden bejegyzés globális sorrendjére, ezért a Bitsocial ki
 gázt és a letétbe helyezést. Ennek indoklásáért lásd a
 [Peer-to-peer protokoll](/peer-to-peer-protocol/) oldalt.
 
+![Blokklánc · közös előzmények (A1, B1, B2, A2). Bitsocial · külön közösségek (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Ami közös bennük
 
 - **Minden írásért valaki fizet.** A Lens gázdíjat számít fel, amelyet az alkalmazások

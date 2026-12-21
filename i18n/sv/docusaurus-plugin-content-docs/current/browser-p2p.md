@@ -36,6 +36,8 @@ gör sidladdningar långsammare, medan WebSockets ger en direkt och pålitlig tr
 uttryckligen vill ha WebRTC eller WebTransport kan åsidosätta denna gater via
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Webbflik → Helia-nod → Säker WebSocket → WSS-nod](/img/diagrams/browser-p2p.svg)
+
 Den praktiska följden är att en peer i webbläsaren ansluter till noder som exponerar en
 WSS-slutpunkt, vilket betyder att de noderna behöver en domän och ett CA-signerat certifikat. Peers
 bakom vanliga konsumentanslutningar utan detta nås indirekt i stället för att ringas upp från fliken.

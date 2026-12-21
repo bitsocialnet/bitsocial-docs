@@ -35,6 +35,8 @@ vào tháng 10 năm 2026 nó chưa có mạng công khai, và việc kết nối
 
 ### Ai lọc spam
 
+![Lapis — Bài mới → Các nút chia sẻ → Người xem lọc. Bitsocial — Bài mới → Nút chấp nhận → Các nút chia sẻ.](/img/diagrams/lapis.svg)
+
 Lapis lọc ở phía người xem. Nội dung lan truyền, rồi đồ thị tin cậy của từng người xem và quy tắc thanh
 toán của ứng dụng họ dùng quyết định nội dung nào nổi lên. Bitsocial lọc ở cấp cộng đồng: bài đăng phải
 vượt qua thử thách của cộng đồng trước khi nút cộng đồng chấp nhận nó, nên spam bị từ chối không bao

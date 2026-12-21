@@ -20,6 +20,8 @@ O SpamBlocker avalia o risco de spam de postagens, respostas e votos antes que u
 3. Entre os dois limiares, o login lembrado do autor é reaproveitado quando basta. Caso contrário, o autor recebe uma página de verificação: um CAPTCHA, quando só um CAPTCHA pode bastar, ou um login. Por uma conexão VPN, proxy ou datacenter que a comunidade restringe, o autor precisa de um login com qualquer pontuação abaixo do limiar de rejeição automática, a menos que se aplique uma isenção descrita em Políticas de conexão.
 4. Em seguida, a comunidade confere o resultado com o serviço e aplica suas próprias regras de país, risco do IP e tipo de conexão.
 
+![Exemplo de escala de risco — Aceitar → Verificação → Rejeitar. As comunidades definem os limites. As regras de conexão podem exigir login mesmo com baixo risco.](/img/diagrams/spamblocker.svg)
+
 Antes de enviar um arquivo anexado, um cliente pode executar a mesma verificação como pré-verificação, o que poupa a maioria dos autores que seriam rejeitados de fazer o upload. A publicação é verificada de novo quando é publicada, então ainda pode ser rejeitada depois de passar em uma pré-verificação.
 
 ## Pontuação de risco

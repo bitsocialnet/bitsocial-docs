@@ -20,6 +20,8 @@ Ett moderatorbeslut får olika följder i de två systemen. I Aether kan två pe
 
 ### Vad händer när en moderator tar bort ett svar?
 
+![Aether — Läsaren väljer (A ser svaret, B döljer svar). Bitsocial — Borttagning godkänd (A ser borttagning, B ser borttagning).](/img/diagrams/aether.svg)
+
 Anta att en moderator tar bort ett svar för att det inte hör till ämnet. Aether sprider modereringsåtgärden tillsammans med diskussionen. Svaret döljs för en läsare som litar på moderatorn. Den som har inaktiverat moderatorn kan fortfarande se svaret i sin kopia. Båda kan vara kvar i samma forum.
 
 I Bitsocial kontrollerar gruppens nod moderatorns signerade begäran mot de roller som ägaren har tilldelat. Om noden godkänner borttagningen publicerar gruppen ändringen för alla. Den som sparat det ursprungliga svaret kan fortfarande ha en kopia. Varje app kan också filtrera vad den visar. Se [Lokal moderering](/local-moderation/).

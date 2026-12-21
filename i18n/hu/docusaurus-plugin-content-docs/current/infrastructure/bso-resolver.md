@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 A Bitsocial nevek célja, hogy ember által olvasható belépési pontot adjanak a közösségekhez és a szerzőkhöz. A feloldó ezt a névréteget elkülönítve tartja az alkalmazáskódtól, így a kliensek először megkérdezhetik, hogy egy név támogatott-e, majd feloldhatják a csomag futtatókörnyezet-specifikus belépési pontján keresztül.
 
+![.bso név → TXT-rekord → Nyilvános kulcs](/img/diagrams/bso-resolver.svg)
+
 Akkor használja, amikor olyan Bitsocial-kompatibilis klienst, parancssori eszközt vagy szolgáltatást integrál, amelynek nemcsak nyers nyilvános kulcsokat, hanem `.bso` neveket is el kell fogadnia.
 
 ## Aktuális csomagreferencia

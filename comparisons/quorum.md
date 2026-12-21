@@ -66,6 +66,8 @@ and [quorum-mobile](https://github.com/QuilibriumNetwork/quorum-mobile), as of O
 
 ### Private groups and public communities
 
+![Quorum readers join a Space and obtain keys. Anyone with a Bitsocial community address can read its public posts without joining.](/img/diagrams/quorum.svg)
+
 A Quorum Space is a group of members: only people holding its keys can read it, and joining takes an
 invite link. A public link lets anyone in, but only after joining. A Bitsocial community has no
 membership. Anyone can read it, from any app, without joining, and anyone can try to post, subject to

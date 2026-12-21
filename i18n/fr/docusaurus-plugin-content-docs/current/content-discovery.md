@@ -16,6 +16,8 @@ Cela permet de garder le protocole petit tout en laissant la place à de nombreu
 
 Chaque communauté possède une adresse stable dérivée de sa clé publique. Lorsqu'un client connaît déjà cette adresse, il interroge les routeurs HTTP légers pour trouver des homologues qui se sont annoncés comme fournisseurs de cette adresse.
 
+![Votre appli → Routeur → Adresses des pairs. Votre appli → Recherche par hash → Pairs → Données du post](/img/diagrams/finding-posts.svg)
+
 Les routeurs renvoient uniquement les adresses homologues du fournisseur. Ils ne stockent pas les publications, les métadonnées, les listes d’utilisateurs ou un répertoire de communautés lisible par l’homme. Une fois que le client a reçu les adresses des homologues, il se connecte à ces homologues et récupère les dernières métadonnées de la communauté ainsi que les pointeurs de contenu, puis récupère les données de publication réelles par hachage.
 
 Cela répond à la question protocolaire : « Où puis-je récupérer le dernier état de cette communauté ? »

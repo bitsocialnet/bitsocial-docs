@@ -20,6 +20,8 @@ Avaimella ohjattu identiteetti on erilainen:
 - sovellusvalinta voi muuttua
 - omistuksen ei tarvitse liikkua infrastruktuurin mukana
 
+![Sama yhteisöavain — Vanha palvelin → Siirrä → Uusi palvelin](/img/diagrams/identity-and-ownership.svg)
+
 ## Mitä delegoinnin pitäisi tarkoittaa
 
 Delegoinnin pitäisi tarkoittaa käytettävyyteen liittyvää apua, ei hallinnan luovuttamista.

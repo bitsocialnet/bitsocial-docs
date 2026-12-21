@@ -37,6 +37,8 @@ jaringan publik, dan menghubungkan dua node masih merupakan langkah manual.
 
 ### Siapa yang menyaring spam
 
+![Lapis — Kiriman baru → Peer berbagi → Pembaca menyaring. Bitsocial — Kiriman baru → Node menerima → Peer berbagi.](/img/diagrams/lapis.svg)
+
 Lapis menyaring di sisi pembaca. Konten menyebar, lalu graf kepercayaan setiap pembaca dan aturan
 pembayaran aplikasi yang mereka pakai menentukan apa yang muncul. Bitsocial menyaring di tingkat
 komunitas: sebuah postingan harus lolos tantangan komunitas sebelum node komunitas menerimanya,

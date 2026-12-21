@@ -37,6 +37,8 @@ krok, jak uvádí jeho [repozitář](https://github.com/lapisproject-dev/Lapis-N
 
 ### Kdo filtruje spam
 
+![Lapis — Nový příspěvek → Uzly šíří → Čtenář filtruje. Bitsocial — Nový příspěvek → Uzel přijímá → Uzly šíří.](/img/diagrams/lapis.svg)
+
 Lapis filtruje u čtenáře. Obsah se šíří a teprve pak o tom, co se dostane na povrch, rozhoduje graf
 důvěry každého čtenáře a platební pravidla aplikace, kterou používá. Bitsocial filtruje u komunity:
 příspěvek musí projít výzvou komunity, než ho uzel komunity přijme, takže odmítnutý spam se nikdy

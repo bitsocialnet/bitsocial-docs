@@ -28,7 +28,7 @@ nicht ändern oder einen Beitrag im Namen anderer fälschen, ohne dass die Prüf
 
 Die zweite Frage betrifft, wer eine Kopie behält; nur dieser Teil ist nicht garantiert.
 
-## Wer Beiträge online hält
+## Wer Beiträge online hält {#who-keeps-posts-online}
 
 - **Der Node der Community.** Der Node des Eigentümers nimmt Beiträge an und bewahrt sie so lange in
   seiner Datenbank auf, wie die Community sie behält. Das ist die eine Kopie, die immer existiert,
@@ -48,6 +48,8 @@ Die zweite Frage betrifft, wer eine Kopie behält; nur dieser Teil ist nicht gar
 
 Eine Community, deren Node offline geht, wird weder gelöscht noch gesperrt. Sie wird **nur lesbar
 und wiederbelebbar**:
+
+![Knoten offline → Beiträge pausiert. Verteilender Peer → Kopien weiter lesbar](/img/diagrams/offline.svg)
 
 - **Nur lesbar.** Peers, die die Community seeden, liefern weiterhin ihren letzten Stand aus, sodass
   man sie noch lesen kann. Niemand kann in ihr veröffentlichen, weil nur der Node der Community

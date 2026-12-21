@@ -37,6 +37,8 @@ aus thematischen Communities, und kommt damit von allem im Fediverse Bitsocial-A
 
 ### Die Identität gehört einer Domain
 
+![Mastodon — Altes Konto → Umleitung → Neues Konto. Bitsocial — Alter Host → Gleicher Schlüssel → Neuer Host.](/img/diagrams/activitypub.svg)
+
 Ein Fediverse-Konto gehört zur Domain seines Servers. Mastodon kann Follower auf ein neues Konto
 umleiten, aber [Beiträge ziehen nicht mit um](https://docs.joinmastodon.org/user/moving/), der Umzug
 muss vom alten Server aus angestoßen werden, und es gilt eine Sperrfrist von 30 Tagen. Bei Bitsocial

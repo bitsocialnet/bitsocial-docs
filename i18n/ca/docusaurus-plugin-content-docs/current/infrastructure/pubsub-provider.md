@@ -20,6 +20,8 @@ Pubsub Provider és un servei per a operadors que permet executar un relé de re
 - mètriques de Prometheus a `/metrics`
 - accés opcional amb autenticació bàsica a l'API RPC completa de Kubo
 
+![Parell web → Pubsub. Alternativa opcional — Navegador → Proxy HTTP → Pubsub de Kubo](/img/diagrams/pubsub-provider.svg)
+
 ## Ports
 
 Els valors per defecte s'han triat perquè Pubsub Provider es pugui executar al costat de [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) al mateix VPS sense provocar cap conflicte de port de swarm.

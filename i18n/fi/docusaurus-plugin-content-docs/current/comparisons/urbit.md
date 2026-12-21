@@ -55,6 +55,8 @@ ja siinä, miten roskaposti pidetään poissa.
 
 ### Kenen on ajettava palvelinta
 
+![Urbit — Tlon-sovellus → Oma alus → Ryhmän isäntä. Bitsocial — Selain → Välilehtisolmu → Yhteisö.](/img/diagrams/urbit.svg)
+
 Urbitissa jokainen osallistuja on palvelin. Tlonin sovellukset ovat käyttöliittymiä käyttäjän
 omalle alukselle, ja jopa ryhmän lukeminen kulkee sen kautta. Ne, jotka eivät aja alusta itse,
 vuokraavat sellaisen, mikä tuo isännöintipalvelun tarjoajan takaisin kuvaan: Tlon pitää hallussaan

@@ -61,6 +61,8 @@ inilalayo ang spam.
 
 ### Sino ang kailangang magpatakbo ng server
 
+![Urbit — App ng Tlon → Barko mo → Host ng grupo. Bitsocial — Browser → Peer sa tab → Komunidad.](/img/diagrams/urbit.svg)
+
 Sa Urbit, server ang bawat kalahok. Ang mga app ng Tlon ay mga front end para sa sariling barko ng
 user, at kahit ang pagbabasa ng isang grupo ay dumadaan dito. Ang mga taong hindi mismo
 nagpapatakbo ng barko ay umuupa ng isa, na nagbabalik ng hosting provider sa larawan: hawak ng Tlon

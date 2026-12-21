@@ -44,6 +44,8 @@ przechowuje każdy peer i gdzie zatrzymywany jest spam.
 
 ### Co przechowuje peer
 
+![Scuttlebutt — Autor → Pełny kanał → Kopia lokalna. Bitsocial — Społeczność → Aktualny stan → Twoja aplikacja.](/img/diagrams/scuttlebutt.svg)
+
 Peer SSB przechowuje pełną kopię każdego feedu w swoim zasięgu replikacji, od pierwszej wiadomości
 każdego feedu, i udostępnia te feedy innym. To pozwala SSB działać offline, ale zajmowane miejsce
 rośnie z każdą wiadomością w zasięgu, a nowa instalacja musi pobrać te feedy, zanim pokaże coś

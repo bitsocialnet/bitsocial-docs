@@ -36,6 +36,8 @@ STUN/ICE, rotazione del certhash — che rallentano il caricamento della pagina,
 offre un trasporto diretto e affidabile. Chi ha bisogno specificamente di WebRTC o WebTransport può
 scavalcare il gater tramite `libp2pJsClientsOptions[].libp2pOptions.connectionGater`.
 
+![Scheda → Peer Helia → Sicuro WebSocket → Peer WSS](/img/diagrams/browser-p2p.svg)
+
 La conseguenza pratica è che un peer nel browser si connette a nodi che espongono un endpoint WSS, e
 quindi quei nodi hanno bisogno di un dominio e di un certificato firmato da una CA. I peer dietro
 connessioni domestiche che non ne dispongono vengono raggiunti in modo indiretto, non contattati

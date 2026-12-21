@@ -20,6 +20,8 @@ SpamBlocker scores posts, replies and votes for spam risk before a community acc
 3. In between, the author's remembered sign-in is reused when it is enough. Otherwise the author gets a verification page: a CAPTCHA when a CAPTCHA alone can pass, or a sign-in. Through a VPN, proxy or datacenter connection the community restricts, the author needs a sign-in at any score below the auto-reject threshold, unless an exemption under Connection policies applies.
 4. The community then checks the result with the service and applies its own rules for country, IP risk and connection type.
 
+![The service scores the publication. Between automatic pass and rejection, verification may be needed. Connection rules can also require sign-in below the rejection threshold.](/img/diagrams/spamblocker.svg)
+
 Before uploading an attached file, a client can run the same check as a pre-check, which spares most authors who would be rejected an upload. The publication is checked again when it is published, so it can still fail after a pre-check passed.
 
 ## Risk score

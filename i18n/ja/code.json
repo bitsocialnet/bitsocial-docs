@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "透明性を確保するためにここで保存および公開されます。これらは主に投稿者向けですが、現在は一般公開ページと同様にドキュメント UI 内に存在します。",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "開発者向けクライアント",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "投稿と生データを並べて確認し、フィードの取得元のコミュニティを調べられます。",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "実験段階",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "重みが公開されたモデルを探し、同じファイルを異なるハードウェアで実行した結果を比較できます。",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "初期プレビュー",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "制作者が所有するチャンネルの動画を視聴し、ホストがオフラインになったら配信元を切り替えられます。",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "可用性",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "デスクトップで閲覧中の人が少なくてもコミュニティページを利用可能にします。",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "検索",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "選んだコミュニティの検索可能なアーカイブを作成します。",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "掲示板アーカイブ",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "保存された 5chan のスレッドや返信を板またはキーワードで検索できます。",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "コミュニティアーカイブ",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "アクティブなフィードから外れた議論も含め、Seedit の公開投稿とコメントを検索できます。",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

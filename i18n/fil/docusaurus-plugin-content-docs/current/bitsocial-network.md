@@ -42,6 +42,8 @@ hindi inilalagay on-chain ang social na nilalaman:
 - nananatiling off-chain at peer-to-peer ang mga post, boto, moderation, feed, at nilalaman ng
   komunidad
 
+![Rehistro ng pangalan · pagsubok — Ethereum L1 → Pagbuo → Rehistro. Nilalamang wala sa blockchain — Pampublikong susi → Mga peer → Mga post](/img/diagrams/bitsocial-network.svg)
+
 Ang proof of concept na iyon ay hindi pa isang production na paglulunsad ng Stage 2. Wala pa itong
 proof system, challenge game, in-audit na code, live na deployment, panghuling presyo, o panghuling
 governance. Ang pangmatagalang tindig nito ay transparent bilang default at tugma sa privacy mula sa

@@ -20,6 +20,8 @@ Une décision de modération n’a pas les mêmes effets dans les deux systèmes
 
 ### Que se passe-t-il quand un modérateur supprime une réponse ?
 
+![Aether — Le lecteur choisit (A voit la réponse, B la masque). Bitsocial — Retrait validé (A voit le retrait, B voit le retrait).](/img/diagrams/aether.svg)
+
 Imaginons qu’un modérateur supprime une réponse hors sujet. Aether diffuse l’action de modération avec la discussion. La réponse est masquée pour un lecteur qui fait confiance à ce modérateur. Une personne qui l’a désactivé peut toujours la voir dans sa copie. Les deux peuvent rester sur le même forum.
 
 Sur Bitsocial, le nœud de la communauté vérifie la demande signée du modérateur en fonction des rôles attribués par le propriétaire. S’il accepte la suppression, la communauté publie cette modification pour tout le monde. Une personne qui a enregistré la réponse d’origine peut encore en avoir une copie. Chaque application peut aussi filtrer ce qu’elle affiche. Voir [Modération locale](/local-moderation/).

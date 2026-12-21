@@ -28,7 +28,7 @@ at kontrollen fejler.
 
 Det andet spørgsmål handler om, hvem der beholder en kopi, og det er den eneste del, der ikke garanteres.
 
-## Hvem holder indlæg online
+## Hvem holder indlæg online {#who-keeps-posts-online}
 
 - **Fællesskabets node.** Ejerens node accepterer indlæg og beholder dem i databasen, så længe
   fællesskabet beholder dem. Det er den ene kopi, som altid findes, mens fællesskabet kører. Se
@@ -46,6 +46,8 @@ Det andet spørgsmål handler om, hvem der beholder en kopi, og det er den enest
 
 Et fællesskab, hvis node går offline, bliver ikke slettet, og det bliver ikke bandlyst. Det bliver
 **skrivebeskyttet og kan genoplives**:
+
+![Node offline → Opslag sat på pause. Delende peer → Kopier kan læses](/img/diagrams/offline.svg)
 
 - **Skrivebeskyttet.** Peers, der seeder fællesskabet, bliver ved med at levere dets seneste
   tilstand, så man stadig kan læse det. Ingen kan publicere til det, fordi kun fællesskabets node

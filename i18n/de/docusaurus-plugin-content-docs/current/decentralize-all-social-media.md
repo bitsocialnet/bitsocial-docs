@@ -31,21 +31,16 @@ Danach sollte sich das Netzwerk in den Long Tail ausdehnen:
 Manche dieser Apps können Open Source sein. Manche können zentralisierte Clients sein. Manche können
 von Bitsocial Forge gebaut werden, und viele sollten von unabhängigen Entwicklern kommen.
 
-## Ideen in der Erforschung
+## Projekte und Forschung
 
-Für einige dieser Ideen gibt es bereits Repositories im Ideenstadium. Darin ist noch nichts gebaut.
-Jedes sammelt das Design und die offenen Fragen, damit Entwickler und Geldgeber es aufgreifen
-können.
+Für einige Projekte gibt es bereits funktionierende Vorschauen. Andere liegen noch als Entwürfe vor.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): eine YouTube-Alternative, bei der jeder Kanal
-  eine Community ist, die ihrem Creator gehört.
+- [WeTube](/apps/wetube/) — Eine Videovorschau mit Kanälen in der Hand ihrer Urheber und mehreren Wiedergabequellen.
+- [ModelSwarm](/apps/modelswarm/) — Ein experimenteller Modellkatalog mit lokaler Inferenz und signierten Versionen.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): Forschung und Architektur für eine
   GitHub-Alternative auf Basis von Bitsocial.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): eine Enzyklopädie, die niemandem
   gehört, in der Redaktionsgruppen konkurrierende Versionen veröffentlichen und die Leser wählen.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): eine Hugging-Face-Alternative, bei der
-  ein Schwarm von Peers Open-Weight-KI-Modelle teilt und jede Datei gegen das signierte Release
-  ihres Herausgebers geprüft wird.
 
 ### Geprüft und zurückgestellt
 

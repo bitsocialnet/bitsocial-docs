@@ -20,6 +20,8 @@ Decyzja moderatora ma w obu systemach inne znaczenie. W Aether dwie osoby mogą 
 
 ### Co się dzieje, gdy moderator usuwa odpowiedź
 
+![Aether — Czytelnik wybiera (A widzi odpowiedź, B ją ukrywa). Bitsocial — Usunięcie przyjęte (A widzi usunięcie, B widzi usunięcie).](/img/diagrams/aether.svg)
+
 Załóżmy, że moderator usuwa odpowiedź jako niezwiązaną z tematem. Aether rozpowszechnia informację o tym działaniu wraz z dyskusją. U czytelnika, który ufa temu moderatorowi, odpowiedź jest ukryta. Ktoś, kto wyłączył moderatora, nadal widzi ją w swojej kopii. Obie osoby mogą pozostać w tym samym dziale.
 
 W Bitsocial węzeł społeczności sprawdza podpisane żądanie moderatora na podstawie ról przypisanych przez właściciela. Jeśli zaakceptuje usunięcie, społeczność publikuje zmianę dla wszystkich. Ktoś, kto zapisał pierwotną odpowiedź, może nadal mieć jej kopię. Każda aplikacja może też filtrować wyświetlane treści. Zobacz [Moderacja lokalna](/local-moderation/).

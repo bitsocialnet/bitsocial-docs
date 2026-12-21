@@ -334,7 +334,7 @@ flaskehals.
 
 ---
 
-## Hvorfor ikke en blockchain?
+## Hvorfor ikke en blockchain? {#why-not-a-blockchain}
 
 Blockchains løser problemet med dobbeltforbrug: de skal kende den nøjagtige rækkefølge af hver
 transaktion for at forhindre, at nogen bruger den samme mønt to gange.

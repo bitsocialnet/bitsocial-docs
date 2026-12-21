@@ -20,6 +20,8 @@ Pubsub Provider는 Kubo 노드를 함께 묶어 Bitsocial 호환 pubsub 대체 �
 - `/metrics`에서 제공되는 Prometheus 메트릭
 - 전체 Kubo RPC API에 대한 선택적 basic-auth 접근
 
+![브라우저 피어 → Pubsub. 선택적 대체 경로 — 브라우저 → HTTP 프록시 → Kubo 발행·구독](/img/diagrams/pubsub-provider.svg)
+
 ## 포트
 
 기본값은 Pubsub Provider가 같은 VPS에서 [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/)와 나란히 돌아가면서도 swarm 포트가 충돌하지 않도록 정해졌습니다.

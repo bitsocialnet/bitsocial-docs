@@ -339,7 +339,7 @@ blocaj implicit.
 
 ---
 
-## De ce nu un blockchain?
+## De ce nu un blockchain? {#why-not-a-blockchain}
 
 Blockchain-urile rezolvă problema dublei cheltuieli: ele trebuie să cunoască ordinea exactă a
 fiecărei tranzacții, pentru a împiedica pe cineva să cheltuiască aceeași monedă de două ori.

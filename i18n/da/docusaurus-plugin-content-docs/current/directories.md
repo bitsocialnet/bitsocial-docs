@@ -20,6 +20,8 @@ Bitsocial-apps undgår dette med **kataloger**. Et katalog er et emnenavn, f.eks
 
 En katalogkode er kun en rute til at finde frem. Alt varigt peger på et præcist fællesskab:
 
+![/s/funny — Før A, Efter B. Eksisterende abonnement — A.](/img/diagrams/directory-switch.svg)
+
 - Abonnerer man fra `/s/funny`, abonnerer man på den aktuelle vinders præcise adresse. Selve katalogkoden gemmes aldrig som et abonnement.
 - Links til opslag bruger altid fællesskabets præcise adresse, så et gammelt link ikke kan begynde at pege på et andet fællesskab, når vinderen skifter.
 - Når vinderen skifter, lader Seedit eksisterende abonnementer være og spørger hver abonnent, om vedkommende vil skifte til den nye vinder, beholde begge eller beholde det nuværende fællesskab. Automatisk skift er en indstilling, man selv slår til for hvert katalog, og et automatisk skift viser en meddelelse med mulighed for at fortryde.

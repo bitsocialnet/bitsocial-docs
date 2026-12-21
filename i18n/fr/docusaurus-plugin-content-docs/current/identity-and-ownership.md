@@ -20,6 +20,8 @@ Une identité contrôlée par clé est différente :
 - le choix de l'application peut changer
 - la propriété n’a pas besoin d’évoluer avec l’infrastructure
 
+![Même clé de communauté — Ancien hôte → Migration → Nouvel hôte](/img/diagrams/identity-and-ownership.svg)
+
 ## Ce que devrait signifier la délégation
 
 La délégation devrait signifier une aide en matière de disponibilité, et non un abandon du contrôle.

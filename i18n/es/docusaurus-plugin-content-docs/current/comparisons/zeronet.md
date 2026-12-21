@@ -20,6 +20,8 @@ Tanto en ZeroTalk como en Bitsocial, los lectores pueden ayudar a mantener una c
 
 ### Quién acepta una respuesta
 
+![ZeroTalk — Autor → Archivo firmado → Pares verifican. Bitsocial — Autor → Respuesta firmada → Nodo verifica.](/img/diagrams/zeronet.svg)
+
 El propietario de un foro ZeroTalk fija las reglas de antemano. Una vez que el autor obtiene un certificado de un emisor aceptado, ni el emisor ni el propietario tienen que firmar cada respuesta. Los pares que disponen de las reglas del sitio pueden aceptar directamente el nuevo archivo del autor. El propietario sigue controlando los cambios en el propio sitio, incluida la elección de los emisores de confianza.
 
 En Bitsocial, el autor firma la respuesta y la envía al nodo de la comunidad. Ese nodo comprueba la publicación, ejecuta la prueba de la comunidad y decide si incluye la respuesta. Otros pares pueden difundir el resultado, pero distribuir el contenido de una comunidad no les da autoridad para aceptar publicaciones en su nombre. Consulta [Protocolo entre pares](/peer-to-peer-protocol/).

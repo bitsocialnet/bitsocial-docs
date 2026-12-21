@@ -20,6 +20,8 @@ Les decisions dels moderadors tenen efectes diferents en tots dos sistemes. A Ae
 
 ### Què passa quan un moderador elimina una resposta
 
+![Aether — El lector tria (A veu la resposta, B l’amaga). Bitsocial — Retirada acceptada (A veu la retirada, B veu la retirada).](/img/diagrams/aether.svg)
+
 Suposem que un moderador elimina una resposta perquè s’allunya del tema. Aether distribueix l’acció de moderació juntament amb la conversa. Per a qui confia en aquest moderador, la resposta queda amagada. Qui l’ha desactivat encara la pot veure a la seva còpia. Tots dos poden continuar al mateix fòrum.
 
 A Bitsocial, el node de la comunitat comprova la sol·licitud signada del moderador segons els rols que ha assignat el propietari. Si n’accepta l’eliminació, la comunitat publica el canvi per a tothom. Qui hagi desat la resposta original encara en pot tenir una còpia. Cada aplicació també pot filtrar el que mostra. Vegeu [Moderació local](/local-moderation/).

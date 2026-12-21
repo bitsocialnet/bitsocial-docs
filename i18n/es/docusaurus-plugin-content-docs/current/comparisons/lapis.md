@@ -39,6 +39,8 @@ nodos era un paso manual, según su [repositorio](https://github.com/lapisprojec
 
 ### Quién filtra el spam
 
+![Lapis — Nuevo post → Pares difunden → El lector filtra. Bitsocial — Nuevo post → El nodo acepta → Pares difunden.](/img/diagrams/lapis.svg)
+
 Lapis filtra en el lector. El contenido se propaga y después el grafo de confianza de cada lector y
 las reglas de pago de la aplicación que usa deciden qué aflora. Bitsocial filtra en la comunidad:
 una publicación tiene que superar el desafío de la comunidad antes de que el nodo de la comunidad la

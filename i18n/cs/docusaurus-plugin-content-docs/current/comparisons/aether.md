@@ -20,6 +20,8 @@ Rozhodnutí moderátora má v každém systému jiný význam. V aplikaci Aether
 
 ### Co se stane, když moderátor odstraní odpověď
 
+![Aether — Čtenář volí (A vidí odpověď, B ji skryje). Bitsocial — Smazání schváleno (A vidí smazání, B vidí smazání).](/img/diagrams/aether.svg)
+
 Představme si, že moderátor odstraní odpověď, protože nesouvisí s tématem. Aether šíří záznam o zásahu spolu s diskusí. Čtenáři, který moderátorovi důvěřuje, se odpověď skryje. Kdo si moderátora vypnul, odpověď ve své kopii stále vidí. Oba mohou zůstat na stejném fóru.
 
 V síti Bitsocial ověří uzel komunity podepsaný požadavek moderátora podle rolí, které přidělil vlastník. Pokud odstranění schválí, komunita zveřejní změnu pro všechny. Kdo si původní odpověď uložil, může mít stále kopii. Každá aplikace může navíc zobrazený obsah filtrovat. Viz [místní moderování](/local-moderation/).

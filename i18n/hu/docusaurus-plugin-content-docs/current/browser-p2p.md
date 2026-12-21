@@ -38,6 +38,8 @@ megbízható transzportot ad. Ha egy hívónak kifejezetten WebRTC-re vagy WebTr
 a gatert felülbírálhatja a `libp2pJsClientsOptions[].libp2pOptions.connectionGater` beállításon
 keresztül.
 
+![Böngészőlap → Helia-társ → Biztonságos WebSocket → WSS-társ](/img/diagrams/browser-p2p.svg)
+
 Ennek gyakorlati következménye, hogy egy böngészős peer olyan csomópontokhoz kapcsolódik, amelyek WSS
 végpontot tesznek közzé, vagyis ezeknek a csomópontoknak domainre és hitelesítésszolgáltató által
 aláírt tanúsítványra van szükségük. Az ilyennel nem rendelkező, lakossági kapcsolat mögötti peereket

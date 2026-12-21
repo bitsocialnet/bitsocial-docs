@@ -17,6 +17,16 @@ sedit është një alternativë pa server, pa administrim dhe plotësisht e dece
 | Desktop   | Në dispozicion për Mac, Windows dhe Linux                                                 |
 | Celular   | Në dispozicion për Android                                                                |
 
+## Pamje ekrani
+
+**Modern** — Prurja kompakte i vendos shkurtoret e komuniteteve në shiritin anësor.
+
+[![Prurja Seedit Modern me shiritin anësor të komuniteteve](/img/apps/seedit-modern.webp)](pathname:///img/apps/seedit-modern.webp)
+
+**Old** — E njëjta prurje përdor rreshta më të vegjël, shigjeta votimi dhe skeda renditjeje.
+
+[![Prurja Seedit Old me shigjeta votimi](/img/apps/seedit-old.webp)](pathname:///img/apps/seedit-old.webp)
+
 ## Si funksionojnë komunitetet
 
 sedit organizon përmbajtjen në komunitete të ngjashme me subreddits. Çdo komunitet është në pronësi të krijuesit të tij dhe funksionon pa administrim të centralizuar. Shumë komunitete mund të konkurrojnë për të njëjtën rrugë [drejtorie](/directories/), si `/s/funny`, e cila hap fituesin aktual. Abonimet dhe lidhjet e postimeve tregojnë gjithmonë drejt komunitetit të saktë.

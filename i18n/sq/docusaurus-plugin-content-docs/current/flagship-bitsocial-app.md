@@ -58,7 +58,7 @@ Nëse ekonomia funksionon, shërbimet e burimeve të mbështetura nga RPC mund t
 
 Këto veçori duhet të jenë zgjedhje shërbimi, jo kërkesa protokolli. Një RPC e paracaktuar mund të konkurrojë duke ofruar një furnizim më të pasur, por përdoruesit dhe klientët konkurrues duhet të jenë ende në gjendje të zgjedhin alternativa më të thjeshta, private, kronologjike, pa reklama ose specifike për komunitetin.
 
-## RPC jo-kujdestare
+## RPC jo-kujdestare {#non-custodial-rpc}
 
 Çdo përdorues duhet të jetë në gjendje të marrë pjesë si një nyje e plotë peer-to-peer përmes RPC pa i dhënë ofruesit të RPC pronësinë mbi identitetin ose profilin e tij.
 

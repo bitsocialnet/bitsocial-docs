@@ -75,6 +75,8 @@ That means a community can outlive one interface. One app can show it as a board
 show it as a forum. A future app can show it in a profile-based feed. The app can change, but the
 community address still points to the same owned community.
 
+![A board and a forum display the same post from one community address.](/img/diagrams/shared-community.svg)
+
 ## How reading works
 
 When a user opens a Bitsocial community, the app does not ask one central database for the page.

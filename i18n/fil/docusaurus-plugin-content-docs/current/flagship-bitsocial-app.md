@@ -58,7 +58,7 @@ Kung magiging maayos ang ekonomiya, maaaring magdagdag ang mga RPC-backed feed s
 
 Dapat maging pagpipilian sa serbisyo ang mga feature na ito, hindi requirement ng protocol. Maaaring makipagkumpitensya ang default na RPC sa pamamagitan ng mas mayamang feed, pero dapat makapili pa rin ang mga user at nakikipagkumpitensyang client ng mas simple, pribado, chronological, ad-free, o community-specific na alternatibo.
 
-## Non-custodial na RPC
+## Non-custodial na RPC {#non-custodial-rpc}
 
 Dapat makalahok ang bawat user bilang ganap na peer-to-peer node sa pamamagitan ng RPC nang hindi ibinibigay sa RPC provider ang pagmamay-ari ng kanilang identity o profile.
 

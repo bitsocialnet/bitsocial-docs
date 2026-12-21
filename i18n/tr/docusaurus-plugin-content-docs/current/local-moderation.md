@@ -19,6 +19,8 @@ Topluluk sahipliği, yayıncılık, zorluklar ve moderatör imzaları hakkında 
 
 Bir uygulama sizi filtrelese bile başka bir uygulama yine de size göstermeyi seçebilir. Bir topluluk sizi reddederse, başka bir topluluk sizi kabul edebilir veya kendinizinkini oluşturabilirsiniz.
 
+![Yayımlanan tek gönderi — Uygulama A → Gönderi süzüldü, Uygulama B → Gönderi görünür](/img/diagrams/local-moderation.svg)
+
 ## Bitsocial nelerden kaçınır?
 
 Bitsocial, bir şirketin kontrol ettiği tanıdık platform tıkanma noktasından kaçınıyor:

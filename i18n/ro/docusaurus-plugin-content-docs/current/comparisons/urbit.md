@@ -54,6 +54,8 @@ privința celui care trebuie să ruleze un server și a modului în care este ț
 
 ### Cine trebuie să ruleze un server
 
+![Urbit — Aplicația Tlon → Nava ta → Gazda grupului. Bitsocial — Browser → Nod în filă → Comunitate.](/img/diagrams/urbit.svg)
+
 În Urbit, fiecare participant este un server. Aplicațiile Tlon sunt interfețe pentru nava proprie a
 utilizatorului și chiar și citirea unui grup trece prin ea. Cei care nu rulează singuri o navă
 închiriază una, ceea ce readuce în scenă un furnizor de găzduire: Tlon deține cheile utilizatorilor

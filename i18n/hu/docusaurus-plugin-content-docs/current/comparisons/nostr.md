@@ -52,6 +52,8 @@ blokklánc-alapú rendszereket: az identitás kriptográfiai és hordozható. A 
 
 ### Ki tárolja és szolgálja ki a bejegyzéseket
 
+![Nostr — Aláírt esemény → Átjátszó → Olvasó. Bitsocial — Elfogadott poszt → Megosztó társak → Olvasó.](/img/diagrams/nostr.svg)
+
 A Nostrban a relayek alkotják a tároló- és kézbesítési réteget: egy szervernek kell online tartania
 minden bejegyzést. A Bitsocialban a HTTP-útválasztók csak abban segítenek a klienseknek, hogy
 megtalálják a társakat. Nem tárolnak bejegyzéseket, profilokat, közösségi metaadatokat vagy

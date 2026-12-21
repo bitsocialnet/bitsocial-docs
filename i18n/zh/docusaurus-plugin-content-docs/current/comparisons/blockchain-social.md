@@ -7,6 +7,8 @@ description: Lens、DeSo 和 Steem 如何把社交数据或规则放到区块链
 
 Lens、DeSo 和 Steem 都把社交活动放到了区块链上。账号、关注、帖子或围绕它们的规则，变成由验证者排序和存储的交易。Bitsocial 不使用区块链：社交媒体不需要为每条帖子建立全局顺序，所以 Bitsocial 省去了共识、gas 和质押。相关理由参见[点对点协议](/peer-to-peer-protocol/)。
 
+![区块链 · 共享历史 (A1, B1, B2, A2). Bitsocial · 独立社区 (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## 共同点
 
 - **每次写入都有人付费。** Lens 收取 gas，应用可以代付；DeSo 对每个操作收费；Steem 按质押的代币配给操作额度。

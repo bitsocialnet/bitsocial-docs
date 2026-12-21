@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Když se autor pokusí publikovat, systém výzev jej požádá o kód voucheru.
 4. Kód se ověří – pokud je pravý a dosud nebyl použit, publikace je přijata.
 
+![Autor A → Nový kód → Uplatněn. Autor B → Stejný kód → Odmítnut](/img/diagrams/voucher-challenge.svg)
+
 Každý kód voucheru je po uplatnění navázán na konkrétního autora, což brání jeho opětovnému použití někým jiným.
 
 ## Aktuální dokumentace balíčku

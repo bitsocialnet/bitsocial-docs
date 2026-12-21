@@ -44,6 +44,8 @@ döntéseket hozott abban, mit tárolnak az egyes társak, és hol állítják m
 
 ### Mit tárol egy társ
 
+![Scuttlebutt — Szerző → Teljes hírfolyam → Helyi másolat. Bitsocial — Közösség → Friss állapot → Alkalmazásod.](/img/diagrams/scuttlebutt.svg)
+
 Egy SSB-társ a replikációs körébe eső minden hírfolyamról teljes másolatot őriz, az egyes
 hírfolyamok első üzenetétől kezdve, és ezeket a hírfolyamokat másoknak is kiszolgálja. Ez teszi
 lehetővé, hogy az SSB offline is működjön, ám a tárhelyigény a körbe eső minden üzenettel nő, és egy

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="280" viewBox="0 0 440 215">
+  <title>An owner gives a code to one author. Once that author redeems it, another author cannot reuse it.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="213" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <g transform="translate(76 43)" stroke="var(--blue)" fill="var(--tint)"><circle cy="-8" r="8"/><path d="M-16 15v-3q0-11 16-11t16 11v3z"/></g>
+    <text x="76" y="84">Author A</text>
+    <g transform="translate(220 43)" stroke="var(--blue)" fill="var(--tint)"><circle cx="-10" r="9"/><path d="M0 0h20v7m-7-7v5"/></g>
+    <text x="220" y="84">New code</text>
+    <g transform="translate(364 43)" stroke="var(--blue)" fill="var(--tint)"><path d="M0-18 16-12V-1Q16 10 0 18Q-16 10-16-1V-12Z"/><path d="m-7-1 5 5 9-10"/></g>
+    <text x="364" y="84">Redeemed</text>
+    <path class="link" transform="translate(0 43)" d="M110 0h75m-7-7 7 7-7 7M254 0h75m-7-7 7 7-7 7"/>
+    <path d="M20 106h400" stroke-opacity=".4"/>
+    <g stroke="var(--ink)" fill="var(--face)">
+      <g transform="translate(76 149)"><circle cy="-8" r="8"/><path d="M-16 15v-3q0-11 16-11t16 11v3z"/></g>
+      <g transform="translate(220 149)"><circle cx="-10" r="9"/><path d="M0 0h20v7m-7-7v5"/></g>
+      <circle cx="364" cy="149" r="16"/>
+      <path d="M357 142l14 14m0-14-14 14M110 149h75m-7-7 7 7-7 7M254 149h75m-7-7 7 7-7 7"/>
+    </g>
+    <text x="76" y="190">Author B</text>
+    <text x="220" y="190">Same code</text>
+    <text x="364" y="190">Rejected</text>
+  </g>
+</svg>

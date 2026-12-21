@@ -23,6 +23,8 @@ internet, inclusiv dintr-o filă de browser, și definește comunități, public
 anti-spam proprii fiecărei comunități. Consultați [Protocolul peer-to-peer](/peer-to-peer-protocol/)
 și [Peer-to-peer în browser](/browser-p2p/).
 
+![Nivelul aplicației — Bitsocial, Alte aplicații. Nivel de rețea — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 În stiva Bitsocial, Reticulum s-ar situa aproximativ acolo unde se află libp2p, nu acolo unde se află
 protocolul Bitsocial.
 

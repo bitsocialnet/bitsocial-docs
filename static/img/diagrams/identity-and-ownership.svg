@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="281" viewBox="0 0 440 216">
+  <title>The same owner key controls the community before and after a move from host A to host B.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="214" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <g transform="translate(100 39)" stroke="var(--blue)" fill="var(--tint)"><circle cx="-10" r="9"/><path d="M0 0h20v7m-7-7v5"/></g>
+    <text x="242" y="45" class="accent">Same community key</text>
+    <path class="link" d="M220 63v15H106v27m114-27h114v27"/>
+    <g transform="translate(106 133)" stroke="var(--blue)" fill="var(--tint)"><rect x="-21" y="-15" width="42" height="13" rx="4"/><rect x="-21" y="2" width="42" height="13" rx="4"/><path d="M-14-9h.2m0 17h.2M-5-9H13M-5 8H13"/></g>
+    <g transform="translate(334 133)" stroke="var(--blue)" fill="var(--tint)"><rect x="-21" y="-15" width="42" height="13" rx="4"/><rect x="-21" y="2" width="42" height="13" rx="4"/><path d="M-14-9h.2m0 17h.2M-5-9H13M-5 8H13"/></g>
+    <path d="M149 133H291m-8-8 8 8-8 8" stroke="var(--ink)"/>
+    <text x="220" y="119">Move</text>
+    <text x="106" y="181">Old host</text>
+    <text x="334" y="181">New host</text>
+  </g>
+</svg>

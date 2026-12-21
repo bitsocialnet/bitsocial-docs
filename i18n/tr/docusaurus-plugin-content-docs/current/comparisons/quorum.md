@@ -71,6 +71,8 @@ masaüstü uygulamaları için [quorum-desktop](https://github.com/QuilibriumNet
 
 ### Özel gruplar ve herkese açık topluluklar
 
+![Quorum — Space’e katıl → Anahtarları al → Sohbeti oku. Bitsocial — Adresi aç → Gönderileri al → Gönderileri oku.](/img/diagrams/quorum.svg)
+
 Bir Quorum Space'i bir üye grubudur: onu yalnızca anahtarlarına sahip olanlar okuyabilir ve katılmak
 için bir davet bağlantısı gerekir. Herkese açık bir bağlantı herkesi içeri alır, ama ancak
 katıldıktan sonra. Bir Bitsocial topluluğunun üyeliği yoktur. Herkes onu herhangi bir uygulamadan,

@@ -11,6 +11,8 @@ description: Πώς τα Lens, DeSo και Steem τοποθετούν κοινω
 δεν χρειάζονται καθολική σειρά για κάθε ανάρτηση, οπότε το Bitsocial παραλείπει τη συναίνεση, το gas
 και το staking. Για το σκεπτικό, δείτε το [Πρωτόκολλο Peer-to-Peer](/peer-to-peer-protocol/).
 
+![Blockchain · κοινό ιστορικό (A1, B1, B2, A2). Bitsocial · χωριστές κοινότητες (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Τι έχουν κοινό
 
 - **Κάποιος πληρώνει για κάθε εγγραφή.** Το Lens χρεώνει gas, το οποίο μπορούν να χορηγούν οι

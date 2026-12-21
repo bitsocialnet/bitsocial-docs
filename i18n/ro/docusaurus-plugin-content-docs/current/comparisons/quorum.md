@@ -73,6 +73,8 @@ octombrie 2026.
 
 ### Grupuri private și comunități publice
 
+![Quorum — Intră în Space → Obține chei → Citește chatul. Bitsocial — Deschide adresa → Încarcă postări → Citește postări.](/img/diagrams/quorum.svg)
+
 Un Space Quorum este un grup de membri: îl pot citi doar cei care îi dețin cheile, iar aderarea
 necesită un link de invitație. Un link public lasă pe oricine să intre, dar numai după aderare. O
 comunitate Bitsocial nu are membri înscriși. Oricine o poate citi, din orice aplicație, fără să

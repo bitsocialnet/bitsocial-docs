@@ -37,6 +37,8 @@ made opposite choices about what each peer stores and where spam is stopped.
 
 ### What a peer stores
 
+![A Scuttlebutt peer replicates each feed in range from the start. A Bitsocial client can fetch the latest community state.](/img/diagrams/scuttlebutt.svg)
+
 An SSB peer keeps a full copy of every feed in its replication range, from each feed's first
 message, and serves those feeds to others. That is what lets SSB work offline, but storage grows
 with every message in range, and a new install has to download those feeds before it shows much. A

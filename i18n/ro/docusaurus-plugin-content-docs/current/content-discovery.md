@@ -16,6 +16,8 @@ Acest lucru menține protocolul mic în timp ce lasă loc pentru multe experien�
 
 Fiecare comunitate are o adresă stabilă derivată din cheia sa publică. Când un client știe deja acea adresă, interogează routerele HTTP ușoare pentru a găsi colegi care s-au anunțat ca furnizori pentru aceasta.
 
+![Aplicația ta → Router → Adresele nodurilor. Aplicația ta → Caută după hash → Noduri → Datele postării](/img/diagrams/finding-posts.svg)
+
 Routerele returnează numai adresele de la egal la furnizor. Nu stochează postări, metadate, liste de utilizatori sau un director de comunități care poate fi citit de om. After the client receives peer addresses, it connects to those peers and fetches the latest community metadata plus content pointers, then fetches the actual post data by hash.
 
 Acesta răspunde la întrebarea de protocol: „De unde pot prelua cea mai recentă stare pentru această comunitate?”

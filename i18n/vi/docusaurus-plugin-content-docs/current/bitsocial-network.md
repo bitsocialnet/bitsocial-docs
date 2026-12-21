@@ -39,6 +39,8 @@ chuỗi:
 - bài đăng, lượt bình chọn, kiểm duyệt, nguồn cấp dữ liệu và nội dung cộng đồng vẫn nằm ngoài chuỗi
   và giữ tính ngang hàng
 
+![Sổ đăng ký tên · bản thử nghiệm — Ethereum L1 → Suy ra → Sổ đăng ký. Nội dung xã hội ngoài chuỗi — Khóa công khai → Nút mạng → Bài đăng](/img/diagrams/bitsocial-network.svg)
+
 Bản chứng minh khái niệm đó chưa phải là một lần ra mắt Stage 2 ở môi trường sản xuất. Nó chưa có hệ
 thống chứng minh, cơ chế tranh chấp, mã nguồn đã kiểm toán, bản triển khai chính thức, biểu phí cuối
 cùng hay mô hình quản trị cuối cùng. Định hướng dài hạn của nó là minh bạch theo mặc định và tương

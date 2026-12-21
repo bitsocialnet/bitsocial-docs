@@ -26,6 +26,8 @@ I Bitsocial skapar du ett [nyckelpar för gruppen](/identity-and-ownership/), st
 
 ### Vem kan stoppa spam?
 
+![Omodererad grupp — A visar annonsen, B döljer annonsen. Bitsocial — Nod avvisar annons, Ingen annons för A, Ingen annons för B.](/img/diagrams/usenet.svg)
+
 Om en Usenet-server filtrerar bort en annons för en radiobutik kan läsare på en annan server fortfarande se den. I en modererad grupp kan moderatorn avvisa annonsen innan den sprids.
 
 En Bitsocial-grupp kan köra en [kontroll](/custom-challenges/) för varje svar, till exempel en captcha för den som skriver för första gången. Om noden avvisar svaret blir det aldrig en del av gruppens tråd. [Moderatorer](/local-moderation/) kan också ta bort inlägg i efterhand.

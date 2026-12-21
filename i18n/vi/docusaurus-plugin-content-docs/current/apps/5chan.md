@@ -17,6 +17,16 @@ sidebar_position: 1
 | Máy tính để bàn    | Có sẵn cho Mac, Windows và Linux                                                    |
 | Điện thoại di động | Có sẵn cho Android                                                                  |
 
+## Ảnh chụp màn hình
+
+**Danh mục** — Duyệt bảng Động vật và Thiên nhiên qua ảnh thu nhỏ. Mỗi ảnh mở một chủ đề.
+
+[![Ảnh thu nhỏ trên bảng động vật của 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Chủ đề** — Theo dõi bài đăng gốc và các phản hồi trong cuộc thảo luận về nhiếp ảnh.
+
+[![Thảo luận về nhiếp ảnh trên 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Các bảng hoạt động ra sao
 
 5chan sắp xếp nội dung thành các bảng theo bố cục thư mục cổ điển (ví dụ `/b/`, `/g/`). Khác với những bảng hình ảnh truyền thống nơi một quản trị viên trung tâm kiểm soát mọi bảng, 5chan cho phép bất kỳ người dùng nào tạo và sở hữu trọn vẹn bảng của riêng mình. Khi nhiều bảng cùng nhắm tới một vị trí thư mục, chúng cạnh tranh vị trí đó; xem [Thư mục](/directories/).

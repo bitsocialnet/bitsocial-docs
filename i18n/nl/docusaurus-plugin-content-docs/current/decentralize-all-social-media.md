@@ -32,20 +32,16 @@ Sommige van deze apps kunnen open source zijn. Sommige kunnen gecentraliseerde c
 kunnen door Bitsocial Forge worden gebouwd, en veel ervan zouden door onafhankelijke ontwikkelaars
 gebouwd moeten worden.
 
-## Ideeën in onderzoek
+## Projecten en onderzoek
 
-Voor sommige van deze ideeën bestaan al repositories in de ideefase. Er is nog niets in gebouwd. Elk
-verzamelt het ontwerp en de open vragen, zodat bouwers en financiers het kunnen oppakken.
+Sommige projecten hebben al werkende testversies. Andere bestaan nog alleen als ontwerpvoorstel.
 
-- [WeTube](https://github.com/bitsocialnet/wetube): een YouTube-alternatief waarin elk kanaal een
-  community is die eigendom is van de maker.
+- [WeTube](/apps/wetube/) — Een videovoorproefje met kanalen van de makers zelf en meerdere afspeelbronnen.
+- [ModelSwarm](/apps/modelswarm/) — Een experimentele modelcatalogus met lokale inferentie en ondertekende versies.
 - [GitCommons](https://github.com/bitsocialnet/gitcommons): onderzoek en architectuur voor een
   GitHub-alternatief gebouwd op Bitsocial.
 - [Infinipedia](https://github.com/bitsocialnet/infinipedia): een encyclopedie die van niemand is,
   waarin redactiegroepen concurrerende versies publiceren en lezers kiezen.
-- [ModelSwarm](https://github.com/bitsocialnet/modelswarm): een Hugging Face-alternatief waarin een
-  zwerm peers AI-modellen met open gewichten deelt en elk bestand wordt gecontroleerd aan de hand
-  van de ondertekende release van de uitgever.
 
 ### Overwogen en terzijde gelegd
 

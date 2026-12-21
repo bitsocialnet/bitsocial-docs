@@ -26,6 +26,8 @@ Să presupunem că vrei să creezi un grup despre repararea radiourilor vechi. �
 
 ### Cine poate opri spamul
 
+![Grup nemoderat — A afișează reclama, B o ascunde. Bitsocial — Nodul refuză reclama, A fără reclamă, B fără reclamă.](/img/diagrams/usenet.svg)
+
 Dacă un server Usenet filtrează o reclamă la un magazin de radiouri, cititorii de pe alt server o pot vedea în continuare. Într-un grup moderat, moderatorul poate respinge reclama înainte ca aceasta să circule.
 
 O comunitate Bitsocial poate aplica un [test](/custom-challenges/) la fiecare răspuns, de exemplu un CAPTCHA pentru cei care postează prima dată. Dacă nodul respinge răspunsul, acesta nu va face niciodată parte din firul de discuție al comunității. [Moderatorii](/local-moderation/) pot elimina postări și ulterior.

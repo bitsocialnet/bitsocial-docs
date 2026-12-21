@@ -20,6 +20,8 @@ Pubsub Provider — це операторська служба для запус
 - метрики Prometheus за адресою `/metrics`
 - необов’язковий доступ із базовою автентифікацією до повного API Kubo RPC
 
+![Пір браузера → Pubsub. Запасний варіант — Браузер → HTTP-проксі → Pubsub Kubo](/img/diagrams/pubsub-provider.svg)
+
 ## Порти
 
 Типові значення підібрано так, щоб Pubsub Provider міг працювати на тому самому VPS поруч із [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) без конфлікту swarm-портів.

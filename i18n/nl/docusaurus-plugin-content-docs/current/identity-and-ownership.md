@@ -20,6 +20,8 @@ Een sleutelgestuurde identiteit is anders:
 - app-keuze kan veranderen
 - eigendom hoeft niet mee te bewegen met de infrastructuur
 
+![Zelfde groepssleutel — Oude host → Verhuis → Nieuwe host](/img/diagrams/identity-and-ownership.svg)
+
 ## Wat delegatie zou moeten betekenen
 
 Delegatie zou hulp met beschikbaarheid moeten betekenen, niet overgave van controle.

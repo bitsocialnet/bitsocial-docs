@@ -49,6 +49,8 @@ qui fa de porter.
 
 ### Qui emmagatzema i serveix les publicacions
 
+![Nostr — Esdeveniment signat → Relé → Lector. Bitsocial — Post acceptat → Parells llavor → Lector.](/img/diagrams/nostr.svg)
+
 A Nostr, els relés són la capa d'emmagatzematge i de lliurament: un servidor ha de mantenir en línia
 cada publicació. A Bitsocial, els encaminadors HTTP només ajuden els clients a trobar iguals. No
 emmagatzemen publicacions, perfils, metadades de comunitat ni estat de moderació; els clients

@@ -20,6 +20,8 @@ SpamBlocker attribue aux posts, réponses et votes un score de risque de spam av
 3. Entre les deux, l'authentification mémorisée de l'auteur est réutilisée si elle suffit. Sinon, l'auteur reçoit une page de vérification : un CAPTCHA lorsqu'un CAPTCHA seul peut suffire, ou une authentification. Via une connexion VPN, proxy ou centre de données que la communauté restreint, l'auteur doit s'authentifier pour tout score inférieur au seuil de rejet automatique, sauf si une exemption prévue dans la section Règles selon le type de connexion s'applique.
 4. La communauté vérifie ensuite le résultat auprès du service et applique ses propres règles concernant le pays, le risque IP et le type de connexion.
 
+![Exemple d’échelle de risque — Accepter → Vérification → Refuser. Les communautés fixent les seuils. Les règles peuvent exiger une connexion même si le risque est faible.](/img/diagrams/spamblocker.svg)
+
 Avant de téléverser un fichier joint, un client peut lancer la même vérification sous forme de pré-vérification, ce qui évite un téléversement à la plupart des auteurs qui seraient rejetés. La publication est de nouveau vérifiée au moment où elle est publiée, si bien qu'elle peut encore échouer après une pré-vérification réussie.
 
 ## Score de risque

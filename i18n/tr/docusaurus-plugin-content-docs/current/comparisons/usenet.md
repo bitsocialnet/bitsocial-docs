@@ -26,6 +26,8 @@ Bitsocial'da bir [topluluk anahtar çifti](/identity-and-ownership/) oluşturur,
 
 ### Spam'i kim engelleyebilir?
 
+![Denetimsiz grup — A reklamı gösterir, B reklamı gizler. Bitsocial — Düğüm reklamı reddeder, A’da reklam yok, B’de reklam yok.](/img/diagrams/usenet.svg)
+
 Bir Usenet sunucusu bir radyo dükkânının reklamını filtrelese bile başka bir sunucudaki okurlar reklamı görebilir. Ön onaylı bir grupta moderatör, reklamı dağıtıma girmeden reddedebilir.
 
 Bir Bitsocial topluluğu her yanıtta bir [doğrulama sınaması](/custom-challenges/) uygulayabilir. Örneğin ilk kez gönderi paylaşanlardan CAPTCHA çözmelerini isteyebilir. Düğüm yanıtı reddederse yanıt topluluğun tartışma dizisine hiç girmez. [Moderatörler](/local-moderation/) gönderileri sonradan da kaldırabilir.

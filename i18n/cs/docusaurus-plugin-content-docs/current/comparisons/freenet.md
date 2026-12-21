@@ -7,6 +7,8 @@ description: "Jak se Freenet a jeho chat River liší od sítě Bitsocial v host
 
 [Freenet](https://freenet.org/) je síť peer-to-peer pro provoz aplikací. V její aplikaci pro skupinový chat [River](https://github.com/freenet/river) má každá místnost vlastníka, členy a pravidla. Uzly sítě Freenet ukládají data místnosti a kontrolují nové zprávy, takže členové mohou pokračovat v hovoru i po odpojení zakladatele. Také v síti Bitsocial může příspěvky komunity sdílet mnoho uzlů, ale nový příspěvek může přijmout jen vlastní uzel komunity.
 
+![River · vlastník offline — Zpráva → Uzly kontrolují → Místnost. Bitsocial — Odpověď → Uzel offline → Odpověď čeká.](/img/diagrams/freenet.svg)
+
 Název Freenet používaly dva projekty. Tato stránka se věnuje síti původně zvané Locutus, která v roce 2023 převzala název Freenet. Starší síť pro anonymní publikování pokračuje jako [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
 ## Jak funguje Freenet

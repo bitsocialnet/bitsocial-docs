@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Bir yazar yayımlamaya çalıştığında, doğrulama sistemi ondan bir kupon kodu ister.
 4. Kod doğrulanır -- gerçekse ve daha önce kullanılmamışsa yayın kabul edilir.
 
+![Yazar A → Yeni kod → Kullanıldı. Yazar B → Aynı kod → Reddedildi](/img/diagrams/voucher-challenge.svg)
+
 Her kupon kodu, kullanıldığı anda belirli bir yazara bağlanır; böylece başkalarınca yeniden kullanılması engellenir.
 
 ## Güncel Paket Referansı

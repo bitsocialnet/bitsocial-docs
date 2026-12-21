@@ -20,6 +20,8 @@ sidebar_position: 3
 - متریک‌های Prometheus روی `/metrics`
 - دسترسی اختیاری با basic-auth به کل API RPC مربوط به Kubo
 
+![همتای مرورگر ← Pubsub. مسیر جایگزین اختیاری — مرورگر ← پراکسی HTTP ← نشر و اشتراک Kubo](/img/diagrams/pubsub-provider.svg)
+
 ## پورت‌ها
 
 مقادیر پیش‌فرض چنان انتخاب شده‌اند که ارائه‌دهنده Pubsub بتواند کنار [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) روی همان VPS و بدون تداخل پورت swarm اجرا شود.

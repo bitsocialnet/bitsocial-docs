@@ -20,6 +20,8 @@ Si në ZeroTalk, ashtu edhe në Bitsocial, lexuesit mund të ndihmojnë që një
 
 ### Kush e pranon një përgjigje
 
+![ZeroTalk — Autor → Skedar i firmosur → Nyjet verifikojnë. Bitsocial — Autor → Përgjigje e firmosur → Nyja verifikon.](/img/diagrams/zeronet.svg)
+
 Pronari i një forumi ZeroTalk i cakton rregullat paraprakisht. Pasi autori merr një certifikatë nga një lëshues i pranuar, as lëshuesi, as pronari i sajtit nuk ka nevojë të nënshkruajë çdo përgjigje. Nyjet që kanë rregullat e sajtit mund ta pranojnë drejtpërdrejt skedarin e ri të autorit. Pronari vazhdon të kontrollojë ndryshimet në vetë sajtin, përfshirë zgjedhjen e lëshuesve të besuar.
 
 Në Bitsocial, autori nënshkruan përgjigjen dhe ia dërgon nyjës së komunitetit. Ajo verifikon publikimin, kryen provën e caktuar nga komuniteti dhe vendos nëse do ta përfshijë përgjigjen. Nyjet e tjera mund të shpërndajnë rezultatin, por shpërndarja e përmbajtjes së komunitetit nuk u jep të drejtën të pranojnë postime në emër të tij. Shih [protokollin peer-to-peer](/peer-to-peer-protocol/).

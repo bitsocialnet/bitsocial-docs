@@ -29,7 +29,7 @@ postingan atas nama orang lain tanpa pemeriksaan gagal.
 Pertanyaan kedua adalah tentang siapa yang menyimpan salinan; itu satu-satunya bagian yang tidak
 dijamin.
 
-## Siapa yang menjaga postingan tetap online
+## Siapa yang menjaga postingan tetap online {#who-keeps-posts-online}
 
 - **Node komunitas.** Node pemilik menerima postingan dan menyimpannya di basis datanya selama komunitas
   mempertahankannya. Ini satu salinan yang selalu ada selama komunitas berjalan. Lihat
@@ -47,6 +47,8 @@ dijamin.
 
 Komunitas yang node-nya offline tidak dihapus dan tidak diblokir. Komunitas itu menjadi **hanya-baca dan
 dapat dihidupkan kembali**:
+
+![Node luring → Kiriman baru ditunda. Peer penyebar → Salinan tetap terbaca](/img/diagrams/offline.svg)
 
 - **Hanya-baca.** Peer yang men-seed komunitas terus menyajikan keadaan terbarunya, sehingga orang masih
   dapat membacanya. Tidak ada yang dapat memposting ke sana, karena hanya node komunitas yang menerima

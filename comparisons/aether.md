@@ -34,6 +34,8 @@ decides which replies become part of the thread in the first place.
 
 ### What happens when a moderator removes a reply
 
+![After a removal, Aether readers may see different results. A removal accepted by the Bitsocial node changes the shared thread for both readers.](/img/diagrams/aether.svg)
+
 Suppose a moderator removes a reply as off topic. Aether distributes the moderation action along
 with the discussion. A reader who trusts that moderator sees the reply hidden. Someone who has
 disabled the moderator can still see it in their copy. Both can stay on the same board.

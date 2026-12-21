@@ -41,6 +41,8 @@ főként arról szól, hogyan hosztolják, birtokolják és moderálják a köz�
 
 ### Ki birtokol egy közösséget
 
+![Mirage — Egy név (A csapat nézete, B csapat nézete). Bitsocial — Külön kulcsok (A közösség, B közösség).](/img/diagrams/mirage.svg)
+
 A Seeditben a közösség létrehozója birtokolja annak kulcspárját, futtatja vagy delegálja a
 csomópontját, és moderálja. A Mirage-ban egy közösséget senki sem birtokol: egymással versengő
 kurátorcsapatok kínálnak moderált nézeteket ugyanahhoz a névhez, az alapértelmezett nézet pedig

@@ -34,6 +34,8 @@ Bitsocial 웹 앱은 누군가의 서버에 매달린 클라이언트일 필요�
 때문입니다. WebRTC나 WebTransport가 반드시 필요한 호출자는
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater`로 게이터를 재정의할 수 있습니다.
 
+![브라우저 탭 → Helia 피어 → 보안 WebSocket → WSS 피어](/img/diagrams/browser-p2p.svg)
+
 그 실질적인 결과로, 브라우저 피어는 WSS 엔드포인트를 노출하는 노드에 연결하게 되며, 그런 노드에는 도메인과
 CA 서명 인증서가 필요합니다. 그것이 없는 일반 가정용 회선 뒤의 피어에는 탭에서 직접 연결하는 대신
 간접적으로 도달합니다.

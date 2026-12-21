@@ -41,6 +41,8 @@ kuin vertaisverkkomallissa” ([yleiskatsaus](https://atproto.com/guides/overvie
 
 ### Palvelimet vai vertaiset
 
+![Bluesky — Tilipalvelin → Välitin → AppView. Bitsocial — Yhteisö → Vertaiset → Selain.](/img/diagrams/bluesky.svg)
+
 Blueskyn data on palvelimilla: PDS isännöi jokaista tiliä, välityspalvelimet kuljettavat firehosea
 ja AppView't tarjoilevat sen, mitä asiakkaat näyttävät. Selain on näiden palvelujen HTTP-asiakas, ei
 koskaan vertainen. Bitsocialissa sisällön tarjoilevat yhteisön solmu ja vertaiset, jotka lukevat

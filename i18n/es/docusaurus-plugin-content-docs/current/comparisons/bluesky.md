@@ -41,6 +41,8 @@ anfitriones, «a diferencia de un modelo peer-to-peer»
 
 ### Servidores o pares
 
+![Bluesky — Servidor de cuenta → Relé → AppView. Bitsocial — Comunidad → Pares → Navegador.](/img/diagrams/bluesky.svg)
+
 Los datos de Bluesky viven en servidores: un PDS aloja cada cuenta, los relés transportan el
 firehose y los AppViews sirven lo que muestran los clientes. Un navegador es un cliente HTTP de esos
 servicios, nunca un par. En Bitsocial, el contenido lo sirven el nodo de la comunidad y los pares

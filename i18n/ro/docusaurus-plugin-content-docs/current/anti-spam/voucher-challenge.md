@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Când un autor încearcă să publice, sistemul de provocare îi cere un cod voucher.
 4. Codul este validat -- dacă este autentic și nu a mai fost folosit, publicarea este acceptată.
 
+![Autor A → Cod nou → Folosit. Autor B → Același cod → Respins](/img/diagrams/voucher-challenge.svg)
+
 Fiecare cod voucher este legat de un anumit autor odată revendicat, ceea ce împiedică reutilizarea lui de către altcineva.
 
 ## Referința actuală a pachetului

@@ -20,6 +20,8 @@ Pubsub Sağlayıcısı, paketlenmiş bir Kubo düğümüyle birlikte Bitsocial u
 - `/metrics` adresinde Prometheus metrikleri
 - tam Kubo RPC API'sine isteğe bağlı basic-auth erişimi
 
+![Tarayıcı eşi → Pubsub. İsteğe bağlı yedek yol — Tarayıcı → HTTP vekili → Kubo pubsub](/img/diagrams/pubsub-provider.svg)
+
 ## Portlar
 
 Varsayılanlar, Pubsub Sağlayıcısı'nın aynı VPS üzerinde [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) ile yan yana çalışabilmesi ve swarm portu çakışması yaşanmaması için seçilmiştir.

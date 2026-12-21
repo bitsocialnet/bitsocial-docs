@@ -41,6 +41,8 @@ plus proche, dans le Fediverse, d'applications Bitsocial comme [Seedit](/apps/se
 
 ### L'identité appartient à un domaine
 
+![Mastodon — Ancien compte → Redirection → Nouveau compte. Bitsocial — Ancien hôte → Même clé → Nouvel hôte.](/img/diagrams/activitypub.svg)
+
 Un compte du Fediverse appartient au domaine de son serveur. Mastodon peut rediriger les abonnés
 vers un nouveau compte, mais
 [les publications ne suivent pas](https://docs.joinmastodon.org/user/moving/), le déménagement doit

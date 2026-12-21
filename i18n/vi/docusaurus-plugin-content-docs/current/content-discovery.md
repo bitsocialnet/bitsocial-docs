@@ -16,6 +16,8 @@ Bitsocial không đưa một nguồn cấp dữ liệu toàn cầu, chỉ mục 
 
 Mỗi cộng đồng đều có một địa chỉ ổn định được lấy từ khóa công khai của nó. Khi một máy khách đã biết địa chỉ đó, nó sẽ truy vấn các bộ định tuyến HTTP hạng nhẹ để tìm các đồng nghiệp tự công bố là nhà cung cấp địa chỉ đó.
 
+![Ứng dụng → Bộ định tuyến → Địa chỉ nút. Ứng dụng → Lấy theo mã băm → Nút mạng → Dữ liệu bài đăng](/img/diagrams/finding-posts.svg)
+
 Các bộ định tuyến chỉ trả về địa chỉ ngang hàng của nhà cung cấp. Họ không lưu trữ các bài đăng, siêu dữ liệu, danh sách người dùng hoặc thư mục cộng đồng mà con người có thể đọc được. Sau khi ứng dụng khách nhận được địa chỉ ngang hàng, nó sẽ kết nối với các đồng nghiệp đó và tìm nạp siêu dữ liệu cộng đồng mới nhất cùng với các con trỏ nội dung, sau đó tìm nạp dữ liệu bài đăng thực tế bằng hàm băm.
 
 Điều này trả lời câu hỏi về giao thức: "Tôi có thể lấy trạng thái mới nhất cho cộng đồng này ở đâu?"

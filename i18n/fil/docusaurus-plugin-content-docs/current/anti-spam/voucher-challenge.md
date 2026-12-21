@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Kapag sumubok maglathala ang isang may-akda, hinihingan siya ng sistema ng hamon ng voucher code.
 4. Bine-validate ang code -- kung tunay ito at hindi pa nagagamit, tinatanggap ang publikasyon.
 
+![May-akda A → Bagong code → Nagamit na. May-akda B → Parehong code → Tinanggihan](/img/diagrams/voucher-challenge.svg)
+
 Naiuugnay ang bawat voucher code sa isang partikular na may-akda kapag na-redeem na, kaya hindi na ito magagamit muli ng iba.
 
 ## Sanggunian sa Kasalukuyang Pakete

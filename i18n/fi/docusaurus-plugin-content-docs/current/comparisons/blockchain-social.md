@@ -11,6 +11,8 @@ tallentavat. Bitsocial ei käytä lohkoketjua: sosiaalinen media ei tarvitse jok
 globaalia järjestystä, joten Bitsocial jättää pois konsensuksen, gasin ja stakingin. Perustelut ovat
 sivulla [Vertaisverkkoprotokolla](/peer-to-peer-protocol/).
 
+![Lohkoketju · yhteinen historia (A1, B1, B2, A2). Bitsocial · erilliset yhteisöt (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## Mitä niillä on yhteistä
 
 - **Joku maksaa jokaisesta kirjoituksesta.** Lens perii gasia, jonka sovellukset voivat sponsoroida;

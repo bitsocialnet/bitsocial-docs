@@ -13,6 +13,8 @@ Reticulum 取代的是网络层。它为应用提供加密、可路由的端点�
 
 Bitsocial 是一个社交协议。它运行在 IPFS/libp2p 技术栈之上，使用普通的互联网连接（包括直接在浏览器标签页中运行），并定义了社区、发布内容以及每个社区各自的反垃圾挑战。参见[点对点协议](/peer-to-peer-protocol/)和[浏览器点对点网络](/browser-p2p/)。
 
+![应用层 — Bitsocial, 其他应用. 网络层 — IPFS / libp2p, Reticulum.](/img/diagrams/reticulum.svg)
+
 放在 Bitsocial 的技术栈里，Reticulum 大致处于 libp2p 所在的位置，而不是 Bitsocial 协议所在的位置。
 
 ## Reticulum 的工作原理

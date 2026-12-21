@@ -26,6 +26,8 @@ V síti Bitsocial vytvoříte [pár klíčů komunity](/identity-and-ownership/)
 
 ### Kdo může zastavit spam
 
+![Nemoderovaná skupina — A ukáže reklamu, B ji skryje. Bitsocial — Uzel odmítne reklamu, A bez reklamy, B bez reklamy.](/img/diagrams/usenet.svg)
+
 Když jeden server Usenetu odfiltruje reklamu na obchod s rádii, čtenáři na jiném serveru ji mohou stále vidět. V moderované skupině může moderátor reklamu odmítnout, ještě než se začne šířit.
 
 Komunita sítě Bitsocial může pro každou odpověď použít [ověřovací výzvu](/custom-challenges/), například test CAPTCHA pro nové autory. Pokud uzel odpověď odmítne, nikdy se nestane součástí vlákna komunity. [Moderátoři](/local-moderation/) mohou příspěvky odstraňovat i dodatečně.

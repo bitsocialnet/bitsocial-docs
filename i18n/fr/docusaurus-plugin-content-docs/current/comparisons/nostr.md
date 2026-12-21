@@ -52,6 +52,8 @@ données et à la question de savoir qui contrôle l'accès.
 
 ### Qui stocke et sert les publications
 
+![Nostr — Événement signé → Relais → Lecteur. Bitsocial — Post accepté → Pairs sources → Lecteur.](/img/diagrams/nostr.svg)
+
 Dans Nostr, les relais constituent la couche de stockage et de diffusion : un serveur doit maintenir
 chaque publication en ligne. Dans Bitsocial, les routeurs HTTP aident seulement les clients à
 trouver des pairs. Ils ne stockent ni publications, ni profils, ni métadonnées de communauté, ni

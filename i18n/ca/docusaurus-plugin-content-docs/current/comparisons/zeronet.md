@@ -20,6 +20,8 @@ Tant a ZeroTalk com a Bitsocial, els lectors poden ajudar a mantenir una convers
 
 ### Qui accepta una resposta
 
+![ZeroTalk — Autor → Fitxer signat → Els parells verifiquen. Bitsocial — Autor → Resposta signada → El node verifica.](/img/diagrams/zeronet.svg)
+
 El propietari d’un fòrum ZeroTalk fixa les regles per endavant. Un cop l’autor té un certificat d’un emissor acceptat, ni l’emissor ni el propietari del lloc han de signar cada resposta. Els nodes que disposen de les regles del lloc poden acceptar directament el fitxer nou de l’autor. El propietari continua controlant els canvis al lloc mateix, inclosa la tria dels emissors de confiança.
 
 A Bitsocial, l’autor signa la resposta i l’envia al node de la comunitat. Aquest node comprova la publicació, executa la prova de la comunitat i decideix si hi inclou la resposta. Els altres nodes poden difondre el resultat, però distribuir el contingut d’una comunitat no els dona autoritat per acceptar publicacions en nom seu. Vegeu [Protocol entre iguals](/peer-to-peer-protocol/).

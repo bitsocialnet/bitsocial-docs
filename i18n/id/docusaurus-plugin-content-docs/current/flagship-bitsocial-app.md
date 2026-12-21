@@ -58,7 +58,7 @@ Jika model ekonominya berjalan, layanan feed berbasis RPC dapat menambahkan fitu
 
 Fitur tersebut seharusnya menjadi pilihan layanan, bukan persyaratan protokol. RPC bawaan dapat bersaing dengan menawarkan feed yang lebih kaya, tetapi pengguna dan klien pesaing tetap harus dapat memilih alternatif yang lebih sederhana, privat, kronologis, bebas iklan, atau khusus komunitas.
 
-## RPC nonkustodial
+## RPC nonkustodial {#non-custodial-rpc}
 
 Setiap pengguna seharusnya dapat berpartisipasi sebagai node peer-to-peer penuh melalui RPC tanpa memberikan kepemilikan identitas atau profil mereka kepada penyedia RPC.
 

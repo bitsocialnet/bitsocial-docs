@@ -20,6 +20,8 @@ SpamBlocker hodnotí riziko spamu u příspěvků, odpovědí a hlasů dřív, n
 3. Mezi těmito prahy se znovu použije zapamatované přihlášení autora, pokud stačí. Jinak autor dostane ověřovací stránku: CAPTCHA, pokud k průchodu může stačit samotná CAPTCHA, jinak přihlášení. Přes VPN, proxy nebo připojení z datacentra, které komunita omezuje, potřebuje autor přihlášení při jakémkoli skóre pod prahem automatického odmítnutí, pokud neplatí některá výjimka uvedená v části Zásady pro připojení.
 4. Komunita pak výsledek ověří u služby a uplatní vlastní pravidla pro zemi, riziko IP a typ připojení.
 
+![Příklad stupnice rizika — Přijmout → Ověření → Odmítnout. Prahové hodnoty určují komunity. Pravidla připojení mohou vyžadovat přihlášení i při nízkém riziku.](/img/diagrams/spamblocker.svg)
+
 Před nahráním přiloženého souboru může klient spustit stejnou kontrolu jako předběžnou kontrolu, čímž většině autorů, kteří by byli odmítnuti, ušetří nahrávání. Při zveřejnění se publikace kontroluje znovu, takže může neprojít, i když předběžná kontrola prošla.
 
 ## Skóre rizika

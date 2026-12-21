@@ -20,6 +20,8 @@ description: Mirage 是运行在自有 Cosmos SDK 区块链上的 Reddit 式论�
 
 ### 谁拥有社区
 
+![Mirage — 同一名称 (A 团队视图, B 团队视图). Bitsocial — 独立密钥 (社区 A, 社区 B).](/img/diagrams/mirage.svg)
+
 在 Seedit 中，社区的创建者持有其密钥对，自己运行或委托他人运行其节点，并负责审核。在 Mirage 中，没有人拥有社区：相互竞争的策展团队为同一个名称提供各自的审核视图，默认视图则是付费订阅者选择人数最多的那个团队。
 
 ### 垃圾信息控制

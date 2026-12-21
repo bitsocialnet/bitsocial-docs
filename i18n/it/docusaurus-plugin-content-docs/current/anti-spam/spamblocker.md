@@ -20,6 +20,8 @@ SpamBlocker assegna a post, risposte e voti un punteggio di rischio spam prima c
 3. Nella fascia intermedia, se basta, viene riutilizzato l'accesso memorizzato dell'autore. Altrimenti l'autore riceve una pagina di verifica: un CAPTCHA quando un CAPTCHA da solo può bastare a passare, oppure un accesso. Tramite una connessione VPN, proxy o datacenter che la comunità limita, l'autore deve effettuare l'accesso con qualsiasi punteggio inferiore alla soglia di rifiuto automatico, a meno che non si applichi un'esenzione prevista nella sezione Criteri per le connessioni.
 4. La comunità verifica poi il risultato con il servizio e applica le proprie regole su paese, rischio dell'IP e tipo di connessione.
 
+![Esempio di scala del rischio — Accetta → Verifica → Rifiuta. Le comunità fissano le soglie. Le regole di connessione possono richiedere l’accesso anche a basso rischio.](/img/diagrams/spamblocker.svg)
+
 Prima di caricare un file allegato, un client può eseguire lo stesso controllo come controllo preliminare, che risparmia il caricamento alla maggior parte degli autori che verrebbero respinti. La pubblicazione viene verificata di nuovo quando viene pubblicata, quindi può comunque essere respinta anche dopo un controllo preliminare superato.
 
 ## Punteggio di rischio

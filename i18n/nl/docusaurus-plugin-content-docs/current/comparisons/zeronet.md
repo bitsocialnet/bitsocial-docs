@@ -20,6 +20,8 @@ Zowel bij ZeroTalk als bij Bitsocial kunnen lezers helpen een discussie online t
 
 ### Wie accepteert een reactie?
 
+![ZeroTalk — Auteur → Getekend bestand → Peers toetsen. Bitsocial — Auteur → Getekende reactie → Node toetst.](/img/diagrams/zeronet.svg)
+
 De eigenaar van een ZeroTalk-forum stelt vooraf de regels vast. Zodra een auteur een certificaat van een erkende uitgever heeft, hoeft de uitgever noch de eigenaar van de site elke reactie te ondertekenen. Peers die over de regels van de site beschikken, kunnen het nieuwe bestand van de auteur direct accepteren. De eigenaar houdt zeggenschap over wijzigingen aan de site zelf, waaronder de keuze van vertrouwde uitgevers.
 
 Bij Bitsocial ondertekent de auteur de reactie en stuurt die naar het knooppunt van de community. Dat controleert de publicatie, voert de door de community gekozen test uit en beslist of de reactie wordt opgenomen. Andere peers kunnen het resultaat verspreiden, maar het verspreiden van inhoud geeft ze geen bevoegdheid om namens de community berichten te accepteren. Zie [Peer-to-peerprotocol](/peer-to-peer-protocol/).

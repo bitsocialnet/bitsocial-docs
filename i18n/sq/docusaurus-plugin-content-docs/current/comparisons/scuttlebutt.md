@@ -41,6 +41,8 @@ kundërta për atë që ruan secili homolog dhe për vendin ku ndalet spami.
 
 ### Çfarë ruan një homolog
 
+![Scuttlebutt — Autor → Gjithë prurja → Kopje lokale. Bitsocial — Komunitet → Gjendja e fundit → Aplikacioni yt.](/img/diagrams/scuttlebutt.svg)
+
 Një homolog SSB mban një kopje të plotë të çdo feed-i brenda shtrirjes së vet të replikimit, që nga
 mesazhi i parë i çdo feed-i, dhe ua shërben këto feed-e të tjerëve. Kjo i lejon SSB të funksionojë
 jashtë linje, por hapësira e ruajtjes rritet me çdo mesazh brenda shtrirjes, dhe një instalim i ri

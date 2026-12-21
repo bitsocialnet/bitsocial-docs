@@ -7,6 +7,8 @@ description: "Freenet とそのチャットアプリ River を Bitsocial と比�
 
 [Freenet](https://freenet.org/) はアプリを実行するピアツーピアネットワークです。グループチャットアプリ [River](https://github.com/freenet/river) の各ルームには所有者、メンバー、規則があります。Freenet のピアがルームを保存して新着メッセージを検証するため、作成者がオフラインでも会話を続けられます。Bitsocial でも多くのピアがコミュニティの投稿を配信できますが、新しい投稿を受け入れられるのはコミュニティ自身のノードだけです。
 
+![River・所有者がオフライン — メッセージ → ピアが確認 → ルーム. Bitsocial — 返信 → ノード停止中 → 返信は保留.](/img/diagrams/freenet.svg)
+
 Freenet という名前を使ったプロジェクトは二つあります。ここでは、もともと Locutus と呼ばれ、2023 年に Freenet に改名したネットワークを扱います。以前の匿名公開ネットワークは [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html) として続いています。
 
 ## Freenet の仕組み

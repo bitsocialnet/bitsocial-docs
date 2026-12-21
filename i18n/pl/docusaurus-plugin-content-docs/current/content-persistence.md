@@ -28,7 +28,7 @@ nie powodując niepowodzenia kontroli.
 
 Drugie pytanie dotyczy tego, kto przechowuje kopię, i tylko ta część nie jest gwarantowana.
 
-## Kto utrzymuje posty online
+## Kto utrzymuje posty online {#who-keeps-posts-online}
 
 - **Węzeł społeczności.** Węzeł właściciela przyjmuje posty i przechowuje je w swojej bazie danych tak
   długo, jak przechowuje je społeczność. To jedyna kopia, która zawsze istnieje, gdy społeczność działa.
@@ -47,6 +47,8 @@ Drugie pytanie dotyczy tego, kto przechowuje kopię, i tylko ta część nie jes
 
 Społeczność, której węzeł przechodzi w tryb offline, nie zostaje usunięta ani zbanowana. Staje się
 **dostępna tylko do odczytu i możliwa do wznowienia**:
+
+![Węzeł offline → Publikacja wstrzymana. Węzeł źródłowy → Kopie nadal dostępne](/img/diagrams/offline.svg)
 
 - **Tylko do odczytu.** Peery, które seedują społeczność, nadal udostępniają jej najnowszy stan, więc
   wciąż można ją czytać. Nikt nie może w niej publikować, bo posty przyjmuje wyłącznie węzeł

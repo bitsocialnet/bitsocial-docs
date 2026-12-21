@@ -20,6 +20,8 @@ SpamBlocker bewertet Beiträge, Antworten und Votes auf ihr Spam-Risiko, bevor e
 3. Dazwischen wird die gespeicherte Anmeldung des Autors wiederverwendet, wenn sie ausreicht. Andernfalls erhält der Autor eine Verifizierungsseite: ein CAPTCHA, wenn ein CAPTCHA allein zum Bestehen reichen kann, sonst eine Anmeldung. Über eine VPN-, Proxy- oder Rechenzentrumsverbindung, die die Community einschränkt, braucht der Autor bei jeder Risikobewertung unterhalb der Schwelle für automatische Ablehnung eine Anmeldung, sofern keine Ausnahme unter Verbindungsrichtlinien greift.
 4. Anschließend prüft die Community das Ergebnis beim Dienst und wendet ihre eigenen Regeln für Land, IP-Risiko und Verbindungstyp an.
 
+![Beispiel einer Risikoskala — Zulassen → Prüfung → Ablehnen. Communitys legen Schwellenwerte fest. Verbindungsregeln können auch bei geringem Risiko eine Anmeldung verlangen.](/img/diagrams/spamblocker.svg)
+
 Vor dem Hochladen einer angehängten Datei kann ein Client dieselbe Prüfung als Vorabprüfung ausführen, was den meisten Autoren, die abgelehnt würden, das Hochladen erspart. Beim Veröffentlichen wird die Veröffentlichung erneut geprüft, sodass sie auch nach einer bestandenen Vorabprüfung noch abgelehnt werden kann.
 
 ## Risikobewertung

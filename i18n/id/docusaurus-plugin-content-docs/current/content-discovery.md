@@ -16,6 +16,8 @@ Hal ini menjaga protokol tetap kecil dan memberikan ruang bagi banyak pengalaman
 
 Setiap komunitas memiliki alamat stabil yang berasal dari kunci publiknya. Ketika klien sudah mengetahui alamat tersebut, klien akan menanyakan router HTTP ringan untuk menemukan rekan yang mengumumkan dirinya sebagai penyedia alamat tersebut.
 
+![Aplikasi Anda → Router → Alamat peer. Aplikasi Anda → Ambil via hash → Peer → Data kiriman](/img/diagrams/finding-posts.svg)
+
 Router hanya mengembalikan alamat rekan penyedia. Mereka tidak menyimpan postingan, metadata, daftar pengguna, atau direktori komunitas yang dapat dibaca manusia. Setelah klien menerima alamat rekan, klien terhubung ke rekan tersebut dan mengambil metadata komunitas terbaru ditambah penunjuk konten, lalu mengambil data postingan aktual dengan hash.
 
 Ini menjawab pertanyaan protokol: "Di mana saya dapat mengambil status terbaru untuk komunitas ini?"

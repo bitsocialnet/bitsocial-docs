@@ -74,6 +74,8 @@ mukaan: verkko- ja työpöytäsovellusten
 
 ### Yksityiset ryhmät ja julkiset yhteisöt
 
+![Quorum — Liity Spaceen → Hae avaimet → Lue chat. Bitsocial — Avaa osoite → Hae julkaisut → Lue julkaisut.](/img/diagrams/quorum.svg)
+
 Quorumin Space on jäsenten ryhmä: vain sen avaimia hallussaan pitävät voivat lukea sitä, ja
 liittyminen vaatii kutsulinkin. Julkisella linkillä kuka tahansa pääsee sisään, mutta vain
 liittymällä. Bitsocial-yhteisöllä ei ole jäsenyyttä. Kuka tahansa voi lukea sitä millä tahansa

@@ -28,6 +28,8 @@ ranks first, so a better community can take over the name without anyone's permi
 
 A directory code is only a discovery route. Everything durable points at an exact community:
 
+![When B replaces A at /s/funny, existing subscribers stay with A by default.](/img/diagrams/directory-switch.svg)
+
 - Subscribing from `/s/funny` subscribes to the current winner's exact address. The directory code
   itself is never stored as a subscription.
 - Post links always use the community's exact address, so an old link cannot start pointing to a

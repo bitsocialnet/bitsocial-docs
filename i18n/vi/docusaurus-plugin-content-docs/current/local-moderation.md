@@ -19,6 +19,8 @@ Chủ sở hữu cộng đồng vẫn đặt ra các quy tắc cho không gian r
 
 Nếu một ứng dụng lọc bạn thì ứng dụng khác vẫn có thể chọn hiển thị cho bạn. Nếu một cộng đồng từ chối bạn, cộng đồng khác có thể chấp nhận bạn hoặc bạn có thể tạo cộng đồng của riêng mình.
 
+![Một bài đã đăng — Ứng dụng A → Bài bị lọc, Ứng dụng B → Bài hiển thị](/img/diagrams/local-moderation.svg)
+
 ## Những gì Bitsocial tránh
 
 Bitsocial tránh điểm nghẽn nền tảng quen thuộc nơi một công ty kiểm soát:

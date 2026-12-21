@@ -53,6 +53,8 @@ server och hur spam hålls ute.
 
 ### Vem som måste driva en server
 
+![Urbit — Tlon-app → Ditt skepp → Gruppvärd. Bitsocial — Webbläsare → Nod i fliken → Grupp.](/img/diagrams/urbit.svg)
+
 På Urbit är varje deltagare en server. Tlons appar är gränssnitt mot användarens eget skepp, och
 även läsningen av en grupp går via det. Den som inte själv driver ett skepp hyr ett, vilket för
 tillbaka en hostingleverantör in i bilden: Tlon har nycklarna till de användare vars skepp Tlon

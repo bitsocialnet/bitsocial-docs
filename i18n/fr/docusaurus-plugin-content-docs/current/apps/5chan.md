@@ -17,6 +17,16 @@ sidebar_position: 1
 | Bureau     | Disponible pour Mac, Windows et Linux                                             |
 | Mobile     | Disponible pour Android                                                           |
 
+## Captures d’écran
+
+**Catalogue** — Parcourez les miniatures du tableau Animaux et nature. Chaque image ouvre un fil.
+
+[![Miniatures du tableau des animaux de 5chan](/img/apps/5chan-catalog.png)](pathname:///img/apps/5chan-catalog.png)
+
+**Fil** — Suivez le message initial et les réponses dans une discussion sur la photographie.
+
+[![Discussion sur la photographie sur 5chan](/img/apps/5chan-thread.png)](pathname:///img/apps/5chan-thread.png)
+
 ## Comment fonctionnent les boards
 
 5chan organise le contenu en boards selon une disposition de répertoires classique (par exemple `/b/`, `/g/`). Contrairement aux imageboards traditionnels, où un administrateur central contrôle chaque board, 5chan permet à n'importe quel utilisateur de créer et de posséder pleinement son propre board. Lorsque plusieurs boards visent le même emplacement de répertoire, ils se disputent cette position ; voir [Répertoires](/directories/).

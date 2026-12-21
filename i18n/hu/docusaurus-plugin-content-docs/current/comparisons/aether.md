@@ -20,6 +20,8 @@ A moderátor döntése mást jelent a két rendszerben. Az Aetherben két embern
 
 ### Mi történik, ha egy moderátor eltávolít egy választ?
 
+![Aether — Az olvasó dönt (A látja a választ, B elrejti). Bitsocial — Törlés jóváhagyva (A látja a törlést, B látja a törlést).](/img/diagrams/aether.svg)
+
 Tegyük fel, hogy egy moderátor eltávolít egy témába nem vágó választ. Az Aether az intézkedést a beszélgetéssel együtt terjeszti. Aki megbízik a moderátorban, annál a válasz rejtve marad. Aki kikapcsolta a moderátort, továbbra is láthatja a választ a saját másolatában. Mindketten ugyanazon a fórumon maradhatnak.
 
 A Bitsocialban a közösség csomópontja a tulajdonos által kiosztott szerepkörök alapján ellenőrzi a moderátor aláírt kérését. Ha elfogadja az eltávolítást, a közösség mindenki számára közzéteszi a változást. Aki elmentette az eredeti választ, annak még lehet egy másolata. Emellett minden alkalmazás szűrheti a megjelenített tartalmat. Lásd a [helyi moderálást](/local-moderation/).

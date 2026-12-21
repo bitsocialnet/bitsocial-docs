@@ -55,6 +55,8 @@ Ha la propria coppia di chiavi. La chiave pubblica fornisce alla comunità un in
 
 Ciò significa che una comunità può sopravvivere a un'interfaccia. Un'app può mostrarlo come una bacheca. Un'altra app può mostrarlo come forum. Una futura app potrà mostrarlo in un feed basato sul profilo. L'app può cambiare, ma l'indirizzo della community punta ancora alla stessa community di proprietà.
 
+![Un indirizzo per la comunità — Vista bacheca, Vista forum](/img/diagrams/shared-community.svg)
+
 ## Come funziona la lettura
 
 Quando un utente apre una comunità Bitsocial, l'app non richiede la pagina a un database centrale.

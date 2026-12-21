@@ -10,6 +10,8 @@ Lens, DeSo, Steem은 모두 소셜 활동을 블록체인에 올립니다. 계�
 미디어에는 모든 게시물의 전역 순서가 필요하지 않으므로, Bitsocial은 합의, 가스, 스테이킹을
 건너뜁니다. 그 이유는 [P2P 프로토콜](/peer-to-peer-protocol/)을 참고하세요.
 
+![블록체인 · 하나의 공유 기록 (A1, B1, B2, A2). Bitsocial · 독립된 커뮤니티 (A1, A2 / B1, B2).](/img/diagrams/blockchain-social.svg)
+
 ## 공통점
 
 - **쓰기마다 누군가가 비용을 낸다.** Lens는 가스를 부과하고 앱이 이를 대신 내줄 수 있습니다. DeSo는

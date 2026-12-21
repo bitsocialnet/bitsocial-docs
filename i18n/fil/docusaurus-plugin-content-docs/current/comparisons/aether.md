@@ -20,6 +20,8 @@ Magkaiba ang epekto ng pasya ng moderator sa dalawang sistema. Sa Aether, puwede
 
 ### Ano ang nangyayari kapag nag-alis ng tugon ang moderator?
 
+![Aether — Pili ng mambabasa (Kita ni A ang sagot, Tinago ni B ang sagot). Bitsocial — Aprubado ang pag-alis (Kita ni A na inalis, Kita ni B na inalis).](/img/diagrams/aether.svg)
+
 Ipagpalagay na nag-alis ang moderator ng tugong wala sa paksa. Ipinapasa ng Aether ang aksiyon kasama ng talakayan. Nakatago ang tugon para sa mambabasang nagtitiwala sa moderator na iyon. Makikita pa rin ito sa kopya ng mambabasang nag-disable sa moderator. Puwedeng manatili sa iisang board ang dalawa.
 
 Sa Bitsocial, sinusuri ng node ng komunidad ang nilagdaang hiling ng moderator batay sa mga tungkuling itinalaga ng may-ari. Kapag tinanggap ang pag-alis, inilalathala ng komunidad ang pagbabago para sa lahat. Maaaring may kopya pa rin ang nagtabi ng orihinal na tugon. Puwede ring salain ng bawat app ang ipinapakita nito. Tingnan ang [Lokal na moderasyon](/local-moderation/).

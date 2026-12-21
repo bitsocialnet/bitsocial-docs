@@ -143,6 +143,48 @@ const appCards = [
       "Apps card description for Seedit.",
     ),
   },
+  {
+    to: "/apps/bitbones/",
+    eyebrow: tr(
+      "docs.home.apps.card.bitbones.eyebrow",
+      "Developer client",
+      "Eyebrow for the bitbones card on the docs home page.",
+    ),
+    title: "bitbones",
+    body: tr(
+      "docs.home.apps.card.bitbones.body",
+      "Inspect a post alongside its raw data and see which communities supply the feed.",
+      "Body for the bitbones card on the docs home page.",
+    ),
+  },
+  {
+    to: "/apps/modelswarm/",
+    eyebrow: tr(
+      "docs.home.apps.card.modelswarm.eyebrow",
+      "Experimental",
+      "Eyebrow for the ModelSwarm card on the docs home page.",
+    ),
+    title: "ModelSwarm",
+    body: tr(
+      "docs.home.apps.card.modelswarm.body",
+      "Find open-weight models and compare runs of the same file on different hardware.",
+      "Body for the ModelSwarm card on the docs home page.",
+    ),
+  },
+  {
+    to: "/apps/wetube/",
+    eyebrow: tr(
+      "docs.home.apps.card.wetube.eyebrow",
+      "Early preview",
+      "Eyebrow for the WeTube card on the docs home page.",
+    ),
+    title: "WeTube",
+    body: tr(
+      "docs.home.apps.card.wetube.body",
+      "Watch videos from creator-owned channels and switch sources when a host goes offline.",
+      "Body for the WeTube card on the docs home page.",
+    ),
+  },
 ] as const;
 
 const developerToolCards = [
@@ -304,6 +346,62 @@ const infrastructureCards = [
       "docs.home.infrastructure.card.telegram.body",
       "Feed bots that monitor Bitsocial communities and forward new posts to Telegram channels.",
       "Infrastructure card description for Telegram Bots.",
+    ),
+  },
+  {
+    to: "/infrastructure/bitsocial-seeder/",
+    eyebrow: tr(
+      "docs.home.infrastructure.card.bitsocial-seeder.eyebrow",
+      "Availability",
+      "Eyebrow for the Bitsocial Seeder card on the docs home page.",
+    ),
+    title: "Bitsocial Seeder",
+    body: tr(
+      "docs.home.infrastructure.card.bitsocial-seeder.body",
+      "Keep community pages reachable when few desktop readers are online.",
+      "Body for the Bitsocial Seeder card on the docs home page.",
+    ),
+  },
+  {
+    to: "/infrastructure/bitsocial-indexer/",
+    eyebrow: tr(
+      "docs.home.infrastructure.card.bitsocial-indexer.eyebrow",
+      "Search",
+      "Eyebrow for the Bitsocial Indexer card on the docs home page.",
+    ),
+    title: "Bitsocial Indexer",
+    body: tr(
+      "docs.home.infrastructure.card.bitsocial-indexer.body",
+      "Build a searchable archive of the communities you choose.",
+      "Body for the Bitsocial Indexer card on the docs home page.",
+    ),
+  },
+  {
+    to: "/infrastructure/5archive/",
+    eyebrow: tr(
+      "docs.home.infrastructure.card.5archive.eyebrow",
+      "Board archive",
+      "Eyebrow for the 5archive card on the docs home page.",
+    ),
+    title: "5archive",
+    body: tr(
+      "docs.home.infrastructure.card.5archive.body",
+      "Search archived 5chan threads and replies by board or keyword.",
+      "Body for the 5archive card on the docs home page.",
+    ),
+  },
+  {
+    to: "/infrastructure/seedit-archive/",
+    eyebrow: tr(
+      "docs.home.infrastructure.card.seedit-archive.eyebrow",
+      "Community archive",
+      "Eyebrow for the Seedit Archive card on the docs home page.",
+    ),
+    title: "Seedit Archive",
+    body: tr(
+      "docs.home.infrastructure.card.seedit-archive.body",
+      "Search public Seedit posts and comments, including discussions that have left the active feed.",
+      "Body for the Seedit Archive card on the docs home page.",
     ),
   },
 ] as const;

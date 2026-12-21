@@ -26,6 +26,8 @@ Su Bitsocial crei una [coppia di chiavi per la comunità](/identity-and-ownershi
 
 ### Chi può bloccare lo spam
 
+![Gruppo non moderato — A mostra l’annuncio, B lo nasconde. Bitsocial — Nodo rifiuta l’annuncio, A senza annunci, B senza annunci.](/img/diagrams/usenet.svg)
+
 Se un server Usenet filtra la pubblicità di un negozio di radio, i lettori di un altro server potrebbero ancora vederla. In un gruppo moderato, il moderatore può respingere l’annuncio prima che inizi a circolare.
 
 Una comunità Bitsocial può eseguire una [verifica](/custom-challenges/) su ogni risposta, ad esempio un captcha per chi pubblica per la prima volta. Se il nodo rifiuta la risposta, questa non entra mai a far parte della discussione della comunità. I [moderatori](/local-moderation/) possono anche rimuovere i post in un secondo momento.

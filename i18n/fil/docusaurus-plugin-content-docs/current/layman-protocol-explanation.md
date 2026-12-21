@@ -55,6 +55,8 @@ Mayroon itong sariling keypair. Ang pampublikong susi ay nagbibigay sa komunidad
 
 Nangangahulugan iyon na ang isang komunidad ay maaaring lumampas sa isang interface. Maaaring ipakita ito ng isang app bilang isang board. Maaaring ipakita ito ng isa pang app bilang isang forum. Maipapakita ito ng isang app sa hinaharap sa isang feed na nakabatay sa profile. Maaaring magbago ang app, ngunit ang address ng komunidad ay tumuturo pa rin sa parehong komunidad na pagmamay-ari.
 
+![Iisang address ng komunidad — Anyo ng board, Anyo ng forum](/img/diagrams/shared-community.svg)
+
 ## Paano gumagana ang pagbabasa
 
 Kapag ang isang user ay nagbukas ng isang Bitsocial na komunidad, ang app ay hindi humihingi ng isang sentral na database para sa pahina.

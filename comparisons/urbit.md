@@ -51,6 +51,8 @@ out.
 
 ### Who has to run a server
 
+![A Tlon reader connects through a personal ship. A Bitsocial reader can run a peer inside the browser.](/img/diagrams/urbit.svg)
+
 On Urbit, every participant is a server. Tlon's apps are front ends for the user's own ship, and
 even reading a group goes through it. People who do not run a ship themselves rent one, which brings
 a hosting provider back into the picture: Tlon holds hosted users' keys and keeps limited access for

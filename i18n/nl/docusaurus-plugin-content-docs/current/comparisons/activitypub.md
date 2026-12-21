@@ -37,6 +37,8 @@ Bitsocial-apps zoals [Seedit](/apps/seedit/).
 
 ### Identiteit hoort bij een domein
 
+![Mastodon — Oud account → Doorsturen → Nieuw account. Bitsocial — Oude host → Zelfde sleutel → Nieuwe host.](/img/diagrams/activitypub.svg)
+
 Een Fediverse-account hoort bij het domein van zijn server. Mastodon kan volgers doorsturen naar een
 nieuw account, maar [posts verhuizen niet mee](https://docs.joinmastodon.org/user/moving/), de
 verhuizing moet vanaf de oude server beginnen, en er geldt een wachttijd van 30 dagen. Bij Bitsocial

@@ -26,6 +26,8 @@ Bei Bitsocial erzeugst du ein [Schlüsselpaar für die Community](/identity-and-
 
 ### Wer kann Spam stoppen?
 
+![Unmoderierte Gruppe — A zeigt Werbung, B filtert Werbung. Bitsocial — Knoten sperrt Werbung, A ohne Werbung, B ohne Werbung.](/img/diagrams/usenet.svg)
+
 Filtert ein Usenet-Server eine Anzeige für ein Radiogeschäft heraus, sehen Leser auf einem anderen Server sie möglicherweise trotzdem. In einer moderierten Gruppe kann der Moderator die Anzeige ablehnen, bevor sie in Umlauf kommt.
 
 Eine Bitsocial-Community kann jede Antwort einem [Prüfverfahren](/custom-challenges/) unterziehen und etwa beim ersten Beitrag eines Autors ein Captcha verlangen. Lehnt der Knoten die Antwort ab, gelangt sie gar nicht erst in den Thread der Community. [Moderatoren](/local-moderation/) können Beiträge auch nachträglich entfernen.

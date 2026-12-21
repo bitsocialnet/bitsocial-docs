@@ -58,7 +58,7 @@ Jeśli ekonomia się sprawdzi, usługi kanałów wspieranych przez RPC mogłyby 
 
 Funkcje te powinny dotyczyć wyboru usług, a nie wymagań protokołu. Domyślny serwer RPC może konkurować, oferując bogatszy kanał, ale użytkownicy i konkurujący klienci powinni nadal mieć możliwość wyboru prostszych, prywatnych, chronologicznych, pozbawionych reklam lub dostosowanych do społeczności alternatyw.
 
-## RPC bez przejmowania kontroli
+## RPC bez przejmowania kontroli {#non-custodial-rpc}
 
 Każdy użytkownik powinien mieć możliwość uczestniczenia jako pełny węzeł peer-to-peer za pośrednictwem RPC bez przekazywania dostawcy RPC własności swojej tożsamości lub profilu.
 

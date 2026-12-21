@@ -35,6 +35,8 @@ nodes was a manual step, according to its
 
 ### Who filters spam
 
+![In Lapis, posts spread before viewers filter them. Bitsocial communities check posts before distributing them.](/img/diagrams/lapis.svg)
+
 Lapis filters at the viewer. Content propagates, then each viewer's trust graph and the payment
 rules of the app they use decide what surfaces. Bitsocial filters at the community: a post has to
 pass the community's challenge before the community node accepts it, so rejected spam never becomes

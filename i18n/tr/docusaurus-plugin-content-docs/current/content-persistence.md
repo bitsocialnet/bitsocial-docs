@@ -28,7 +28,7 @@ ya da başkası adına sahte gönderi oluşturamaz.
 
 İkinci soru ise kimin bir kopya tuttuğuyla ilgilidir ve garanti edilmeyen tek kısım budur.
 
-## Gönderileri kim çevrimiçi tutar
+## Gönderileri kim çevrimiçi tutar {#who-keeps-posts-online}
 
 - **Topluluğun düğümü.** İşletmecinin düğümü gönderileri kabul eder ve topluluk sakladığı sürece kendi
   veritabanında tutar. Topluluk çalıştığı müddetçe her zaman var olan tek kopya budur. Bkz.
@@ -48,6 +48,8 @@ ya da başkası adına sahte gönderi oluşturamaz.
 
 Düğümü çevrimdışı olan bir topluluk silinmez, yasaklanmış da olmaz. **Salt okunur ve yeniden
 canlandırılabilir** hale gelir:
+
+![Düğüm kapalı → Yeni gönderiler durdu. Paylaşan eş → Kopyalar okunabilir](/img/diagrams/offline.svg)
 
 - **Salt okunur.** Topluluğu tohumlayan eşler en son durumunu sunmayı sürdürür, dolayısıyla insanlar
   onu okumaya devam edebilir. Kimse topluluğa gönderi yayımlayamaz, çünkü gönderileri yalnızca

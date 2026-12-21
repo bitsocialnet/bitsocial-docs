@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="254" viewBox="0 0 440 195">
+  <title>The community node and browser connect to a public seeder.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="193" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <path d="M105 124Q105 62 179 62m-8-7 8 7-8 7M335 124Q335 62 261 62m8-7-8 7 8 7" class="link"/>
+    <text x="220" y="28" class="accent">Public seeder</text>
+    <g class="link" fill="var(--tint)">
+      <rect x="190" y="43" width="60" height="17" rx="4"/>
+      <rect x="190" y="65" width="60" height="17" rx="4"/>
+      <path d="M199 52h1m10 0h30m-41 22h1m10 0h30" stroke-width="3"/>
+    </g>
+    <rect x="78" y="118" width="54" height="37" rx="6" fill="var(--face)"/>
+    <path d="M78 130h54M85 124h.1m5 0h.1m5 0h.1M86 139h37m-37 8h23"/>
+    <text x="105" y="180">Browser</text>
+    <path d="M307 129l28-22 28 22m-50-4v30h44v-30" fill="var(--face)"/>
+    <circle cx="328" cy="137" r="6" class="link"/>
+    <path d="M334 137h13v5m-6-5v4" class="link"/>
+    <text x="335" y="180">Owner’s node</text>
+    <path d="M144 137h60m32 0h60" stroke-dasharray="4 5"/>
+    <path d="M213 130l14 14m0-14-14 14" stroke="var(--ink)" stroke-width="3"/>
+  </g>
+</svg>

@@ -37,6 +37,8 @@ den Seitenaufbau verlangsamen, während WebSockets einen direkten und zuverläss
 Wer gezielt WebRTC oder WebTransport nutzen möchte, kann den Gater über
 `libp2pJsClientsOptions[].libp2pOptions.connectionGater` überschreiben.
 
+![Browser-Tab → Helia-Peer → Sicherer WebSocket → WSS-Peer](/img/diagrams/browser-p2p.svg)
+
 Die praktische Folge ist, dass ein Browser-Peer sich mit Knoten verbindet, die einen WSS-Endpunkt
 bereitstellen; diese Knoten brauchen also eine Domain und ein CA-signiertes Zertifikat. Peers hinter
 gewöhnlichen Privatanschlüssen ohne beides werden indirekt erreicht, statt aus dem Tab heraus direkt

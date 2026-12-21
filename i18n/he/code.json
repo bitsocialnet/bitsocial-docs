@@ -677,5 +677,61 @@
   "docs.home.contributor.body.suffix": {
     "message": "נשמרים ומתפרסמים כאן לשקיפות. הם פונים בעיקר לתורמים, אבל הם חיים כעת בתוך ממשק המשתמש של המסמכים כמו הדפים הפונה לציבור.",
     "description": "Suffix text for the contributor reference section description."
+  },
+  "docs.home.apps.card.bitbones.eyebrow": {
+    "message": "לקוח למפתחים",
+    "description": "Eyebrow for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.bitbones.body": {
+    "message": "בדקו פוסט לצד נתוני המקור שלו וראו אילו קהילות מזינות את הפיד.",
+    "description": "Body for the bitbones card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.eyebrow": {
+    "message": "ניסיוני",
+    "description": "Eyebrow for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.modelswarm.body": {
+    "message": "מצאו מודלים עם משקלים פתוחים והשוו הרצות של אותו קובץ בחומרה שונה.",
+    "description": "Body for the ModelSwarm card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.eyebrow": {
+    "message": "תצוגה מוקדמת",
+    "description": "Eyebrow for the WeTube card on the docs home page."
+  },
+  "docs.home.apps.card.wetube.body": {
+    "message": "צפו בסרטונים מערוצים בבעלות היוצרים והחליפו מקור כשהמארח מתנתק.",
+    "description": "Body for the WeTube card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.eyebrow": {
+    "message": "זמינות",
+    "description": "Eyebrow for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-seeder.body": {
+    "message": "השאירו את דפי הקהילה נגישים גם כשמעט קוראים מחוברים ממחשב שולחני.",
+    "description": "Body for the Bitsocial Seeder card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.eyebrow": {
+    "message": "חיפוש",
+    "description": "Eyebrow for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.bitsocial-indexer.body": {
+    "message": "בנו ארכיון שניתן לחפש בו עבור קהילות לבחירתכם.",
+    "description": "Body for the Bitsocial Indexer card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.eyebrow": {
+    "message": "ארכיון לוחות",
+    "description": "Eyebrow for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.5archive.body": {
+    "message": "חפשו שרשורים ותגובות של 5chan בארכיון לפי לוח או מילת מפתח.",
+    "description": "Body for the 5archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.eyebrow": {
+    "message": "ארכיון קהילות",
+    "description": "Eyebrow for the Seedit Archive card on the docs home page."
+  },
+  "docs.home.infrastructure.card.seedit-archive.body": {
+    "message": "חפשו פוסטים ותגובות ציבוריים ב־Seedit, כולל דיונים שכבר יצאו מהפיד הפעיל.",
+    "description": "Body for the Seedit Archive card on the docs home page."
   }
 }

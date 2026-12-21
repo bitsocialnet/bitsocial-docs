@@ -26,6 +26,8 @@ I Bitsocial opretter du et [nøglepar til fællesskabet](/identity-and-ownership
 
 ### Hvem kan stoppe spam?
 
+![Umodereret gruppe — A viser reklamen, B skjuler reklamen. Bitsocial — Node afviser reklame, Ingen reklame til A, Ingen reklame til B.](/img/diagrams/usenet.svg)
+
 Hvis en Usenet-server filtrerer en annonce for en radioforretning fra, kan læsere på en anden server stadig se den. I en modereret gruppe kan moderatoren afvise annoncen, før den bliver spredt.
 
 Et Bitsocial-fællesskab kan køre en [kontrol](/custom-challenges/) på hvert svar, for eksempel en captcha for dem, der skriver for første gang. Hvis noden afviser svaret, bliver det aldrig en del af fællesskabets tråd. [Moderatorer](/local-moderation/) kan også fjerne indlæg senere.

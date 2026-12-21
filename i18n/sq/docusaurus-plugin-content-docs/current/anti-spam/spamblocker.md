@@ -20,6 +20,8 @@ SpamBlocker u vë pikë rreziku spami postimeve, përgjigjeve dhe votave përpar
 3. Ndërmjet dy pragjeve, hyrja e mbajtur mend e autorit ripërdoret kur mjafton. Përndryshe autori merr një faqe verifikimi: një CAPTCHA, kur mjafton vetëm një CAPTCHA për të kaluar, ose një hyrje. Përmes një lidhjeje VPN, proxy ose nga qendër të dhënash që komuniteti e kufizon, autorit i duhet një hyrje për çdo pikë nën pragun e refuzimit automatik, përveç nëse zbatohet një përjashtim nga Politikat për lidhjet.
 4. Më pas komuniteti e kontrollon rezultatin te shërbimi dhe zbaton rregullat e veta për shtetin, rrezikun e IP-së dhe llojin e lidhjes.
 
+![Shembull i shkallës së rrezikut — Prano → Verifikim → Refuzo. Komunitetet caktojnë pragjet. Rregullat e lidhjes mund të kërkojnë hyrje edhe kur rreziku është i ulët.](/img/diagrams/spamblocker.svg)
+
 Para ngarkimit të një skedari të bashkëngjitur, klienti mund të ekzekutojë të njëjtin kontroll si parakontroll, gjë që shumicës së autorëve që do të refuzoheshin ua kursen ngarkimin. Publikimi kontrollohet sërish kur publikohet, prandaj mund të dështojë edhe pasi një parakontroll ka kaluar.
 
 ## Pikët e rrezikut

@@ -71,6 +71,8 @@ och [quorum-mobile](https://github.com/QuilibriumNetwork/quorum-mobile), så som
 
 ### Privata grupper och offentliga communityer
 
+![Quorum — Gå med i Space → Hämta nycklar → Läs chatt. Bitsocial — Öppna adress → Hämta inlägg → Läs inlägg.](/img/diagrams/quorum.svg)
+
 En Quorum-Space är en grupp medlemmar: bara de som har dess nycklar kan läsa den, och för att gå med
 krävs en inbjudningslänk. En offentlig länk släpper in vem som helst, men först efter att man har
 gått med. En Bitsocial-community har inget medlemskap. Vem som helst kan läsa den, från vilken app

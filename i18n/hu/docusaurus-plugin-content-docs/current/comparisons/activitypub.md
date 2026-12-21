@@ -38,6 +38,8 @@ Bitsocial-alkalmazásokhoz, mint a [Seedit](/apps/seedit/).
 
 ### Az identitás egy domainhez tartozik
 
+![Mastodon — Régi fiók → Átirányítás → Új fiók. Bitsocial — Régi szerver → Azonos kulcs → Új szerver.](/img/diagrams/activitypub.svg)
+
 Egy Fediverse-fiók a szervere domainjéhez tartozik. A Mastodon átirányíthatja a követőket egy új
 fiókra, de [a bejegyzések nem költöznek](https://docs.joinmastodon.org/user/moving/), a költözést a
 régi szerverről kell indítani, és 30 napos várakozási idő vonatkozik rá. A Bitsocialban a profilok

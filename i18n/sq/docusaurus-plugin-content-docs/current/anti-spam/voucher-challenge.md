@@ -24,6 +24,8 @@ npm install @bitsocial/voucher-challenge
 3. Kur një autor përpiqet të publikojë, sistemi i sfidës i kërkon një kod voucher-i.
 4. Kodi validohet -- nëse është i vërtetë dhe nuk është përdorur më parë, publikimi pranohet.
 
+![Autori A → Kod i ri → Përdorur. Autori B → I njëjti kod → Refuzuar](/img/diagrams/voucher-challenge.svg)
+
 Sapo shlyhet, çdo kod voucher-i lidhet me një autor të caktuar, duke penguar ripërdorimin nga të tjerët.
 
 ## Referenca aktuale e paketës

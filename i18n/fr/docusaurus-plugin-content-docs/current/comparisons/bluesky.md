@@ -42,6 +42,8 @@ comme stockées sur des serveurs hôtes, « par opposition à un modèle peer-to
 
 ### Serveurs ou pairs
 
+![Bluesky — Hôte du compte → Relais → AppView. Bitsocial — Communauté → Pairs → Navigateur.](/img/diagrams/bluesky.svg)
+
 Les données de Bluesky vivent sur des serveurs : un PDS héberge chaque compte, les relais
 transportent le firehose et les AppViews servent ce qu'affichent les clients. Un navigateur est un
 client HTTP de ces services, jamais un pair. Dans Bitsocial, ce sont le nœud de la communauté et les

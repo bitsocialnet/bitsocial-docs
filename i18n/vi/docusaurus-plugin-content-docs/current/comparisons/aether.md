@@ -20,6 +20,8 @@ Quyết định của điều hành viên có tác động khác nhau ở hai h�
 
 ### Điều gì xảy ra khi điều hành viên gỡ câu trả lời?
 
+![Aether — Người đọc chọn (A thấy phản hồi, B ẩn phản hồi). Bitsocial — Duyệt yêu cầu xóa (A thấy đã xóa, B thấy đã xóa).](/img/diagrams/aether.svg)
+
 Giả sử một điều hành viên gỡ câu trả lời vì lạc đề. Aether phân phối thao tác điều hành cùng cuộc thảo luận. Câu trả lời bị ẩn với người đọc tin tưởng điều hành viên đó. Người đã vô hiệu hóa họ vẫn thấy câu trả lời trong bản sao của mình. Cả hai vẫn có thể ở cùng bảng.
 
 Trên Bitsocial, nút cộng đồng đối chiếu yêu cầu có chữ ký của điều hành viên với vai trò do chủ cộng đồng giao. Nếu chấp nhận gỡ, cộng đồng công bố thay đổi cho mọi người. Người đã lưu câu trả lời gốc có thể vẫn giữ bản sao. Từng ứng dụng cũng có thể lọc nội dung hiển thị. Xem [Điều hành cục bộ](/local-moderation/).

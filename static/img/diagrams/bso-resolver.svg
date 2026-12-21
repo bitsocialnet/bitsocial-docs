@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="143" viewBox="0 0 440 110">
+  <title>The resolver looks up the Bitsocial TXT record for a .bso name and returns the corresponding public key.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="108" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <g transform="translate(76 42)" stroke="var(--blue)" fill="var(--tint)"><rect x="-21" y="-16" width="42" height="32" rx="5"/><path d="M-21-6h42M-15-11h.2m5 0h.2M-13 1h26m-26 7H2"/></g>
+    <text x="76" y="83">.bso name</text>
+    <g transform="translate(220 42)" stroke="var(--blue)" fill="var(--tint)"><path d="M-20 7v-24H6M-14 12v-23h26"/><rect x="-8" y="-5" width="26" height="22" rx="3"/><path d="M-2 2h14M-2 9h8"/></g>
+    <text x="220" y="83">TXT record</text>
+    <g transform="translate(364 42)" stroke="var(--blue)" fill="var(--tint)"><circle cx="-10" r="9"/><path d="M0 0h20v7m-7-7v5"/></g>
+    <text x="364" y="83">Public key</text>
+    <path class="link" transform="translate(0 42)" d="M110 0h75m-7-7 7 7-7 7M254 0h75m-7-7 7 7-7 7"/>
+  </g>
+</svg>

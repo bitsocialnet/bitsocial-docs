@@ -38,6 +38,8 @@ två noder var ett manuellt steg, enligt dess
 
 ### Vem som filtrerar spam
 
+![Lapis — Nytt inlägg → Noder delar → Läsare filtrerar. Bitsocial — Nytt inlägg → Nod godkänner → Noder delar.](/img/diagrams/lapis.svg)
+
 Lapis filtrerar hos läsaren. Innehållet sprids, och sedan avgör varje läsares förtroendegraf och
 betalningsreglerna i den app läsaren använder vad som syns. Bitsocial filtrerar i communityn: ett
 inlägg måste klara communityns utmaning innan communityns nod accepterar det, så avvisat spam blir

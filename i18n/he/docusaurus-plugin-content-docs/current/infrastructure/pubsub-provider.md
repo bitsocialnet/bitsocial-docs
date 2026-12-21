@@ -20,6 +20,8 @@ Pubsub Provider הוא שירות למפעילים שמריץ ממסר pubsub ת
 - מדדי Prometheus בכתובת `/metrics`
 - גישה אופציונלית עם אימות בסיסי ל-API המלא של Kubo RPC
 
+![עמית בדפדפן ← Pubsub. מסלול חלופי אופציונלי — דפדפן ← פרוקסי HTTP ← פרסום ומינוי Kubo](/img/diagrams/pubsub-provider.svg)
+
 ## פורטים
 
 ברירות המחדל נבחרו כך ש-Pubsub Provider יוכל לרוץ לצד [Bitsocial Seeder](https://bitsocial.net/projects/bitsocial-seeder/) על אותו VPS בלי התנגשות בפורט ה-swarm.

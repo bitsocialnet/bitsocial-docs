@@ -39,6 +39,8 @@ Fediverse bagi aplikasi Bitsocial seperti [Seedit](/apps/seedit/).
 
 ### Identitas milik sebuah domain
 
+![Mastodon — Akun lama → Pengalihan → Akun baru. Bitsocial — Host lama → Kunci sama → Host baru.](/img/diagrams/activitypub.svg)
+
 Akun Fediverse dimiliki oleh domain servernya. Mastodon bisa mengalihkan pengikut ke akun baru,
 tetapi [postingan tidak ikut pindah](https://docs.joinmastodon.org/user/moving/), perpindahan harus
 dimulai dari server lama, dan ada masa tunggu 30 hari. Di Bitsocial, profil dan komunitas adalah

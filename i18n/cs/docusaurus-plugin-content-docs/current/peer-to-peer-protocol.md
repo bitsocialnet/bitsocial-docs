@@ -325,7 +325,7 @@ ne jako výchozí úzké hrdlo.
 
 ---
 
-## Proč ne blockchain?
+## Proč ne blockchain? {#why-not-a-blockchain}
 
 Blockchainy řeší problém dvojí útraty: potřebují znát přesné pořadí každé transakce, aby nikdo
 nemohl utratit stejnou minci dvakrát.

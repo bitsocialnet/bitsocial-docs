@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Tên Bitsocial được thiết kế để làm điểm vào dễ đọc với con người cho các cộng đồng và tác giả. Bộ phân giải giữ lớp đặt tên đó tách khỏi mã ứng dụng, nhờ vậy máy khách có thể hỏi xem một tên có được hỗ trợ hay không rồi phân giải nó qua điểm vào dành riêng cho môi trường chạy của gói.
 
+![Tên .bso → Bản ghi TXT → Khóa công khai](/img/diagrams/bso-resolver.svg)
+
 Hãy dùng nó khi bạn tích hợp một máy khách, công cụ dòng lệnh hoặc dịch vụ có hiểu Bitsocial và cần chấp nhận tên `.bso` thay vì chỉ khóa công khai thô.
 
 ## Tài liệu tham chiếu của gói hiện tại

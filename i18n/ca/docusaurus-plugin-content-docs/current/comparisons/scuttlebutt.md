@@ -42,6 +42,8 @@ emmagatzema cada igual i on s'atura l'spam.
 
 ### Què emmagatzema un igual
 
+![Scuttlebutt — Autor → Canal complet → Còpia local. Bitsocial — Comunitat → Últim estat → La teva app.](/img/diagrams/scuttlebutt.svg)
+
 Un igual d'SSB conserva una còpia completa de cada feed dins del seu abast de replicació, des del
 primer missatge de cada feed, i serveix aquests feeds als altres. Això és el que permet que SSB
 funcioni sense connexió, però l'emmagatzematge creix amb cada missatge dins de l'abast, i una

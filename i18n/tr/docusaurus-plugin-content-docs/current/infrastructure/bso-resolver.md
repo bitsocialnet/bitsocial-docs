@@ -21,6 +21,8 @@ npm install @bitsocial/bso-resolver
 
 Bitsocial adları, topluluklar ve yazarlar için insan tarafından okunabilir giriş noktaları olacak biçimde tasarlanmıştır. Çözümleyici bu adlandırma katmanını uygulama kodundan ayrı tutar; böylece istemciler önce bir adın desteklenip desteklenmediğini sorabilir, ardından onu paketin çalışma ortamına özgü giriş noktası üzerinden çözümleyebilir.
 
+![.bso adı → TXT kaydı → Açık anahtar](/img/diagrams/bso-resolver.svg)
+
 Ham genel anahtarların yanı sıra `.bso` adlarını da kabul etmesi gereken Bitsocial uyumlu bir istemci, komut satırı aracı veya hizmet geliştiriyorsanız bunu kullanın.
 
 ## Güncel Paket Referansı
