@@ -87,9 +87,11 @@ The content is biased toward inference-time lookup, not formal API reference gen
 ## Other
 
 - [Bitsocial and ActivityPub](https://docs.bitsocial.net/comparisons/activitypub/): How the Fediverse, with Mastodon for microblogging and Lemmy for Reddit-style communities, compares with Bitsocial's peer-to-peer communities.
+- [Bitsocial and Aether](https://docs.bitsocial.net/comparisons/aether/): How Aether's peer-to-peer discussion boards compare with Bitsocial on moderator elections, local filtering, proof of work and how long posts stay online.
 - [Bitsocial and Blockchain Social Networks](https://docs.bitsocial.net/comparisons/blockchain-social/): How Lens, DeSo and Steem put social data or rules on a blockchain, and why Bitsocial does not use one.
 - [Bitsocial and Bluesky](https://docs.bitsocial.net/comparisons/bluesky/): How Bluesky and the AT Protocol, with personal data servers, relays and AppViews, compare with Bitsocial's peer-to-peer communities.
 - [Bitsocial and Farcaster](https://docs.bitsocial.net/comparisons/farcaster/): How Farcaster, with onchain accounts, storage rent and the Snapchain validator network, compares with Bitsocial's peer-to-peer communities.
+- [Bitsocial and Freenet](https://docs.bitsocial.net/comparisons/freenet/): How Freenet and its River chat app compare with Bitsocial on hosting, moderation, privacy and who can accept messages while a room's creator is offline.
 - [Bitsocial and Lapis Net](https://docs.bitsocial.net/comparisons/lapis/): How Lapis Net, a Kotlin peer-to-peer social protocol with per-viewer trust scores and Bitcoin-backed visibility, compares with Bitsocial.
 - [Bitsocial and Mirage](https://docs.bitsocial.net/comparisons/mirage/): How Mirage, a Reddit-style forum on its own Cosmos SDK blockchain, compares with Bitsocial and its Reddit-style app Seedit.
 - [Bitsocial and Nostr](https://docs.bitsocial.net/comparisons/nostr/): How Nostr's relay-based model compares with Bitsocial's peer-to-peer communities, from data path and identity to groups, spam control and moderation.
@@ -97,6 +99,8 @@ The content is biased toward inference-time lookup, not formal API reference gen
 - [Bitsocial and Reticulum](https://docs.bitsocial.net/comparisons/reticulum/): How Reticulum, the cryptographic networking stack for LoRa and other low-bandwidth links, compares with Bitsocial, and whether Bitsocial could run over it.
 - [Bitsocial and Secure Scuttlebutt](https://docs.bitsocial.net/comparisons/scuttlebutt/): How Secure Scuttlebutt (SSB) and its Manyverse app compare with Bitsocial, from append-only feeds and follow-graph replication to communities, spam control and offline sync.
 - [Bitsocial and Urbit](https://docs.bitsocial.net/comparisons/urbit/): How Urbit, a network of personal servers with Ethereum-based Urbit IDs and host-run groups in Tlon Messenger, compares with Bitsocial's peer-to-peer communities.
+- [Bitsocial and Usenet](https://docs.bitsocial.net/comparisons/usenet/): How Usenet newsgroups compare with Bitsocial communities on starting a group, moderating replies and keeping discussions online when a server goes down.
+- [Bitsocial and ZeroNet](https://docs.bitsocial.net/comparisons/zeronet/): How ZeroNet and its ZeroTalk forum compare with Bitsocial on peer hosting, posting permissions, spam control and what happens when the owner goes offline.
 - [Content Discovery](https://docs.bitsocial.net/content-discovery/): How Bitsocial separates peer discovery from app-level curation.
 - [Where Posts Live and How Long They Last](https://docs.bitsocial.net/content-persistence/): Why Bitsocial posts are signed and content-addressed but not stored forever by every node, who keeps them online, and how archivers keep old content readable.
 - [Directories](https://docs.bitsocial.net/directories/): How Bitsocial apps let communities compete for a topic name instead of keeping it for whoever claimed it first.
@@ -2763,6 +2767,106 @@ in each app.
 | Browser             | Client of the user's own server                                                         | Peer-to-peer node inside a normal browser tab                         |
 | Main tradeoff       | Reliable history and mature moderation, but identity and communities belong to a server | No server or domain needed, but old content is not guaranteed forever |
 
+### Bitsocial and Aether
+
+Source: https://docs.bitsocial.net/comparisons/aether/
+Path: docs/comparisons/aether.md
+Description: How Aether's peer-to-peer discussion boards compare with Bitsocial on moderator elections, local filtering, proof of work and how long posts stay online.
+
+# Bitsocial and Aether
+
+[Aether](https://getaether.net/) is a peer-to-peer discussion app with topic boards, threaded
+conversations and votes. Like [Seedit](https://docs.bitsocial.net/apps/seedit/), it lets people start a community without
+asking a platform operator for a place to host it.
+
+The two give a moderator's decision different meanings. In Aether, two people can have the same
+copy of a thread and disagree about which replies to hide. In Bitsocial, the community's node
+decides which replies become part of the thread in the first place.
+
+## How Aether works
+
+- **Replication.** Aether peers try to keep a copy of the network's recent text, including posts
+  from boards the reader has never opened. They exchange changes when they connect. Each client
+  builds its own view of the boards and threads from that shared data. See
+  [Aether's technical overview](https://getaether.net/docs/tech/).
+- **Identity and spam.** Users sign their contributions with a keypair. Each change, including a
+  vote, also carries a proof of work based on Hashcash. The sender spends computing time to produce
+  it and peers check it before accepting the change.
+- **Retention.** The client [defaults to 180 days](https://github.com/aethereans/aether-app/blob/d054809743b03e0167299abb680a622888763a71/aether-core/aether/services/configstore/defaults.go#L85-L88)
+  for both network and local history. When a peer runs up against its time or space limit, it
+  starts discarding content with the oldest activity.
+- **Moderation.** The board creator can appoint moderators. Their actions appear in a public log,
+  and a reader can disable a moderator locally. In Aether's
+  [moderation model](https://github.com/aethereans/aether-app/blob/d054809743b03e0167299abb680a622888763a71/aether-core/aether/frontend/festructs/festructs.go#L1326-L1337),
+  the reader's own choices take priority over the board's defaults.
+
+## Where they differ
+
+### What happens when a moderator removes a reply
+
+Suppose a moderator removes a reply as off topic. Aether distributes the moderation action along
+with the discussion. A reader who trusts that moderator sees the reply hidden. Someone who has
+disabled the moderator can still see it in their copy. Both can stay on the same board.
+
+In Bitsocial, the community node checks the moderator's signed request against the roles the owner
+has assigned. If it accepts the removal, the community publishes that change to everyone. Someone
+who saved the original reply may still have a copy. Each app can also filter what it displays.
+See [Local Moderation](https://docs.bitsocial.net/local-moderation/).
+
+### Who chooses the moderators
+
+Aether's [election rules](https://getaether.net/docs/faq/voting_and_elections/) describe a
+continuous ballot. Contributors can vote to add a moderator or remove one. Public votes last six
+months, and the result sets the default for readers who have made no choice of their own. The
+[Elections tab in the published client source](https://github.com/aethereans/aether-app/blob/d054809743b03e0167299abb680a622888763a71/aether-core/aether/client/src/app/components/locations/boardscope/elections.vue#L1-L10)
+still shows a placeholder. The FAQ describes the intended voting process, and that version of
+the tab offers no way to cast a ballot.
+
+In Bitsocial, the owner chooses the moderators of a particular community. Two communities with
+different moderation teams can compete for the same topic in an app's [directory](https://docs.bitsocial.net/directories/).
+If a different community wins the `/s/funny` route in Seedit, new visitors land there. The old
+community keeps its moderators, posts and address.
+
+### Where spam is stopped
+
+Aether makes mass posting expensive by requiring work for each change. Once a post passes the
+network's checks, peers can copy it even if their readers hide it. In Bitsocial, each community
+can run a different [challenge](https://docs.bitsocial.net/custom-challenges/) before a post enters its feed. One can ask
+for a captcha while another checks an allowlist. Rejected posts stay out of that community's
+published data.
+
+### What each reader has to store
+
+Aether's broad replication lets a reader open another board from data already on disk. It also
+means a new installation has to catch up on activity well beyond the reader's subscriptions.
+
+A Bitsocial client fetches the communities and threads the reader opens. The community's node and
+peers that seed the content serve it. Communities choose their own retention policies, so a
+short-lived imageboard and a forum with years of history can use the same protocol. New posts
+depend on the community's node being reachable. See
+[Where Posts Live and How Long They Last](https://docs.bitsocial.net/content-persistence/).
+
+## Project status
+
+The last entry in Aether's [desktop changelog](https://getaether.net/docs/changelog/) is
+`2.0.0.dev.15` from November 2020. The original client's default branch had its
+[last commit](https://github.com/aethereans/aether-app/commit/d054809743b03e0167299abb680a622888763a71)
+in July 2021. How many peers still exchange posts is unknown.
+
+## Comparison
+
+| Question          | Aether                                                              | Bitsocial                                                             |
+| ----------------- | ------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Category          | Peer-to-peer discussion app                                         | Peer-to-peer community network                                        |
+| Identity          | User keypairs                                                       | Ed25519 keypairs for users and communities                            |
+| What a peer keeps | Recent text across boards                                           | Content from the communities it reads or seeds                        |
+| Posting           | Peers exchange signed changes directly                              | The community node accepts or rejects each post                       |
+| Spam control      | Proof of work on each change                                        | Challenges chosen by each community                                   |
+| Moderation        | Public actions that readers can override locally                    | Owners assign roles and the community node applies decisions          |
+| Retention         | 180 days by default, subject to local limits                        | Each community sets its own policy                                    |
+| Browser           | Desktop client with a bundled peer                                  | Peer-to-peer node inside a browser tab                                |
+| Main tradeoff     | Readers can choose moderators, but peers copy unrelated discussions | Readers fetch selectively, but new posts depend on the community node |
+
 ### Bitsocial and Blockchain Social Networks
 
 Source: https://docs.bitsocial.net/comparisons/blockchain-social/
@@ -3026,6 +3130,103 @@ peer-to-peer node inside the tab. See [Browser Peer-to-Peer](https://docs.bitsoc
 | Names               | Free fnames revocable by Farcaster, or `.eth` names                       | `.bso` names that resolve to keys                                                  |
 | Browser             | HTTP client of a node or provider                                         | Peer-to-peer node inside a normal browser tab                                      |
 | Main tradeoff       | One consistent global dataset, but rent, chains and a small validator set | No fees or chains, but no global dataset and old content is not guaranteed forever |
+
+### Bitsocial and Freenet
+
+Source: https://docs.bitsocial.net/comparisons/freenet/
+Path: docs/comparisons/freenet.md
+Description: How Freenet and its River chat app compare with Bitsocial on hosting, moderation, privacy and who can accept messages while a room's creator is offline.
+
+# Bitsocial and Freenet
+
+[Freenet](https://freenet.org/) is a peer-to-peer network for running applications. Its group
+chat app, [River](https://github.com/freenet/river), gives each room an owner, members and rules.
+Freenet peers store the room and check new messages, so members can keep talking while the
+creator is offline. A Bitsocial community can also have many peers serving its posts, but only
+the community's own node can accept a new one.
+
+Two projects have used the name Freenet. This page covers the network originally called Locutus,
+which took the Freenet name in 2023. The older anonymous publishing network continues as
+[Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
+
+## How Freenet works
+
+- **Contracts.** An app defines its data and the rules for changing it in a small WebAssembly
+  program called a contract. Peers that store copies run the same code to check and merge updates.
+  Freenet has no blockchain, and a change to one room needs no agreement from the rest of the
+  network. See [How River works](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#how-it-works).
+- **Rooms.** Each River room has its own contract. It holds the owner's signed settings, the
+  member list, bans and a limited number of recent messages. The
+  [message checks](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/common/src/room_state/message.rs#L134-L166)
+  verify each message against the author's key. A user has a separate identity in each room.
+- **Joining.** Members can invite other people. Owners of public rooms can also enable
+  [open admission](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/common/src/room_state/admission.rs#L57-L91).
+  A newcomer can then submit a proof of work to join provisionally. The room limits how many
+  provisional authors and messages it keeps.
+- **Moderation.** Invitations form a tree with the owner at the top. If one member invites a
+  friend who then invites two more people, the first member can ban any of those three. River
+  calls this [invitation-tree moderation](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#access-control).
+
+## Where they differ
+
+### What happens when the host goes offline
+
+Imagine a room whose creator shuts down their laptop for the weekend. An existing River member
+can still send a message. As long as peers have the room, they can check the member's signature
+and apply the room rules themselves. Changing a setting reserved for the owner still needs the
+owner's signature.
+
+In Bitsocial, the owner can leave their laptop off too if they run the community's node elsewhere.
+If that node itself stops, the community becomes read-only. Peers can keep serving the last
+published version while its signed record is valid. They cannot renew the record or accept
+replies. See [Where Posts Live and How Long They Last](https://docs.bitsocial.net/content-persistence/).
+
+### Who can change the posting rules
+
+A River owner can change settings the contract provides, such as the number of recent messages to
+retain. Adding a new way to admit members is a bigger change. Every peer validating the room
+needs to be able to check the same evidence, so the contract must define how to verify it.
+
+A Bitsocial operator can change the [challenge](https://docs.bitsocial.net/custom-challenges/) on their own node without
+updating the software that readers or seeders run. A community can call a spam detection service,
+ask for a captcha or let authors on an allowlist through. That flexibility comes from giving one
+node the decision on each post.
+
+### Membership and privacy
+
+Anyone with the address of a public River room can read it. Writing requires admission. In a
+private room, River encrypts the messages, room name and member nicknames. Peers storing the room
+can still see the number of members, who invited whom and roughly when messages were sent. See
+[River's privacy model](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).
+
+Bitsocial communities are public. A reader can subscribe in an app without joining a member list,
+and an author can try to post immediately. A community that restricts posting to an allowlist
+still publishes its accepted posts for anyone to read. The owner assigns
+[moderator roles](https://docs.bitsocial.net/local-moderation/) independently of who brought someone to the community.
+
+### Browser
+
+River's web interface can connect to a [local Freenet peer](https://freenet.org/quickstart/).
+The [hosted demo](https://freenet.org/try/) skips the installation by using a peer that the
+Freenet team runs. In that case the operator also hosts the user's session.
+
+A Bitsocial app can run the peer inside a normal browser tab. It can fetch posts from other peers
+and publish directly to the community over pubsub. See [Browser Peer-to-Peer](https://docs.bitsocial.net/browser-p2p/).
+
+## Comparison
+
+| Question            | Freenet and River                                                      | Bitsocial                                                            |
+| ------------------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| Category            | Peer-to-peer app platform with a group chat app                        | Peer-to-peer community network                                       |
+| Identity            | A separate member key per River room                                   | User keypairs that can work across communities                       |
+| Where posts live    | Recent messages in room data replicated by Freenet peers               | The community's node and peers that seed its content                 |
+| Who accepts updates | Peers running the room contract                                        | The community's node                                                 |
+| Creator offline     | Members can keep chatting while peers host the room                    | Posting continues if the community node stays online                 |
+| Spam control        | Invitations or proof of work and limits on provisional members         | Each community chooses its own challenges                            |
+| Moderation          | Members can ban anyone in their branch of the invitation tree          | Owners assign moderator roles                                        |
+| Privacy             | Public rooms and encrypted private rooms                               | Public communities                                                   |
+| Browser             | Web interface connected to a local or hosted peer                      | Peer-to-peer node inside a browser tab                               |
+| Main tradeoff       | No dedicated room host, but peers must be able to check the same rules | Custom checks on each post, but the community needs a reachable node |
 
 ### Bitsocial and Lapis Net
 
@@ -3840,6 +4041,182 @@ and Tlon now presents itself as a place where people and AI agents work together
 | Governance        | The Galactic Senate of 256 galaxies votes on Azimuth upgrades                          | No protocol-level authority over identities or communities                                     |
 | Private messages  | Encrypted direct messages and invite-only groups                                       | Public communities; no native direct messages yet                                              |
 | Main tradeoff     | A whole personal computer with private groups, but every user needs an always-on ship  | Free identities and browser access, but no private messaging and only the latest state is kept |
+
+### Bitsocial and Usenet
+
+Source: https://docs.bitsocial.net/comparisons/usenet/
+Path: docs/comparisons/usenet.md
+Description: How Usenet newsgroups compare with Bitsocial communities on starting a group, moderating replies and keeping discussions online when a server goes down.
+
+# Bitsocial and Usenet
+
+[Usenet](https://www.rfc-editor.org/rfc/rfc5537.html#section-1.1) is a public discussion network
+organized into topic groups called newsgroups. Two people can read the same thread and reply to
+each other through different news servers. In a Bitsocial app like [Seedit](https://docs.bitsocial.net/apps/seedit/),
+readers can also get copies of a thread from different peers.
+
+The difference shows up when someone replies. In an unmoderated newsgroup, several servers can
+independently accept new posts. In Bitsocial, every reply goes to the community's own node for
+approval.
+
+## How Usenet works
+
+- **Newsgroups.** A reader connects to a news server and sees the groups it carries. Newsreaders
+  and servers use the [Network News Transfer Protocol](https://www.rfc-editor.org/rfc/rfc3977.html)
+  (NNTP) to exchange posts, called articles.
+- **Threads.** Each article has a unique `Message-ID`. A reply lists earlier article IDs in its
+  [`References` header](https://www.rfc-editor.org/rfc/rfc5536.html#section-3.2.10), so newsreaders
+  can reconstruct the conversation.
+- **Distribution.** Servers [relay articles](https://www.rfc-editor.org/rfc/rfc5537.html#section-3.6)
+  to other servers interested in those groups. A server can receive the same article by several
+  routes and use its ID to discard duplicates.
+- **Moderation.** In a moderated group, submissions go to a
+  [moderator](https://www.rfc-editor.org/rfc/rfc5537.html#section-3.9) for approval before
+  distribution. Servers can also filter articles locally, even in unmoderated groups.
+
+## Where they differ
+
+### Starting a group
+
+Suppose you want to start a group about repairing old radios. You can add it to your own news
+server. A [`newgroup` control message](https://www.rfc-editor.org/rfc/rfc5537.html#section-5.2.1)
+asks other servers to create it too. Each operator [decides whether to honor the request](https://www.rfc-editor.org/rfc/rfc5537.html#section-5.1).
+Readers whose server skips the group need another way to reach it.
+
+In Bitsocial, you create a [community keypair](https://docs.bitsocial.net/identity-and-ownership/), run the community node
+and share its address. Readers can open it directly, even if no app lists it in a
+[directory](https://docs.bitsocial.net/directories/).
+
+### Who can stop spam
+
+If one Usenet server filters out an advertisement for a radio shop, readers on another server may
+still see it. In a moderated group, the moderator can reject the ad before it circulates.
+
+A Bitsocial community can run a [challenge](https://docs.bitsocial.net/custom-challenges/) on each reply, such as a captcha
+for first-time posters. If the node rejects the reply, it never becomes part of the community's
+thread. [Moderators](https://docs.bitsocial.net/local-moderation/) can also remove posts later.
+
+### When a server goes offline
+
+If your Usenet provider shuts down, you can keep posting through another server that carries the
+group and allows posting. You might find gaps in old threads. Servers can set different
+[retention periods](https://manpages.debian.org/bookworm/inn2/expire.ctl.5.en.html) for the same
+group.
+
+If the Bitsocial community node goes offline, the whole community becomes read-only. Peers can
+[keep serving the latest version](https://docs.bitsocial.net/content-persistence/) while its signed record is valid. The
+owner can bring the node back on another machine with the same key and data.
+
+## Comparison
+
+| Question            | Usenet                                                          | Bitsocial                                                |
+| ------------------- | --------------------------------------------------------------- | -------------------------------------------------------- |
+| Category            | Public newsgroups on interconnected news servers                | Peer-to-peer community network                           |
+| Group identity      | A name shared across servers                                    | A community keypair                                      |
+| Discovery           | Groups carried by the reader's server                           | Direct addresses and app directories                     |
+| Where posts live    | Copies on participating servers                                 | The community's node and peers that seed its content     |
+| Who accepts replies | Posting servers, with approval for moderated groups             | The community's node                                     |
+| Spam control        | Server filters and optional group moderation                    | Each community chooses its own challenges                |
+| Outages             | Readers can switch to another server carrying the group         | New posts wait for the community node                    |
+| Main tradeoff       | Multiple ways to post, but servers can show different histories | One set of posting rules, but one node must be reachable |
+
+### Bitsocial and ZeroNet
+
+Source: https://docs.bitsocial.net/comparisons/zeronet/
+Path: docs/comparisons/zeronet.md
+Description: How ZeroNet and its ZeroTalk forum compare with Bitsocial on peer hosting, posting permissions, spam control and what happens when the owner goes offline.
+
+# Bitsocial and ZeroNet
+
+[ZeroNet](https://github.com/HelloZeroNet/ZeroNet) lets visitors to a website download its files
+from one another and serve them to the next visitor. [ZeroTalk](https://github.com/HelloZeroNet/ZeroTalk)
+is a forum built on it, with threads, replies and upvotes much like [Seedit](https://docs.bitsocial.net/apps/seedit/).
+
+In both ZeroTalk and Bitsocial, readers can help keep a discussion online. What happens if the
+owner's node goes offline? In ZeroTalk, authors who already have permission can keep posting
+through other peers. In Bitsocial, readers can still serve copies, but new replies have to wait
+for the community's node.
+
+## How ZeroNet works
+
+- **Sites.** A site's address comes from a public key. The owner signs a `content.json` file that
+  lists the site's files and their hashes. Peers check the signature and hashes before accepting an
+  update. ZeroNet uses Bitcoin's address and signature formats without putting sites or updates on
+  the Bitcoin blockchain. See the [ZeroNet FAQ](https://github.com/HelloZeroNet/Documentation/blob/master/docs/en/faq.md#does-zeronet-use-bitcoins-blockchain).
+- **Finding peers.** The local ZeroNet client asks BitTorrent trackers for peers serving the site.
+  It downloads files from those peers, serves them to other visitors and fetches changes as the
+  site is updated. The browser opens the local client's web interface.
+- **Multiple authors.** The site owner can give other keys permission to sign files in specific
+  directories. The site's [rules for user content](https://github.com/HelloZeroNet/Documentation/blob/1cfdea9ecb2d20c1114ca54d7e5eddab79178606/docs/en/site_development/content_json.md#user_contents)
+  can limit file names and sizes, specify which certificate issuers to accept and block individual
+  authors.
+- **Forum posts.** In [ZeroTalk](https://github.com/HelloZeroNet/Documentation/blob/master/docs/en/using_zeronet/sample_sites.md#zerotalk),
+  each author has a directory with a `data.json` file. When someone replies, their client
+  [writes and publishes the update](https://github.com/HelloZeroNet/ZeroTalk/blob/b18ac333ac5dbce6dacd551bda1a50530481b060/js/ZeroTalk.coffee#L153-L165).
+  Peers can verify the author's signature and certificate against the forum's rules themselves.
+
+## Where they differ
+
+### Who accepts a reply
+
+A ZeroTalk owner sets the rules in advance. Once the author has a certificate from an accepted
+issuer, neither the issuer nor the site owner has to sign each reply. Peers that have the site's
+rules can accept the author's new file directly. The owner still controls changes to the site
+itself, including which issuers it trusts.
+
+A Bitsocial author signs the reply and sends it to the community's node. That node checks the
+publication, runs the community's challenge and decides whether to include the reply. Other peers
+can spread the result, but seeding a community gives them no authority to accept posts for it.
+See [Peer-to-Peer Protocol](https://docs.bitsocial.net/peer-to-peer-protocol/).
+
+### Spam control
+
+The [ZeroTalk example configuration](https://github.com/HelloZeroNet/ZeroTalk/blob/b18ac333ac5dbce6dacd551bda1a50530481b060/data/users/content.json#L8-L24)
+accepts certificates from `zeroid.bit` and `kxoid.bit` and gives each author a default allowance
+of 20,000 bytes. The rules can give one author more space or bar them entirely. A newcomer needs
+an issuer the site trusts, even if plenty of peers are serving the forum. Other ZeroNet sites can
+choose different rules.
+
+Bitsocial users can generate a keypair locally. Each community operator can run its own code
+before accepting a post. For example, a community can ask a first-time poster to solve a captcha
+and let a returning contributor skip it. See [Custom Anti-Spam Challenges](https://docs.bitsocial.net/custom-challenges/).
+
+### What stays online
+
+A ZeroNet peer keeps a local copy of the site, including the code that displays it. A visitor can
+reopen downloaded pages offline. A new visitor still needs a reachable peer with the files.
+
+In Bitsocial the community and the app are separate. [5chan](https://docs.bitsocial.net/apps/5chan/) and Seedit can display
+the same community with different layouts. If the community's node stops, peers can serve the last
+published version while its signed record remains valid. After that record expires, a reader with
+a post's content identifier can still fetch it if a peer has kept it. See
+[Where Posts Live and How Long They Last](https://docs.bitsocial.net/content-persistence/).
+
+### Browser
+
+ZeroNet's usual setup runs a separate client on the visitor's machine. Bitsocial apps can run a
+peer-to-peer node inside the browser tab. Desktop users can also help seed the communities they
+read. See [Browser Peer-to-Peer](https://docs.bitsocial.net/browser-p2p/).
+
+## Project status
+
+The [last commit](https://github.com/HelloZeroNet/ZeroNet/commit/454c0b2e7e000fda7000cba49027541fbf327b96)
+on the original ZeroNet repository's default branch was on January 25, 2021. This comparison
+covers that client and the original ZeroTalk example. Forks such as
+[ZeroNetX](https://github.com/ZeroNetX/ZeroNet) have their own development histories.
+
+## Comparison
+
+| Question             | ZeroNet and ZeroTalk                                                               | Bitsocial                                                           |
+| -------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
+| Category             | Peer-to-peer websites, including forums                                            | Peer-to-peer community network                                      |
+| Identity             | Site keys and, in ZeroTalk, certified author keys                                  | Ed25519 keypairs for users and communities                          |
+| Where posts live     | Author files copied by peers serving the site                                      | The community's node and peers that seed its content                |
+| Who accepts posts    | Each peer checks the site's signed rules                                           | The community's node                                                |
+| Spam control         | Accepted issuers, file limits and bans in ZeroTalk                                 | Each community chooses its own challenges                           |
+| Owner's node offline | Certified authors can still publish to peers                                       | Peers can serve copies, but new posts wait                          |
+| Browser              | Web interface served by a local client                                             | Peer-to-peer node inside a browser tab                              |
+| Main tradeoff        | Posting can continue without the owner, but newcomers depend on an accepted issuer | Flexible checks on each post, but the community node must be online |
 
 ### Content Discovery
 
