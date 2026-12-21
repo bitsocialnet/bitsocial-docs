@@ -87,7 +87,7 @@ Those features should be service choices, not protocol requirements. A default R
 offering a richer feed, but users and competing clients should still be able to choose simpler,
 private, chronological, ad-free, or community-specific alternatives.
 
-## Non-custodial RPC
+## Non-custodial RPC {#non-custodial-rpc}
 
 Each user should be able to participate as a full peer-to-peer node through RPC without giving the
 RPC provider ownership over their identity or profile.

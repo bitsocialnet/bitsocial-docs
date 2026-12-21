@@ -58,7 +58,7 @@ Wenn das wirtschaftliche Modell funktioniert, könnten RPC-gestützte Feed-Diens
 
 Diese Funktionen sollten wählbare Dienste und keine Protokollanforderungen sein. Ein Standard-RPC kann mit einem reichhaltigeren Feed konkurrieren, aber Nutzer und konkurrierende Clients sollten weiterhin einfachere, private, chronologische, werbefreie oder communityspezifische Alternativen wählen können.
 
-## Nicht verwahrender RPC
+## Nicht verwahrender RPC {#non-custodial-rpc}
 
 Jeder Nutzer sollte über RPC als vollständiger Peer-to-Peer-Knoten teilnehmen können, ohne dem RPC-Anbieter das Eigentum an seiner Identität oder seinem Profil zu übertragen.
 

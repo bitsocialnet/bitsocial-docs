@@ -29,7 +29,7 @@ apo të falsifikojë një postim nga dikush tjetër pa dështuar kontrolli.
 
 Pyetja e dytë është se kush mban një kopje, dhe kjo është e vetmja pjesë që nuk garantohet.
 
-## Kush i mban postimet në linjë
+## Kush i mban postimet në linjë {#who-keeps-posts-online}
 
 - **Nyja e komunitetit.** Nyja e pronarit pranon postime dhe i mban në bazën e vet të të dhënave për aq
   kohë sa komuniteti i ruan. Kjo është kopja që ekziston gjithmonë sa kohë që komuniteti funksionon.

@@ -58,7 +58,7 @@ Se a economia funcionar, os serviços de feed apoiados por RPC poderiam adiciona
 
 Esses recursos devem ser escolhas de serviço e não requisitos de protocolo. Um RPC padrão pode competir oferecendo um feed mais rico, mas os usuários e clientes concorrentes ainda devem poder escolher alternativas mais simples, privadas, cronológicas, sem anúncios ou específicas da comunidade.
 
-## RPC sem custódia
+## RPC sem custódia {#non-custodial-rpc}
 
 Cada usuário deve poder participar como um nó ponto a ponto completo por meio de RPC sem conceder ao provedor de RPC a propriedade sobre sua identidade ou perfil.
 

@@ -58,7 +58,7 @@ Si el modelo económico funciona, los servicios de feed respaldados por RPC podr
 
 Estas funciones deberían ser elecciones de servicio, no requisitos del protocolo. Un RPC predeterminado puede competir ofreciendo un feed más completo, pero los usuarios y los clientes competidores deberían poder seguir eligiendo alternativas más sencillas, privadas, cronológicas, sin anuncios o específicas de una comunidad.
 
-## RPC sin custodia
+## RPC sin custodia {#non-custodial-rpc}
 
 Cada usuario debería poder participar como un nodo peer-to-peer completo mediante RPC sin entregar al proveedor de RPC la propiedad de su identidad o perfil.
 

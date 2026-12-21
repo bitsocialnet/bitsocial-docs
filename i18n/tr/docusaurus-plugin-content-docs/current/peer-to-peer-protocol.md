@@ -331,7 +331,7 @@ bir yedektir.
 
 ---
 
-## Neden blok zinciri değil?
+## Neden blok zinciri değil? {#why-not-a-blockchain}
 
 Blok zincirleri çifte harcama sorununu çözer: birinin aynı parayı iki kez harcamasını engellemek
 için her işlemin tam sırasını bilmeleri gerekir.

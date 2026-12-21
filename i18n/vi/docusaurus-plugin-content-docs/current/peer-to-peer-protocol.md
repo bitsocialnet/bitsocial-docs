@@ -332,7 +332,7 @@ chứ không phải nút thắt mặc định.
 
 ---
 
-## Tại sao không dùng blockchain?
+## Tại sao không dùng blockchain? {#why-not-a-blockchain}
 
 Blockchain giải bài toán chi tiêu hai lần: chúng cần biết chính xác thứ tự của mọi giao dịch để ngăn
 ai đó tiêu cùng một đồng coin hai lần.

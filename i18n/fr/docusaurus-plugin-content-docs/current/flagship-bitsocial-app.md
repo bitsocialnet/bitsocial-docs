@@ -58,7 +58,7 @@ Si le modèle économique fonctionne, les services de flux adossés à des RPC p
 
 Ces fonctionnalités devraient relever du choix des services, et non des exigences du protocole. Un RPC par défaut peut rivaliser en proposant un flux plus riche, mais les utilisateurs et les clients concurrents devraient toujours pouvoir choisir des solutions plus simples, privées, chronologiques, sans publicité ou propres à une communauté.
 
-## RPC non dépositaire
+## RPC non dépositaire {#non-custodial-rpc}
 
 Chaque utilisateur devrait pouvoir participer en tant que nœud peer-to-peer complet par l'intermédiaire d'un RPC sans donner au fournisseur RPC la propriété de son identité ou de son profil.
 

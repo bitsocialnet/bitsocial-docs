@@ -58,7 +58,7 @@ Hvis økonomien fungerer, kan RPC-støttede feed-tjenester legge til AI-funksjon
 
 Disse funksjonene bør være tjenestevalg, ikke protokollkrav. En standard RPC kan konkurrere ved å tilby en rikere feed, men brukere og konkurrerende klienter bør fortsatt kunne velge enklere, private, kronologiske, annonsefrie eller fellesskapsspesifikke alternativer.
 
-## RPC uten leverandørkontroll over identitet eller profil
+## RPC uten leverandørkontroll over identitet eller profil {#non-custodial-rpc}
 
 Hver bruker skal kunne delta som en fullverdig peer-to-peer-node gjennom RPC uten å gi RPC-leverandøren eierskap over identiteten eller profilen sin.
 

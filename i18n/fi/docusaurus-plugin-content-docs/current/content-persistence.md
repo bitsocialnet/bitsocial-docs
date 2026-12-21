@@ -28,7 +28,7 @@ että tarkistus epäonnistuu.
 
 Toinen kysymys koskee sitä, kuka säilyttää kopion, ja vain sitä ei taata.
 
-## Kuka pitää julkaisut verkossa
+## Kuka pitää julkaisut verkossa {#who-keeps-posts-online}
 
 - **Yhteisön solmu.** Omistajan solmu hyväksyy julkaisut ja säilyttää ne tietokannassaan niin kauan
   kuin yhteisö niitä säilyttää. Se on kopio, joka on aina olemassa yhteisön käydessä. Katso

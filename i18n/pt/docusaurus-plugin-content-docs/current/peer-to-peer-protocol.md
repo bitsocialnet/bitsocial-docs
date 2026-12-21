@@ -338,7 +338,7 @@ e não como gargalo padrão.
 
 ---
 
-## Por que não uma blockchain?
+## Por que não uma blockchain? {#why-not-a-blockchain}
 
 Blockchains resolvem o problema do gasto duplo: elas precisam saber a ordem exata de cada transação
 para impedir que alguém gaste a mesma moeda duas vezes.

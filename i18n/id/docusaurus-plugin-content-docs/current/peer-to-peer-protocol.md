@@ -334,7 +334,7 @@ bukan sebagai titik sempit bawaan.
 
 ---
 
-## Mengapa bukan blockchain?
+## Mengapa bukan blockchain? {#why-not-a-blockchain}
 
 Blockchain menyelesaikan masalah pembelanjaan ganda: blockchain perlu mengetahui urutan persis
 setiap transaksi agar seseorang tidak bisa membelanjakan koin yang sama dua kali.

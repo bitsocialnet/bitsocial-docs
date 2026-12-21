@@ -28,7 +28,7 @@ at kontrollen fejler.
 
 Det andet spørgsmål handler om, hvem der beholder en kopi, og det er den eneste del, der ikke garanteres.
 
-## Hvem holder indlæg online
+## Hvem holder indlæg online {#who-keeps-posts-online}
 
 - **Fællesskabets node.** Ejerens node accepterer indlæg og beholder dem i databasen, så længe
   fællesskabet beholder dem. Det er den ene kopi, som altid findes, mens fællesskabet kører. Se

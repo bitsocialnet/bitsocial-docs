@@ -329,7 +329,7 @@ default bottleneck.
 
 ---
 
-## Why not a blockchain?
+## Why not a blockchain? {#why-not-a-blockchain}
 
 Blockchains solve the double-spend problem: they need to know the exact order of every transaction
 to prevent someone from spending the same coin twice.

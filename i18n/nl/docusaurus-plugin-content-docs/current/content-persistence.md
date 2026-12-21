@@ -28,7 +28,7 @@ niet wijzigen of namens iemand anders een bericht vervalsen zonder dat die contr
 
 De tweede vraag gaat over wie een kopie bewaart, en dat is het enige deel dat niet wordt gegarandeerd.
 
-## Wie berichten online houdt
+## Wie berichten online houdt {#who-keeps-posts-online}
 
 - **De node van de community.** De node van de eigenaar accepteert berichten en bewaart ze in zijn
   database zolang de community ze bewaart. Dit is de ene kopie die altijd bestaat zolang de community

@@ -58,7 +58,7 @@ Si el model econòmic funciona, els serveis de feed basats en RPC podrien afegir
 
 Aquestes funcions haurien de ser opcions de servei, no requisits del protocol. Un RPC predeterminat pot competir oferint un feed més ric, però els usuaris i els clients competidors haurien de poder continuar triant alternatives més simples, privades, cronològiques, sense anuncis o específiques d'una comunitat.
 
-## RPC sense custòdia
+## RPC sense custòdia {#non-custodial-rpc}
 
 Cada usuari hauria de poder participar com un node peer-to-peer complet mitjançant RPC sense donar al proveïdor RPC la propietat de la seva identitat o del seu perfil.
 

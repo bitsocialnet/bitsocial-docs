@@ -28,7 +28,7 @@ il testo di un post o falsificare un post a nome di qualcun altro senza che la v
 
 La seconda domanda riguarda chi conserva una copia, ed è l'unica parte che non è garantita.
 
-## Chi mantiene i post online
+## Chi mantiene i post online {#who-keeps-posts-online}
 
 - **Il nodo della comunità.** Il nodo del proprietario accetta i post e li conserva nel suo database
   finché la comunità li mantiene. È l'unica copia che esiste sempre finché la comunità è attiva. Vedi

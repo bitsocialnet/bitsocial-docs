@@ -58,7 +58,7 @@ Jos taloudellinen malli toimii, RPC-pohjaiset syötepalvelut voisivat lisätä A
 
 Näiden ominaisuuksien pitäisi olla palveluvalintoja, ei protokollavaatimuksia. Oletusarvoinen RPC voi kilpailla tarjoamalla monipuolisemman syötteen, mutta käyttäjien ja kilpailevien asiakasohjelmien pitäisi voida valita myös yksinkertaisempia, yksityisiä, kronologisia, mainoksettomia tai yhteisökohtaisia vaihtoehtoja.
 
-## RPC ilman säilytysoikeutta
+## RPC ilman säilytysoikeutta {#non-custodial-rpc}
 
 Jokaisen käyttäjän pitäisi voida osallistua täydellisenä peer-to-peer-solmuna RPC:n kautta luovuttamatta RPC-palveluntarjoajalle identiteettinsä tai profiilinsa omistajuutta.
 

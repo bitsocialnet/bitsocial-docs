@@ -28,7 +28,7 @@ misslyckas.
 
 Den andra frågan gäller vem som behåller en kopia, och det är den enda delen som inte garanteras.
 
-## Vem håller inlägg online
+## Vem håller inlägg online {#who-keeps-posts-online}
 
 - **Communityns nod.** Ägarens nod tar emot inlägg och behåller dem i sin databas så länge communityn
   behåller dem. Detta är kopian som alltid finns medan communityn körs. Se [Peer-to-peer-protokoll](/peer-to-peer-protocol/).

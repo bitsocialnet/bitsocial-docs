@@ -58,7 +58,7 @@ Als de economie werkt, zouden door RPC ondersteunde feeddiensten AI-functies kun
 
 Deze functies moeten servicekeuzes zijn, geen protocolvereisten. Een standaard-RPC kan concurreren door een rijkere feed aan te bieden, maar gebruikers en concurrerende clients moeten nog steeds eenvoudigere, privé-, chronologische, advertentievrije of gemeenschapsspecifieke alternatieven kunnen kiezen.
 
-## Niet-bewarende RPC
+## Niet-bewarende RPC {#non-custodial-rpc}
 
 Elke gebruiker moet via RPC kunnen deelnemen als een volledig peer-to-peer-knooppunt zonder dat de RPC-provider eigenaar wordt van zijn of haar identiteit of profiel.
 

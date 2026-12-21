@@ -336,7 +336,7 @@ anziché come collo di bottiglia predefinito.
 
 ---
 
-## Perché non una blockchain?
+## Perché non una blockchain? {#why-not-a-blockchain}
 
 Le blockchain risolvono il problema della doppia spesa: hanno bisogno di conoscere l'ordine esatto di
 ogni transazione per impedire che qualcuno spenda due volte la stessa moneta.

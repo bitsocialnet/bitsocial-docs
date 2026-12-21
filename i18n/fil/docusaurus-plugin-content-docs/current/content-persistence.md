@@ -27,7 +27,7 @@ ang teksto o makagagawa ng post para sa ibang tao nang hindi nabibigo ang pagsus
 
 Ang ikalawang tanong ay kung sino ang may kopya, at iyon lamang ang hindi garantisado.
 
-## Sino ang nagpapanatiling online sa mga post
+## Sino ang nagpapanatiling online sa mga post {#who-keeps-posts-online}
 
 - **Node ng komunidad.** Tumatanggap ang node ng may-ari ng mga post at itinatago ang mga ito sa database habang
   pinananatili ng komunidad ang mga ito. Ito ang kopyang laging umiiral habang tumatakbo ang komunidad. Tingnan ang

@@ -58,7 +58,7 @@ Pokud bude ekonomický model fungovat, služby kanálu založené na RPC by mohl
 
 Tyto funkce by měly být volbou služby, ne požadavkem protokolu. Výchozí RPC může soutěžit bohatším kanálem, ale uživatelé a konkurenční klienti by si stále měli moci vybrat jednodušší, soukromé, chronologické, bezreklamní nebo komunitně zaměřené alternativy.
 
-## RPC bez úschovy
+## RPC bez úschovy {#non-custodial-rpc}
 
 Každý uživatel by se měl moci prostřednictvím RPC účastnit jako plnohodnotný peer-to-peer uzel, aniž by poskytovateli RPC předal vlastnictví své identity nebo profilu.
 

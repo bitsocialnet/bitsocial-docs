@@ -28,7 +28,7 @@ una publicació d'una altra persona sense que la comprovació falli.
 
 La segona pregunta és qui en conserva una còpia, i aquesta és l'única part no garantida.
 
-## Qui manté les publicacions en línia
+## Qui manté les publicacions en línia {#who-keeps-posts-online}
 
 - **El node de la comunitat.** El node del propietari accepta les publicacions i les conserva a la seva
   base de dades mentre la comunitat les conservi. És la còpia que sempre existeix mentre la comunitat

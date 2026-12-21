@@ -349,7 +349,7 @@ halip na ang default na sagabal.
 
 ---
 
-## Bakit hindi blockchain?
+## Bakit hindi blockchain? {#why-not-a-blockchain}
 
 Nilulutas ng mga blockchain ang problema ng double-spend: kailangan nilang malaman ang eksaktong
 pagkakasunod-sunod ng bawat transaksyon upang pigilan ang isang tao na gamitin ang parehong barya

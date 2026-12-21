@@ -30,7 +30,7 @@ làm cho việc kiểm tra thất bại.
 
 Câu hỏi thứ hai là về việc ai giữ một bản sao, và đó là phần duy nhất không được bảo đảm.
 
-## Ai giữ bài đăng trực tuyến
+## Ai giữ bài đăng trực tuyến {#who-keeps-posts-online}
 
 - **Node của cộng đồng.** Node của người sở hữu chấp nhận bài đăng và giữ chúng trong cơ sở dữ liệu của nó chừng
   nào cộng đồng còn giữ chúng. Đây là bản sao luôn tồn tại khi cộng đồng còn đang hoạt động. Xem

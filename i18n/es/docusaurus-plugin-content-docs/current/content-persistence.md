@@ -29,7 +29,7 @@ una publicación de otra persona sin que falle la comprobación.
 
 La segunda pregunta trata de quién conserva una copia, y esa es la única parte que no está garantizada.
 
-## Quién mantiene las publicaciones en línea
+## Quién mantiene las publicaciones en línea {#who-keeps-posts-online}
 
 - **El nodo de la comunidad.** El nodo del propietario acepta las publicaciones y las mantiene en su
   base de datos mientras la comunidad las conserve. Es la copia que siempre existe mientras la

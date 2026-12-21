@@ -349,7 +349,7 @@ lugar de como cuello de botella por defecto.
 
 ---
 
-## ¿Por qué no una blockchain?
+## ¿Por qué no una blockchain? {#why-not-a-blockchain}
 
 Las blockchains resuelven el problema del doble gasto: necesitan conocer el orden exacto de cada
 transacción para impedir que alguien gaste dos veces la misma moneda.

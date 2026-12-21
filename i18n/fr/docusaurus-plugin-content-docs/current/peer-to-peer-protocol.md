@@ -346,7 +346,7 @@ facultatif plutôt que le goulot d'étranglement par défaut.
 
 ---
 
-## Pourquoi pas une blockchain ?
+## Pourquoi pas une blockchain ? {#why-not-a-blockchain}
 
 Les blockchains résolvent le problème de la double dépense : elles doivent connaître l'ordre exact
 de chaque transaction pour empêcher quelqu'un de dépenser deux fois la même pièce.

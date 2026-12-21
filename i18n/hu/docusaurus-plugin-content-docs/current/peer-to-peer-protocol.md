@@ -341,7 +341,7 @@ tartalékként szolgálnak, nem pedig alapértelmezett szűk keresztmetszetként
 
 ---
 
-## Miért nem blokklánc?
+## Miért nem blokklánc? {#why-not-a-blockchain}
 
 A blokkláncok a kettős költés problémáját oldják meg: ismerniük kell minden tranzakció pontos
 sorrendjét, hogy senki ne költhesse el kétszer ugyanazt az érmét.

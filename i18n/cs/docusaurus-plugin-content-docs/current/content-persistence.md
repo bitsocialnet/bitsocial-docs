@@ -27,7 +27,7 @@ změnit text příspěvku ani podvrhnout příspěvek jiného člověka, aniž b
 
 Druhá otázka se týká toho, kdo drží kopii, a jen tato část není zaručena.
 
-## Kdo drží příspěvky online
+## Kdo drží příspěvky online {#who-keeps-posts-online}
 
 - **Uzel komunity.** Uzel vlastníka přijímá příspěvky a drží je v databázi, dokud je drží komunita.
   Je to kopie, která existuje vždy, když komunita běží. Viz

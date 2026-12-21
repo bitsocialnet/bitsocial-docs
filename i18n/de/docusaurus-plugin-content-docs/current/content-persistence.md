@@ -28,7 +28,7 @@ nicht ändern oder einen Beitrag im Namen anderer fälschen, ohne dass die Prüf
 
 Die zweite Frage betrifft, wer eine Kopie behält; nur dieser Teil ist nicht garantiert.
 
-## Wer Beiträge online hält
+## Wer Beiträge online hält {#who-keeps-posts-online}
 
 - **Der Node der Community.** Der Node des Eigentümers nimmt Beiträge an und bewahrt sie so lange in
   seiner Datenbank auf, wie die Community sie behält. Das ist die eine Kopie, die immer existiert,

@@ -29,7 +29,7 @@ lenne.
 
 A második kérdés arról szól, ki őriz meg egy másolatot, és ez az egyetlen rész, amely nem garantált.
 
-## Ki tartja online a bejegyzéseket
+## Ki tartja online a bejegyzéseket {#who-keeps-posts-online}
 
 - **A közösség csomópontja.** A tulajdonos csomópontja fogadja a bejegyzéseket, és addig őrzi őket az
   adatbázisában, amíg a közösség megtartja őket. Ez az az egy példány, amely mindig létezik, amíg a

@@ -28,7 +28,7 @@ nie powodując niepowodzenia kontroli.
 
 Drugie pytanie dotyczy tego, kto przechowuje kopię, i tylko ta część nie jest gwarantowana.
 
-## Kto utrzymuje posty online
+## Kto utrzymuje posty online {#who-keeps-posts-online}
 
 - **Węzeł społeczności.** Węzeł właściciela przyjmuje posty i przechowuje je w swojej bazie danych tak
   długo, jak przechowuje je społeczność. To jedyna kopia, która zawsze istnieje, gdy społeczność działa.

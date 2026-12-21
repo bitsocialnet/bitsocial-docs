@@ -58,7 +58,7 @@ Om ekonomin fungerar kan RPC-stödda flödestjänster lägga till AI-funktioner 
 
 Dessa funktioner bör vara tjänsteval, inte protokollkrav. En standard-RPC kan konkurrera genom att erbjuda ett rikare flöde, men användare och konkurrerande klienter bör fortfarande kunna välja enklare, privata, kronologiska, annonsfria eller gemenskapsspecifika alternativ.
 
-## RPC utan leverantörskontroll över identitet eller profil
+## RPC utan leverantörskontroll över identitet eller profil {#non-custodial-rpc}
 
 Varje användare bör kunna delta som en fullständig peer-to-peer-nod genom RPC utan att ge RPC-leverantören äganderätt över sin identitet eller profil.
 

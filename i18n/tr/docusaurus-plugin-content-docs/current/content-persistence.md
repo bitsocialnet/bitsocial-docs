@@ -28,7 +28,7 @@ ya da başkası adına sahte gönderi oluşturamaz.
 
 İkinci soru ise kimin bir kopya tuttuğuyla ilgilidir ve garanti edilmeyen tek kısım budur.
 
-## Gönderileri kim çevrimiçi tutar
+## Gönderileri kim çevrimiçi tutar {#who-keeps-posts-online}
 
 - **Topluluğun düğümü.** İşletmecinin düğümü gönderileri kabul eder ve topluluk sakladığı sürece kendi
   veritabanında tutar. Topluluk çalıştığı müddetçe her zaman var olan tek kopya budur. Bkz.

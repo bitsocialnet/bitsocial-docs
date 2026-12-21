@@ -335,7 +335,7 @@ oletusarvoinen pullonkaula.
 
 ---
 
-## Miksi ei lohkoketjua?
+## Miksi ei lohkoketjua? {#why-not-a-blockchain}
 
 Lohkoketjut ratkaisevat kaksinkertaisen käytön ongelman: niiden on tiedettävä jokaisen tapahtuman
 tarkka järjestys, jottei kukaan voi käyttää samaa kolikkoa kahdesti.

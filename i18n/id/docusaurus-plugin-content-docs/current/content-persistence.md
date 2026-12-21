@@ -29,7 +29,7 @@ postingan atas nama orang lain tanpa pemeriksaan gagal.
 Pertanyaan kedua adalah tentang siapa yang menyimpan salinan; itu satu-satunya bagian yang tidak
 dijamin.
 
-## Siapa yang menjaga postingan tetap online
+## Siapa yang menjaga postingan tetap online {#who-keeps-posts-online}
 
 - **Node komunitas.** Node pemilik menerima postingan dan menyimpannya di basis datanya selama komunitas
   mempertahankannya. Ini satu salinan yang selalu ada selama komunitas berjalan. Lihat

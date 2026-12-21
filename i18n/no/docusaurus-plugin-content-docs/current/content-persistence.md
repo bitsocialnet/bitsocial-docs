@@ -28,7 +28,7 @@ innlegg eller forfalske et innlegg fra noen andre uten at kontrollen feiler.
 
 Det andre spørsmålet gjelder hvem som beholder en kopi, og det er den eneste delen som ikke garanteres.
 
-## Hvem holder innlegg på nett
+## Hvem holder innlegg på nett {#who-keeps-posts-online}
 
 - **Fellesskapets node.** Eierens node godtar innlegg og beholder dem i databasen så lenge fellesskapet
   beholder dem. Dette er den ene kopien som alltid finnes mens fellesskapet kjører. Se

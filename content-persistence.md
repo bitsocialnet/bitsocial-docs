@@ -28,7 +28,7 @@ someone else without the check failing.
 
 The second question is about who keeps a copy, and that is the only part that is not guaranteed.
 
-## Who keeps posts online
+## Who keeps posts online {#who-keeps-posts-online}
 
 - **The community's node.** The owner's node accepts posts and keeps them in its database for as long
   as the community keeps them. This is the one copy that always exists while the community is

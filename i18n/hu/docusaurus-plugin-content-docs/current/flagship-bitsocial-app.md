@@ -58,7 +58,7 @@ Ha a gazdasági modell működik, az RPC-alapú hírfolyam-szolgáltatások a na
 
 Ezeknek szolgáltatási választásoknak, nem pedig protokollkövetelményeknek kell lenniük. Az alapértelmezett RPC gazdagabb hírfolyammal versenyezhet, de a felhasználóknak és a versenytárs klienseknek továbbra is lehetőséget kell kapniuk egyszerűbb, privát, időrendi, hirdetésmentes vagy egy adott közösségre szabott alternatívák választására.
 
-## Nem letétkezelő RPC
+## Nem letétkezelő RPC {#non-custodial-rpc}
 
 Minden felhasználónak teljes értékű peer-to-peer csomópontként kell tudnia részt venni RPC-n keresztül anélkül, hogy az RPC-szolgáltatónak adná identitása vagy profilja tulajdonjogát.
 

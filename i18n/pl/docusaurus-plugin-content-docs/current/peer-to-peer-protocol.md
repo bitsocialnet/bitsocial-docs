@@ -333,7 +333,7 @@ opcjonalne rozwiązanie awaryjne, a nie domyślne wąskie gardło.
 
 ---
 
-## Dlaczego nie blockchain?
+## Dlaczego nie blockchain? {#why-not-a-blockchain}
 
 Blockchainy rozwiązują problem podwójnego wydatkowania: muszą znać dokładną kolejność każdej
 transakcji, żeby nikt nie wydał tej samej monety dwa razy.

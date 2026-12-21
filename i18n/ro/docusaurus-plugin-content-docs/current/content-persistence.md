@@ -29,7 +29,7 @@ postare a altcuiva fără ca verificarea să eșueze.
 
 A doua întrebare privește cine păstrează o copie, iar aceasta este singura parte care nu este garantată.
 
-## Cine ține postările online
+## Cine ține postările online {#who-keeps-posts-online}
 
 - **Nodul comunității.** Nodul proprietarului acceptă postări și le păstrează în baza sa de date atât
   timp cât comunitatea le păstrează. Aceasta este copia care există mereu cât timp comunitatea rulează.
