@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="315" viewBox="0 0 440 242">
+  <title>Two apps can make different choices about showing the same published post. Filtering it in one app leaves it available in the other.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="240" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <g transform="translate(220 33)" stroke="var(--blue)" fill="var(--tint)"><path d="M-16-16h32v26H-5l-8 7v-7h-3z"/><path d="M-9-7H9M-9 1H3"/></g>
+    <text x="220" y="78">One published post</text>
+    <path class="link" d="M220 92v13H112v20m108-20h108v20"/>
+    <g transform="translate(112 151)" stroke="var(--blue)" fill="var(--tint)"><path d="M-19-14h38L5 2v10l-10 5V2Z"/></g>
+    <g transform="translate(328 151)" stroke="var(--blue)" fill="var(--tint)"><path d="M-21 0Q0-26 21 0Q0 26-21 0Z"/><circle r="6"/></g>
+    <text x="112" y="195">App A</text>
+    <text x="328" y="195">App B</text>
+    <text x="112" y="221" class="accent">Post filtered</text>
+    <text x="328" y="221" class="accent">Post visible</text>
+  </g>
+</svg>
