@@ -33,7 +33,7 @@ function navigateResults(event: KeyboardEvent, container: HTMLDivElement) {
   }
 
   const links = Array.from(container.querySelectorAll<HTMLElement>(".pagefind-ui__result-link"));
-  if (links.length && (target === input || links.includes(target))) {
+  if (links.length && (target === input || target === container || links.includes(target))) {
     event.preventDefault();
     const next = links.indexOf(target) + (event.key === "ArrowDown" ? 1 : -1);
     (links[next] ?? input)?.focus();
@@ -86,12 +86,6 @@ export default function SearchBar() {
 
   useEffect(() => {
     const container = containerRef.current;
-    const handleMouseDown = (event: MouseEvent) => {
-      // WebKit blurs the field before clicking a link, hiding the drawer under the pointer.
-      if (event.target instanceof Element && event.target.closest("a, button")) {
-        event.preventDefault();
-      }
-    };
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.defaultPrevented || event.isComposing) {
         return;
@@ -117,10 +111,8 @@ export default function SearchBar() {
       }
     };
 
-    container?.addEventListener("mousedown", handleMouseDown);
     window.addEventListener("keydown", handleKeyDown);
     return () => {
-      container?.removeEventListener("mousedown", handleMouseDown);
       window.removeEventListener("keydown", handleKeyDown);
     };
   }, [searchPageHref]);
@@ -131,7 +123,8 @@ export default function SearchBar() {
         <span className={styles.icon}>
           <SearchGlyph />
         </span>
-        <div ref={containerRef} />
+        {/* Keep focus inside the drawer on clicks between results without adding a tab stop. */}
+        <div ref={containerRef} tabIndex={-1} />
         {!isBrowser || status === "error" ? (
           <a className="docs-search__fallback" href={searchPageHref}>
             {uiOptions.translations.placeholder}
