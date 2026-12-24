@@ -19,6 +19,7 @@ const sidebars: SidebarsConfig = {
         "custom-challenges",
         "local-moderation",
         "identity-and-ownership",
+        "changing-community-address",
       ],
     },
     {
