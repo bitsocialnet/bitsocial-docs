@@ -53,6 +53,8 @@ Aquest és l'únic cas en què es poden eliminar publicacions. Abans, `cooking.e
 
 La primera vegada que una comunitat s'inicia amb pkc-js 0.0.169 o posterior, una actualització única de la base de dades elimina per sempre les publicacions escrites per a qualsevol nom `.eth` que no sigui el nom actual de la comunitat, juntament amb totes les seves respostes. Abans de l'actualització, el node desa una còpia de la base de dades a la carpeta `.backup_before_migration`, al costat de les bases de dades de les comunitats.
 
+L'actualització també elimina les edicions i les accions de moderació fetes amb aquells noms, inclosos els bloquejos d'autors. Després, reviseu els bloquejos i torneu-los a aplicar si cal.
+
 Els canvis de nom posteriors no repeteixen aquesta eliminació.
 
 ## Referència tècnica

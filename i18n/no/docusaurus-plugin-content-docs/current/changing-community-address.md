@@ -53,6 +53,8 @@ Dette er det eneste tilfellet der innlegg kan bli slettet. `cooking.eth` og `coo
 
 Første gang et fellesskap starter på pkc-js 0.0.169 eller nyere, kjøres en engangsoppgradering av databasen. Den fjerner permanent alle innlegg som er skrevet til et `.eth`-navn som ikke er fellesskapets nåværende navn, sammen med alle svar under dem. Før oppgraderingen lagrer noden en kopi av databasen i mappen `.backup_before_migration`, ved siden av databasene til fellesskapene.
 
+Oppgraderingen fjerner også redigeringer og moderatorhandlinger utført under de navnene, inkludert utestengelser av forfattere. Sjekk utestengelsene etterpå, og gi dem på nytt om nødvendig.
+
 Senere navnebytter utløser ikke denne slettingen på nytt.
 
 ## Teknisk referanse

@@ -53,6 +53,8 @@ To jedyny przypadek, w którym posty mogą zostać usunięte. Nazwy `cooking.eth
 
 Gdy społeczność po raz pierwszy uruchamia się na pkc-js 0.0.169 lub nowszym, wykonywana jest jednorazowa aktualizacja bazy danych. Trwale usuwa ona posty napisane dla każdej nazwy `.eth`, która nie jest obecną nazwą społeczności, wraz ze wszystkimi odpowiedziami pod nimi. Przed aktualizacją węzeł zapisuje kopię bazy danych w folderze `.backup_before_migration`, obok baz danych społeczności.
 
+Aktualizacja usuwa też edycje i działania moderacyjne wykonane pod tymi nazwami, w tym blokady autorów. Sprawdź potem swoje blokady i w razie potrzeby nałóż je ponownie.
+
 Późniejsze zmiany nazwy nie uruchamiają tego usuwania ponownie.
 
 ## Informacje techniczne

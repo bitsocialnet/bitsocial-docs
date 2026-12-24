@@ -53,6 +53,8 @@ Nếu cộng đồng trông như trống rỗng sau khi dùng tên mới, có ha
 
 Lần đầu tiên một cộng đồng khởi động trên pkc-js 0.0.169 trở lên, một đợt nâng cấp cơ sở dữ liệu chỉ chạy một lần sẽ xóa vĩnh viễn các bài đăng gửi đến bất kỳ tên `.eth` nào không phải là tên hiện tại của cộng đồng, cùng với mọi câu trả lời bên dưới. Trước khi nâng cấp, nút lưu một bản sao của cơ sở dữ liệu vào thư mục `.backup_before_migration`, nằm cạnh các cơ sở dữ liệu của cộng đồng.
 
+Bản nâng cấp cũng xóa các chỉnh sửa và hành động kiểm duyệt được thực hiện dưới những tên đó, kể cả lệnh cấm tác giả. Sau đó hãy kiểm tra các lệnh cấm và áp dụng lại nếu cần.
+
 Những lần đổi tên sau đó không chạy lại việc xóa này.
 
 ## Tài liệu kỹ thuật

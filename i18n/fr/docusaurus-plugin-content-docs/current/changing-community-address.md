@@ -53,6 +53,8 @@ C'est le seul cas où des publications peuvent être supprimées. `cooking.eth` 
 
 La première fois qu'une communauté démarre avec pkc-js 0.0.169 ou une version ultérieure, une mise à niveau unique de la base de données supprime définitivement les publications écrites pour tout nom `.eth` qui n'est pas le nom actuel de la communauté, ainsi que toutes leurs réponses. Avant cette mise à niveau, le nœud enregistre une copie de la base de données dans le dossier `.backup_before_migration`, à côté des bases de données des communautés.
 
+La mise à niveau supprime aussi les modifications et les actions de modération faites sous ces noms, y compris les bannissements d'auteurs. Vérifiez ensuite vos bannissements et prononcez-les à nouveau si nécessaire.
+
 Les changements de nom suivants ne relancent pas cette suppression.
 
 ## Référence technique

@@ -53,6 +53,8 @@ Ky është i vetmi rast kur postimet mund të fshihen përgjithmonë. Dikur `coo
 
 Herën e parë që një komunitet niset me pkc-js 0.0.169 ose më të ri, një përditësim i bazës së të dhënave, që kryhet vetëm një herë, i fshin përgjithmonë postimet e shkruara për çdo emër `.eth` që nuk është emri aktual i komunitetit, bashkë me të gjitha përgjigjet nën to. Para përditësimit, nyja ruan një kopje të bazës së të dhënave në dosjen `.backup_before_migration`, pranë bazave të të dhënave të komuniteteve.
 
+Përditësimi fshin përgjithmonë edhe redaktimet dhe veprimet e moderimit të bëra me ata emra, përfshirë përjashtimet e autorëve. Kontrolloni përjashtimet më pas dhe vendosini përsëri nëse duhet.
+
 Ndryshimet e mëvonshme të emrit nuk e përsërisin këtë fshirje.
 
 ## Referencë teknike

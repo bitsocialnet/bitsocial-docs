@@ -53,6 +53,8 @@ Questo è l'unico caso in cui i post possono essere eliminati. In passato `cooki
 
 La prima volta che una comunità si avvia con pkc-js 0.0.169 o successivo, un aggiornamento del database, eseguito una sola volta, elimina per sempre i post scritti per qualsiasi nome `.eth` diverso dal nome attuale della comunità, insieme a tutte le loro risposte. Prima dell'aggiornamento, il nodo salva una copia del database nella cartella `.backup_before_migration`, accanto ai database delle comunità.
 
+L'aggiornamento elimina anche le modifiche e le azioni di moderazione fatte con quei nomi, compresi i ban degli autori. Dopo l'aggiornamento controlla i ban e, se serve, applicali di nuovo.
+
 I cambi di nome successivi non ripetono questa eliminazione.
 
 ## Riferimento tecnico

@@ -53,6 +53,8 @@ Tämä on ainoa tapaus, jossa julkaisuja voidaan poistaa. `cooking.eth` ja `cook
 
 Kun yhteisö käynnistyy ensimmäisen kerran pkc-js-versiolla 0.0.169 tai uudemmalla, tietokanta päivitetään kertaluonteisesti. Päivitys poistaa pysyvästi julkaisut, jotka on tehty jollekin muulle `.eth`-nimelle kuin yhteisön nykyiselle nimelle, sekä kaikki niiden alla olevat vastaukset. Ennen päivitystä solmu tallentaa tietokannasta kopion kansioon `.backup_before_migration`, joka on yhteisöjen tietokantojen vieressä.
 
+Päivitys poistaa myös näiden nimien aikana tehdyt muokkaukset ja moderointitoimet, myös kirjoittajien porttikiellot. Tarkista porttikiellot päivityksen jälkeen ja anna ne tarvittaessa uudelleen.
+
 Myöhemmät nimenvaihdot eivät käynnistä tätä poistoa uudelleen.
 
 ## Tekniset tiedot

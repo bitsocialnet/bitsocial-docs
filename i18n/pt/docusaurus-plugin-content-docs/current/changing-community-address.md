@@ -53,6 +53,8 @@ Este é o único caso em que posts podem ser excluídos. Antes, `cooking.eth` e 
 
 Na primeira vez que uma comunidade inicia com o pkc-js 0.0.169 ou posterior, uma atualização única do banco de dados exclui para sempre os posts escritos para qualquer nome `.eth` que não seja o nome atual da comunidade, junto com todas as respostas a eles. Antes da atualização, o nó salva uma cópia do banco de dados na pasta `.backup_before_migration`, ao lado dos bancos de dados das comunidades.
 
+A atualização também remove edições e ações de moderação feitas com esses nomes, incluindo banimentos de autores. Depois, verifique seus banimentos e aplique-os de novo se necessário.
+
 As mudanças de nome posteriores não repetem essa exclusão.
 
 ## Referência técnica

@@ -74,6 +74,9 @@ removes posts made for any `.eth` name that is not the community's current name,
 reply under them. Before the upgrade, the node saves a copy of the database in the
 `.backup_before_migration` folder, next to the community databases.
 
+The upgrade also removes edits and moderation actions made under those names, including author bans.
+Check your bans afterwards and issue them again if needed.
+
 Later name changes do not run this removal again.
 
 ## Technical reference

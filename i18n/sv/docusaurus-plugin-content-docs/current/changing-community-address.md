@@ -53,6 +53,8 @@ Det här är det enda fallet där inlägg kan raderas. `cooking.eth` och `cookin
 
 Första gången en community startar på pkc-js 0.0.169 eller senare körs en engångsuppgradering av databasen. Den tar permanent bort alla inlägg som skrevs för ett `.eth`-namn som inte är communityns nuvarande namn, tillsammans med alla svar under dem. Före uppgraderingen sparar noden en kopia av databasen i mappen `.backup_before_migration`, bredvid communityernas databaser.
 
+Uppgraderingen tar också bort redigeringar och moderatorsåtgärder som gjorts under de namnen, inklusive avstängningar av författare. Kontrollera avstängningarna efteråt och utfärda dem igen vid behov.
+
 Senare namnbyten utlöser inte den här raderingen igen.
 
 ## Teknisk referens

@@ -53,6 +53,8 @@ Dit is het enige geval waarin berichten kunnen worden verwijderd. `cooking.eth` 
 
 De eerste keer dat een community start met pkc-js 0.0.169 of nieuwer, wordt eenmalig een database-upgrade uitgevoerd. Die verwijdert definitief de berichten die zijn geschreven voor een `.eth`-naam die niet de huidige naam van de community is, samen met alle antwoorden daarop. Vóór de upgrade bewaart de node een kopie van de database in de map `.backup_before_migration`, naast de databases van de community's.
 
+De upgrade verwijdert ook bewerkingen en moderatieacties die onder die namen zijn gedaan, waaronder verbanningen van auteurs. Controleer je verbanningen daarna en leg ze zo nodig opnieuw op.
+
 Bij latere naamswijzigingen gebeurt dit niet opnieuw.
 
 ## Technische referentie

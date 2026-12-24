@@ -53,6 +53,8 @@ Ini satu-satunya kasus di mana postingan bisa dihapus. `cooking.eth` dan `cookin
 
 Saat komunitas pertama kali dijalankan di pkc-js 0.0.169 atau yang lebih baru, peningkatan database yang hanya berjalan satu kali akan menghapus secara permanen postingan yang dibuat untuk nama `.eth` apa pun yang bukan nama komunitas saat ini, beserta semua balasan di bawahnya. Sebelum peningkatan itu, node menyimpan salinan database di folder `.backup_before_migration`, di samping database komunitas.
 
+Pembaruan ini juga menghapus suntingan dan tindakan moderasi yang dibuat dengan nama-nama itu, termasuk pemblokiran penulis. Setelahnya, periksa pemblokiran Anda dan terapkan lagi jika perlu.
+
 Perubahan nama berikutnya tidak menjalankan penghapusan ini lagi.
 
 ## Referensi teknis

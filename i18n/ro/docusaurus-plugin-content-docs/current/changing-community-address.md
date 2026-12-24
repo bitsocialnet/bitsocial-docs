@@ -53,6 +53,8 @@ Acesta este singurul caz în care postările pot fi șterse. `cooking.eth` și `
 
 Prima dată când o comunitate pornește cu pkc-js 0.0.169 sau o versiune ulterioară, o actualizare unică a bazei de date șterge definitiv postările scrise pentru orice nume `.eth` care nu este numele actual al comunității, împreună cu toate răspunsurile la ele. Înainte de actualizare, nodul salvează o copie a bazei de date în dosarul `.backup_before_migration`, lângă bazele de date ale comunităților.
 
+Actualizarea șterge și editările și acțiunile de moderare făcute sub acele nume, inclusiv interdicțiile autorilor. Verificați apoi interdicțiile și aplicați-le din nou dacă este nevoie.
+
 Schimbările de nume ulterioare nu repetă această ștergere.
 
 ## Referință tehnică

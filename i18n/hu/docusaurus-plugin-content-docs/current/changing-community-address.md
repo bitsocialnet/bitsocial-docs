@@ -53,6 +53,8 @@ Ez az egyetlen eset, amikor bejegyzések törlődhetnek. A `cooking.eth` és a `
 
 Amikor egy közösség először indul el a pkc-js 0.0.169-es vagy újabb verzióján, egyszeri adatbázis-frissítés fut le. Ez véglegesen eltávolítja az összes olyan bejegyzést, amelyet a közösség jelenlegi nevétől eltérő `.eth` névhez írtak, az alattuk lévő összes válasszal együtt. A frissítés előtt a csomópont másolatot ment az adatbázisról a `.backup_before_migration` mappába, a közösségek adatbázisai mellé.
 
+A frissítés az ezek alatt a nevek alatt végzett szerkesztéseket és moderálási műveleteket is törli, a szerzők kitiltásait is beleértve. Utána ellenőrizze a kitiltásokat, és szükség esetén adja ki őket újra.
+
 A későbbi névváltások nem indítják el újra ezt a törlést.
 
 ## Műszaki részletek

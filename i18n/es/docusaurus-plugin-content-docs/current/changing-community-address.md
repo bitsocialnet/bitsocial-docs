@@ -53,6 +53,8 @@ Este es el único caso en el que se pueden eliminar publicaciones. Antes, `cooki
 
 La primera vez que una comunidad se inicia con pkc-js 0.0.169 o posterior, una actualización única de la base de datos elimina para siempre las publicaciones escritas para cualquier nombre `.eth` que no sea el nombre actual de la comunidad, junto con todas sus respuestas. Antes de la actualización, el nodo guarda una copia de la base de datos en la carpeta `.backup_before_migration`, junto a las bases de datos de las comunidades.
 
+La actualización también elimina las ediciones y las acciones de moderación hechas con esos nombres, incluidos los bloqueos de autores. Después, revisa tus bloqueos y vuelve a aplicarlos si hace falta.
+
 Los cambios de nombre posteriores no repiten esta eliminación.
 
 ## Referencia técnica

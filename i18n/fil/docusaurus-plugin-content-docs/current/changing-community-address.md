@@ -53,6 +53,8 @@ Ito lang ang kaso kung saan puwedeng mabura ang mga post. Dati, itinuring na iis
 
 Sa unang pagsisimula ng komunidad sa pkc-js 0.0.169 o mas bago, may isang beses na pag-upgrade ng database. Permanente nitong binubura ang mga post na ginawa para sa anumang `.eth` na pangalan na hindi ang kasalukuyang pangalan ng komunidad, kasama ang lahat ng tugon sa ilalim ng mga ito. Bago ang pag-upgrade, nagse-save ang node ng kopya ng database sa folder na `.backup_before_migration`, katabi ng mga database ng komunidad.
 
+Inaalis din ng upgrade ang mga pag-edit at aksyon sa moderasyon na ginawa sa ilalim ng mga pangalang iyon, kasama ang mga ban sa mga may-akda. Suriin ang mga ban pagkatapos at ipataw ulit ang mga ito kung kailangan.
+
 Hindi na inuulit ng mga susunod na pagpapalit ng pangalan ang pagburang ito.
 
 ## Teknikal na sanggunian

@@ -53,6 +53,8 @@ Toto je jediný případ, kdy se příspěvky mohou smazat. Jména `cooking.eth`
 
 Při prvním spuštění komunity na pkc-js 0.0.169 nebo novějším proběhne jednorázová aktualizace databáze. Ta trvale odstraní příspěvky napsané pro jakékoli jméno `.eth`, které není současným jménem komunity, a s nimi i všechny odpovědi pod nimi. Před aktualizací uzel uloží kopii databáze do složky `.backup_before_migration` vedle databází komunit.
 
+Aktualizace odstraní také úpravy a moderátorské zásahy provedené pod těmito jmény, včetně zákazů autorů. Poté zákazy zkontrolujte a v případě potřeby je vydejte znovu.
+
 Pozdější změny jména toto odstranění znovu nespustí.
 
 ## Technické podrobnosti

@@ -53,6 +53,8 @@ Nur in diesem Fall können Beiträge gelöscht werden. `cooking.eth` und `cookin
 
 Wenn eine Community zum ersten Mal mit pkc-js 0.0.169 oder neuer startet, läuft eine einmalige Aktualisierung der Datenbank. Sie entfernt dauerhaft alle Beiträge, die für einen `.eth`-Namen geschrieben wurden, der nicht der aktuelle Name der Community ist, samt allen Antworten darunter. Vor der Aktualisierung speichert der Node eine Kopie der Datenbank im Ordner `.backup_before_migration`, neben den Datenbanken der Communities.
 
+Die Aktualisierung entfernt auch Bearbeitungen und Moderationsmaßnahmen, die unter diesen Namen vorgenommen wurden, einschließlich Sperren von Autoren. Prüfen Sie danach Ihre Sperren und verhängen Sie sie bei Bedarf erneut.
+
 Spätere Namensänderungen lösen diese Löschung nicht noch einmal aus.
 
 ## Technische Referenz
