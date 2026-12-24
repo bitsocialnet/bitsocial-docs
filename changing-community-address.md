@@ -43,8 +43,8 @@ name has no name to compare, so apps check its public key instead.
 
 ## Before you change it
 
-1. **Choose the name early.** Adding a first name is safe at any time. Replacing it costs more with
-   every post made under it.
+1. **Choose the name early.** Adding a first name is safe at any time. Replacing it hides every post
+   made under it.
 2. **Point the new name at your community first.** Set the name's `bitsocial` record to the
    community's public key. Until the record is right, nobody can open the community by the new name.
 3. **Announce the new address** while people can still read the community under the old one.
@@ -52,7 +52,8 @@ name has no name to compare, so apps check its public key instead.
    using it for a different community.
 
 The change can be made on the node that hosts the community, or by an account with the `owner` role.
-See [Community roles and permissions](./local-moderation.md#community-roles-and-permissions).
+See
+[Community roles and permissions](https://github.com/pkcprotocol/pkc-js#community-roles-and-permissions).
 
 ## If your posts disappeared
 
