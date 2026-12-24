@@ -49,9 +49,11 @@ Hvis fællesskabet ser tomt ud efter et navneskift, kan du få indlæggene tilba
 
 ## Skift fra `.eth` til `.bso`
 
-Dette er det eneste tilfælde, hvor indlæg kan blive slettet. `cooking.eth` og `cooking.bso` blev engang behandlet som samme navn, men nu er de to separate navne, som kan have forskellige ejere.
+Dette er den eneste adresseændring, der kan føre til, at indlæg slettes. `cooking.eth` og `cooking.bso` blev engang behandlet som samme navn, men nu er de to separate navne, som kan have forskellige ejere.
 
-Første gang et fællesskab starter på pkc-js 0.0.169 eller nyere, kører en engangsopgradering af databasen. Den fjerner permanent alle indlæg, der er skrevet til et `.eth`-navn, som ikke er fællesskabets nuværende navn, sammen med alle svar under dem. Før opgraderingen gemmer noden en kopi af databasen i mappen `.backup_before_migration` ved siden af fællesskabernes databaser.
+Første gang et fællesskab starter på pkc-js 0.0.169 eller nyere, kører en engangsopgradering af databasen. Den fjerner permanent alle indlæg, der er skrevet til et `.eth`-navn, som ikke er fællesskabets nuværende navn, sammen med alle svar under dem.
+
+Noden sletter sin egen sikkerhedskopi, når opgraderingen er lykkedes. Hvis du vil beholde en kopi af de indlæg, skal du stoppe noden og selv kopiere fællesskabets database før opgraderingen.
 
 Opgraderingen fjerner også redigeringer og moderatorhandlinger udført under de navne, herunder udelukkelser af forfattere. Tjek dine udelukkelser bagefter, og giv dem igen, hvis det er nødvendigt.
 

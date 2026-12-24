@@ -49,9 +49,11 @@ Ha a közösség névváltás után üresnek tűnik, kétféleképpen hozhatja v
 
 ## Váltás `.eth` névről `.bso` névre
 
-Ez az egyetlen eset, amikor bejegyzések törlődhetnek. A `cooking.eth` és a `cooking.bso` korábban ugyanannak a névnek számított, ma viszont két külön név, amelyeknek más-más tulajdonosa lehet.
+Ez az egyetlen címváltoztatás, amely bejegyzések törléséhez vezethet. A `cooking.eth` és a `cooking.bso` korábban ugyanannak a névnek számított, ma viszont két külön név, amelyeknek más-más tulajdonosa lehet.
 
-Amikor egy közösség először indul el a pkc-js 0.0.169-es vagy újabb verzióján, egyszeri adatbázis-frissítés fut le. Ez véglegesen eltávolítja az összes olyan bejegyzést, amelyet a közösség jelenlegi nevétől eltérő `.eth` névhez írtak, az alattuk lévő összes válasszal együtt. A frissítés előtt a csomópont másolatot ment az adatbázisról a `.backup_before_migration` mappába, a közösségek adatbázisai mellé.
+Amikor egy közösség először indul el a pkc-js 0.0.169-es vagy újabb verzióján, egyszeri adatbázis-frissítés fut le. Ez véglegesen eltávolítja az összes olyan bejegyzést, amelyet a közösség jelenlegi nevétől eltérő `.eth` névhez írtak, az alattuk lévő összes válasszal együtt.
+
+A csomópont törli a saját biztonsági másolatát, amint a frissítés sikeresen befejeződött. Ha szeretne másolatot megtartani ezekről a bejegyzésekről, a frissítés előtt állítsa le a csomópontot, és másolja le maga a közösség adatbázisát.
 
 A frissítés az ezek alatt a nevek alatt végzett szerkesztéseket és moderálási műveleteket is törli, a szerzők kitiltásait is beleértve. Utána ellenőrizze a kitiltásokat, és szükség esetén adja ki őket újra.
 

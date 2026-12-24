@@ -49,9 +49,11 @@ Si la communauté semble vide après un changement de nom, il y a deux façons d
 
 ## Passer de `.eth` à `.bso`
 
-C'est le seul cas où des publications peuvent être supprimées. `cooking.eth` et `cooking.bso` étaient autrefois traités comme un même nom. Ce sont maintenant des noms distincts, qui peuvent avoir des propriétaires différents.
+C'est le seul changement d'adresse qui peut entraîner la suppression de publications. `cooking.eth` et `cooking.bso` étaient autrefois traités comme un même nom. Ce sont maintenant des noms distincts, qui peuvent avoir des propriétaires différents.
 
-La première fois qu'une communauté démarre avec pkc-js 0.0.169 ou une version ultérieure, une mise à niveau unique de la base de données supprime définitivement les publications écrites pour tout nom `.eth` qui n'est pas le nom actuel de la communauté, ainsi que toutes leurs réponses. Avant cette mise à niveau, le nœud enregistre une copie de la base de données dans le dossier `.backup_before_migration`, à côté des bases de données des communautés.
+La première fois qu'une communauté démarre avec pkc-js 0.0.169 ou une version ultérieure, une mise à niveau unique de la base de données supprime définitivement les publications écrites pour tout nom `.eth` qui n'est pas le nom actuel de la communauté, ainsi que toutes leurs réponses.
+
+Le nœud supprime sa propre sauvegarde dès que la mise à niveau a réussi. Pour garder une copie de ces publications, arrêtez le nœud et copiez vous-même la base de données de la communauté avant la mise à niveau.
 
 La mise à niveau supprime aussi les modifications et les actions de modération faites sous ces noms, y compris les bannissements d'auteurs. Vérifiez ensuite vos bannissements et prononcez-les à nouveau si nécessaire.
 

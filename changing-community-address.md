@@ -66,13 +66,16 @@ If the community looks empty after a new name, there are two ways to bring the p
 
 ## Moving from `.eth` to `.bso`
 
-This is the one case where posts can be deleted. `cooking.eth` and `cooking.bso` were once treated
-as the same name, but they are now separate names that can have different owners.
+This is the only address change that can lead to posts being deleted. `cooking.eth` and
+`cooking.bso` were once treated as the same name, but they are now separate names that can have
+different owners.
 
 The first time a community starts on pkc-js 0.0.169 or later, a one-time database upgrade permanently
 removes posts made for any `.eth` name that is not the community's current name, along with every
-reply under them. Before the upgrade, the node saves a copy of the database in the
-`.backup_before_migration` folder, next to the community databases.
+reply under them.
+
+The node deletes its own backup as soon as the upgrade succeeds. To keep a copy of those posts,
+stop the node and copy the community database yourself before upgrading.
 
 The upgrade also removes edits and moderation actions made under those names, including author bans.
 Check your bans afterwards and issue them again if needed.

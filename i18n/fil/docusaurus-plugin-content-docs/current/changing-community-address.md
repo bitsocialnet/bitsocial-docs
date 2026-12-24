@@ -49,9 +49,11 @@ Kung mukhang walang laman ang komunidad pagkatapos lagyan ng bagong pangalan, ma
 
 ## Paglipat mula `.eth` papuntang `.bso`
 
-Ito lang ang kaso kung saan puwedeng mabura ang mga post. Dati, itinuring na iisang pangalan ang `cooking.eth` at `cooking.bso`, pero ngayon ay magkahiwalay na pangalan na ang mga ito at puwedeng magkaiba ang may-ari.
+Ito lang ang pagpapalit ng address na puwedeng mauwi sa pagbura ng mga post. Dati, itinuring na iisang pangalan ang `cooking.eth` at `cooking.bso`, pero ngayon ay magkahiwalay na pangalan na ang mga ito at puwedeng magkaiba ang may-ari.
 
-Sa unang pagsisimula ng komunidad sa pkc-js 0.0.169 o mas bago, may isang beses na pag-upgrade ng database. Permanente nitong binubura ang mga post na ginawa para sa anumang `.eth` na pangalan na hindi ang kasalukuyang pangalan ng komunidad, kasama ang lahat ng tugon sa ilalim ng mga ito. Bago ang pag-upgrade, nagse-save ang node ng kopya ng database sa folder na `.backup_before_migration`, katabi ng mga database ng komunidad.
+Sa unang pagsisimula ng komunidad sa pkc-js 0.0.169 o mas bago, may isang beses na pag-upgrade ng database. Permanente nitong binubura ang mga post na ginawa para sa anumang `.eth` na pangalan na hindi ang kasalukuyang pangalan ng komunidad, kasama ang lahat ng tugon sa ilalim ng mga ito.
+
+Binubura ng node ang sarili nitong backup kapag nagtagumpay ang pag-upgrade. Kung gusto mong magtago ng kopya ng mga post na iyon, ihinto ang node at ikaw mismo ang kumopya sa database ng komunidad bago mag-upgrade.
 
 Inaalis din ng upgrade ang mga pag-edit at aksyon sa moderasyon na ginawa sa ilalim ng mga pangalang iyon, kasama ang mga ban sa mga may-akda. Suriin ang mga ban pagkatapos at ipataw ulit ang mga ito kung kailangan.
 

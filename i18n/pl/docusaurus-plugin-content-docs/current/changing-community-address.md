@@ -49,9 +49,11 @@ Jeśli po zmianie nazwy społeczność wygląda na pustą, możesz przywrócić 
 
 ## Przejście z `.eth` na `.bso`
 
-To jedyny przypadek, w którym posty mogą zostać usunięte. Nazwy `cooking.eth` i `cooking.bso` były kiedyś traktowane jako ta sama nazwa, ale teraz są to osobne nazwy, które mogą mieć różnych właścicieli.
+To jedyna zmiana adresu, która może doprowadzić do usunięcia postów. Nazwy `cooking.eth` i `cooking.bso` były kiedyś traktowane jako ta sama nazwa, ale teraz są to osobne nazwy, które mogą mieć różnych właścicieli.
 
-Gdy społeczność po raz pierwszy uruchamia się na pkc-js 0.0.169 lub nowszym, wykonywana jest jednorazowa aktualizacja bazy danych. Trwale usuwa ona posty napisane dla każdej nazwy `.eth`, która nie jest obecną nazwą społeczności, wraz ze wszystkimi odpowiedziami pod nimi. Przed aktualizacją węzeł zapisuje kopię bazy danych w folderze `.backup_before_migration`, obok baz danych społeczności.
+Gdy społeczność po raz pierwszy uruchamia się na pkc-js 0.0.169 lub nowszym, wykonywana jest jednorazowa aktualizacja bazy danych. Trwale usuwa ona posty napisane dla każdej nazwy `.eth`, która nie jest obecną nazwą społeczności, wraz ze wszystkimi odpowiedziami pod nimi.
+
+Węzeł usuwa własną kopię zapasową, gdy tylko aktualizacja się powiedzie. Aby zachować kopię tych postów, przed aktualizacją zatrzymaj węzeł i samodzielnie skopiuj bazę danych społeczności.
 
 Aktualizacja usuwa też edycje i działania moderacyjne wykonane pod tymi nazwami, w tym blokady autorów. Sprawdź potem swoje blokady i w razie potrzeby nałóż je ponownie.
 

@@ -49,9 +49,11 @@ Si la comunitat sembla buida després de posar-li un nom nou, hi ha dues maneres
 
 ## Passar de `.eth` a `.bso`
 
-Aquest és l'únic cas en què es poden eliminar publicacions. Abans, `cooking.eth` i `cooking.bso` es tractaven com el mateix nom, però ara són noms separats que poden tenir propietaris diferents.
+Aquest és l'únic canvi d'adreça que pot fer que s'eliminin publicacions. Abans, `cooking.eth` i `cooking.bso` es tractaven com el mateix nom, però ara són noms separats que poden tenir propietaris diferents.
 
-La primera vegada que una comunitat s'inicia amb pkc-js 0.0.169 o posterior, una actualització única de la base de dades elimina per sempre les publicacions escrites per a qualsevol nom `.eth` que no sigui el nom actual de la comunitat, juntament amb totes les seves respostes. Abans de l'actualització, el node desa una còpia de la base de dades a la carpeta `.backup_before_migration`, al costat de les bases de dades de les comunitats.
+La primera vegada que una comunitat s'inicia amb pkc-js 0.0.169 o posterior, una actualització única de la base de dades elimina per sempre les publicacions escrites per a qualsevol nom `.eth` que no sigui el nom actual de la comunitat, juntament amb totes les seves respostes.
+
+El node elimina la seva pròpia còpia de seguretat quan l'actualització acaba bé. Si voleu conservar una còpia d'aquelles publicacions, atureu el node i copieu la base de dades de la comunitat abans d'actualitzar.
 
 L'actualització també elimina les edicions i les accions de moderació fetes amb aquells noms, inclosos els bloquejos d'autors. Després, reviseu els bloquejos i torneu-los a aplicar si cal.
 

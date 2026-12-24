@@ -49,9 +49,11 @@ Om communityn ser tom ut efter ett namnbyte kan du få tillbaka inläggen på tv
 
 ## Byta från `.eth` till `.bso`
 
-Det här är det enda fallet där inlägg kan raderas. `cooking.eth` och `cooking.bso` behandlades tidigare som samma namn, men nu är de två separata namn som kan ha olika ägare.
+Det här är den enda adressändringen som kan leda till att inlägg raderas. `cooking.eth` och `cooking.bso` behandlades tidigare som samma namn, men nu är de två separata namn som kan ha olika ägare.
 
-Första gången en community startar på pkc-js 0.0.169 eller senare körs en engångsuppgradering av databasen. Den tar permanent bort alla inlägg som skrevs för ett `.eth`-namn som inte är communityns nuvarande namn, tillsammans med alla svar under dem. Före uppgraderingen sparar noden en kopia av databasen i mappen `.backup_before_migration`, bredvid communityernas databaser.
+Första gången en community startar på pkc-js 0.0.169 eller senare körs en engångsuppgradering av databasen. Den tar permanent bort alla inlägg som skrevs för ett `.eth`-namn som inte är communityns nuvarande namn, tillsammans med alla svar under dem.
+
+Noden raderar sin egen säkerhetskopia så snart uppgraderingen har lyckats. Om du vill behålla en kopia av de inläggen stoppar du noden och kopierar själv communityns databas före uppgraderingen.
 
 Uppgraderingen tar också bort redigeringar och moderatorsåtgärder som gjorts under de namnen, inklusive avstängningar av författare. Kontrollera avstängningarna efteråt och utfärda dem igen vid behov.
 

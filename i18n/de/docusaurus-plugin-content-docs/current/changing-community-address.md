@@ -49,9 +49,11 @@ Wenn die Community nach einem neuen Namen leer aussieht, können Sie die Beiträ
 
 ## Umzug von `.eth` zu `.bso`
 
-Nur in diesem Fall können Beiträge gelöscht werden. `cooking.eth` und `cooking.bso` galten früher als derselbe Name. Heute sind es getrennte Namen, die verschiedenen Eigentümern gehören können.
+Dies ist die einzige Adressänderung, die dazu führen kann, dass Beiträge gelöscht werden. `cooking.eth` und `cooking.bso` galten früher als derselbe Name. Heute sind es getrennte Namen, die verschiedenen Eigentümern gehören können.
 
-Wenn eine Community zum ersten Mal mit pkc-js 0.0.169 oder neuer startet, läuft eine einmalige Aktualisierung der Datenbank. Sie entfernt dauerhaft alle Beiträge, die für einen `.eth`-Namen geschrieben wurden, der nicht der aktuelle Name der Community ist, samt allen Antworten darunter. Vor der Aktualisierung speichert der Node eine Kopie der Datenbank im Ordner `.backup_before_migration`, neben den Datenbanken der Communities.
+Wenn eine Community zum ersten Mal mit pkc-js 0.0.169 oder neuer startet, läuft eine einmalige Aktualisierung der Datenbank. Sie entfernt dauerhaft alle Beiträge, die für einen `.eth`-Namen geschrieben wurden, der nicht der aktuelle Name der Community ist, samt allen Antworten darunter.
+
+Der Node löscht seine eigene Sicherungskopie, sobald die Aktualisierung erfolgreich war. Wenn Sie eine Kopie dieser Beiträge behalten möchten, stoppen Sie den Node und kopieren Sie die Datenbank der Community vor der Aktualisierung selbst.
 
 Die Aktualisierung entfernt auch Bearbeitungen und Moderationsmaßnahmen, die unter diesen Namen vorgenommen wurden, einschließlich Sperren von Autoren. Prüfen Sie danach Ihre Sperren und verhängen Sie sie bei Bedarf erneut.
 

@@ -49,9 +49,11 @@ Se a comunidade parece vazia depois de um nome novo, há duas formas de trazer o
 
 ## Passar de `.eth` para `.bso`
 
-Este é o único caso em que posts podem ser excluídos. Antes, `cooking.eth` e `cooking.bso` eram tratados como o mesmo nome, mas agora são nomes separados, que podem ter proprietários diferentes.
+Esta é a única mudança de endereço que pode levar à exclusão de posts. Antes, `cooking.eth` e `cooking.bso` eram tratados como o mesmo nome, mas agora são nomes separados, que podem ter proprietários diferentes.
 
-Na primeira vez que uma comunidade inicia com o pkc-js 0.0.169 ou posterior, uma atualização única do banco de dados exclui para sempre os posts escritos para qualquer nome `.eth` que não seja o nome atual da comunidade, junto com todas as respostas a eles. Antes da atualização, o nó salva uma cópia do banco de dados na pasta `.backup_before_migration`, ao lado dos bancos de dados das comunidades.
+Na primeira vez que uma comunidade inicia com o pkc-js 0.0.169 ou posterior, uma atualização única do banco de dados exclui para sempre os posts escritos para qualquer nome `.eth` que não seja o nome atual da comunidade, junto com todas as respostas a eles.
+
+O nó exclui seu próprio backup assim que a atualização é concluída com sucesso. Para guardar uma cópia desses posts, pare o nó e copie você mesmo o banco de dados da comunidade antes de atualizar.
 
 A atualização também remove edições e ações de moderação feitas com esses nomes, incluindo banimentos de autores. Depois, verifique seus banimentos e aplique-os de novo se necessário.
 

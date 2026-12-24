@@ -49,9 +49,11 @@ Topluluk yeni bir addan sonra boş görünüyorsa gönderileri geri getirmenin i
 
 ## `.eth` adından `.bso` adına geçiş
 
-Gönderilerin silinebileceği tek durum budur. `cooking.eth` ve `cooking.bso` bir zamanlar aynı ad sayılıyordu, ancak artık sahipleri farklı olabilen ayrı adlardır.
+Gönderilerin silinmesine yol açabilecek tek adres değişikliği budur. `cooking.eth` ve `cooking.bso` bir zamanlar aynı ad sayılıyordu, ancak artık sahipleri farklı olabilen ayrı adlardır.
 
-Bir topluluk pkc-js 0.0.169 veya sonraki bir sürümle ilk kez başladığında, bir defalık bir veritabanı yükseltmesi yapılır. Bu yükseltme, topluluğun şu anki adı olmayan herhangi bir `.eth` adı için yazılmış gönderileri, altlarındaki bütün yanıtlarla birlikte kalıcı olarak siler. Yükseltmeden önce düğüm, veritabanının bir kopyasını topluluk veritabanlarının yanındaki `.backup_before_migration` klasörüne kaydeder.
+Bir topluluk pkc-js 0.0.169 veya sonraki bir sürümle ilk kez başladığında, bir defalık bir veritabanı yükseltmesi yapılır. Bu yükseltme, topluluğun şu anki adı olmayan herhangi bir `.eth` adı için yazılmış gönderileri, altlarındaki bütün yanıtlarla birlikte kalıcı olarak siler.
+
+Yükseltme başarılı olur olmaz düğüm kendi yedeğini siler. Bu gönderilerin bir kopyasını saklamak istiyorsanız yükseltmeden önce düğümü durdurun ve topluluk veritabanını kendiniz kopyalayın.
 
 Yükseltme, bu adlarla yapılan düzenlemeleri ve denetim işlemlerini de siler; yazarlara verilen yasaklar da buna dahildir. Sonrasında yasaklarınızı kontrol edin ve gerekirse yeniden uygulayın.
 

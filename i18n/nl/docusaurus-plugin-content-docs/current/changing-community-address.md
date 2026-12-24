@@ -49,9 +49,11 @@ Lijkt de community leeg na een nieuwe naam, dan zijn er twee manieren om de beri
 
 ## Overstappen van `.eth` naar `.bso`
 
-Dit is het enige geval waarin berichten kunnen worden verwijderd. `cooking.eth` en `cooking.bso` werden vroeger als dezelfde naam behandeld. Nu zijn het aparte namen, die verschillende eigenaren kunnen hebben.
+Dit is de enige adreswijziging die ertoe kan leiden dat berichten worden verwijderd. `cooking.eth` en `cooking.bso` werden vroeger als dezelfde naam behandeld. Nu zijn het aparte namen, die verschillende eigenaren kunnen hebben.
 
-De eerste keer dat een community start met pkc-js 0.0.169 of nieuwer, wordt eenmalig een database-upgrade uitgevoerd. Die verwijdert definitief de berichten die zijn geschreven voor een `.eth`-naam die niet de huidige naam van de community is, samen met alle antwoorden daarop. Vóór de upgrade bewaart de node een kopie van de database in de map `.backup_before_migration`, naast de databases van de community's.
+De eerste keer dat een community start met pkc-js 0.0.169 of nieuwer, wordt eenmalig een database-upgrade uitgevoerd. Die verwijdert definitief de berichten die zijn geschreven voor een `.eth`-naam die niet de huidige naam van de community is, samen met alle antwoorden daarop.
+
+De node verwijdert zijn eigen back-up zodra de upgrade is gelukt. Wil je een kopie van die berichten bewaren, stop dan de node en kopieer de database van de community zelf vóór de upgrade.
 
 De upgrade verwijdert ook bewerkingen en moderatieacties die onder die namen zijn gedaan, waaronder verbanningen van auteurs. Controleer je verbanningen daarna en leg ze zo nodig opnieuw op.
 

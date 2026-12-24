@@ -49,9 +49,11 @@ Si la comunidad parece vacía después de ponerle un nombre nuevo, hay dos forma
 
 ## Pasar de `.eth` a `.bso`
 
-Este es el único caso en el que se pueden eliminar publicaciones. Antes, `cooking.eth` y `cooking.bso` se trataban como el mismo nombre, pero ahora son nombres separados que pueden tener propietarios distintos.
+Este es el único cambio de dirección que puede hacer que se eliminen publicaciones. Antes, `cooking.eth` y `cooking.bso` se trataban como el mismo nombre, pero ahora son nombres separados que pueden tener propietarios distintos.
 
-La primera vez que una comunidad se inicia con pkc-js 0.0.169 o posterior, una actualización única de la base de datos elimina para siempre las publicaciones escritas para cualquier nombre `.eth` que no sea el nombre actual de la comunidad, junto con todas sus respuestas. Antes de la actualización, el nodo guarda una copia de la base de datos en la carpeta `.backup_before_migration`, junto a las bases de datos de las comunidades.
+La primera vez que una comunidad se inicia con pkc-js 0.0.169 o posterior, una actualización única de la base de datos elimina para siempre las publicaciones escritas para cualquier nombre `.eth` que no sea el nombre actual de la comunidad, junto con todas sus respuestas.
+
+El nodo elimina su propia copia de seguridad en cuanto la actualización termina bien. Si quieres conservar una copia de esas publicaciones, detén el nodo y copia tú la base de datos de la comunidad antes de actualizar.
 
 La actualización también elimina las ediciones y las acciones de moderación hechas con esos nombres, incluidos los bloqueos de autores. Después, revisa tus bloqueos y vuelve a aplicarlos si hace falta.
 

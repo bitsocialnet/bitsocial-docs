@@ -49,9 +49,11 @@ Jika komunitas terlihat kosong setelah memakai nama baru, ada dua cara untuk mem
 
 ## Pindah dari `.eth` ke `.bso`
 
-Ini satu-satunya kasus di mana postingan bisa dihapus. `cooking.eth` dan `cooking.bso` dulu dianggap sebagai nama yang sama, tetapi sekarang keduanya adalah nama terpisah yang bisa dimiliki oleh pemilik yang berbeda.
+Ini satu-satunya perubahan alamat yang bisa menyebabkan postingan dihapus. `cooking.eth` dan `cooking.bso` dulu dianggap sebagai nama yang sama, tetapi sekarang keduanya adalah nama terpisah yang bisa dimiliki oleh pemilik yang berbeda.
 
-Saat komunitas pertama kali dijalankan di pkc-js 0.0.169 atau yang lebih baru, peningkatan database yang hanya berjalan satu kali akan menghapus secara permanen postingan yang dibuat untuk nama `.eth` apa pun yang bukan nama komunitas saat ini, beserta semua balasan di bawahnya. Sebelum peningkatan itu, node menyimpan salinan database di folder `.backup_before_migration`, di samping database komunitas.
+Saat komunitas pertama kali dijalankan di pkc-js 0.0.169 atau yang lebih baru, peningkatan database yang hanya berjalan satu kali akan menghapus secara permanen postingan yang dibuat untuk nama `.eth` apa pun yang bukan nama komunitas saat ini, beserta semua balasan di bawahnya.
+
+Node menghapus cadangannya sendiri begitu peningkatan berhasil. Jika Anda ingin menyimpan salinan postingan itu, hentikan node dan salin sendiri database komunitas sebelum meningkatkan versi.
 
 Pembaruan ini juga menghapus suntingan dan tindakan moderasi yang dibuat dengan nama-nama itu, termasuk pemblokiran penulis. Setelahnya, periksa pemblokiran Anda dan terapkan lagi jika perlu.
 

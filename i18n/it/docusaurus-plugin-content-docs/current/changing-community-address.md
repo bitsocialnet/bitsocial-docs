@@ -49,9 +49,11 @@ Se la comunità sembra vuota dopo un nuovo nome, ci sono due modi per far tornar
 
 ## Passare da `.eth` a `.bso`
 
-Questo è l'unico caso in cui i post possono essere eliminati. In passato `cooking.eth` e `cooking.bso` erano trattati come lo stesso nome. Ora sono nomi separati, che possono avere proprietari diversi.
+Questo è l'unico cambio di indirizzo che può portare all'eliminazione di post. In passato `cooking.eth` e `cooking.bso` erano trattati come lo stesso nome. Ora sono nomi separati, che possono avere proprietari diversi.
 
-La prima volta che una comunità si avvia con pkc-js 0.0.169 o successivo, un aggiornamento del database, eseguito una sola volta, elimina per sempre i post scritti per qualsiasi nome `.eth` diverso dal nome attuale della comunità, insieme a tutte le loro risposte. Prima dell'aggiornamento, il nodo salva una copia del database nella cartella `.backup_before_migration`, accanto ai database delle comunità.
+La prima volta che una comunità si avvia con pkc-js 0.0.169 o successivo, un aggiornamento del database, eseguito una sola volta, elimina per sempre i post scritti per qualsiasi nome `.eth` diverso dal nome attuale della comunità, insieme a tutte le loro risposte.
+
+Il nodo elimina la propria copia di backup appena l'aggiornamento riesce. Per conservare una copia di quei post, ferma il nodo e copia tu stesso il database della comunità prima di aggiornare.
 
 L'aggiornamento elimina anche le modifiche e le azioni di moderazione fatte con quei nomi, compresi i ban degli autori. Dopo l'aggiornamento controlla i ban e, se serve, applicali di nuovo.
 

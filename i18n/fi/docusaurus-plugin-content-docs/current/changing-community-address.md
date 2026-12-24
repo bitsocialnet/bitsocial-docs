@@ -49,9 +49,11 @@ Jos yhteisö näyttää tyhjältä nimen vaihtamisen jälkeen, julkaisut voi pal
 
 ## Siirtyminen `.eth`-nimestä `.bso`-nimeen
 
-Tämä on ainoa tapaus, jossa julkaisuja voidaan poistaa. `cooking.eth` ja `cooking.bso` käsiteltiin aiemmin samana nimenä, mutta nyt ne ovat erillisiä nimiä, joilla voi olla eri omistajat.
+Tämä on ainoa osoitteen muutos, joka voi johtaa julkaisujen poistamiseen. `cooking.eth` ja `cooking.bso` käsiteltiin aiemmin samana nimenä, mutta nyt ne ovat erillisiä nimiä, joilla voi olla eri omistajat.
 
-Kun yhteisö käynnistyy ensimmäisen kerran pkc-js-versiolla 0.0.169 tai uudemmalla, tietokanta päivitetään kertaluonteisesti. Päivitys poistaa pysyvästi julkaisut, jotka on tehty jollekin muulle `.eth`-nimelle kuin yhteisön nykyiselle nimelle, sekä kaikki niiden alla olevat vastaukset. Ennen päivitystä solmu tallentaa tietokannasta kopion kansioon `.backup_before_migration`, joka on yhteisöjen tietokantojen vieressä.
+Kun yhteisö käynnistyy ensimmäisen kerran pkc-js-versiolla 0.0.169 tai uudemmalla, tietokanta päivitetään kertaluonteisesti. Päivitys poistaa pysyvästi julkaisut, jotka on tehty jollekin muulle `.eth`-nimelle kuin yhteisön nykyiselle nimelle, sekä kaikki niiden alla olevat vastaukset.
+
+Solmu poistaa oman varmuuskopionsa heti, kun päivitys on onnistunut. Jos haluat säilyttää kopion näistä julkaisuista, pysäytä solmu ja kopioi yhteisön tietokanta itse ennen päivitystä.
 
 Päivitys poistaa myös näiden nimien aikana tehdyt muokkaukset ja moderointitoimet, myös kirjoittajien porttikiellot. Tarkista porttikiellot päivityksen jälkeen ja anna ne tarvittaessa uudelleen.
 

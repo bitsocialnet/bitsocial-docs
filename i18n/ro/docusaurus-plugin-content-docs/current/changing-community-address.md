@@ -49,9 +49,11 @@ Dacă comunitatea pare goală după ce a primit un nume nou, există două modur
 
 ## Trecerea de la `.eth` la `.bso`
 
-Acesta este singurul caz în care postările pot fi șterse. `cooking.eth` și `cooking.bso` erau tratate cândva ca același nume, dar acum sunt nume separate, care pot avea proprietari diferiți.
+Aceasta este singura schimbare de adresă care poate duce la ștergerea postărilor. `cooking.eth` și `cooking.bso` erau tratate cândva ca același nume, dar acum sunt nume separate, care pot avea proprietari diferiți.
 
-Prima dată când o comunitate pornește cu pkc-js 0.0.169 sau o versiune ulterioară, o actualizare unică a bazei de date șterge definitiv postările scrise pentru orice nume `.eth` care nu este numele actual al comunității, împreună cu toate răspunsurile la ele. Înainte de actualizare, nodul salvează o copie a bazei de date în dosarul `.backup_before_migration`, lângă bazele de date ale comunităților.
+Prima dată când o comunitate pornește cu pkc-js 0.0.169 sau o versiune ulterioară, o actualizare unică a bazei de date șterge definitiv postările scrise pentru orice nume `.eth` care nu este numele actual al comunității, împreună cu toate răspunsurile la ele.
+
+Nodul își șterge propria copie de rezervă imediat ce actualizarea reușește. Pentru a păstra o copie a acelor postări, opriți nodul și copiați chiar dumneavoastră baza de date a comunității înainte de actualizare.
 
 Actualizarea șterge și editările și acțiunile de moderare făcute sub acele nume, inclusiv interdicțiile autorilor. Verificați apoi interdicțiile și aplicați-le din nou dacă este nevoie.
 
