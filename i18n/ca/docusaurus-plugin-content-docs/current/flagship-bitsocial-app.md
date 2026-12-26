@@ -24,6 +24,10 @@ El client hauria de demostrar que una xarxa social basada en perfils pot evitar 
 
 L'objectiu és construir el client més potent possible per a la conversa pública i demostrar fins on pot arribar el protocol.
 
+## El teu perfil, les teves regles per a les respostes
+
+Imagina que avui trobes un filtre antispam millor i demà ja el fas servir a les respostes a les teves publicacions. La resta de persones podrien mantenir els seus filtres, fins i tot a la mateixa aplicació. L’objectiu és que cada propietari d’un perfil pugui triar gràcies als [reptes personalitzats](/custom-challenges/).
+
 ## Familiar en el propòsit, substituïble per disseny
 
 L'experiència predeterminada hauria de competir amb el nucli de Twitter/X: un feed d'inici ràpid, publicacions de text, seguiments, respostes, distribució en forma de republicació, comunitats, notificacions, cerca i una vista ordenada For You que funcioni immediatament.
@@ -60,11 +64,9 @@ Aquestes funcions haurien de ser opcions de servei, no requisits del protocol. U
 
 ## RPC sense custòdia {#non-custodial-rpc}
 
-Cada usuari hauria de poder participar com un node peer-to-peer complet mitjançant RPC sense donar al proveïdor RPC la propietat de la seva identitat o del seu perfil.
+Segons l’esborrany de [BSIP-14](https://bsips.bitsocial.net/bsip-14/), conserves la teva clau de signatura. Podries executar un node complet tu mateix o recórrer a un proveïdor com Forge RPC. Un sol node pot allotjar molts perfils amb regles diferents.
 
-La via allotjada és important perquè la majoria d'usuaris no començaran executant un servidor. La via de sortida és igual d'important: un usuari hauria de poder passar al seu propi node de perfil en maquinari modest, inclòs un Raspberry Pi, sempre que vulgui.
-
-Aquesta és la diferència entre comoditat i custòdia.
+Qui allotja el teu perfil pot rebutjar una resposta o deixar de servir el perfil. No pot signar en nom teu. Si no vol aplicar les comprovacions que vols, pots fer que la mateixa adreça del perfil apunti a un altre proveïdor o al teu propi node en [una Raspberry Pi](/hardware-requirements/).
 
 ## Conversa pública, reforçada per Bitsocial Chain
 

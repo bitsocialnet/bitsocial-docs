@@ -24,6 +24,10 @@ Klienten bør bevise at et profilbasert sosialt nettverk kan unngå å bli en pl
 
 Poenget er å bygge den best mulige klienten for offentlig samtale og vise hvor langt protokollen kan strekkes.
 
+## Din profil, dine regler for svar
+
+Tenk deg at du finner et bedre spamfilter i dag og allerede i morgen bruker det på svarene på dine egne innlegg. Andre kunne beholde sine egne filtre, selv i den samme appen. Målet er å gi alle profileiere dette valget gjennom [tilpassede utfordringer](/custom-challenges/).
+
 ## Velkjent i formål, utskiftbar i design
 
 Standardopplevelsen bør kunne konkurrere med kjernen i Twitter/X: en rask startfeed, tekstinnlegg, følgere, svar, deling i repost-stil, fellesskap, varsler, søk og en rangert For You-visning som fungerer med én gang.
@@ -60,11 +64,9 @@ Disse funksjonene bør være tjenestevalg, ikke protokollkrav. En standard RPC k
 
 ## RPC uten leverandørkontroll over identitet eller profil {#non-custodial-rpc}
 
-Hver bruker skal kunne delta som en fullverdig peer-to-peer-node gjennom RPC uten å gi RPC-leverandøren eierskap over identiteten eller profilen sin.
+Ifølge utkastet til [BSIP-14](https://bsips.bitsocial.net/bsip-14/) beholder du signeringsnøkkelen din. Du kan kjøre en fullnode selv eller bruke en leverandør som Forge RPC. Én node kan være vert for mange profiler med ulike regler.
 
-Den vertsbaserte banen er viktig fordi de fleste brukere ikke vil starte med å kjøre en server. Utgangsveien betyr like mye: en bruker skal kunne flytte til sin egen profilnode på lavspesifisert maskinvare, inkludert en Raspberry Pi, når de vil.
-
-Det er forskjellen mellom bekvemmelighet og å overlate kontrollen.
+En leverandør kan avvise et svar eller slutte å gjøre profilen din tilgjengelig. Leverandøren kan ikke signere på dine vegne. Hvis leverandøren ikke vil utføre kontrollene du ønsker, kan du la den samme profiladressen peke til en annen leverandør eller til din egen node på [en Raspberry Pi](/hardware-requirements/).
 
 ## Offentlig samtale, styrket av Bitsocial Chain
 
