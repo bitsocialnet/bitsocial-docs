@@ -36,6 +36,10 @@ Proprietarul unei camere River poate modifica setările prevăzute de contract, 
 
 Așa pot comunitățile Bitsocial să țină pasul cu Web2 pe măsură ce se schimbă tacticile de spam. Fiecare administrator poate îmbunătăți verificările și le poate cere mai puțin autorilor de bună-credință fără să actualizeze protocolul.
 
+### Cine decide ce răspunsuri apar pe profilul tău?
+
+În River, nodurile pot verifica dacă mesajul unui membru respectă regulile camerei. În Bitsocial, chiar și profilul unei singure persoane poate fi o comunitate. Conform propunerii [BSIP-14](https://bsips.bitsocial.net/bsip-14/), dacă activezi răspunsurile pe profilul tău, tu alegi verificările. Nodul profilului poate accepta răspunsuri chiar și când ai telefonul închis. Dacă nodul se deconectează, nimeni nu mai poate adăuga un răspuns.
+
 ### Calitatea de membru și confidențialitatea
 
 Oricine are adresa unei camere publice River îi poate citi mesajele. Pentru a scrie, trebuie să fii admis. Într-o cameră privată, River criptează mesajele, numele camerei și pseudonimele membrilor. Nodurile care păstrează camera pot vedea totuși numărul membrilor, cine pe cine a invitat și aproximativ când au fost trimise mesajele. Vezi [modelul de confidențialitate River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

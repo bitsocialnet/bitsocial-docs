@@ -17,6 +17,14 @@ Ta zëmë se hyn në llogari për të postuar përgjigjen tënde të parë në n
 
 Komuniteti vendos kur të kërkojë verifikim. Një postim me rrezik të ulët mund të pranohet automatikisht. Dikujt që poston të njëjtën lidhje disa herë brenda pak kohe mund t’i kërkohet të zgjidhë një CAPTCHA ose të hyjë në llogari. Komuniteti mund t’i refuzojë menjëherë postimet që duken si spam. Rregullat e lidhjes mund të kërkojnë hyrjen në llogari edhe kur rreziku është i ulët.
 
+## Kush mund t’u përgjigjet postimeve të tua?
+
+Sipas projektit [BSIP-14](https://bsips.bitsocial.net/bsip-14/), profili yt është një komunitet ku vetëm ti mund të hapësh një diskutim. Si parazgjedhje, të tjerët nuk mund të përgjigjen aty. Nëse i lejon përgjigjet, **ti zgjedh si do t’i kontrollojë profili yt**.
+
+Aktualisht Seedit krijon profile ku mund të publikojë vetëm pronari. Përfytyro dy persona që përdorin një aplikacion që lejon përgjigje në profile. Maya përdor SpamBlocker që pjesëmarrësit e rregullt të mund të përgjigjen pa hyrë sërish në llogari. Leo pranon përgjigje vetëm nga personat në listën e tij të përdoruesve të lejuar. Secili mund t’i ndryshojë rregullat e veta pa ndikuar tek tjetri.
+
+Këto rregulla vlejnë për diskutimin në profilin tënd. Nëse shpërndan aty një kopje të një postimi nga një forum, diskutimi fillestar vazhdon të ndjekë rregullat e forumit.
+
 ## Pse nyja e komunitetit duhet të jetë në linjë
 
 Nyjet mund të shpërndajnë kopje të postimeve të pranuara. Vetëm nyja e komunitetit mund të pranojë një postim të ri. Kur ajo shkëputet nga rrjeti, **postimi pezullohet**. Një nyje që ka një kopje të diskutimit nuk ka të drejtë ta anashkalojë kontrollin apo ta zëvendësojë me kontrollin e vet.

@@ -17,6 +17,14 @@ description: "Bitsocial toplulukları gönderi paylaşanlardan daha az şey iste
 
 Ne zaman doğrulama isteneceğine topluluk karar verir. Düşük riskli bir gönderi otomatik olarak kabul edilebilir. Aynı bağlantıyı kısa aralıklarla paylaşan birinin CAPTCHA çözmesi veya oturum açması gerekebilir. Topluluk, spam olma olasılığı yüksek gönderileri doğrudan reddedebilir. Bağlantı kuralları, risk puanı düşükken bile oturum açmayı gerektirebilir.
 
+## Gönderilerinize kimler yanıt verebilir?
+
+[BSIP-14](https://bsips.bitsocial.net/bsip-14/) taslağına göre profiliniz, yalnızca sizin yeni bir tartışma başlatabildiğiniz bir topluluktur. Varsayılan olarak başkaları orada yanıt veremez. Yanıtlara izin verirseniz **profilinizin bu yanıtları nasıl denetleyeceğini siz seçersiniz**.
+
+Seedit şimdilik yalnızca sahibinin paylaşım yapabildiği profiller oluşturuyor. Profillerde yanıt vermeyi destekleyen bir uygulamayı kullanan iki kişi düşünün. Maya, düzenli katılımcıların tekrar oturum açmadan yanıt verebilmesi için SpamBlocker kullanıyor. Leo ise yalnızca izin listesindeki kişilerin yanıtlarını kabul ediyor. İkisi de diğerini etkilemeden kendi kurallarını değiştirebilir.
+
+Bu kurallar profilinizdeki tartışma için geçerlidir. Bir forum gönderisinin kopyasını orada paylaşırsanız asıl tartışmada forumun kuralları geçerli olmaya devam eder.
+
 ## Topluluk düğümü neden çevrimiçi olmalı?
 
 Eşler kabul edilen gönderilerin kopyalarını paylaşabilir. Yeni bir gönderiyi yalnızca topluluğun kendi düğümü kabul edebilir. Düğüm çevrimdışı olursa **yeni gönderi kabulü duraklar**. Tartışmanın bir kopyasını tutan eş, denetimi atlama veya kendi denetimini onun yerine koyma yetkisine sahip değildir.

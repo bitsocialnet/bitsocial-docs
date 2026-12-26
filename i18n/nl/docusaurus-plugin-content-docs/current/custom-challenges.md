@@ -17,6 +17,14 @@ Stel dat je inlogt om je eerste reactie te plaatsen in een community die [SpamBl
 
 De community kiest wanneer ze om verificatie vraagt. Een bericht met een laag risico kan automatisch worden goedgekeurd. Wie kort na elkaar dezelfde link plaatst, moet misschien een CAPTCHA oplossen of inloggen. De community kan vermoedelijke spam direct weigeren. Ook bij een lage risicoscore kunnen de regels voor bepaalde verbindingen inloggen verplicht maken.
 
+## Wie kan er op je berichten reageren?
+
+Volgens het voorstel [BSIP-14](https://bsips.bitsocial.net/bsip-14/) is je profiel een community waarin alleen jij een discussie kunt starten. Standaard kunnen anderen daar niet reageren. Als je reacties toestaat, **kies je zelf hoe je profiel ze controleert**.
+
+Seedit maakt momenteel profielen waarop alleen de eigenaar kan publiceren. Stel je twee mensen voor die een app gebruiken waarin je op profielen kunt reageren. Maya gebruikt SpamBlocker zodat vaste deelnemers kunnen reageren zonder opnieuw in te loggen. Leo accepteert alleen reacties van mensen op zijn lijst met toegestane gebruikers. Ze kunnen allebei hun eigen regels veranderen zonder dat dit gevolgen heeft voor de ander.
+
+Deze regels gelden voor de discussie op je profiel. Als je daar een kopie van een forumbericht deelt, blijven voor de oorspronkelijke discussie de regels van het forum gelden.
+
 ## Waarom het knooppunt van de community online moet zijn
 
 Peers kunnen kopieën van goedgekeurde berichten delen. Alleen het knooppunt van de community kan een nieuw bericht accepteren. Gaat het offline, dan **kun je tijdelijk niets plaatsen**. Een peer met een kopie van het gesprek mag de controle niet overslaan of vervangen door een eigen controle.

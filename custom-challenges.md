@@ -27,6 +27,20 @@ Someone posting the same link in rapid succession might have to solve a CAPTCHA 
 The community can reject likely spam outright. Its connection rules can also require a sign-in
 even when the risk score is low.
 
+## Who can reply to your posts?
+
+Under draft [BSIP-14](https://bsips.bitsocial.net/bsip-14/), your profile is a community
+where only you can start a thread. By default, others can't reply there. If you enable
+replies, **you choose how your profile checks them**.
+
+Seedit currently creates owner-only profiles. Imagine two people using an app that
+supports replies on profiles. Maya uses SpamBlocker to let regulars reply
+without another sign-in. Leo only accepts replies from people on his allowlist. Either
+can change the rules without affecting the other.
+
+These rules apply to the discussion on your profile. If you share a copy of a forum post
+there, the original thread still follows the forum's rules.
+
 ## Why the community node needs to be online
 
 Peers can share copies of accepted posts. Only the community's node can accept a new one.

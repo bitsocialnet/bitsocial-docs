@@ -36,6 +36,10 @@ Bitsocial topluluğunun işletmecisi, topluluk düğümündeki [sınamayı](/cus
 
 Böylece Bitsocial toplulukları spam taktikleri değiştikçe Web2'ye ayak uydurabilir. Her işletmeci protokolü güncellemeden denetimleri iyileştirebilir ve iyi niyetli yazarların işini kolaylaştırabilir.
 
+### Profilinizde hangi yanıtların görüneceğine kim karar verir?
+
+River'da eşler bir üyenin mesajının oda kurallarına uyup uymadığını denetleyebilir. Bitsocial'da tek bir kişinin profili bile bir topluluk olabilir. [BSIP-14](https://bsips.bitsocial.net/bsip-14/) taslağına göre profilinizde yanıtlara izin verirseniz denetimleri siz seçersiniz. Telefonunuz kapalıyken de profil düğümünüz yanıt kabul edebilir. O düğüm çevrimdışı olursa kimse yanıt ekleyemez.
+
 ### Üyelik ve gizlilik
 
 Herkese açık bir River odasının adresini bilen herkes içeriği okuyabilir. Yazmak için kabul edilmek gerekir. Özel odalarda River mesajları, oda adını ve üye takma adlarını şifreler. Odayı saklayan eşler üye sayısını, kimin kimi davet ettiğini ve mesajların yaklaşık gönderim saatlerini görebilir. Bkz. [River'ın gizlilik modeli](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

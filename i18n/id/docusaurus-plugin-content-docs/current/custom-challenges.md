@@ -17,6 +17,14 @@ Misalnya, Anda masuk untuk mengirim balasan pertama di komunitas yang memakai [S
 
 Komunitas menentukan kapan verifikasi diperlukan. Kiriman berisiko rendah bisa lolos otomatis. Orang yang mengirim tautan yang sama berkali-kali dalam waktu singkat mungkin perlu menyelesaikan CAPTCHA atau masuk. Komunitas dapat langsung menolak kiriman yang kemungkinan besar spam. Aturan koneksi juga bisa mewajibkan Anda masuk meski skor risikonya rendah.
 
+## Siapa yang bisa membalas kiriman Anda?
+
+Menurut draf [BSIP-14](https://bsips.bitsocial.net/bsip-14/), profil Anda adalah komunitas tempat hanya Anda yang bisa memulai utas. Secara bawaan, orang lain tidak bisa membalas di sana. Jika Anda mengaktifkan balasan, **Anda yang memilih cara profil Anda memeriksa balasan tersebut**.
+
+Saat ini, Seedit membuat profil yang hanya mengizinkan pemiliknya mengirim konten. Bayangkan dua orang memakai aplikasi yang sama dan aplikasi itu mendukung balasan di profil. Maya memakai SpamBlocker agar orang yang rutin berdiskusi bisa membalas tanpa perlu masuk lagi. Leo hanya menerima balasan dari orang yang ada dalam daftar izinnya. Keduanya bisa mengubah aturan masing-masing tanpa memengaruhi satu sama lain.
+
+Aturan ini berlaku untuk diskusi di profil Anda. Jika Anda membagikan salinan kiriman forum di sana, utas aslinya tetap mengikuti aturan forum.
+
 ## Mengapa simpul komunitas harus daring
 
 Simpul dapat membagikan salinan kiriman yang sudah diterima. Hanya simpul komunitas yang bisa menerima kiriman baru. Saat simpul luring, **pengiriman berhenti sementara**. Simpul yang menyimpan salinan diskusi tidak berwenang melewati pemeriksaan atau menggantinya dengan pemeriksaan sendiri.

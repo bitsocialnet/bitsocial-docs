@@ -36,6 +36,10 @@ Pengelola Bitsocial dapat mengubah [tantangan](/custom-challenges/) di simpul ko
 
 Begitulah cara komunitas Bitsocial mengimbangi Web2 seiring perubahan taktik spam. Setiap pengelola dapat memperbaiki pemeriksaan dan mengurangi beban penulis yang beritikad baik tanpa memperbarui protokol.
 
+### Siapa yang menentukan balasan mana yang muncul di profil Anda?
+
+Di River, simpul dapat memeriksa apakah pesan anggota sesuai dengan aturan ruang. Di Bitsocial, profil satu orang pun bisa menjadi komunitas. Menurut draf [BSIP-14](https://bsips.bitsocial.net/bsip-14/), jika Anda mengaktifkan balasan di profil, Anda sendiri yang memilih pemeriksaannya. Saat ponsel Anda mati, simpul profil tetap bisa menerima balasan. Jika simpul itu luring, tak seorang pun dapat menambahkan balasan.
+
 ### Keanggotaan dan privasi
 
 Siapa saja yang mengetahui alamat ruang publik River dapat membacanya. Untuk menulis, pengguna perlu diterima. Di ruang privat, River mengenkripsi pesan, nama ruang dan nama panggilan anggota. Simpul penyimpan data ruang masih bisa melihat jumlah anggota, siapa mengundang siapa dan perkiraan waktu pengiriman pesan. Lihat [Model privasi River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

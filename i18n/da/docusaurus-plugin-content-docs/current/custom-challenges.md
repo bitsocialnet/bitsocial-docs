@@ -17,6 +17,14 @@ Forestil dig, at du logger ind for at skrive dit første svar i et fællesskab, 
 
 Fællesskabet vælger, hvornår det skal bede om bekræftelse. Et indlæg med lav risiko kan gå igennem automatisk. En person, der deler det samme link flere gange i træk, skal måske løse en CAPTCHA eller logge ind. Fællesskabet kan afvise sandsynlig spam med det samme. Regler for forbindelsen kan også kræve login, selv når risikoscoren er lav.
 
+## Hvem kan svare på dine indlæg?
+
+Ifølge udkastet til [BSIP-14](https://bsips.bitsocial.net/bsip-14/) er din profil et fællesskab, hvor kun du kan starte en tråd. Som standard kan andre ikke svare der. Hvis du åbner for svar, **vælger du selv, hvordan din profil kontrollerer dem**.
+
+Seedit opretter i øjeblikket profiler, hvor kun ejeren kan skrive. Forestil dig to personer, der bruger en app, som understøtter svar på profiler. Maya bruger SpamBlocker, så faste deltagere kan svare uden at skulle logge ind igen. Leo tager kun imod svar fra personer på sin liste over godkendte brugere. Begge kan ændre deres egne regler, uden at det påvirker den anden.
+
+Reglerne gælder for samtalen på din profil. Hvis du deler en kopi af et forumindlæg der, følger den oprindelige tråd stadig forummets regler.
+
 ## Hvorfor fællesskabets node skal være online
 
 Noder kan dele kopier af godkendte indlæg. Kun fællesskabets egen node kan godkende nye. Går den offline, **sættes nye indlæg på pause**. En node med en kopi af samtalen har ikke lov til at springe kontrollen over eller erstatte den med sin egen.

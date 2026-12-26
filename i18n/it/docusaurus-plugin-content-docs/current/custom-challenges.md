@@ -17,6 +17,14 @@ Supponiamo che tu abbia effettuato l'accesso per pubblicare la prima risposta in
 
 La comunità sceglie quando chiedere una verifica. Un post a basso rischio può passare automaticamente. A chi pubblica lo stesso link più volte in pochi secondi potrebbe essere chiesto di risolvere un CAPTCHA o di accedere. La comunità può respingere subito i post che ritiene molto probabilmente spam. Le regole sulla connessione possono richiedere l'accesso anche con un punteggio di rischio basso.
 
+## Chi può rispondere ai tuoi post?
+
+Secondo la bozza di [BSIP-14](https://bsips.bitsocial.net/bsip-14/), il tuo profilo è una comunità in cui solo tu puoi aprire una discussione. Per impostazione predefinita, gli altri non possono rispondere sul tuo profilo. Se abiliti le risposte, **decidi tu come il tuo profilo le controlla**.
+
+Al momento Seedit crea profili su cui solo il proprietario può pubblicare. Immagina due persone che usano un'app che permette di rispondere ai post sui profili. Maya usa SpamBlocker per permettere a chi partecipa abitualmente di rispondere senza dover accedere di nuovo. Leo accetta risposte solo da chi è nel suo elenco di utenti autorizzati. Ciascuno può cambiare le proprie regole senza influire sull'altro.
+
+Queste regole valgono per la discussione sul tuo profilo. Se vi condividi una copia di un post di un forum, la discussione originale continua a seguire le regole del forum.
+
 ## Perché il nodo della comunità deve essere online
 
 I peer possono distribuire copie dei post accettati. Solo il nodo della comunità può accettare un nuovo post. Se va offline, **la pubblicazione si ferma**. Chi ha una copia della discussione non è autorizzato a saltare la verifica o a sostituirla con una propria.

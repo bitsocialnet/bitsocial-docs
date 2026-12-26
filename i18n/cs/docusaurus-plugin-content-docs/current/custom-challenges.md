@@ -17,6 +17,14 @@ Představte si, že se při odesílání první odpovědi v komunitě, která po
 
 Komunita rozhoduje, kdy vyžadovat ověření. Příspěvek s nízkým rizikem může projít automaticky. Kdo během chvíle několikrát vloží stejný odkaz, může dostat za úkol vyřešit test CAPTCHA nebo se přihlásit. Pravděpodobný spam může komunita rovnou odmítnout. Pravidla připojení mohou vyžadovat přihlášení i při nízkém skóre rizika.
 
+## Kdo může odpovídat na vaše příspěvky?
+
+Podle návrhu [BSIP-14](https://bsips.bitsocial.net/bsip-14/) je váš profil komunitou, ve které můžete zakládat vlákna jen vy. Ve výchozím nastavení tam ostatní nemohou odpovídat. Pokud odpovědi povolíte, **sami si zvolíte, jak je váš profil bude kontrolovat**.
+
+Seedit v současnosti vytváří profily, na kterých může publikovat pouze vlastník. Představte si dva lidi, kteří používají aplikaci podporující odpovědi na profilech. Maya používá SpamBlocker, aby pravidelní účastníci mohli odpovídat bez dalšího přihlášení. Leo přijímá odpovědi jen od lidí na svém seznamu povolených uživatelů. Každý z nich může svá pravidla změnit, aniž by tím ovlivnil druhého.
+
+Tato pravidla se vztahují na diskusi na vašem profilu. Pokud tam sdílíte kopii příspěvku z fóra, původní vlákno se stále řídí pravidly fóra.
+
 ## Proč musí být uzel komunity online
 
 Uzly mohou sdílet kopie přijatých příspěvků. Jen vlastní uzel komunity může přijmout nový příspěvek. Pokud se odpojí, **přidávání příspěvků se pozastaví**. Uzel s kopií diskuse nemá oprávnění kontrolu přeskočit ani ji nahradit vlastní.

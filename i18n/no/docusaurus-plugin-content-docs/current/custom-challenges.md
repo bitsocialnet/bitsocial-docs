@@ -17,6 +17,14 @@ Tenk deg at du logger inn for å skrive ditt første svar i et fellesskap som br
 
 Fellesskapet bestemmer når det skal be om bekreftelse. Et innlegg med lav risiko kan gå gjennom automatisk. Den som legger ut samme lenke flere ganger på kort tid, må kanskje løse en CAPTCHA eller logge inn. Fellesskapet kan avvise sannsynlig spam med en gang. Reglene for ulike tilkoblinger kan kreve innlogging selv når risikopoengene er lave.
 
+## Hvem kan svare på innleggene dine?
+
+Ifølge utkastet til [BSIP-14](https://bsips.bitsocial.net/bsip-14/) er profilen din et fellesskap der bare du kan starte en tråd. Som standard kan ikke andre svare der. Hvis du åpner for svar, **velger du selv hvordan profilen din kontrollerer dem**.
+
+Seedit oppretter for tiden profiler der bare eieren kan publisere. Se for deg to personer som bruker en app som støtter svar på profiler. Maya bruker SpamBlocker slik at faste deltakere kan svare uten å logge inn på nytt. Leo godtar bare svar fra personer på listen sin over godkjente brukere. Begge kan endre sine egne regler uten at det påvirker den andre.
+
+Disse reglene gjelder for diskusjonen på profilen din. Hvis du deler en kopi av et foruminnlegg der, følger den opprinnelige tråden fortsatt reglene på forumet.
+
 ## Hvorfor fellesskapets node må være tilkoblet
 
 Noder kan dele kopier av godkjente innlegg. Bare fellesskapets egen node kan godkjenne et nytt innlegg. Hvis den kobles fra, **settes publiseringen på pause**. En node med en kopi av diskusjonen har ikke lov til å hoppe over kontrollen eller erstatte den med sin egen.

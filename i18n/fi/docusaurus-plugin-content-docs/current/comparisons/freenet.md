@@ -36,6 +36,10 @@ Bitsocial-yhteisön ylläpitäjä voi muuttaa [varmennushaastetta](/custom-chall
 
 Näin Bitsocial-yhteisöt voivat pysyä Web2:n tahdissa roskapostittajien muuttaessa taktiikkaa. Kukin ylläpitäjä voi parantaa tarkistuksia ja helpottaa tavallisten käyttäjien kirjoittamista ilman protokollapäivitystä.
 
+### Kuka päättää, mitkä vastaukset näkyvät profiilissasi?
+
+Riverissä solmut voivat tarkistaa, noudattaako jäsenen viesti huoneen sääntöjä. Bitsocialissa yhdenkin ihmisen profiili voi olla yhteisö. [BSIP-14](https://bsips.bitsocial.net/bsip-14/)-luonnoksen mukaan voit itse valita tarkistukset, jos sallit vastaukset profiilissasi. Profiilisi solmu voi hyväksyä vastauksia, vaikka puhelimesi olisi pois päältä. Jos solmu katkaisee yhteyden verkkoon, kukaan ei voi lisätä vastausta.
+
 ### Jäsenyys ja yksityisyys
 
 Julkista River-huonetta voi lukea kuka tahansa sen osoitteen tunteva. Kirjoittaminen edellyttää hyväksymistä huoneeseen. Yksityisessä huoneessa River salaa viestit, huoneen nimen ja jäsenten nimimerkit. Huonetta säilyttävät solmut näkevät silti jäsenten määrän, kuka kutsui kenet ja viestien likimääräiset lähetysajat. Katso [Riverin yksityisyysmalli](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

@@ -36,6 +36,10 @@ Operator społeczności Bitsocial może zmienić [mechanizm weryfikacji](/custom
 
 W ten sposób społeczności Bitsocial mogą dotrzymać kroku serwisom Web2, gdy spamerzy zmieniają taktykę. Każdy operator może ulepszać testy i ułatwiać publikowanie uczciwym autorom bez aktualizacji protokołu.
 
+### Kto decyduje, które odpowiedzi pojawią się na Twoim profilu?
+
+W River węzły mogą sprawdzić, czy wiadomość uczestnika jest zgodna z regułami pokoju. W Bitsocial nawet profil jednej osoby może być społecznością. Zgodnie z projektem [BSIP-14](https://bsips.bitsocial.net/bsip-14/), jeśli włączysz odpowiedzi na swoim profilu, to Ty wybierasz testy. Węzeł Twojego profilu może przyjmować odpowiedzi, nawet gdy masz wyłączony telefon. Gdy węzeł straci połączenie z siecią, nikt nie zdoła dodać odpowiedzi.
+
 ### Członkostwo i prywatność
 
 Każdy, kto zna adres publicznego pokoju River, może czytać wiadomości. Pisanie wymaga przyjęcia do pokoju. W pokojach prywatnych River szyfruje wiadomości, nazwę pokoju i pseudonimy członków. Węzły przechowujące pokój nadal widzą liczbę członków, kto kogo zaprosił i przybliżony czas wysłania wiadomości. Zobacz [Model prywatności River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

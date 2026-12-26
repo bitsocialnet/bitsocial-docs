@@ -17,6 +17,14 @@ Oletetaan, että kirjaudut sisään lähettääksesi ensimmäisen vastauksesi yh
 
 Yhteisö päättää, milloin varmennusta pyydetään. Pienen riskin julkaisu voi mennä läpi automaattisesti. Jos joku julkaisee saman linkin monta kertaa peräkkäin, häntä saatetaan pyytää ratkaisemaan CAPTCHA-tehtävä tai kirjautumaan sisään. Yhteisö voi hylätä todennäköisen roskapostin suoraan. Yhteystyyppiä koskevat säännöt voivat edellyttää kirjautumista myös silloin, kun riskipisteitä on vähän.
 
+## Kuka voi vastata julkaisuihisi?
+
+[BSIP-14](https://bsips.bitsocial.net/bsip-14/)-luonnoksen mukaan profiilisi on yhteisö, jossa vain sinä voit aloittaa keskusteluketjun. Oletusarvoisesti muut eivät voi vastata siellä. Jos sallit vastaukset, **päätät itse, miten profiilisi tarkistaa ne**.
+
+Seedit luo tällä hetkellä profiileja, joissa vain omistaja voi julkaista. Kuvittele kaksi ihmistä, jotka käyttävät sovellusta, jossa voi vastata profiilien julkaisuihin. Maya käyttää SpamBlockeria, jotta vakituiset osallistujat voivat vastata kirjautumatta uudelleen sisään. Leo hyväksyy vastauksia vain sallittujen käyttäjien listalla olevilta henkilöiltä. Kumpikin voi muuttaa omia sääntöjään vaikuttamatta toiseen.
+
+Nämä säännöt koskevat profiilissasi käytävää keskustelua. Jos jaat siellä kopion foorumijulkaisusta, alkuperäiseen keskusteluketjuun sovelletaan edelleen foorumin sääntöjä.
+
 ## Miksi yhteisön solmun on oltava verkossa
 
 Solmut voivat jakaa kopioita hyväksytyistä julkaisuista. Vain yhteisön oma solmu voi hyväksyä uuden julkaisun. Jos se poistuu verkosta, **julkaiseminen keskeytyy**. Keskustelun kopio ei anna toiselle solmulle oikeutta ohittaa tarkistusta tai korvata sitä omallaan.

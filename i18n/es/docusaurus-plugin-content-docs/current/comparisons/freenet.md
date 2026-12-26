@@ -36,6 +36,10 @@ Quien gestiona una comunidad de Bitsocial puede cambiar el [desafío](/custom-ch
 
 Así pueden las comunidades de Bitsocial seguir el ritmo de la Web2 a medida que cambian las tácticas de quienes envían spam. Cada operador puede mejorar los controles y pedir menos pasos a los autores legítimos sin actualizar el protocolo.
 
+### ¿Quién decide qué respuestas aparecen en tu perfil?
+
+En River, los pares pueden comprobar si el mensaje de un miembro cumple las reglas de la sala. En Bitsocial, hasta el perfil de una sola persona puede ser una comunidad. Según el borrador de [BSIP-14](https://bsips.bitsocial.net/bsip-14/), si habilitas las respuestas en tu perfil, tú eliges los controles. El nodo de tu perfil puede aceptar respuestas aunque tengas el móvil apagado. Si ese nodo se desconecta, nadie puede añadir una respuesta.
+
 ### Participación y privacidad
 
 Cualquiera que tenga la dirección de una sala pública de River puede leerla. Para escribir hay que ser admitido. En una sala privada, River cifra los mensajes, el nombre de la sala y los alias de los miembros. Los pares que almacenan la sala aún pueden ver cuántos miembros hay, quién invitó a quién y la hora aproximada de envío de los mensajes. Consulta el [modelo de privacidad de River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

@@ -69,6 +69,13 @@ each new approval too.
 This is how Bitsocial communities can keep up with Web2 as spam tactics change. Each operator
 can improve the checks and ask less of genuine authors without a protocol upgrade.
 
+### Who decides which replies appear on your profile?
+
+In River, peers can check a member's message against the room rules. On Bitsocial, even
+one person's profile can be a community. Under draft [BSIP-14](https://bsips.bitsocial.net/bsip-14/),
+if you enable replies on your profile, you choose the checks. Your phone can be off while
+your profile node accepts replies. If that node goes offline, nobody can add a reply.
+
 ### Membership and privacy
 
 Anyone with the address of a public River room can read it. Writing requires admission. In a

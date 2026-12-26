@@ -36,6 +36,10 @@ Puwedeng baguhin ng operator ng Bitsocial ang [hamon](/custom-challenges/) sa no
 
 Sa ganitong paraan, makakasabay sa Web2 ang mga komunidad sa Bitsocial kahit magbago ang mga taktika ng spammer. Mapapahusay ng bawat operator ang pagsusuri at mababawasan nito ang hinihingi sa mga lehitimong nagpo-post nang hindi ina-upgrade ang protocol.
 
+### Sino ang magpapasya kung aling mga tugon ang lalabas sa profile mo?
+
+Sa River, puwedeng suriin ng mga peer kung sumusunod sa mga patakaran ng silid ang mensahe ng isang miyembro. Sa Bitsocial, kahit ang profile ng isang tao ay puwedeng maging komunidad. Ayon sa panukalang [BSIP-14](https://bsips.bitsocial.net/bsip-14/), kung papayagan mo ang mga tugon sa profile mo, ikaw ang pipili ng mga pagsusuri. Kahit patay ang telepono mo, puwede pa ring tumanggap ng mga tugon ang node ng profile mo. Kapag nag-offline ang node na iyon, walang makapagpapadala ng bagong tugon.
+
 ### Pagiging miyembro at pagkapribado
 
 Mababasa ng sinumang may address ng pampublikong silid sa River ang nilalaman nito. Kailangang tanggapin muna para makapagsulat. Sa pribadong silid, ine-encrypt ng River ang mga mensahe, pangalan ng silid at palayaw ng mga miyembro. Nakikita pa rin ng mga peer na nag-iimbak ng silid ang bilang ng miyembro, kung sino ang nag-imbita kanino at tinatayang oras ng pagpapadala. Tingnan ang [Modelo ng pagkapribado ng River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

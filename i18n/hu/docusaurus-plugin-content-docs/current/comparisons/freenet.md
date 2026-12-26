@@ -36,6 +36,10 @@ A Bitsocial-közösség üzemeltetője a közösség csomópontján módosíthat
 
 Így a Bitsocial-közösségek a spammódszerek változásával is lépést tarthatnak a Web2-vel. Minden üzemeltető a protokoll frissítése nélkül javíthat a szűrésen és könnyítheti meg a jóhiszemű szerzők dolgát.
 
+### Ki dönti el, mely válaszok jelennek meg a profilodon?
+
+A Riverben a csomópontok ellenőrizhetik, hogy egy tag üzenete megfelel-e a szoba szabályainak. A Bitsocialban akár egyetlen ember profilja is lehet közösség. A [BSIP-14](https://bsips.bitsocial.net/bsip-14/) tervezete szerint ha engedélyezed a válaszokat a profilodon, te választod ki az ellenőrzéseket. A profilodat kiszolgáló csomópont akkor is fogadhat válaszokat, ha a telefonod ki van kapcsolva. Ha viszont a csomópont lekapcsolódik, senki sem tud új választ küldeni.
+
 ### Tagság és adatvédelem
 
 Egy nyilvános River-szoba tartalmát bárki olvashatja, aki ismeri a címét. Az íráshoz felvétel szükséges. Privát szobában a River titkosítja az üzeneteket, a szoba nevét és a tagok beceneveit. A szobát tároló csomópontok így is látják a taglétszámot, hogy ki kit hívott meg, és nagyjából mikor küldték az üzeneteket. Lásd a [River adatvédelmi modelljét](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

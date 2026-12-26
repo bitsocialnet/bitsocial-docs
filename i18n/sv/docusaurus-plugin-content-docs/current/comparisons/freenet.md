@@ -36,6 +36,10 @@ Den som driver en Bitsocial-grupp kan ändra [kontrollen](/custom-challenges/) p
 
 Så kan grupper på Bitsocial hålla jämna steg med Web2 när spammarna byter taktik. Varje grupp kan förbättra sina kontroller och kräva mindre av seriösa skribenter utan att uppgradera protokollet.
 
+### Vem bestämmer vilka svar som visas på din profil?
+
+I River kan noderna kontrollera om en medlems meddelande följer rummets regler. På Bitsocial kan till och med en enda persons profil vara en grupp. Enligt utkastet till [BSIP-14](https://bsips.bitsocial.net/bsip-14/) väljer du själv vilka kontroller som ska göras om du tillåter svar på din profil. Din profilnod kan ta emot svar även när din telefon är avstängd. Om noden kopplas från kan ingen lägga till ett svar.
+
 ### Medlemskap och integritet
 
 Alla som har adressen till ett offentligt River-rum kan läsa där. För att skriva måste man ha fått tillträde. I ett privat rum krypterar River meddelandena, rummets namn och medlemmarnas smeknamn. Noder som lagrar rummet kan fortfarande se antalet medlemmar, vem som bjöd in vem och ungefär när meddelanden skickades. Se [Rivers integritetsmodell](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

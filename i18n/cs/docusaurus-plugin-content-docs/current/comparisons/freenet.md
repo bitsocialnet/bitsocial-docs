@@ -36,6 +36,10 @@ Provozovatel komunity Bitsocial může na jejím uzlu změnit [ověřovací výz
 
 Komunity Bitsocial tak mohou držet krok s Web2, i když se taktika šiřitelů spamu mění. Každý provozovatel může zdokonalovat kontroly a usnadňovat přispívání poctivým autorům bez aktualizace protokolu.
 
+### Kdo rozhoduje o tom, které odpovědi se zobrazí na vašem profilu?
+
+V aplikaci River mohou uzly ověřit, zda zpráva člena splňuje pravidla místnosti. Na Bitsocial může být komunitou i profil jediného člověka. Podle návrhu [BSIP-14](https://bsips.bitsocial.net/bsip-14/) si při povolení odpovědí na profilu sami zvolíte, jaké kontroly se použijí. Uzel vašeho profilu může přijímat odpovědi, i když máte vypnutý telefon. Pokud se uzel odpojí, nikdo nemůže přidat odpověď.
+
 ### Členství a soukromí
 
 Zprávy ve veřejné místnosti aplikace River může číst každý, kdo zná její adresu. Psaní vyžaduje přijetí do místnosti. V soukromé místnosti River šifruje zprávy, název místnosti a přezdívky členů. Uzly, které místnost ukládají, stále vidí počet členů, kdo koho pozval a přibližnou dobu odeslání zpráv. Viz [model soukromí aplikace River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

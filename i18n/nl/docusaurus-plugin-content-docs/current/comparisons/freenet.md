@@ -36,6 +36,10 @@ Een Bitsocial-beheerder kan de [controle](/custom-challenges/) op het knooppunt 
 
 Zo kunnen Bitsocial-community’s gelijke tred houden met Web2 als spammers van tactiek veranderen. Elke beheerder kan de controles verbeteren en het gewone gebruikers makkelijker maken om te posten, zonder het protocol bij te werken.
 
+### Wie bepaalt welke reacties op je profiel verschijnen?
+
+In River kunnen peers controleren of het bericht van een lid aan de regels van de ruimte voldoet. Op Bitsocial kan zelfs het profiel van één persoon een community zijn. Volgens het voorstel [BSIP-14](https://bsips.bitsocial.net/bsip-14/) kies je zelf de controles als je reacties op je profiel toestaat. Het knooppunt van je profiel kan ook reacties accepteren als je telefoon uitstaat. Gaat dat knooppunt offline, dan kan niemand meer een reactie plaatsen.
+
 ### Lidmaatschap en privacy
 
 Iedereen met het adres van een openbare River-ruimte kan meelezen. Om te schrijven moet je zijn toegelaten. In een privéruimte versleutelt River de berichten, de naam van de ruimte en de bijnamen van de leden. Peers die de ruimte opslaan, kunnen nog wel het aantal leden zien, wie wie heeft uitgenodigd en ongeveer wanneer berichten zijn verstuurd. Zie het [privacymodel van River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

@@ -36,6 +36,10 @@ Sur Bitsocial, le responsable peut modifier le [défi](/custom-challenges/) sur 
 
 Les communautés Bitsocial peuvent ainsi suivre le rythme du Web2 à mesure que les techniques de spam évoluent. Chaque responsable peut améliorer les contrôles et simplifier la tâche des auteurs de bonne foi sans mettre à jour le protocole.
 
+### Qui décide des réponses qui apparaissent sur votre profil ?
+
+Dans River, les pairs peuvent vérifier si le message d’un membre respecte les règles du salon. Sur Bitsocial, même le profil d’une seule personne peut être une communauté. D’après le projet de norme [BSIP-14](https://bsips.bitsocial.net/bsip-14/), si vous activez les réponses sur votre profil, vous choisissez les contrôles à appliquer. Le nœud de votre profil peut accepter des réponses même si votre téléphone est éteint. Si ce nœud se déconnecte, personne ne peut ajouter de réponse.
+
 ### Adhésion et confidentialité
 
 Toute personne qui connaît l’adresse d’un salon River public peut en lire les messages. Pour écrire, il faut être admis. Dans un salon privé, River chiffre les messages, le nom du salon et les pseudonymes des membres. Les pairs qui stockent le salon voient encore le nombre de membres, qui a invité qui et l’heure approximative d’envoi des messages. Voir le [modèle de confidentialité de River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

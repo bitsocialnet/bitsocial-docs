@@ -36,6 +36,10 @@ Chi gestisce una comunità Bitsocial può cambiare la [verifica](/custom-challen
 
 Così le comunità Bitsocial possono stare al passo con il Web2 anche quando cambiano le tattiche di chi invia spam. Ogni operatore può affinare i controlli e chiedere meno passaggi a chi pubblica in buona fede senza aspettare un aggiornamento del protocollo.
 
+### Chi decide quali risposte compaiono sul tuo profilo?
+
+Su River, i peer possono verificare se il messaggio di un membro rispetta le regole della stanza. Su Bitsocial, anche il profilo di una sola persona può essere una comunità. Secondo la bozza di [BSIP-14](https://bsips.bitsocial.net/bsip-14/), se abiliti le risposte sul tuo profilo, sei tu a scegliere i controlli. Il nodo del tuo profilo può accettare risposte anche quando il tuo telefono è spento. Se quel nodo va offline, nessuno può aggiungere una risposta.
+
 ### Adesione e privacy
 
 Chiunque conosca l'indirizzo di una stanza pubblica di River può leggerne i messaggi. Per scrivere bisogna essere ammessi. In una stanza privata River cifra i messaggi, il nome della stanza e gli pseudonimi dei membri. I peer che conservano la stanza possono comunque vedere il numero di membri, chi ha invitato chi e l'orario approssimativo di invio dei messaggi. Vedi il [modello di privacy di River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

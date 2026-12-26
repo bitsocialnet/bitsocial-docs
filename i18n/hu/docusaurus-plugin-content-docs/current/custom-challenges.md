@@ -17,6 +17,14 @@ Tegyük fel, hogy bejelentkezel, hogy elküldd az első válaszodat egy olyan k�
 
 A közösség dönti el, mikor kér megerősítést. Az alacsony kockázatú bejegyzés automatikusan átmehet. Aki gyors egymásutánban többször is beküldi ugyanazt a linket, annak esetleg meg kell oldania egy CAPTCHA-t vagy be kell jelentkeznie. A közösség azonnal elutasíthatja a valószínűleg spamnek minősülő bejegyzéseket. A kapcsolatra vonatkozó szabályok alacsony kockázati pontszám mellett is megkövetelhetik a bejelentkezést.
 
+## Ki válaszolhat a bejegyzéseidre?
+
+A [BSIP-14](https://bsips.bitsocial.net/bsip-14/) tervezete szerint a profilod olyan közösség, ahol csak te indíthatsz beszélgetést. Alapértelmezés szerint mások nem válaszolhatnak ott. Ha engedélyezed a válaszokat, **te döntöd el, hogyan ellenőrizze őket a profilod**.
+
+A Seedit jelenleg olyan profilokat hoz létre, amelyeken csak a tulajdonos tehet közzé tartalmat. Képzelj el két embert, akik ugyanazt az alkalmazást használják, és abban a profilokon is lehet válaszolni. Maya azért használja a SpamBlocker szűrőt, hogy a rendszeres hozzászólók újabb bejelentkezés nélkül is válaszolhassanak. Leo csak az engedélyezettek listáján szereplőktől fogad el válaszokat. Bármelyikük módosíthatja a saját szabályait anélkül, hogy ez a másikat érintené.
+
+Ezek a szabályok a profilodon folyó beszélgetésre vonatkoznak. Ha megosztod ott egy fórumbejegyzés másolatát, az eredeti beszélgetésre továbbra is a fórum szabályai érvényesek.
+
 ## Miért kell elérhetőnek lennie a közösség csomópontjának?
 
 A csomópontok megoszthatják az elfogadott bejegyzések másolatait. Új bejegyzést csak a közösség saját csomópontja fogadhat el. Ha elérhetetlenné válik, **a közzététel szünetel**. A beszélgetés másolatát tároló csomópont nem jogosult kihagyni az ellenőrzést, vagy a sajátjával helyettesíteni.
