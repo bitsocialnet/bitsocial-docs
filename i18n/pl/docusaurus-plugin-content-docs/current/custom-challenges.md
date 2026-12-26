@@ -1,39 +1,32 @@
 ---
 title: Niestandardowe wyzwania antyspamowe
-description: Dlaczego Bitsocial pozwala każdej społeczności zdefiniować własną politykę antyspamową.
+description: "Jak społeczności Bitsocial mogą stale ulepszać ochronę przed spamem, a przy tym ułatwiać autorom publikowanie."
 ---
 
 # Niestandardowe wyzwania antyspamowe
 
-Bitsocial nie zakłada jednej uniwersalnej ochrony przed spamem. Każda społeczność może zdecydować, czego wymaga ważny post lub odpowiedź, a wyzwanie to może być tak lekkie lub oparte na opiniach, jak chce operator.
+Wybierasz **Opublikuj** i odpowiedź trafia do dyskusji. Być może właśnie udało Ci się przejść kontrolę antyspamową, choć nie pojawił się żaden test CAPTCHA.
 
-Aby zapoznać się z pełnym opisem przepływu informacji w prostym języku angielskim od adresów społeczności do publikacji z bramką testową, przeczytaj [Kompletne wyjaśnienie protokołu Bitsocial dla laika](./layman-protocol-explanation.md).
+**Wyzwanie** to kontrola, którą społeczność przeprowadza przed przyjęciem wpisu, odpowiedzi lub głosu. **Każda społeczność może stosować dowolny test, jaki potrafi zaprogramować.** Jej węzeł może sprawdzić wiek konta, reputację, adres IP lub listę uprawnionych osób. Może poprosić o kod zaproszenia, weryfikację przez SMS, drobną opłatę lub dowód posiadania tokena. Może też łączyć kilka testów.
 
-## Jakim wyzwaniem może być
+## Jak SpamBlocker może uprościć publikowanie
 
-- Captcha
-- Kontrola wieku konta lub reputacji
-- Weryfikacja SMS-em
-- Mała płatność
-- Wymaganie tokena lub NFT
-- Reguły oparte na IP
-- Lista dozwolonych
-- Wszelkie inne zasady, które można wyrazić w kodzie
+Załóżmy, że logujesz się, żeby opublikować pierwszą odpowiedź w społeczności korzystającej z usługi [SpamBlocker](./anti-spam/spamblocker.md). Kilka minut później odpowiadasz ponownie. SpamBlocker sprawdza nową odpowiedź i może uwzględnić Twoje wcześniejsze logowanie. Jeśli to wystarczy, możesz kontynuować rozmowę bez dodatkowych czynności.
+
+![SpamBlocker sprawdza obie odpowiedzi. Przy pierwszej się logujesz, kolejna przechodzi bez dodatkowych pytań.](/img/diagrams/spamblocker-replies.svg)
+
+Społeczność decyduje, kiedy prosić o weryfikację. Wpis o niskim ryzyku może przejść automatycznie. Osoba, która w krótkim czasie wielokrotnie publikuje ten sam link, może zostać poproszona o rozwiązanie testu CAPTCHA lub zalogowanie się. Społeczność może od razu odrzucić prawdopodobny spam. Zasady dotyczące rodzaju połączenia mogą wymagać logowania nawet przy niskiej ocenie ryzyka.
+
+## Dlaczego węzeł społeczności musi być online
+
+Węzły mogą udostępniać kopie zaakceptowanych wpisów. Tylko własny węzeł społeczności może przyjąć nowy wpis. Gdy się rozłączy, **publikowanie zostaje wstrzymane**. Węzeł z kopią dyskusji nie ma uprawnień, by pominąć kontrolę lub zastąpić ją własną.
+
+Dzięki temu operator może wykorzystywać prywatne informacje, takie jak historia ostatnich prób, bez udostępniania ich wszystkim węzłom. Każda społeczność decyduje, którym usługom ufa i czego wymaga od autorów.
 
 ![Ten sam autor — Społeczność A → Rozwiąż captcha, Społeczność B → Podaj kod](/img/diagrams/custom-challenges.svg)
 
-## Dlaczego to ma znaczenie
+## Jak dotrzymać kroku serwisom Web2
 
-Odporność na spam pozostaje lokalna dla społeczności, a nie zlecana organowi moderującemu obejmującemu cały protokół. Węzeł hostujący społeczność może komunikować się z wyzwaniem w trybie peer-to-peer, co oznacza, że ​​społeczności mogą dostosowywać swoje zabezpieczenia bez konieczności stosowania jednej polityki w całej sieci.
+Gdy spamerzy zmieniają taktykę, serwis Web2 może zmienić sposób ich wykrywania. Społeczność Bitsocial ma taką samą swobodę. Może zacząć wykrywać powtarzające się linki i prosić o rozwiązanie testu CAPTCHA tylko autorów podejrzanych wpisów. Stali uczestnicy mogą od razu wrócić do rozmowy.
 
-## Co to zmienia
-
-Na scentralizowanej platformie polityka antyspamowa zwykle staje się polityką produktu. Kiedy tak się dzieje, jedna firma decyduje, co liczy się jako ważne konto, ważny post czy akceptowalny zasięg.
-
-Bitsocial przerywa to połączenie:
-
-- protokół pozostaje neutralny
-- społeczność wybiera wyzwanie
-- aplikacje decydują, jak przedstawić lub streścić to wyzwanie
-
-Jest to lepsze rozwiązanie w przypadku sieci przeznaczonej do hostowania wielu rodzajów produktów społecznościowych niż jednej globalnej wartości domyślnej.
+[Protokół](./layman-protocol-explanation.md) określa, jak aplikacja i społeczność przekazują sobie wyzwanie i odpowiedź. Aplikacja decyduje, jak je pokazać. Operator może stale ulepszać kod, który określa, **kiedy prosić o weryfikację**, bez czekania na aktualizację protokołu czy nakłaniania innych społeczności do przyjęcia tych samych zasad.

@@ -5,9 +5,9 @@ description: "Comparación de Freenet y su aplicación de chat River con Bitsoci
 
 # Bitsocial y Freenet
 
-[Freenet](https://freenet.org/) es una red entre pares para ejecutar aplicaciones. En su aplicación de chat en grupo, [River](https://github.com/freenet/river), cada sala tiene un propietario, miembros y reglas. Los pares de Freenet almacenan los datos de la sala y verifican los mensajes nuevos, así que los miembros pueden seguir hablando aunque el creador se desconecte. En Bitsocial también puede haber muchos pares sirviendo las publicaciones de una comunidad, pero solo el nodo de la propia comunidad puede aceptar una nueva.
+[Freenet](https://freenet.org/) es una red entre pares para ejecutar aplicaciones. En su aplicación de chat en grupo, [River](https://github.com/freenet/river), cada sala tiene un propietario, miembros y reglas. Los pares de Freenet almacenan los datos de la sala y verifican los mensajes nuevos, así que los miembros pueden seguir hablando aunque el creador se desconecte. En Bitsocial también puede haber muchos pares sirviendo las publicaciones de una comunidad, pero solo el nodo de la propia comunidad puede aceptar una nueva. **Bitsocial lo ha diseñado así para que cada comunidad pueda aplicar cualquier control antispam que sea capaz de programar.**
 
-![River · propietario sin conexión — Mensaje → Los pares revisan → Sala. Bitsocial — Respuesta → Nodo sin red → En espera.](/img/diagrams/freenet.svg)
+![Los pares de River verifican los mensajes cuando el propietario está desconectado. El nodo de Bitsocial aplica los controles de la comunidad. Si se detiene, se pausa la publicación y los demás pares pueden seguir compartiendo copias.](/img/diagrams/freenet.svg)
 
 Dos proyectos han usado el nombre Freenet. Esta página trata de la red que se llamaba Locutus y adoptó el nombre de Freenet en 2023. La red de publicación anónima anterior continúa como [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ En Bitsocial, el propietario también puede dejar apagado su portátil si ejecut
 
 El propietario de una sala de River puede modificar los ajustes que ofrece el contrato, como la cantidad de mensajes recientes que se conservan. Añadir una nueva forma de admitir miembros supone un cambio mayor. Cada par que valida la sala debe poder comprobar las mismas pruebas, así que el contrato debe definir cómo verificarlas.
 
-Quien gestiona una comunidad de Bitsocial puede cambiar la [prueba](/custom-challenges/) en su nodo sin actualizar el software de quienes leen o distribuyen los contenidos. Una comunidad puede consultar un servicio de detección de spam, pedir un captcha o dejar pasar a los autores de una lista de autorizados. Esta flexibilidad se debe a que un solo nodo decide sobre cada publicación.
+Quien gestiona una comunidad de Bitsocial puede cambiar el [desafío](/custom-challenges/) en el nodo de la comunidad. Por ejemplo, [SpamBlocker](../anti-spam/spamblocker.md) puede dejar pasar una respuesta sin interrumpir la conversación y pedirle a quien publica el mismo enlace repetidamente que resuelva un CAPTCHA. El servicio puede cambiar su forma de detectar spam sin que cada par tenga que aprender a calcular la puntuación de riesgo.
+
+**¿Por qué se pausa la publicación cuando el nodo se desconecta?** Un par puede verificar la firma de la publicación de ayer. No puede decidir si la respuesta de hoy supera un control antispam privado. Una aplicación de Freenet podría exigir la aprobación firmada de un servicio, pero ese servicio también tendría que estar en línea para emitir cada nueva aprobación.
+
+Así pueden las comunidades de Bitsocial seguir el ritmo de la Web2 a medida que cambian las tácticas de quienes envían spam. Cada operador puede mejorar los controles y pedir menos pasos a los autores legítimos sin actualizar el protocolo.
 
 ### Participación y privacidad
 

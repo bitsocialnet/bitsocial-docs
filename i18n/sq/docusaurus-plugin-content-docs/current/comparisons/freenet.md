@@ -5,9 +5,9 @@ description: "Si krahasohen Freenet dhe aplikacioni i tij i bisedave River me Bi
 
 # Bitsocial dhe Freenet
 
-[Freenet](https://freenet.org/) është një rrjet peer-to-peer për ekzekutimin e aplikacioneve. Në aplikacionin e tij për biseda në grup, [River](https://github.com/freenet/river), çdo dhomë ka një pronar, anëtarë dhe rregulla. Nyjet e Freenet ruajnë dhomën dhe kontrollojnë mesazhet e reja, ndaj anëtarët mund të vazhdojnë bisedën kur krijuesi shkëputet nga rrjeti. Edhe postimet e një komuniteti Bitsocial mund të shpërndahen nga shumë nyje, por vetëm nyja e vetë komunitetit mund të pranojë një postim të ri.
+[Freenet](https://freenet.org/) është një rrjet peer-to-peer për ekzekutimin e aplikacioneve. Në aplikacionin e tij për biseda në grup, [River](https://github.com/freenet/river), çdo dhomë ka një pronar, anëtarë dhe rregulla. Nyjet e Freenet ruajnë dhomën dhe kontrollojnë mesazhet e reja, ndaj anëtarët mund të vazhdojnë bisedën kur krijuesi shkëputet nga rrjeti. Edhe postimet e një komuniteti Bitsocial mund të shpërndahen nga shumë nyje, por vetëm nyja e vetë komunitetit mund të pranojë një postim të ri. **Bitsocial e ka zgjedhur këtë mënyrë që çdo komunitet të mund të kryejë çfarëdo kontrolli kundër spamit që mund të shkruajë në kod.**
 
-![River · pronari jashtë linje — Mesazh → Nyjet verifikojnë → Dhomë. Bitsocial — Përgjigje → Nyja jashtë linje → Përgjigjja pret.](/img/diagrams/freenet.svg)
+![Nyjet e River i kontrollojnë mesazhet edhe kur pronari nuk është në linjë. Nyja e Bitsocial kryen kontrollet e vetë komunitetit. Nëse ndalon, postimi pezullohet, por nyjet e tjera mund të vazhdojnë të shpërndajnë kopje.](/img/diagrams/freenet.svg)
 
 Dy projekte kanë përdorur emrin Freenet. Kjo faqe trajton rrjetin e quajtur fillimisht Locutus, që mori emrin Freenet në vitin 2023. Rrjeti më i vjetër për publikime anonime vazhdon si [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ Edhe në Bitsocial pronari mund ta lërë laptopin të fikur nëse e ekzekuton n
 
 Pronari i një dhome në River mund të ndryshojë cilësimet që ofron kontrata, si numri i mesazheve më të fundit që duhen ruajtur. Shtimi i një mënyre të re për pranimin e anëtarëve është ndryshim më i madh. Çdo nyje që verifikon dhomën duhet të jetë në gjendje të kontrollojë të njëjtat prova, prandaj kontrata duhet të përcaktojë si verifikohen ato.
 
-Administratori i një komuniteti Bitsocial mund ta ndryshojë [provën](/custom-challenges/) në nyjën e vet pa përditësuar programet e lexuesve ose të atyre që shpërndajnë përmbajtjen. Komuniteti mund të përdorë një shërbim për zbulimin e mesazheve të padëshiruara, të kërkojë një CAPTCHA ose të lejojë kalimin e autorëve në listën e miratuar. Ky fleksibilitet vjen nga fakti që një nyje e vetme vendos për çdo postim.
+Administratori i një komuniteti Bitsocial mund ta ndryshojë [provën](/custom-challenges/) në nyjën e komunitetit. Për shembull, [SpamBlocker](../anti-spam/spamblocker.md) mund ta pranojë një përgjigje pa ndërprerë bisedën dhe t’i kërkojë dikujt që poston vazhdimisht të njëjtën lidhje të zgjidhë një CAPTCHA. Shërbimi mund ta ndryshojë mënyrën e zbulimit të spamit pa qenë nevoja që çdo nyje të mësojë si llogariten pikët e rrezikut.
+
+**Pse pezullohet postimi kur nyja shkëputet nga rrjeti?** Një nyje tjetër mund ta verifikojë nënshkrimin e postimit të djeshëm. Por nuk mund të vendosë nëse përgjigjja e sotme e kalon një kontroll privat kundër spamit. Një aplikacion në Freenet mund të kërkojë miratim të nënshkruar nga një shërbim, por atëherë edhe ai shërbim duhet të jetë në linjë për çdo miratim të ri.
+
+Kështu, komunitetet e Bitsocial mund të ecin me hapin e Web2 edhe kur ndryshojnë taktikat e spamit. Çdo administrator mund t’i përmirësojë kontrollet dhe të kërkojë më pak nga autorët e ndershëm pa përditësuar protokollin.
 
 ### Anëtarësimi dhe privatësia
 

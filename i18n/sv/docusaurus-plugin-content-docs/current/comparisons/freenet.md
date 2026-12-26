@@ -5,9 +5,9 @@ description: "En jämförelse av Freenet och dess chattapp River med Bitsocial o
 
 # Bitsocial och Freenet
 
-[Freenet](https://freenet.org/) är ett peer-to-peer-nätverk för att köra appar. I dess gruppchattapp [River](https://github.com/freenet/river) har varje rum en ägare, medlemmar och regler. Freenets noder lagrar rummet och kontrollerar nya meddelanden, så medlemmarna kan fortsätta prata när den som skapat rummet är offline. Även i Bitsocial kan många noder dela en grupps inlägg, men bara gruppens egen nod kan godkänna ett nytt inlägg.
+[Freenet](https://freenet.org/) är ett peer-to-peer-nätverk för att köra appar. I dess gruppchattapp [River](https://github.com/freenet/river) har varje rum en ägare, medlemmar och regler. Freenets noder lagrar rummet och kontrollerar nya meddelanden, så medlemmarna kan fortsätta prata när den som skapat rummet är offline. Även i Bitsocial kan många noder dela en grupps inlägg, men bara gruppens egen nod kan godkänna ett nytt inlägg. **Bitsocial har valt den här lösningen för att varje grupp ska kunna använda vilken spamkontroll som helst som går att uttrycka i kod.**
 
-![River · ägare offline — Meddelande → Noder granskar → Rum. Bitsocial — Svar → Nod offline → Svar väntar.](/img/diagrams/freenet.svg)
+![I River kontrollerar noderna meddelanden även när ägaren är offline. I Bitsocial utför gruppens nod de kontroller som gruppen själv har valt. Om den stannar pausas publiceringen, men andra noder kan fortfarande dela kopior.](/img/diagrams/freenet.svg)
 
 Två projekt har använt namnet Freenet. Den här sidan gäller nätverket som ursprungligen kallades Locutus och som bytte namn till Freenet 2023. Det äldre nätverket för anonym publicering lever vidare som [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ Tänk dig att den som skapade ett rum stänger av sin bärbara dator över helge
 
 Ägaren till ett River-rum kan ändra inställningar som kontraktet erbjuder, till exempel hur många av de senaste meddelandena som ska sparas. Att lägga till ett nytt sätt att släppa in medlemmar är en större förändring. Alla noder som validerar rummet måste kunna kontrollera samma bevis, så kontraktet måste ange hur de ska verifieras.
 
-Den som driver en Bitsocial-grupp kan ändra [kontrollen](/custom-challenges/) på sin egen nod utan att uppdatera programvaran hos dem som läser eller delar innehåll. En grupp kan anropa en tjänst för spamidentifiering, kräva en captcha eller släppa igenom skribenter på en lista över godkända användare. Den flexibiliteten kommer av att en enda nod fattar beslut om varje inlägg.
+Den som driver en Bitsocial-grupp kan ändra [kontrollen](/custom-challenges/) på gruppens nod. Exempelvis kan [SpamBlocker](../anti-spam/spamblocker.md) släppa igenom ett svar utan att avbryta samtalet och be den som gång på gång postar samma länk att lösa en CAPTCHA. Tjänsten kan ändra hur den upptäcker spam utan att varje nod behöver lära sig hur riskpoängen beräknas.
+
+**Varför pausas publiceringen när noden är offline?** En annan nod kan verifiera signaturen på gårdagens inlägg. Däremot kan den inte avgöra om dagens svar klarar en privat spamkontroll. En app på Freenet skulle kunna kräva ett signerat godkännande från en tjänst, men då skulle även den tjänsten behöva vara online för varje nytt godkännande.
+
+Så kan grupper på Bitsocial hålla jämna steg med Web2 när spammarna byter taktik. Varje grupp kan förbättra sina kontroller och kräva mindre av seriösa skribenter utan att uppgradera protokollet.
 
 ### Medlemskap och integritet
 

@@ -1,39 +1,32 @@
 ---
 title: Desafíos antispam personalizados
-description: Por qué Bitsocial permite que cada comunidad defina su propia política antispam.
+description: "Cómo pueden las comunidades de Bitsocial seguir mejorando los controles antispam y ahorrarles pasos a quienes publican."
 ---
 
 # Desafíos antispam personalizados
 
-Bitsocial no asume una defensa universal contra el spam. Cada comunidad puede decidir qué requiere una publicación o respuesta válida, y ese desafío puede ser tan ligero u obstinado como quiera el operador.
+Pulsas **Publicar** y se envía tu respuesta. Puede que acabes de superar un control antispam sin ver un solo CAPTCHA.
 
-Para conocer el flujo completo en inglés sencillo, desde las direcciones de la comunidad hasta las publicaciones con acceso a desafíos, lea [Una explicación completa y sencilla del protocolo Bitsocial.](./layman-protocol-explanation.md).
+Un **desafío** es la comprobación que hace una comunidad antes de aceptar una publicación, una respuesta o un voto. **Cada comunidad puede aplicar cualquier control que sea capaz de programar.** Su nodo puede comprobar la antigüedad de la cuenta, la reputación, la dirección IP o una lista de usuarios autorizados. Puede pedir un código de invitación, una verificación por SMS, un pequeño pago o una prueba de que posees un token. También puede combinar varios controles.
 
-## ¡Qué desafío puede ser!
+## Cómo puede ahorrarte un paso SpamBlocker
 
-- Un captcha
-- Una verificación de antigüedad o reputación de la cuenta
-- Verificación por SMS
-- un pequeño pago
-- Un requisito de token o NFT
-- reglas basadas en IP
-- Una lista de permitidos
-- Cualquier otra política que pueda expresarse en código.
+Imagina que inicias sesión para publicar tu primera respuesta en una comunidad que usa [SpamBlocker](./anti-spam/spamblocker.md). Unos minutos después vuelves a responder. SpamBlocker comprueba la nueva respuesta y puede reutilizar tu inicio de sesión anterior. Si eso basta para pasar el control, puedes seguir conversando sin que te pida nada más.
+
+![SpamBlocker comprueba ambas respuestas. Inicias sesión para la primera y la siguiente pasa sin que te pida nada más.](/img/diagrams/spamblocker-replies.svg)
+
+La comunidad decide cuándo pedir una verificación. Una publicación de bajo riesgo puede pasar automáticamente. Quien publica el mismo enlace varias veces en poco tiempo quizá tenga que resolver un CAPTCHA o iniciar sesión. La comunidad puede rechazar directamente el contenido que probablemente sea spam. Sus reglas de conexión también pueden exigir que inicies sesión aunque la puntuación de riesgo sea baja.
+
+## Por qué el nodo de la comunidad tiene que estar en línea
+
+Los pares pueden compartir copias de las publicaciones aceptadas. Solo el nodo de la comunidad puede aceptar una nueva. Si se desconecta, **se pausa la publicación**. Un par con una copia de la conversación no tiene autorización para saltarse el control ni para sustituirlo por el suyo.
+
+Así, quien gestiona la comunidad puede usar información privada, como el historial de intentos recientes, sin compartirla con todos los pares. Cada comunidad elige en qué servicios confiar y qué pedirles a sus autores.
 
 ![Mismo autor — Comunidad A → Resuelve un captcha, Comunidad B → Introduce un código](/img/diagrams/custom-challenges.svg)
 
-## Por qué esto importa
+## Seguir el ritmo de la Web2
 
-La resistencia al spam permanece local en la comunidad en lugar de subcontratarse a una autoridad de moderación de todo el protocolo. El nodo que alberga la comunidad puede comunicar el desafío entre pares, lo que significa que las comunidades pueden adaptar sus defensas sin obligar a toda la red a adoptar una sola política.
+Cuando quienes envían spam cambian de táctica, un sitio de la Web2 puede cambiar su forma de detectarlos. Una comunidad de Bitsocial tiene la misma libertad. Podría empezar a detectar enlaces repetidos y pedir solo a los autores de publicaciones sospechosas que resuelvan un CAPTCHA. Los participantes habituales podrían volver enseguida a la conversación.
 
-## ¿Qué cambia esto?
-
-En una plataforma centralizada, la política antispam suele convertirse en política de producto. Cuando eso sucede, una empresa decide qué se considera una cuenta válida, una publicación válida o un alcance aceptable.
-
-Bitsocial rompe ese acoplamiento:
-
-- el protocolo se mantiene neutral
-- la comunidad elige el desafío
-- las aplicaciones deciden cómo presentar o abstraer ese desafío
-
-Esta es una mejor opción para una red destinada a albergar muchos tipos de productos sociales en lugar de un valor predeterminado global.
+El [protocolo](./layman-protocol-explanation.md) define cómo intercambian la aplicación y la comunidad un desafío y su respuesta. La aplicación decide cómo presentarlo. El operador puede seguir mejorando el código que decide **cuándo pedir una verificación**, sin esperar a que se actualice el protocolo ni pedir a otras comunidades que adopten las mismas reglas.

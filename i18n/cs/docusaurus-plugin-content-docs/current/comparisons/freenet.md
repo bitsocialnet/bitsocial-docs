@@ -5,9 +5,9 @@ description: "Jak se Freenet a jeho chat River liší od sítě Bitsocial v host
 
 # Bitsocial a Freenet
 
-[Freenet](https://freenet.org/) je síť peer-to-peer pro provoz aplikací. V její aplikaci pro skupinový chat [River](https://github.com/freenet/river) má každá místnost vlastníka, členy a pravidla. Uzly sítě Freenet ukládají data místnosti a kontrolují nové zprávy, takže členové mohou pokračovat v hovoru i po odpojení zakladatele. Také v síti Bitsocial může příspěvky komunity sdílet mnoho uzlů, ale nový příspěvek může přijmout jen vlastní uzel komunity.
+[Freenet](https://freenet.org/) je síť peer-to-peer pro provoz aplikací. V její aplikaci pro skupinový chat [River](https://github.com/freenet/river) má každá místnost vlastníka, členy a pravidla. Uzly sítě Freenet ukládají data místnosti a kontrolují nové zprávy, takže členové mohou pokračovat v hovoru i po odpojení zakladatele. Také v síti Bitsocial může příspěvky komunity sdílet mnoho uzlů, ale nový příspěvek může přijmout jen vlastní uzel komunity. **Bitsocial to tak zavedl, aby každá komunita mohla používat jakoukoli ochranu proti spamu, kterou dokáže naprogramovat.**
 
-![River · vlastník offline — Zpráva → Uzly kontrolují → Místnost. Bitsocial — Odpověď → Uzel offline → Odpověď čeká.](/img/diagrams/freenet.svg)
+![Uzly s aplikací River kontrolují zprávy, i když je vlastník offline. V Bitsocial provádí vlastní kontroly komunity její uzel. Když se odpojí, přidávání příspěvků se pozastaví, ale ostatní uzly dál mohou sdílet kopie.](/img/diagrams/freenet.svg)
 
 Název Freenet používaly dva projekty. Tato stránka se věnuje síti původně zvané Locutus, která v roce 2023 převzala název Freenet. Starší síť pro anonymní publikování pokračuje jako [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ V síti Bitsocial může vlastník také nechat notebook vypnutý, pokud provozu
 
 Vlastník místnosti v aplikaci River může měnit nastavení, která kontrakt nabízí, například počet uchovávaných posledních zpráv. Přidání nového způsobu přijímání členů je větší změna. Každý uzel ověřující místnost musí umět prověřit stejné doklady, takže kontrakt musí určovat postup ověření.
 
-Provozovatel komunity Bitsocial může na svém uzlu změnit [ověřovací výzvu](/custom-challenges/) bez aktualizace softwaru u čtenářů nebo těch, kdo sdílejí obsah. Komunita může využít službu pro detekci spamu, vyžadovat test CAPTCHA nebo propustit autory ze seznamu povolených. Tuto pružnost umožňuje to, že o každém příspěvku rozhoduje jediný uzel.
+Provozovatel komunity Bitsocial může na jejím uzlu změnit [ověřovací výzvu](/custom-challenges/). Například [SpamBlocker](../anti-spam/spamblocker.md) může propustit odpověď bez přerušení konverzace a po člověku, který opakovaně vkládá stejný odkaz, chtít vyřešení testu CAPTCHA. Služba může měnit způsob odhalování spamu, aniž by každý uzel musel umět vypočítat skóre rizika.
+
+**Proč se při odpojení uzlu pozastaví přidávání příspěvků?** Jiný uzel dokáže ověřit podpis včerejšího příspěvku. Nedokáže rozhodnout, zda dnešní odpověď projde neveřejnou kontrolou spamu. Aplikace na síti Freenet by mohla vyžadovat podepsaný souhlas některé služby, ale i ta by pak při každém novém schválení musela být online.
+
+Komunity Bitsocial tak mohou držet krok s Web2, i když se taktika šiřitelů spamu mění. Každý provozovatel může zdokonalovat kontroly a usnadňovat přispívání poctivým autorům bez aktualizace protokolu.
 
 ### Členství a soukromí
 

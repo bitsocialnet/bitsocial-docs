@@ -5,9 +5,9 @@ description: "Een vergelijking van Freenet en zijn chatapp River met Bitsocial o
 
 # Bitsocial en Freenet
 
-[Freenet](https://freenet.org/) is een peer-to-peernetwerk om applicaties uit te voeren. In de groepschatapp [River](https://github.com/freenet/river) heeft elke ruimte een eigenaar, leden en regels. Freenet-peers slaan de ruimte op en controleren nieuwe berichten, zodat leden kunnen blijven praten als de oprichter offline is. Ook bij Bitsocial kunnen veel peers de berichten van een community aanbieden, maar alleen het eigen knooppunt van de community kan een nieuw bericht accepteren.
+[Freenet](https://freenet.org/) is een peer-to-peernetwerk om applicaties uit te voeren. In de groepschatapp [River](https://github.com/freenet/river) heeft elke ruimte een eigenaar, leden en regels. Freenet-peers slaan de ruimte op en controleren nieuwe berichten, zodat leden kunnen blijven praten als de oprichter offline is. Ook bij Bitsocial kunnen veel peers de berichten van een community aanbieden, maar alleen het eigen knooppunt van de community kan een nieuw bericht accepteren. **Bitsocial heeft dit zo ontworpen dat elke community elke spamcontrole kan uitvoeren die ze kan programmeren.**
 
-![River · eigenaar offline — Bericht → Peers toetsen → Kamer. Bitsocial — Reactie → Node offline → Reactie wacht.](/img/diagrams/freenet.svg)
+![River-peers controleren berichten terwijl de eigenaar offline is. Het Bitsocial-knooppunt voert de eigen controles van de community uit. Als het uitvalt, kunnen mensen tijdelijk niets plaatsen, maar peers kunnen nog steeds kopieën delen.](/img/diagrams/freenet.svg)
 
 Twee projecten hebben de naam Freenet gebruikt. Deze pagina gaat over het netwerk dat oorspronkelijk Locutus heette en in 2023 de naam Freenet aannam. Het oudere netwerk voor anoniem publiceren gaat verder als [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ Bij Bitsocial kan de eigenaar de laptop ook uit laten als het knooppunt van de c
 
 De eigenaar van een River-ruimte kan de instellingen wijzigen die het contract biedt, zoals het aantal recente berichten dat bewaard blijft. Een nieuwe manier toevoegen om leden toe te laten is een grotere ingreep. Elke peer die de ruimte valideert, moet dezelfde bewijzen kunnen controleren. Het contract moet daarom vastleggen hoe die controle verloopt.
 
-Een Bitsocial-beheerder kan de [test](/custom-challenges/) op het eigen knooppunt aanpassen zonder de software bij lezers of verspreiders van inhoud bij te werken. Een community kan een dienst voor spamdetectie aanroepen, om een captcha vragen of auteurs op een toelatingslijst doorlaten. Die flexibiliteit ontstaat doordat één knooppunt over elk bericht beslist.
+Een Bitsocial-beheerder kan de [controle](/custom-challenges/) op het knooppunt van de community aanpassen. Zo kan [SpamBlocker](../anti-spam/spamblocker.md) een reactie doorlaten zonder het gesprek te onderbreken en iemand die steeds dezelfde link plaatst vragen een CAPTCHA op te lossen. De dienst kan haar spamdetectie aanpassen zonder dat elke peer hoeft te weten hoe de risicoscore wordt berekend.
+
+**Waarom kun je niets plaatsen als het knooppunt offline is?** Een peer kan de handtekening van het bericht van gisteren controleren. Die peer kan niet bepalen of de reactie van vandaag door een interne spamcontrole komt. Een Freenet-app zou een ondertekende goedkeuring van een dienst kunnen eisen, maar dan zou ook die dienst voor elke nieuwe goedkeuring online moeten zijn.
+
+Zo kunnen Bitsocial-community’s gelijke tred houden met Web2 als spammers van tactiek veranderen. Elke beheerder kan de controles verbeteren en het gewone gebruikers makkelijker maken om te posten, zonder het protocol bij te werken.
 
 ### Lidmaatschap en privacy
 

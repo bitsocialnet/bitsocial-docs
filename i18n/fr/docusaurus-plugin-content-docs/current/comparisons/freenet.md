@@ -5,9 +5,9 @@ description: "Comparaison de Freenet et de sa messagerie River avec Bitsocial su
 
 # Bitsocial et Freenet
 
-[Freenet](https://freenet.org/) est un réseau pair à pair qui permet d’exécuter des applications. Dans sa messagerie de groupe, [River](https://github.com/freenet/river), chaque salon a un propriétaire, des membres et des règles. Les pairs de Freenet stockent les données du salon et vérifient les nouveaux messages. Les membres peuvent donc continuer à discuter lorsque le créateur est hors ligne. Sur Bitsocial aussi, de nombreux pairs peuvent diffuser les publications d’une communauté, mais seul le nœud de cette communauté peut en accepter une nouvelle.
+[Freenet](https://freenet.org/) est un réseau pair à pair qui permet d’exécuter des applications. Dans sa messagerie de groupe, [River](https://github.com/freenet/river), chaque salon a un propriétaire, des membres et des règles. Les pairs de Freenet stockent les données du salon et vérifient les nouveaux messages. Les membres peuvent donc continuer à discuter lorsque le créateur est hors ligne. Sur Bitsocial aussi, de nombreux pairs peuvent diffuser les publications d’une communauté, mais seul le nœud de cette communauté peut en accepter une nouvelle. **Bitsocial a fait ce choix pour que chaque communauté puisse appliquer tout contrôle anti-spam qu’elle sait programmer.**
 
-![River · propriétaire hors ligne — Message → Les pairs testent → Salon. Bitsocial — Réponse → Nœud hors ligne → En attente.](/img/diagrams/freenet.svg)
+![Les pairs de River vérifient les messages quand le propriétaire est hors ligne. Le nœud Bitsocial applique les contrôles de la communauté. S’il s’arrête, les publications sont suspendues et les pairs peuvent continuer à diffuser des copies.](/img/diagrams/freenet.svg)
 
 Deux projets ont porté le nom de Freenet. Cette page présente le réseau initialement appelé Locutus, qui a pris le nom de Freenet en 2023. L’ancien réseau de publication anonyme poursuit son activité sous le nom d’[Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ Sur Bitsocial, le propriétaire peut aussi laisser son portable éteint s’il e
 
 Le propriétaire d’un salon River peut modifier les paramètres prévus par le contrat, comme le nombre de messages récents à conserver. Ajouter un nouveau mode d’admission est un changement plus important. Tous les pairs qui valident les données du salon doivent pouvoir contrôler les mêmes justificatifs. Le contrat doit donc définir comment les vérifier.
 
-Sur Bitsocial, le responsable peut modifier le [test](/custom-challenges/) sur son propre nœud sans mettre à jour le logiciel de ceux qui lisent ou diffusent les contenus. Une communauté peut faire appel à un service de détection du spam, demander un captcha ou laisser passer les auteurs inscrits sur une liste d’autorisation. Cette souplesse vient du fait qu’un seul nœud décide du sort de chaque publication.
+Sur Bitsocial, le responsable peut modifier le [défi](/custom-challenges/) sur le nœud de la communauté. Par exemple, [SpamBlocker](../anti-spam/spamblocker.md) peut laisser passer une réponse sans interrompre la conversation et demander à quelqu’un qui publie le même lien à répétition de résoudre un CAPTCHA. Le service peut faire évoluer sa détection du spam sans que chaque pair ait à apprendre à calculer le score de risque.
+
+**Pourquoi suspendre les publications quand le nœud est hors ligne ?** Un pair peut vérifier la signature du message d’hier. Il ne peut pas déterminer si la réponse d’aujourd’hui satisfait à un contrôle anti-spam privé. Une application Freenet pourrait exiger une approbation signée par un service. Ce service devrait alors lui aussi être en ligne pour chaque nouvelle approbation.
+
+Les communautés Bitsocial peuvent ainsi suivre le rythme du Web2 à mesure que les techniques de spam évoluent. Chaque responsable peut améliorer les contrôles et simplifier la tâche des auteurs de bonne foi sans mettre à jour le protocole.
 
 ### Adhésion et confidentialité
 

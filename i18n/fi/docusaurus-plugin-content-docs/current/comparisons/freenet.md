@@ -5,9 +5,9 @@ description: "Miten Freenet ja sen River-keskustelusovellus eroavat Bitsocialist
 
 # Bitsocial ja Freenet
 
-[Freenet](https://freenet.org/) on sovellusten ajamiseen tarkoitettu vertaisverkko. Sen [River](https://github.com/freenet/river)-ryhmäkeskustelusovelluksessa jokaisella huoneella on omistaja, jäsenet ja säännöt. Freenetin solmut tallentavat huoneen ja tarkistavat uudet viestit, joten jäsenet voivat jatkaa keskustelua perustajan ollessa poissa verkosta. Myös Bitsocial-yhteisön julkaisuja voi jakaa moni solmu, mutta vain yhteisön oma solmu voi hyväksyä uuden julkaisun.
+[Freenet](https://freenet.org/) on sovellusten ajamiseen tarkoitettu vertaisverkko. Sen [River](https://github.com/freenet/river)-ryhmäkeskustelusovelluksessa jokaisella huoneella on omistaja, jäsenet ja säännöt. Freenetin solmut tallentavat huoneen ja tarkistavat uudet viestit, joten jäsenet voivat jatkaa keskustelua perustajan ollessa poissa verkosta. Myös Bitsocial-yhteisön julkaisuja voi jakaa moni solmu, mutta vain yhteisön oma solmu voi hyväksyä uuden julkaisun. **Bitsocial on suunniteltu näin, jotta kukin yhteisö voi käyttää mitä tahansa ohjelmoitavissa olevaa roskapostin tarkistusta.**
 
-![River · omistaja ei verkossa — Viesti → Vertaiset tarkistavat → Huone. Bitsocial — Vastaus → Solmu poissa → Vastaus odottaa.](/img/diagrams/freenet.svg)
+![Riverin solmut tarkistavat viestit, vaikka omistaja olisi poissa verkosta. Bitsocialissa yhteisön solmu tekee yhteisön omat tarkistukset. Jos solmu sammuu, julkaiseminen keskeytyy, mutta muut solmut voivat edelleen jakaa kopioita.](/img/diagrams/freenet.svg)
 
 Kaksi projektia on käyttänyt nimeä Freenet. Tällä sivulla käsitellään alun perin Locutus-nimistä verkkoa, joka otti Freenet-nimen käyttöön vuonna 2023. Vanhempi anonyymin julkaisemisen verkko jatkaa nimellä [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ Myös Bitsocialissa omistaja voi pitää kannettavansa sammutettuna, jos yhteis�
 
 River-huoneen omistaja voi muuttaa sopimuksen tarjoamia asetuksia, kuten sitä, kuinka monta uusinta viestiä säilytetään. Uuden jäsenten hyväksymistavan lisääminen on suurempi muutos. Jokaisen huoneen tiedot varmentavan solmun on voitava tarkistaa samat todisteet, joten sopimuksessa on määriteltävä tarkistustapa.
 
-Bitsocial-yhteisön ylläpitäjä voi vaihtaa oman solmunsa [varmennustehtävää](/custom-challenges/) päivittämättä lukijoiden tai sisällön jakajien ohjelmistoja. Yhteisö voi käyttää roskapostin tunnistuspalvelua, pyytää ratkaisemaan CAPTCHA-tehtävän tai päästää sallittujen luetteloon merkityt kirjoittajat läpi. Joustavuus perustuu siihen, että yksi solmu päättää kustakin julkaisusta.
+Bitsocial-yhteisön ylläpitäjä voi muuttaa [varmennushaastetta](/custom-challenges/) yhteisön solmussa. Esimerkiksi [SpamBlocker](../anti-spam/spamblocker.md) voi päästää vastauksen läpi keskustelua keskeyttämättä ja pyytää samaa linkkiä toistuvasti julkaisevaa käyttäjää ratkaisemaan CAPTCHA-tehtävän. Palvelu voi muuttaa roskapostin tunnistustapaa ilman, että jokaisen solmun täytyy osata laskea riskipisteet.
+
+**Miksi julkaiseminen keskeytyy, kun solmu poistuu verkosta?** Toinen solmu voi varmentaa eilisen julkaisun allekirjoituksen. Se ei voi ratkaista, läpäiseekö tämänpäiväinen vastaus yhteisön sisäisen roskapostitarkistuksen. Freenet-sovellus voisi vaatia palvelulta allekirjoitetun hyväksynnän, mutta silloin myös palvelun pitäisi olla verkossa jokaista uutta hyväksyntää varten.
+
+Näin Bitsocial-yhteisöt voivat pysyä Web2:n tahdissa roskapostittajien muuttaessa taktiikkaa. Kukin ylläpitäjä voi parantaa tarkistuksia ja helpottaa tavallisten käyttäjien kirjoittamista ilman protokollapäivitystä.
 
 ### Jäsenyys ja yksityisyys
 

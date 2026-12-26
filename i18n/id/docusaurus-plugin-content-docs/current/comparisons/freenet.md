@@ -5,9 +5,9 @@ description: "Perbandingan Freenet dan aplikasi obrolannya, River, dengan Bitsoc
 
 # Bitsocial dan Freenet
 
-[Freenet](https://freenet.org/) adalah jaringan peer-to-peer untuk menjalankan aplikasi. Aplikasi obrolan grupnya, [River](https://github.com/freenet/river), memberi setiap ruang pemilik, anggota dan aturan. Simpul Freenet menyimpan data ruang dan memeriksa pesan baru sehingga anggota bisa terus berbincang saat pembuatnya luring. Banyak simpul juga dapat menyediakan kiriman komunitas Bitsocial, tetapi hanya simpul komunitas itu sendiri yang bisa menerima kiriman baru.
+[Freenet](https://freenet.org/) adalah jaringan peer-to-peer untuk menjalankan aplikasi. Aplikasi obrolan grupnya, [River](https://github.com/freenet/river), memberi setiap ruang pemilik, anggota dan aturan. Simpul Freenet menyimpan data ruang dan memeriksa pesan baru sehingga anggota bisa terus berbincang saat pembuatnya luring. Banyak simpul juga dapat menyediakan kiriman komunitas Bitsocial, tetapi hanya simpul komunitas itu sendiri yang bisa menerima kiriman baru. **Bitsocial memilih cara ini agar setiap komunitas bisa menjalankan pemeriksaan spam apa pun yang dapat ditulis dalam kode.**
 
-![River · pemilik luring — Pesan → Peer memeriksa → Ruang. Bitsocial — Balasan → Node luring → Balasan ditunda.](/img/diagrams/freenet.svg)
+![Simpul River memeriksa pesan saat pemilik luring. Simpul Bitsocial menjalankan pemeriksaan pilihan komunitas. Jika simpul berhenti, pengiriman berhenti sementara, tetapi simpul lain masih bisa membagikan salinan.](/img/diagrams/freenet.svg)
 
 Dua proyek pernah memakai nama Freenet. Halaman ini membahas jaringan yang semula bernama Locutus dan memakai nama Freenet sejak 2023. Jaringan penerbitan anonim yang lebih lama berlanjut dengan nama [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ Di Bitsocial, pemilik juga bisa mematikan laptop jika simpul komunitas berjalan 
 
 Pemilik ruang River bisa mengubah pengaturan yang disediakan kontrak, misalnya jumlah pesan terbaru yang disimpan. Menambahkan cara baru untuk menerima anggota membutuhkan perubahan lebih besar. Tiap simpul yang memvalidasi ruang harus dapat memeriksa bukti yang sama sehingga kontrak perlu menentukan cara memverifikasinya.
 
-Pengelola Bitsocial bisa mengubah [tantangan](/custom-challenges/) di simpul sendiri tanpa memperbarui perangkat lunak pembaca atau penyedia salinan. Komunitas dapat memanggil layanan deteksi spam, meminta captcha atau meloloskan penulis dalam daftar izin. Fleksibilitas ini dimungkinkan karena satu simpul memutuskan nasib setiap kiriman.
+Pengelola Bitsocial dapat mengubah [tantangan](/custom-challenges/) di simpul komunitas. Misalnya, [SpamBlocker](../anti-spam/spamblocker.md) dapat meloloskan sebuah balasan tanpa menyela percakapan dan meminta orang yang berulang kali mengirim tautan yang sama untuk menyelesaikan CAPTCHA. Layanan ini bisa mengubah cara mendeteksi spam tanpa mengharuskan setiap simpul mempelajari cara menghitung skor.
+
+**Mengapa pengiriman berhenti saat simpul luring?** Simpul lain dapat memeriksa tanda tangan pada kiriman kemarin. Namun, simpul tersebut tidak tahu apakah balasan hari ini lolos pemeriksaan spam yang bersifat privat. Aplikasi Freenet bisa mewajibkan persetujuan bertanda tangan dari suatu layanan, tetapi layanan itu juga harus daring setiap kali perlu memberi persetujuan baru.
+
+Begitulah cara komunitas Bitsocial mengimbangi Web2 seiring perubahan taktik spam. Setiap pengelola dapat memperbaiki pemeriksaan dan mengurangi beban penulis yang beritikad baik tanpa memperbarui protokol.
 
 ### Keanggotaan dan privasi
 
