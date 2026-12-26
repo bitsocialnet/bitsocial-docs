@@ -24,6 +24,10 @@ Dapat patunayan ng client na maaaring maiwasan ng profile-based na social networ
 
 Ang layunin ay buuin ang pinakamalakas na client para sa pampublikong usapan at ipakita kung hanggang saan kayang umabot ng protocol.
 
+## Profile mo, ikaw ang magtatakda ng mga patakaran sa pagtugon
+
+Isipin mong may nahanap kang mas mahusay na spam filter ngayon at bukas ay magagamit mo na ito sa mga tugon sa sarili mong mga post. Puwedeng patuloy na gamitin ng iba ang sarili nilang filter kahit sa iisang app. Layunin ng [mga pasadyang hamon](/custom-challenges/) na bigyan ng ganitong pagpipilian ang bawat may-ari ng profile.
+
 ## Pamilyar ang layunin, napapalitan ang disenyo
 
 Dapat makipagkumpitensya ang default na karanasan sa pinakapuso ng Twitter/X: mabilis na home feed, mga text post, follow, reply, pamamahagi sa pamamagitan ng repost, mga komunidad, notification, search, at isang ranked na For You view na gumagana agad.
@@ -60,11 +64,9 @@ Dapat maging pagpipilian sa serbisyo ang mga feature na ito, hindi requirement n
 
 ## Non-custodial na RPC {#non-custodial-rpc}
 
-Dapat makalahok ang bawat user bilang ganap na peer-to-peer node sa pamamagitan ng RPC nang hindi ibinibigay sa RPC provider ang pagmamay-ari ng kanilang identity o profile.
+Ayon sa panukalang [BSIP-14](https://bsips.bitsocial.net/bsip-14/), ikaw ang mag-iingat ng sarili mong signing key. Puwede kang magpatakbo ng sarili mong full node o gumamit ng serbisyo ng provider gaya ng Forge RPC. Puwedeng magbahagi ng iisang node ang maraming profile kahit magkakaiba ang patakaran ng bawat isa.
 
-Mahalaga ang hosted na paraan dahil hindi magsisimula ang karamihan ng user sa pagpapatakbo ng server. Mahalaga rin ang paraan para makaalis: dapat makalipat ang user sa sarili nilang profile node sa low-spec na hardware, kabilang ang Raspberry Pi, anumang oras.
-
-Iyan ang pagkakaiba ng kaginhawaan at custody.
+Puwedeng tanggihan ng host ang isang tugon o ihinto ang paghahatid ng profile mo. Hindi ito makakalagda sa ngalan mo. Kung ayaw nitong gawin ang mga pagsusuring gusto mo, puwede mong ituro ang parehong address ng profile mo sa ibang host o sa sarili mong node sa isang [Raspberry Pi](/hardware-requirements/).
 
 ## Pampublikong usapan na pinalalakas ng Bitsocial Chain
 

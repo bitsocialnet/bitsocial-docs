@@ -17,6 +17,14 @@ Să presupunem că te autentifici pentru a publica primul răspuns într-o comun
 
 Comunitatea decide când să ceară o confirmare. O postare cu risc mic poate fi acceptată automat. Cine publică același link de mai multe ori într-un interval scurt ar putea fi nevoit să rezolve un CAPTCHA sau să se autentifice. Comunitatea poate respinge direct mesajele care par a fi spam. Regulile de conectare pot impune autentificarea chiar dacă scorul de risc este mic.
 
+## Cine poate răspunde la postările tale?
+
+Conform propunerii [BSIP-14](https://bsips.bitsocial.net/bsip-14/), profilul tău este o comunitate în care numai tu poți începe o discuție. În mod implicit, ceilalți nu pot răspunde acolo. Dacă activezi răspunsurile, **tu alegi cum le verifică profilul tău**.
+
+În prezent, Seedit creează profiluri pe care poate publica numai proprietarul. Imaginează-ți două persoane care folosesc o aplicație ce permite răspunsuri pe profiluri. Maya folosește SpamBlocker ca să le permită participanților obișnuiți să răspundă fără să se autentifice din nou. Leo acceptă răspunsuri doar de la persoanele de pe lista lui de utilizatori autorizați. Fiecare își poate schimba regulile fără să îl afecteze pe celălalt.
+
+Aceste reguli se aplică discuției de pe profilul tău. Dacă distribui acolo o copie a unei postări de pe un forum, discuția inițială rămâne supusă regulilor forumului.
+
 ## De ce trebuie să fie online nodul comunității
 
 Orice nod poate distribui copii ale postărilor acceptate. Numai nodul comunității poate accepta una nouă. Dacă se deconectează, **publicarea se suspendă**. Un nod care are o copie a discuției nu are dreptul să omită verificarea sau să o înlocuiască cu una proprie.

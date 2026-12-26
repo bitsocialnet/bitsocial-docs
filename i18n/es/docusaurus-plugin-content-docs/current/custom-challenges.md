@@ -17,6 +17,14 @@ Imagina que inicias sesión para publicar tu primera respuesta en una comunidad 
 
 La comunidad decide cuándo pedir una verificación. Una publicación de bajo riesgo puede pasar automáticamente. Quien publica el mismo enlace varias veces en poco tiempo quizá tenga que resolver un CAPTCHA o iniciar sesión. La comunidad puede rechazar directamente el contenido que probablemente sea spam. Sus reglas de conexión también pueden exigir que inicies sesión aunque la puntuación de riesgo sea baja.
 
+## ¿Quién puede responder a tus publicaciones?
+
+Según el borrador de [BSIP-14](https://bsips.bitsocial.net/bsip-14/), tu perfil es una comunidad en la que solo tú puedes abrir un hilo. Por defecto, los demás no pueden responder allí. Si habilitas las respuestas, **tú eliges cómo las comprueba tu perfil**.
+
+Actualmente, Seedit crea perfiles en los que solo puede publicar su propietario. Imagina a dos personas que usan una aplicación que admite respuestas en los perfiles. Maya usa SpamBlocker para que los participantes habituales puedan responder sin volver a iniciar sesión. Leo solo acepta respuestas de quienes figuran en su lista de usuarios autorizados. Cada uno puede cambiar sus reglas sin afectar al otro.
+
+Estas reglas se aplican a la conversación en tu perfil. Si compartes allí una copia de una publicación de un foro, el hilo original sigue sujeto a las reglas del foro.
+
 ## Por qué el nodo de la comunidad tiene que estar en línea
 
 Los pares pueden compartir copias de las publicaciones aceptadas. Solo el nodo de la comunidad puede aceptar una nueva. Si se desconecta, **se pausa la publicación**. Un par con una copia de la conversación no tiene autorización para saltarse el control ni para sustituirlo por el suyo.

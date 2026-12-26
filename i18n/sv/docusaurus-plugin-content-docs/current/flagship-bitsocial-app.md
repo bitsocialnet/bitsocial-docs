@@ -24,6 +24,10 @@ Klienten bör visa att ett profilbaserat socialt nätverk kan undvika att bli en
 
 Poängen är att bygga den bästa möjliga klienten för offentliga samtal och visa hur långt protokollet kan sträcka sig.
 
+## Din profil, dina regler för svar
+
+Tänk dig att du hittar ett bättre skräppostfilter i dag och redan i morgon använder det för svar på dina egna inlägg. Andra skulle kunna behålla sina egna filter, även i samma app. Målet är att ge varje profilägare det valet genom [anpassade utmaningar](/custom-challenges/).
+
 ## Bekant i syfte, utbytbar genom design
 
 Standardupplevelsen bör kunna konkurrera med kärnan i Twitter/X: ett snabbt hemflöde, textinlägg, följningar, svar, spridning genom återpubliceringar, gemenskaper, aviseringar, sökning och en rangordnad For You-vy som fungerar direkt.
@@ -60,11 +64,9 @@ Dessa funktioner bör vara tjänsteval, inte protokollkrav. En standard-RPC kan 
 
 ## RPC utan leverantörskontroll över identitet eller profil {#non-custodial-rpc}
 
-Varje användare bör kunna delta som en fullständig peer-to-peer-nod genom RPC utan att ge RPC-leverantören äganderätt över sin identitet eller profil.
+Enligt utkastet till [BSIP-14](https://bsips.bitsocial.net/bsip-14/) behåller du din signeringsnyckel. Du skulle kunna driva en fullständig nod själv eller anlita en leverantör som Forge RPC. En enda nod kan hantera många profiler med olika regler.
 
-Den värdbaserade sökvägen spelar roll eftersom de flesta användare inte kommer att börja med att köra en server. Utgångsvägen spelar lika stor roll: en användare ska kunna flytta till sin egen profilnod på hårdvara med låg specifikation, inklusive en Raspberry Pi, när de vill.
-
-Det är skillnaden mellan bekvämlighet och att lämna över kontrollen.
+En leverantör kan avvisa ett svar eller sluta göra din profil tillgänglig. Leverantören kan inte signera i ditt namn. Om leverantören inte vill utföra de kontroller du önskar kan du låta samma profiladress peka på en annan leverantör eller på din egen nod på [en Raspberry Pi](/hardware-requirements/).
 
 ## Offentliga samtal, stärkta av Bitsocial Chain
 

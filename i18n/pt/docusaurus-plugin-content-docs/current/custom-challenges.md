@@ -17,6 +17,14 @@ Imagine que você faça login para publicar sua primeira resposta em uma comunid
 
 A comunidade escolhe quando pedir uma confirmação. Uma publicação de baixo risco pode passar automaticamente. Quem envia o mesmo link várias vezes em pouco tempo talvez precise resolver um CAPTCHA ou fazer login. A comunidade pode recusar de imediato o que parece ser spam. As regras de conexão também podem exigir login mesmo quando a pontuação de risco é baixa.
 
+## Quem pode responder às suas publicações?
+
+Segundo a proposta [BSIP-14](https://bsips.bitsocial.net/bsip-14/), seu perfil é uma comunidade em que só você pode iniciar uma discussão. Por padrão, as outras pessoas não podem responder ali. Se você ativar as respostas, **você escolhe como seu perfil as verifica**.
+
+Atualmente, o Seedit cria perfis em que só o proprietário pode publicar. Imagine duas pessoas que usam um aplicativo que permite respostas nos perfis. Maya usa o SpamBlocker para que os participantes frequentes possam responder sem fazer login de novo. Leo só aceita respostas de quem está em sua lista de usuários autorizados. Cada um pode mudar suas regras sem afetar o outro.
+
+Essas regras valem para a discussão no seu perfil. Se você compartilhar ali uma cópia de uma publicação de um fórum, a discussão original continuará seguindo as regras do fórum.
+
 ## Por que o nó da comunidade precisa estar online
 
 Os pares podem distribuir cópias das publicações aceitas. Só o nó da comunidade pode aceitar uma nova. Se ele ficar offline, **as novas publicações ficam suspensas**. Um par com uma cópia da conversa não tem autorização para pular a verificação ou substituí-la pela sua.

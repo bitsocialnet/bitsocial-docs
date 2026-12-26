@@ -24,6 +24,10 @@ De client moet bewijzen dat een profielgebaseerd sociaal netwerk kan voorkomen d
 
 Het doel is om de sterkst mogelijke client voor openbare gesprekken te bouwen en te laten zien hoe ver het protocol kan reiken.
 
+## Jouw profiel, jouw regels voor reacties
+
+Stel dat je vandaag een beter spamfilter vindt en het morgen al gebruikt voor reacties op je eigen berichten. Anderen zouden hun eigen filters kunnen houden, zelfs in dezelfde app. Het doel is om iedere profieleigenaar die keuze te geven via [aangepaste uitdagingen](/custom-challenges/).
+
 ## Vertrouwd in doel, vervangbaar door ontwerp
 
 De standaardervaring moet op de kern van Twitter/X kunnen concurreren: een snelle thuisfeed, tekstberichten, volgen, antwoorden, verspreiding via reposts, communities, meldingen, zoeken en een gerangschikte For You-weergave die meteen werkt.
@@ -60,11 +64,9 @@ Deze functies moeten servicekeuzes zijn, geen protocolvereisten. Een standaard-R
 
 ## Niet-bewarende RPC {#non-custodial-rpc}
 
-Elke gebruiker moet via RPC kunnen deelnemen als een volledig peer-to-peer-knooppunt zonder dat de RPC-provider eigenaar wordt van zijn of haar identiteit of profiel.
+Volgens het voorstel [BSIP-14](https://bsips.bitsocial.net/bsip-14/) houd je je eigen ondertekeningssleutel. Je zou zelf een volledig knooppunt kunnen draaien of een aanbieder als Forge RPC kunnen gebruiken. Eén knooppunt kan veel profielen met verschillende regels hosten.
 
-Het gehoste pad is van belang omdat de meeste gebruikers niet beginnen met het draaien van een server. Het uitgangspad is net zo belangrijk: een gebruiker moet naar zijn eigen profielknooppunt kunnen gaan op hardware met lage specificaties, inclusief een Raspberry Pi, wanneer hij maar wil.
-
-Dat is het verschil tussen gemak en bewaring.
+Een hostingprovider kan een reactie weigeren of je profiel niet meer beschikbaar stellen. De provider kan niet namens jou ondertekenen. Wil de provider de gewenste controles niet uitvoeren, dan kun je hetzelfde profieladres naar een andere provider laten verwijzen of naar je eigen knooppunt op [een Raspberry Pi](/hardware-requirements/).
 
 ## Openbare gesprekken, versterkt door Bitsocial Chain
 

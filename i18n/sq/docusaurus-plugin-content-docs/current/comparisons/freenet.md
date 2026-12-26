@@ -36,6 +36,10 @@ Administratori i një komuniteti Bitsocial mund ta ndryshojë [provën](/custom-
 
 Kështu, komunitetet e Bitsocial mund të ecin me hapin e Web2 edhe kur ndryshojnë taktikat e spamit. Çdo administrator mund t’i përmirësojë kontrollet dhe të kërkojë më pak nga autorët e ndershëm pa përditësuar protokollin.
 
+### Kush vendos cilat përgjigje shfaqen në profilin tënd?
+
+Në River, nyjet mund të kontrollojnë nëse mesazhi i një anëtari respekton rregullat e dhomës. Në Bitsocial, edhe profili i një personi të vetëm mund të jetë një komunitet. Sipas projektit [BSIP-14](https://bsips.bitsocial.net/bsip-14/), nëse lejon përgjigje në profilin tënd, kontrollet i zgjedh vetë. Nyja e profilit mund të pranojë përgjigje edhe kur e ke telefonin të fikur. Nëse ajo nyje shkëputet nga rrjeti, askush nuk mund të shtojë përgjigje.
+
 ### Anëtarësimi dhe privatësia
 
 Kushdo që ka adresën e një dhome publike River mund t'i lexojë mesazhet. Për të shkruar duhet të pranohesh në dhomë. Në një dhomë private, River enkripton mesazhet, emrin e dhomës dhe pseudonimet e anëtarëve. Nyjet që ruajnë dhomën mund të shohin ende numrin e anëtarëve, kush ka ftuar kë dhe afërsisht kur janë dërguar mesazhet. Shih [modelin e privatësisë së River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

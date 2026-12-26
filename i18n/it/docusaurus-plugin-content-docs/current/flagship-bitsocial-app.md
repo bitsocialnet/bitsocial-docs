@@ -24,6 +24,10 @@ Il client dovrebbe dimostrare che un social network basato sui profili può evit
 
 L'obiettivo è costruire il client più solido possibile per la conversazione pubblica e dimostrare fin dove può arrivare il protocollo.
 
+## Il tuo profilo, le tue regole per le risposte
+
+Immagina di trovare oggi un filtro antispam migliore e di usarlo già domani per le risposte ai tuoi post. Gli altri potrebbero tenere i propri filtri, anche nella stessa app. L'obiettivo è dare questa possibilità a chiunque abbia un profilo tramite le [sfide personalizzate](/custom-challenges/).
+
 ## Familiare nello scopo, sostituibile per progettazione
 
 L'esperienza predefinita dovrebbe competere con il cuore di Twitter/X: un feed principale veloce, post di testo, follow, risposte, distribuzione in stile repost, comunità, notifiche, ricerca e una vista classificata For You che funzioni subito.
@@ -60,11 +64,9 @@ Queste funzionalità dovrebbero essere scelte di servizio, non requisiti del pro
 
 ## RPC non custodiale {#non-custodial-rpc}
 
-Ogni utente dovrebbe poter partecipare come nodo peer-to-peer completo tramite RPC senza concedere al provider RPC la proprietà della propria identità o del proprio profilo.
+Secondo la bozza di [BSIP-14](https://bsips.bitsocial.net/bsip-14/), la chiave di firma resta a te. Potresti gestire un nodo completo in autonomia o affidarti a un fornitore come Forge RPC. Un singolo nodo può ospitare molti profili con regole diverse.
 
-Il percorso gestito da un provider è importante perché la maggior parte degli utenti non inizierà eseguendo un server. Il percorso di uscita è altrettanto importante: un utente dovrebbe poter passare al proprio nodo di profilo su hardware con specifiche modeste, incluso un Raspberry Pi, quando vuole.
-
-Questa è la differenza tra comodità e custodia.
+Chi ospita il tuo profilo può rifiutare una risposta o smettere di rendere disponibile il profilo. Non può firmare a nome tuo. Se non vuole eseguire i controlli che desideri, puoi far puntare lo stesso indirizzo del profilo a un altro fornitore o al tuo nodo su [un Raspberry Pi](/hardware-requirements/).
 
 ## Conversazione pubblica, rafforzata da Bitsocial Chain
 

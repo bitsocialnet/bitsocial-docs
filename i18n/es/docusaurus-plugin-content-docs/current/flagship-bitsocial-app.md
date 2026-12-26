@@ -24,6 +24,10 @@ El cliente debería demostrar que una red social basada en perfiles puede evitar
 
 El objetivo es construir el cliente más sólido posible para la conversación pública y demostrar hasta dónde puede llegar el protocolo.
 
+## Tu perfil, tus reglas para las respuestas
+
+Imagina que hoy encuentras un filtro de spam mejor y mañana ya lo usas en las respuestas a tus publicaciones. Los demás podrían conservar sus filtros, incluso en la misma aplicación. El objetivo es que cada propietario de un perfil pueda elegir gracias a los [desafíos personalizados](/custom-challenges/).
+
 ## Familiar en su propósito, reemplazable por diseño
 
 La experiencia predeterminada debería competir con el núcleo de Twitter/X: un feed de inicio rápido, publicaciones de texto, seguimientos, respuestas, distribución mediante reposts, comunidades, notificaciones, búsqueda y una vista clasificada For You que funcione de inmediato.
@@ -60,11 +64,9 @@ Estas funciones deberían ser elecciones de servicio, no requisitos del protocol
 
 ## RPC sin custodia {#non-custodial-rpc}
 
-Cada usuario debería poder participar como un nodo peer-to-peer completo mediante RPC sin entregar al proveedor de RPC la propiedad de su identidad o perfil.
+Según el borrador de [BSIP-14](https://bsips.bitsocial.net/bsip-14/), conservas tu clave de firma. Podrías gestionar tu propio nodo completo o recurrir a un proveedor como Forge RPC. Un solo nodo puede alojar muchos perfiles con reglas distintas.
 
-La vía alojada es importante porque la mayoría de los usuarios no empezará ejecutando un servidor. La vía de salida es igual de importante: un usuario debería poder trasladarse a su propio nodo de perfil en hardware modesto, incluido un Raspberry Pi, cuando quiera.
-
-Esa es la diferencia entre comodidad y custodia.
+El proveedor de alojamiento puede rechazar una respuesta o dejar de servir tu perfil. No puede firmar en tu nombre. Si no quiere aplicar los controles que necesitas, puedes hacer que la misma dirección de tu perfil apunte a otro proveedor o a tu propio nodo en [una Raspberry Pi](/hardware-requirements/).
 
 ## Conversación pública, reforzada por Bitsocial Chain
 

@@ -17,6 +17,14 @@ Halimbawang nag-sign in ka para makapagpadala ng unang tugon sa komunidad na gum
 
 Ang komunidad ang nagpapasya kung kailan hihingi ng pagpapatunay. Puwedeng awtomatikong pumasa ang post na mababa ang panganib. Ang sunod-sunod na nagpo-post ng parehong link ay maaaring kailanganing sumagot ng CAPTCHA o mag-sign in. Puwedeng tanggihan agad ng komunidad ang mukhang spam. Maaari ding kailanganin ang pag-sign in dahil sa mga patakaran sa koneksyon kahit mababa ang marka ng panganib.
 
+## Sino ang puwedeng tumugon sa mga post mo?
+
+Ayon sa panukalang [BSIP-14](https://bsips.bitsocial.net/bsip-14/), ang profile mo ay isang komunidad kung saan ikaw lang ang puwedeng magsimula ng thread. Sa paunang setting, hindi puwedeng tumugon doon ang iba. Kung papayagan mo ang mga tugon, **ikaw ang pipili kung paano susuriin ang mga ito sa profile mo**.
+
+Sa ngayon, ang may-ari lang ang puwedeng mag-post sa mga profile na ginagawa ng Seedit. Halimbawang dalawang tao ang gumagamit ng iisang app na nagpapahintulot ng mga tugon sa profile. Gumagamit si Maya ng SpamBlocker para makatugon ang mga regular na kalahok nang hindi na kailangang mag-sign in ulit. Tumatanggap lang si Leo ng tugon mula sa mga taong nasa listahan ng mga pinayagan niya. Puwedeng baguhin ng bawat isa ang sarili niyang patakaran nang hindi naaapektuhan ang isa.
+
+Saklaw ng mga patakarang ito ang usapan sa profile mo. Kung magbabahagi ka roon ng kopya ng isang post mula sa forum, ang mga patakaran pa rin ng forum ang susundin sa orihinal na thread.
+
 ## Bakit kailangang online ang node ng komunidad
 
 Puwedeng magbahagi ang mga peer ng mga kopya ng tinanggap nang mga post. Ang node lang ng komunidad ang puwedeng tumanggap ng bago. Kapag offline ito, **pansamantalang hihinto ang pag-post**. Walang awtoridad ang peer na may kopya ng usapan na laktawan ang pagsusuri o palitan ito ng sarili niyang paraan.

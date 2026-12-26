@@ -24,6 +24,10 @@ Klient by měl prokázat, že sociální síť založená na profilech nemusí s
 
 Cílem je vybudovat co nejsilnějšího klienta pro veřejnou konverzaci a ukázat, kam až může protokol dosáhnout.
 
+## Váš profil, vaše pravidla pro odpovědi
+
+Představte si, že dnes najdete lepší filtr spamu a zítra už ho používáte u odpovědí na své příspěvky. Ostatní by si mohli ponechat své filtry i ve stejné aplikaci. Cílem je dát tuto možnost každému vlastníkovi profilu prostřednictvím [vlastních výzev](/custom-challenges/).
+
 ## Známý účel, vyměnitelné provedení
 
 Výchozí prostředí by mělo soupeřit s jádrem Twitter/X: rychlý domovský kanál, textové příspěvky, sledování, odpovědi, šíření pomocí repostů, komunity, oznámení, vyhledávání a okamžitě funkční seřazené zobrazení For You.
@@ -60,11 +64,9 @@ Tyto funkce by měly být volbou služby, ne požadavkem protokolu. Výchozí RP
 
 ## RPC bez úschovy {#non-custodial-rpc}
 
-Každý uživatel by se měl moci prostřednictvím RPC účastnit jako plnohodnotný peer-to-peer uzel, aniž by poskytovateli RPC předal vlastnictví své identity nebo profilu.
+Podle návrhu [BSIP-14](https://bsips.bitsocial.net/bsip-14/) si ponecháte svůj podpisový klíč. Mohli byste provozovat vlastní plný uzel nebo využít poskytovatele, jako je Forge RPC. Jeden uzel může hostovat mnoho profilů s různými pravidly.
 
-Hostovaná cesta je důležitá, protože většina uživatelů nezačne provozem vlastního serveru. Stejně důležitá je možnost odejít: uživatel by měl kdykoli moci přejít na vlastní profilový uzel na nenáročném hardwaru, včetně Raspberry Pi.
-
-To je rozdíl mezi pohodlím a úschovou.
+Poskytovatel hostingu může odmítnout odpověď nebo přestat váš profil zpřístupňovat. Nemůže podepisovat vaším jménem. Pokud nechce provádět požadované kontroly, můžete stejnou adresu profilu nasměrovat na jiného poskytovatele nebo na vlastní uzel na [Raspberry Pi](/hardware-requirements/).
 
 ## Veřejná konverzace posílená Bitsocial Chain
 

@@ -17,6 +17,14 @@ Imaginons que vous vous connectiez pour publier votre première réponse dans un
 
 La communauté décide quand demander une vérification. Une publication à faible risque peut passer automatiquement. Quelqu’un qui publie le même lien plusieurs fois de suite devra peut-être résoudre un CAPTCHA ou se connecter. La communauté peut rejeter d’emblée les messages qui ont de fortes chances d’être du spam. Ses règles de connexion peuvent aussi imposer une identification même si le score de risque est faible.
 
+## Qui peut répondre à vos publications ?
+
+D’après le projet de norme [BSIP-14](https://bsips.bitsocial.net/bsip-14/), votre profil est une communauté où vous seul pouvez ouvrir un fil de discussion. Par défaut, les autres ne peuvent pas y répondre. Si vous activez les réponses, **vous choisissez comment votre profil les vérifie**.
+
+Pour le moment, Seedit crée des profils où seul le propriétaire peut publier. Imaginez deux personnes qui utilisent une application permettant de répondre sur les profils. Maya utilise SpamBlocker pour que les habitués puissent répondre sans avoir à se reconnecter. Léo n’accepte que les réponses des personnes qui figurent sur sa liste d’utilisateurs autorisés. Chacun peut changer ses règles sans que cela affecte l’autre.
+
+Ces règles s’appliquent à la discussion sur votre profil. Si vous y partagez une copie d’un message de forum, le fil d’origine reste soumis aux règles du forum.
+
 ## Pourquoi le nœud de la communauté doit être en ligne
 
 Les pairs peuvent partager des copies des publications acceptées. Seul le nœud de la communauté peut en accepter une nouvelle. S’il se déconnecte, **les publications sont suspendues**. Un pair qui détient une copie de la discussion n’est pas autorisé à ignorer le contrôle ni à lui substituer le sien.

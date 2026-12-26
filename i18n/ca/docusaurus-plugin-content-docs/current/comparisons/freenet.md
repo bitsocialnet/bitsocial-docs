@@ -36,6 +36,10 @@ Qui gestiona una comunitat de Bitsocial pot canviar el [repte](/custom-challenge
 
 Així, les comunitats de Bitsocial poden seguir el ritme del Web2 a mesura que canvien les tàctiques de qui envia contingut brossa. Cada responsable pot millorar els controls i demanar menys passos als autors legítims sense haver d’actualitzar el protocol.
 
+### Qui decideix quines respostes apareixen al teu perfil?
+
+A River, els nodes poden comprovar si el missatge d’un membre compleix les regles de la sala. A Bitsocial, fins i tot el perfil d’una sola persona pot ser una comunitat. Segons l’esborrany de [BSIP-14](https://bsips.bitsocial.net/bsip-14/), si actives les respostes al teu perfil, tu tries les comprovacions. El node del teu perfil pot acceptar respostes encara que tinguis el mòbil apagat. Si el node es desconnecta, ningú no hi pot afegir cap resposta.
+
 ### Participació i privadesa
 
 Qualsevol persona amb l’adreça d’una sala pública de River en pot llegir els missatges. Per escriure-hi cal que t’hi admetin. En una sala privada, River xifra els missatges, el nom de la sala i els sobrenoms dels membres. Els nodes que emmagatzemen la sala encara poden veure quants membres hi ha, qui ha convidat qui i l’hora aproximada d’enviament dels missatges. Vegeu el [model de privadesa de River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

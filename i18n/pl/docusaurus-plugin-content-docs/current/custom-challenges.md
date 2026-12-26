@@ -17,6 +17,14 @@ Załóżmy, że logujesz się, żeby opublikować pierwszą odpowiedź w społec
 
 Społeczność decyduje, kiedy prosić o weryfikację. Wpis o niskim ryzyku może przejść automatycznie. Osoba, która w krótkim czasie wielokrotnie publikuje ten sam link, może zostać poproszona o rozwiązanie testu CAPTCHA lub zalogowanie się. Społeczność może od razu odrzucić prawdopodobny spam. Zasady dotyczące rodzaju połączenia mogą wymagać logowania nawet przy niskiej ocenie ryzyka.
 
+## Kto może odpowiadać na Twoje wpisy?
+
+Zgodnie z projektem [BSIP-14](https://bsips.bitsocial.net/bsip-14/) Twój profil jest społecznością, w której tylko Ty możesz rozpocząć wątek. Domyślnie inni nie mogą tam odpowiadać. Jeśli włączysz odpowiedzi, **to Ty decydujesz, jak Twój profil je sprawdza**.
+
+Seedit tworzy obecnie profile, na których publikować może tylko właściciel. Wyobraź sobie dwie osoby korzystające z aplikacji, która pozwala odpowiadać na profilach. Maya korzysta z narzędzia SpamBlocker, żeby stali uczestnicy mogli odpowiadać bez ponownego logowania. Leo przyjmuje odpowiedzi tylko od osób ze swojej listy uprawnionych. Każde z nich może zmienić własne zasady bez wpływu na drugą osobę.
+
+Te zasady dotyczą dyskusji na Twoim profilu. Jeśli udostępnisz tam kopię wpisu z forum, w pierwotnym wątku nadal obowiązują zasady forum.
+
 ## Dlaczego węzeł społeczności musi być online
 
 Węzły mogą udostępniać kopie zaakceptowanych wpisów. Tylko własny węzeł społeczności może przyjąć nowy wpis. Gdy się rozłączy, **publikowanie zostaje wstrzymane**. Węzeł z kopią dyskusji nie ma uprawnień, by pominąć kontrolę lub zastąpić ją własną.

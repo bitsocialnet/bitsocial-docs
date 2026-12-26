@@ -36,6 +36,10 @@ Den som driver et Bitsocial-fellesskap, kan endre [kontrollen](/custom-challenge
 
 Slik kan fellesskap på Bitsocial holde tritt med Web2 når spammere endrer taktikk. Hver operatør kan forbedre kontrollene og gjøre det enklere for vanlige brukere å skrive uten å oppgradere protokollen.
 
+### Hvem bestemmer hvilke svar som vises på profilen din?
+
+I River kan nodene sjekke om en melding fra et medlem følger reglene i rommet. På Bitsocial kan selv profilen til én person være et fellesskap. Ifølge utkastet til [BSIP-14](https://bsips.bitsocial.net/bsip-14/) velger du selv hvilke kontroller som skal gjøres hvis du åpner for svar på profilen din. Profilnoden kan ta imot svar selv om telefonen din er slått av. Hvis noden kobles fra, kan ingen legge til et svar.
+
 ### Medlemskap og personvern
 
 Alle som har adressen til et offentlig River-rom, kan lese meldingene der. Man må være tatt opp for å skrive. I private rom krypterer River meldingene, romnavnet og kallenavnene til medlemmene. Noder som lagrer rommet, kan fortsatt se antall medlemmer, hvem som inviterte hvem, og omtrent når meldingene ble sendt. Se [Rivers personvernmodell](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

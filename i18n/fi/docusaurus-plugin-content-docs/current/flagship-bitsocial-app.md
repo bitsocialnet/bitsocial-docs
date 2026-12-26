@@ -24,6 +24,10 @@ Asiakasohjelman pitäisi osoittaa, että profiileihin perustuva sosiaalinen verk
 
 Tarkoitus on rakentaa mahdollisimman vahva asiakasohjelma julkiseen keskusteluun ja osoittaa, kuinka pitkälle protokolla voi ulottua.
 
+## Oma profiili, omat säännöt vastauksille
+
+Kuvittele, että löydät tänään paremman roskapostisuodattimen ja käytät sitä jo huomenna julkaisujesi vastauksiin. Muut voisivat pitää omat suodattimensa samassakin sovelluksessa. Tavoitteena on antaa jokaiselle profiilin omistajalle tämä valinnanvapaus [mukautettujen haasteiden](/custom-challenges/) avulla.
+
 ## Tarkoitukseltaan tuttu, rakenteeltaan vaihdettava
 
 Oletuskokemuksen pitäisi kilpailla Twitter/X:n ytimen kanssa: nopea etusivun syöte, tekstijulkaisut, seuraamiset, vastaukset, uudelleenjulkaisujen kaltainen jakelu, yhteisöt, ilmoitukset, haku ja heti toimiva, järjestetty For You -näkymä.
@@ -60,11 +64,9 @@ Näiden ominaisuuksien pitäisi olla palveluvalintoja, ei protokollavaatimuksia.
 
 ## RPC ilman säilytysoikeutta {#non-custodial-rpc}
 
-Jokaisen käyttäjän pitäisi voida osallistua täydellisenä peer-to-peer-solmuna RPC:n kautta luovuttamatta RPC-palveluntarjoajalle identiteettinsä tai profiilinsa omistajuutta.
+[BSIP-14](https://bsips.bitsocial.net/bsip-14/)-luonnoksen mukaan allekirjoitusavain pysyy sinulla. Voisit ylläpitää itse täyttä solmua tai käyttää esimerkiksi Forge RPC -palvelua. Yksi solmu voi ylläpitää monia profiileja, joilla on eri säännöt.
 
-Palveluntarjoajan ylläpitämä reitti on tärkeä, koska useimmat käyttäjät eivät aloita oman palvelimen ajamisesta. Poistumisreitti on yhtä tärkeä: käyttäjän pitäisi voida siirtyä omaan profiilisolmuunsa vaatimattomalla laitteistolla, myös Raspberry Pi:llä, milloin tahansa.
-
-Tämä on helppokäyttöisyyden ja säilytysvallan ero.
+Palveluntarjoaja voi hylätä vastauksen tai lakata tarjoamasta profiiliasi muiden saataville. Se ei voi allekirjoittaa puolestasi. Jos se ei suostu tekemään haluamiasi tarkistuksia, voit ohjata saman profiiliosoitteen toiselle palveluntarjoajalle tai omalle solmullesi, jota ylläpidät [Raspberry Pi -tietokoneella](/hardware-requirements/).
 
 ## Bitsocial Chainin vahvistama julkinen keskustelu
 

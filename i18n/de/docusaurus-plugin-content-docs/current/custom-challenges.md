@@ -17,6 +17,14 @@ Stell dir vor, du meldest dich an, um deine erste Antwort in einer Community zu 
 
 Die Community legt fest, wann sie eine Bestätigung verlangt. Beiträge mit geringem Risiko können automatisch durchgehen. Wer in kurzer Zeit mehrfach denselben Link postet, muss vielleicht ein CAPTCHA lösen oder sich anmelden. Wahrscheinlichen Spam kann die Community direkt ablehnen. Ihre Regeln für bestimmte Verbindungen können auch bei niedrigem Risikowert eine Anmeldung verlangen.
 
+## Wer kann auf deine Beiträge antworten?
+
+Laut dem Entwurf von [BSIP-14](https://bsips.bitsocial.net/bsip-14/) ist dein Profil eine Community, in der nur du einen Thread starten kannst. Standardmäßig können andere dort nicht antworten. Wenn du Antworten zulässt, **entscheidest du, wie dein Profil sie prüft**.
+
+Seedit erstellt derzeit Profile, auf denen nur der Inhaber schreiben kann. Stell dir vor, zwei Personen nutzen eine App, die Antworten auf Profilen unterstützt. Maya nutzt SpamBlocker, damit regelmäßige Teilnehmer antworten können, ohne sich erneut anzumelden. Leo lässt nur Antworten von Personen auf seiner Freigabeliste zu. Beide können ihre eigenen Regeln unabhängig voneinander ändern.
+
+Diese Regeln gelten für die Diskussion auf deinem Profil. Wenn du dort eine Kopie eines Forenbeitrags teilst, gelten für den ursprünglichen Thread weiterhin die Regeln des Forums.
+
 ## Warum der Community-Knoten online sein muss
 
 Peers können Kopien angenommener Beiträge verteilen. Nur der Knoten der Community kann neue Beiträge annehmen. Ist er offline, **pausiert die Veröffentlichung**. Ein Peer mit einer Kopie der Diskussion darf die Prüfung weder überspringen noch durch seine eigene ersetzen.

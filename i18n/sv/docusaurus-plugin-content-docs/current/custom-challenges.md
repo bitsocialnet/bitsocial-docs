@@ -17,6 +17,14 @@ Säg att du loggar in för att skriva ditt första svar i en grupp som använder
 
 Gruppen bestämmer när den ska begära en bekräftelse. Ett inlägg med låg risk kan godkännas automatiskt. Den som postar samma länk flera gånger i snabb följd kan behöva lösa en CAPTCHA eller logga in. Gruppen kan avvisa inlägg som sannolikt är spam direkt. Gruppens anslutningsregler kan också kräva inloggning även vid låg riskpoäng.
 
+## Vem kan svara på dina inlägg?
+
+Enligt utkastet till [BSIP-14](https://bsips.bitsocial.net/bsip-14/) är din profil en grupp där bara du kan starta en tråd. Som standard kan andra inte svara där. Om du tillåter svar **väljer du själv hur din profil kontrollerar dem**.
+
+I dag skapar Seedit profiler där bara ägaren kan publicera inlägg. Tänk dig två personer som använder en app med stöd för svar på profiler. Maya använder SpamBlocker så att återkommande deltagare kan svara utan att logga in igen. Leo godkänner bara svar från personer på sin lista över tillåtna användare. Båda kan ändra sina egna regler utan att det påverkar den andra.
+
+Reglerna gäller för diskussionen på din profil. Om du delar en kopia av ett foruminlägg där gäller forumets regler fortfarande för den ursprungliga tråden.
+
 ## Varför gruppens nod behöver vara online
 
 Noder kan dela kopior av godkända inlägg. Bara gruppens egen nod kan godkänna ett nytt inlägg. Om den är offline **pausas publiceringen**. En nod med en kopia av diskussionen har inte rätt att hoppa över kontrollen eller ersätta den med sin egen.

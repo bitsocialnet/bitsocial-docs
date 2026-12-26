@@ -36,6 +36,10 @@ Wer eine Bitsocial-Community betreibt, kann das [Prüfverfahren](/custom-challen
 
 So können Bitsocial-Communitys mit dem Web2 Schritt halten, wenn Spammer ihre Taktik ändern. Betreiber können die Prüfungen verbessern und ehrlichen Nutzern Aufwand ersparen, ohne das Protokoll zu aktualisieren.
 
+### Wer entscheidet, welche Antworten auf deinem Profil erscheinen?
+
+In River können Peers prüfen, ob die Nachricht eines Mitglieds den Raumregeln entspricht. Auf Bitsocial kann sogar das Profil einer einzelnen Person eine Community sein. Wenn du auf deinem Profil Antworten zulässt, wählst du laut dem Entwurf von [BSIP-14](https://bsips.bitsocial.net/bsip-14/) selbst die Prüfungen aus. Dein Profilknoten kann auch dann Antworten annehmen, wenn dein Handy ausgeschaltet ist. Geht der Knoten offline, kann niemand mehr eine Antwort hinzufügen.
+
 ### Mitgliedschaft und Datenschutz
 
 Wer die Adresse eines öffentlichen River-Raums kennt, kann mitlesen. Zum Schreiben ist eine Aufnahme erforderlich. In privaten Räumen verschlüsselt River die Nachrichten, den Raumnamen und die Spitznamen der Mitglieder. Peers, die den Raum speichern, sehen weiterhin die Mitgliederzahl, wer wen eingeladen hat und wann Nachrichten ungefähr gesendet wurden. Siehe [Rivers Datenschutzmodell](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

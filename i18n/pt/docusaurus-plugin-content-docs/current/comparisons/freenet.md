@@ -36,6 +36,10 @@ No Bitsocial, o administrador pode mudar o [desafio](/custom-challenges/) no nó
 
 Assim, as comunidades do Bitsocial podem acompanhar a Web2 à medida que mudam as táticas de spam. Cada administrador pode aprimorar as verificações e exigir menos de quem publica de boa-fé sem precisar atualizar o protocolo.
 
+### Quem decide quais respostas aparecem no seu perfil?
+
+No River, os pares podem verificar se a mensagem de um membro segue as regras da sala. Na Bitsocial, até o perfil de uma única pessoa pode ser uma comunidade. Segundo a proposta [BSIP-14](https://bsips.bitsocial.net/bsip-14/), se você ativar as respostas no seu perfil, você escolhe as verificações. O nó do seu perfil pode aceitar respostas mesmo com o celular desligado. Se esse nó ficar offline, ninguém poderá adicionar uma resposta.
+
 ### Participação e privacidade
 
 Qualquer pessoa com o endereço de uma sala pública do River pode ler suas mensagens. Para escrever, é preciso ser admitido. Em uma sala privada, o River criptografa as mensagens, o nome da sala e os apelidos dos membros. Os pares que armazenam a sala ainda podem ver o número de membros, quem convidou quem e o horário aproximado de envio das mensagens. Veja o [modelo de privacidade do River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

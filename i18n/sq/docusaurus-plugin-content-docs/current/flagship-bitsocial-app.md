@@ -24,6 +24,10 @@ Klienti duhet të provojë se një rrjet social i bazuar në profile mund të sh
 
 Qëllimi është të ndërtohet klienti më i fuqishëm i mundshëm për bisedë publike dhe të tregohet se sa larg mund të shtrihet protokolli.
 
+## Profili yt, rregullat e tua për përgjigjet
+
+Përfytyro sikur sot gjen një filtër më të mirë kundër spamit dhe nesër e përdor për përgjigjet te postimet e tua. Të tjerët mund të mbajnë filtrat e tyre, edhe në të njëjtin aplikacion. Synimi është që përmes [sfidave të personalizuara](/custom-challenges/) çdo pronar profili ta ketë këtë mundësi zgjedhjeje.
+
 ## I njohur në qëllim, i zëvendësueshëm në projektim
 
 Përvoja e parazgjedhur duhet të konkurrojë me thelbin e Twitter/X: një prurje të shpejtë kryesore, postime me tekst, ndjekje, përgjigje, shpërndarje me ripostime, komunitete, njoftime, kërkim dhe një pamje të renditur For You që funksionon menjëherë.
@@ -60,11 +64,9 @@ Këto veçori duhet të jenë zgjedhje shërbimi, jo kërkesa protokolli. Një R
 
 ## RPC jo-kujdestare {#non-custodial-rpc}
 
-Çdo përdorues duhet të jetë në gjendje të marrë pjesë si një nyje e plotë peer-to-peer përmes RPC pa i dhënë ofruesit të RPC pronësinë mbi identitetin ose profilin e tij.
+Sipas projektit [BSIP-14](https://bsips.bitsocial.net/bsip-14/), çelësin e nënshkrimit e mban ti. Mund të vësh në punë vetë një nyje të plotë ose të përdorësh një ofrues si Forge RPC. Një nyje e vetme mund të strehojë shumë profile me rregulla të ndryshme.
 
-Rruga e pritur ka rëndësi sepse shumica e përdoruesve nuk do të fillojnë duke ekzekutuar një server. Rruga e daljes ka po aq rëndësi: një përdorues duhet të jetë në gjendje të lëvizë në nyjen e tij të profilit në pajisje me specifika të ulëta, duke përfshirë një Raspberry Pi, kurdo që të dëshirojë.
-
-Ky është ndryshimi midis komoditetit dhe kujdestarisë.
+Ofruesi i strehimit mund të refuzojë një përgjigje ose të mos e ofrojë më profilin tënd. Nuk mund të nënshkruajë në emrin tënd. Nëse nuk pranon të kryejë kontrollet që dëshiron, mund ta drejtosh të njëjtën adresë profili te një ofrues tjetër ose te nyja jote në [një Raspberry Pi](/hardware-requirements/).
 
 ## Biseda publike, e fuqizuar nga Bitsocial Chain
 

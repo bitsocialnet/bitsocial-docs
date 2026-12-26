@@ -36,6 +36,10 @@ Người vận hành Bitsocial có thể thay đổi [thử thách](/custom-chal
 
 Nhờ vậy, các cộng đồng Bitsocial có thể theo kịp Web2 ngay cả khi người phát tán spam thay đổi chiến thuật. Mỗi người vận hành đều có thể cải tiến cách kiểm tra và giảm bớt thao tác cho người đăng chân chính mà không cần nâng cấp giao thức.
 
+### Ai quyết định những phản hồi nào xuất hiện trên hồ sơ của bạn?
+
+Trong River, các nút có thể kiểm tra xem tin nhắn của thành viên có tuân thủ quy tắc của phòng hay không. Trên Bitsocial, ngay cả hồ sơ của một cá nhân cũng có thể là một cộng đồng. Theo dự thảo [BSIP-14](https://bsips.bitsocial.net/bsip-14/), nếu bật tính năng phản hồi trên hồ sơ, bạn được chọn cách kiểm tra phản hồi. Khi bạn tắt điện thoại, nút lưu trữ hồ sơ vẫn có thể nhận phản hồi. Nếu nút đó ngoại tuyến, không ai có thể thêm phản hồi.
+
 ### Tư cách thành viên và quyền riêng tư
 
 Ai có địa chỉ phòng River công khai đều đọc được nội dung. Muốn viết phải được nhận vào phòng. Trong phòng riêng tư, River mã hóa tin nhắn, tên phòng và biệt danh thành viên. Các nút lưu phòng vẫn thấy số thành viên, ai mời ai và thời gian gửi tin gần đúng. Xem [Mô hình quyền riêng tư của River](https://github.com/freenet/river/blob/d3ff533e525062ba7477ec6983423eeb23cbe102/README.md#privacy-model).

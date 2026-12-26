@@ -24,6 +24,10 @@ O cliente deve provar que uma rede social baseada em perfis pode evitar se torna
 
 O objetivo é construir o melhor cliente possível para conversas públicas e mostrar até onde o protocolo pode chegar.
 
+## Seu perfil, suas regras para as respostas
+
+Imagine encontrar hoje um filtro de spam melhor e já usá-lo amanhã nas respostas às suas publicações. Outras pessoas poderiam manter os próprios filtros, ainda que usassem o mesmo aplicativo. O objetivo é dar a cada dono de perfil essa escolha por meio de [desafios personalizados](/custom-challenges/).
+
 ## Familiar no propósito, substituível por design
 
 A experiência padrão deve competir com o núcleo do Twitter/X: um feed inicial rápido, posts de texto, perfis seguidos, respostas, distribuição por republicações, comunidades, notificações, busca e uma visualização For You ranqueada que funcione de imediato.
@@ -60,11 +64,9 @@ Esses recursos devem ser escolhas de serviço e não requisitos de protocolo. Um
 
 ## RPC sem custódia {#non-custodial-rpc}
 
-Cada usuário deve poder participar como um nó ponto a ponto completo por meio de RPC sem conceder ao provedor de RPC a propriedade sobre sua identidade ou perfil.
+Segundo a proposta [BSIP-14](https://bsips.bitsocial.net/bsip-14/), você mantém sua chave de assinatura. Você poderia executar seu próprio nó completo ou usar um provedor como o Forge RPC. Um único nó pode hospedar muitos perfis com regras diferentes.
 
-O caminho hospedado é importante porque a maioria dos usuários não começará executando um servidor. O caminho de saída é igualmente importante: um usuário deve ser capaz de migrar para seu próprio nó de perfil em hardware de baixa especificação, incluindo um Raspberry Pi, sempre que desejar.
-
-Essa é a diferença entre conveniência e custódia.
+O provedor de hospedagem pode recusar uma resposta ou deixar de disponibilizar seu perfil. Ele não pode assinar em seu nome. Se ele não quiser executar as verificações que você deseja, você pode apontar o mesmo endereço de perfil para outro provedor ou para seu próprio nó em [um Raspberry Pi](/hardware-requirements/).
 
 ## Conversa pública fortalecida pela Bitsocial Chain
 

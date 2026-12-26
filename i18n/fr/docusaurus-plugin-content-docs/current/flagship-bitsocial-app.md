@@ -24,6 +24,10 @@ Le client devrait démontrer qu'un réseau social fondé sur des profils peut é
 
 L'objectif est de construire le client le plus solide possible pour la conversation publique et de montrer jusqu'où le protocole peut aller.
 
+## Votre profil, vos règles pour les réponses
+
+Imaginez que vous trouviez aujourd’hui un meilleur filtre antispam et que vous l’utilisiez dès demain pour les réponses à vos publications. Les autres pourraient conserver leurs filtres, même dans la même application. L’objectif est de donner ce choix à chaque propriétaire de profil grâce aux [défis personnalisés](/custom-challenges/).
+
 ## Familier dans sa vocation, remplaçable par conception
 
 L'expérience par défaut devrait rivaliser avec le cœur de Twitter/X : un flux d'accueil rapide, des publications textuelles, des abonnements, des réponses, une diffusion par republication, des communautés, des notifications, une recherche et une vue classée For You qui fonctionne immédiatement.
@@ -60,11 +64,9 @@ Ces fonctionnalités devraient relever du choix des services, et non des exigenc
 
 ## RPC non dépositaire {#non-custodial-rpc}
 
-Chaque utilisateur devrait pouvoir participer en tant que nœud peer-to-peer complet par l'intermédiaire d'un RPC sans donner au fournisseur RPC la propriété de son identité ou de son profil.
+D’après le projet de norme [BSIP-14](https://bsips.bitsocial.net/bsip-14/), vous gardez votre clé de signature. Vous pourriez exploiter votre propre nœud complet ou passer par un fournisseur comme Forge RPC. Un même nœud peut héberger de nombreux profils aux règles différentes.
 
-La voie hébergée est importante, car la plupart des utilisateurs ne commenceront pas par exploiter un serveur. La voie de sortie l'est tout autant : un utilisateur devrait pouvoir migrer vers son propre nœud de profil sur du matériel modeste, y compris un Raspberry Pi, quand il le souhaite.
-
-C'est la différence entre commodité et garde.
+Un hébergeur peut refuser une réponse ou cesser de diffuser votre profil. Il ne peut pas signer en votre nom. S’il refuse d’appliquer les contrôles que vous souhaitez, vous pouvez faire pointer la même adresse de profil vers un autre hébergeur ou vers votre propre nœud sur [un Raspberry Pi](/hardware-requirements/).
 
 ## La conversation publique, renforcée par Bitsocial Chain
 

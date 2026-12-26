@@ -17,6 +17,14 @@ Imagina que inicies la sessió per publicar la primera resposta en una comunitat
 
 La comunitat decideix quan demana una verificació. Una publicació de baix risc pot passar automàticament. Si algú publica el mateix enllaç moltes vegades en poc temps, pot ser que hagi de resoldre un CAPTCHA o iniciar la sessió. La comunitat pot rebutjar directament el contingut que probablement sigui brossa. Les regles de connexió també poden exigir que iniciïs la sessió encara que la puntuació de risc sigui baixa.
 
+## Qui pot respondre a les teves publicacions?
+
+Segons l’esborrany de [BSIP-14](https://bsips.bitsocial.net/bsip-14/), el teu perfil és una comunitat on només tu pots obrir un fil. Per defecte, els altres no hi poden respondre. Si actives les respostes, **tu tries com les comprova el teu perfil**.
+
+Actualment, Seedit crea perfils on només pot publicar el propietari. Imagina dues persones que fan servir una aplicació que permet respondre als perfils. La Maya fa servir SpamBlocker perquè els participants habituals puguin respondre sense haver de tornar a iniciar sessió. En Leo només accepta respostes de les persones de la seva llista d’usuaris autoritzats. Cadascú pot canviar les seves regles sense que això afecti l’altre.
+
+Aquestes regles s’apliquen a la conversa del teu perfil. Si hi comparteixes una còpia d’una publicació d’un fòrum, el fil original continua regint-se per les regles del fòrum.
+
 ## Per què el node de la comunitat ha d’estar en línia
 
 Els nodes poden compartir còpies de les publicacions acceptades. Només el node de la comunitat en pot acceptar una de nova. Si es desconnecta, **no es pot publicar fins que torni**. Un node amb una còpia del debat no té permís per saltar-se el control ni per substituir-lo pel seu.
