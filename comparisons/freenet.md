@@ -9,9 +9,10 @@ description: How Freenet and its River chat app compare with Bitsocial on hostin
 chat app, [River](https://github.com/freenet/river), gives each room an owner, members and rules.
 Freenet peers store the room and check new messages, so members can keep talking while the
 creator is offline. A Bitsocial community can also have many peers serving its posts, but only
-the community's own node can accept a new one.
+the community's own node can accept a new one. **Bitsocial makes that choice so each community
+can run any spam check it can express in code.**
 
-![With the owner offline, River peers can check new messages. Bitsocial replies wait for the community node to return.](/img/diagrams/freenet.svg)
+![River peers check messages while the owner is offline. The Bitsocial community node runs custom checks. If it stops, posting pauses and peers can still serve copies.](/img/diagrams/freenet.svg)
 
 Two projects have used the name Freenet. This page covers the network originally called Locutus,
 which took the Freenet name in 2023. The older anonymous publishing network continues as
@@ -55,10 +56,18 @@ A River owner can change settings the contract provides, such as the number of r
 retain. Adding a new way to admit members is a bigger change. Every peer validating the room
 needs to be able to check the same evidence, so the contract must define how to verify it.
 
-A Bitsocial operator can change the [challenge](/custom-challenges/) on their own node without
-updating the software that readers or seeders run. A community can call a spam detection service,
-ask for a captcha or let authors on an allowlist through. That flexibility comes from giving one
-node the decision on each post.
+A Bitsocial operator can change the [challenge](/custom-challenges/) on the community node.
+For example, [SpamBlocker](../anti-spam/spamblocker.md) can let a low-risk reply through
+immediately and ask someone posting the same link repeatedly to solve a CAPTCHA. The service
+can change how it scores posts without requiring every peer to run the new code.
+
+**Why pause posting when the node goes offline?** A peer can verify the signature on yesterday's
+post. It can't decide whether today's reply passes a private spam check. A Freenet app could
+require a signed approval from a service, but that service would then need to be online for
+each new approval too.
+
+This is how Bitsocial communities can keep up with Web2 as spam tactics change. Each operator
+can improve the checks and ask less of genuine authors without a protocol upgrade.
 
 ### Membership and privacy
 

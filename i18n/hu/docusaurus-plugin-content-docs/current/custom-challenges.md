@@ -1,39 +1,32 @@
 ---
 title: Egyéni levélszemét-ellenes kihívások
-description: Miért teszi lehetővé a Bitsocial, hogy minden közösség meghatározza saját spamellenes szabályzatát.
+description: "Hogyan javíthatják a Bitsocial-közösségek a spamszűrést úgy, hogy közben egyre kevesebbet kérnek a szerzőktől?"
 ---
 
 # Egyéni levélszemét-ellenes kihívások
 
-A Bitsocial nem feltételez egyetlen univerzális spam elleni védelmet. Minden közösség eldöntheti, hogy egy érvényes bejegyzéshez vagy válaszhoz mit igényel, és ez a kihívás lehet olyan könnyű vagy véleményes, amennyire az üzemeltető akar.
+Rákoppintasz a **Közzététel** gombra, és a válaszod megjelenik. Lehet, hogy már át is mentél a spamellenőrzésen anélkül, hogy CAPTCHA-t láttál volna.
 
-Olvassa el a teljes egyszerű angol nyelvű folyamot a közösségi címektől a kihívásokkal teli bejegyzésekig [A Bitsocial protokoll teljes laikus magyarázata](./layman-protocol-explanation.md).
+A **kihívás** az az ellenőrzés, amelyet a közösség egy bejegyzés, válasz vagy szavazat elfogadása előtt végez. **Minden közösség bármilyen, kódban leírható ellenőrzést végezhet.** A csomópont vizsgálhatja a fiók korát, a szerző hírnevét, az IP-címet vagy az engedélyezettek listáját. Kérhet meghívókódot, SMS-es megerősítést, kisebb összeget vagy igazolást egy token birtoklásáról. Az ellenőrzéseket kombinálhatja is.
 
-## Micsoda kihívás lehet
+## Hogyan takaríthat meg egy lépést a SpamBlocker?
 
-- Egy captcha
-- Fiókéletkor vagy jó hírnév ellenőrzése
-- SMS-ellenőrzés
-- Kis fizetés
-- A token or NFT requirement
-- IP-alapú szabályok
-- Egy engedélyezési lista
-- Bármilyen más szabályzat, amely kódban kifejezhető
+Tegyük fel, hogy bejelentkezel, hogy elküldd az első válaszodat egy olyan közösségben, ahol a [SpamBlocker](./anti-spam/spamblocker.md) működik. Néhány perc múlva ismét válaszolsz. A SpamBlocker az új választ is ellenőrzi, és figyelembe veheti a korábbi bejelentkezésedet. Ha ez elég, újabb kérdés nélkül folytathatod a beszélgetést.
+
+![A SpamBlocker mindkét választ ellenőrzi. Az elsőhöz bejelentkezel, a következő további kérdés nélkül átmegy.](/img/diagrams/spamblocker-replies.svg)
+
+A közösség dönti el, mikor kér megerősítést. Az alacsony kockázatú bejegyzés automatikusan átmehet. Aki gyors egymásutánban többször is beküldi ugyanazt a linket, annak esetleg meg kell oldania egy CAPTCHA-t vagy be kell jelentkeznie. A közösség azonnal elutasíthatja a valószínűleg spamnek minősülő bejegyzéseket. A kapcsolatra vonatkozó szabályok alacsony kockázati pontszám mellett is megkövetelhetik a bejelentkezést.
+
+## Miért kell elérhetőnek lennie a közösség csomópontjának?
+
+A csomópontok megoszthatják az elfogadott bejegyzések másolatait. Új bejegyzést csak a közösség saját csomópontja fogadhat el. Ha elérhetetlenné válik, **a közzététel szünetel**. A beszélgetés másolatát tároló csomópont nem jogosult kihagyni az ellenőrzést, vagy a sajátjával helyettesíteni.
+
+Így az üzemeltető bizalmas adatokat, például a legutóbbi próbálkozások előzményeit is felhasználhatja anélkül, hogy minden csomóponttal megosztaná őket. A közösség dönti el, mely szolgáltatásokban bízik meg, és mit kér a szerzőktől.
 
 ![Azonos szerző — A közösség → CAPTCHA megoldása, B közösség → Kód megadása](/img/diagrams/custom-challenges.svg)
 
-## Miért számít ez
+## Lépést tartani a Web2-vel
 
-A levélszemét-ellenállás helyi szinten marad a közösségben, ahelyett, hogy egy protokollszintű moderátor hatósághoz adnák ki. A közösséget kiszolgáló csomópont képes kommunikálni a kihívást egyenrangú kapcsolattal, ami azt jelenti, hogy a közösségek úgy alakíthatják ki védekezésüket, hogy a teljes hálózatot nem kényszerítik egyetlen irányelvre.
+Ha a spammerek taktikát váltanak, egy Web2-es oldal változtathat a felismerésük módján. Egy Bitsocial-közösségnek ugyanez a szabadsága. Figyelheti például az ismétlődő linkeket, és csak a gyanús bejegyzések szerzőitől kérheti CAPTCHA megoldását. A törzstagok azonnal folytathatják a beszélgetést.
 
-## Ez mit változtat
-
-Egy központosított platformon a levélszemét-ellenes szabályzat általában termékpolitikává válik. Amikor ez megtörténik, az egyik vállalat dönti el, hogy mi számít érvényes fióknak, érvényes bejegyzésnek vagy elfogadható elérésnek.
-
-A Bitsocial megszakítja ezt a csatolást:
-
-- a protokoll semleges marad
-- a közösség választja a kihívást
-- az alkalmazások döntik el, hogyan mutatják be vagy vonják ki a kihívást
-
-Ez jobban illeszkedik egy olyan hálózathoz, amelynek célja sokféle közösségi termék fogadása, nem pedig egyetlen globális alapértelmezett beállítás.
+A [protokoll](./layman-protocol-explanation.md) szabja meg, hogyan küldi el egymásnak az alkalmazás és a közösség a kihívást és a választ. A megjelenítésről az alkalmazás dönt. Az üzemeltető folyamatosan fejlesztheti a kódot, amely eldönti, **mikor kérjen megerősítést**. Ehhez nem kell protokollfrissítésre várnia vagy más közösségeket is rávennie ugyanezeknek a szabályoknak az átvételére.

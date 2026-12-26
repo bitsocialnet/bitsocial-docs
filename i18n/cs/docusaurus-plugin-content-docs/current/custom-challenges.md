@@ -1,39 +1,32 @@
 ---
 title: Vlastní antispamové výzvy
-description: Proč Bitsocial umožňuje každé komunitě definovat vlastní politiku proti spamu.
+description: "Jak mohou komunity Bitsocial neustále zlepšovat ochranu proti spamu a zároveň usnadňovat přispívání."
 ---
 
 # Vlastní antispamové výzvy
 
-Bitsocial nepředpokládá jednu univerzální ochranu proti spamu. Každá komunita se může rozhodnout, co platný příspěvek nebo odpověď vyžaduje, a tato výzva může být tak lehká nebo názorná, jak chce operátor.
+Klepnete na **Zveřejnit** a odpověď se odešle. Možná jste právě prošli kontrolou spamu, aniž se vám zobrazil test CAPTCHA.
 
-Chcete-li získat úplný tok v jednoduché angličtině od adres komunity až po odesílání příspěvků s bránou, čtěte [Kompletní laické vysvětlení protokolu Bitsocial](./layman-protocol-explanation.md).
+**Výzva** je kontrola, kterou komunita provede před přijetím příspěvku, odpovědi nebo hlasu. **Každá komunita může použít jakoukoli kontrolu, kterou dokáže naprogramovat.** Její uzel může ověřit stáří účtu, reputaci, IP adresu nebo zařazení na seznam povolených uživatelů. Může si vyžádat kód pozvánky, ověření přes SMS, malou platbu nebo doklad o vlastnictví tokenu. Kontroly může také kombinovat.
 
-## Jaká může být výzva
+## Jak vám SpamBlocker může ušetřit jeden krok
 
-- A captcha
-- Kontrola stáří účtu nebo pověsti
-- SMS ověření
-- Malá platba
-- Požadavek na token nebo NFT
-- Pravidla založená na IP
-- Seznam povolených
-- Jakákoli jiná politika, která může být vyjádřena v kódu
+Představte si, že se při odesílání první odpovědi v komunitě, která používá [SpamBlocker](./anti-spam/spamblocker.md), přihlásíte. Za pár minut odpovíte znovu. SpamBlocker novou odpověď zkontroluje a může uznat předchozí přihlášení. Pokud to k ověření stačí, můžete pokračovat v rozhovoru bez další výzvy.
+
+![SpamBlocker zkontroluje obě odpovědi. U první se přihlásíte a další projde bez výzvy.](/img/diagrams/spamblocker-replies.svg)
+
+Komunita rozhoduje, kdy vyžadovat ověření. Příspěvek s nízkým rizikem může projít automaticky. Kdo během chvíle několikrát vloží stejný odkaz, může dostat za úkol vyřešit test CAPTCHA nebo se přihlásit. Pravděpodobný spam může komunita rovnou odmítnout. Pravidla připojení mohou vyžadovat přihlášení i při nízkém skóre rizika.
+
+## Proč musí být uzel komunity online
+
+Uzly mohou sdílet kopie přijatých příspěvků. Jen vlastní uzel komunity může přijmout nový příspěvek. Pokud se odpojí, **přidávání příspěvků se pozastaví**. Uzel s kopií diskuse nemá oprávnění kontrolu přeskočit ani ji nahradit vlastní.
+
+Provozovatel tak může využívat neveřejné údaje, třeba historii posledních pokusů, aniž by je sdílel se všemi uzly. Každá komunita sama rozhoduje, kterým službám důvěřuje a co po autorech požaduje.
 
 ![Stejný autor — Komunita A → Vyřešit captchu, Komunita B → Zadat kód](/img/diagrams/custom-challenges.svg)
 
-## Proč na tom záleží
+## Držet krok s Web2
 
-Odolnost proti spamu zůstává místní komunitě namísto toho, aby byla zadávána externím organizacím pro moderování celého protokolu. Uzel, který je hostitelem komunity, může komunikovat výzvu peer-to-peer, což znamená, že komunity mohou přizpůsobit svou obranu, aniž by celou síť nutily k jedné politice.
+Když šiřitelé spamu změní taktiku, může služba na Web2 změnit způsob, jak je odhaluje. Stejnou volnost má i komunita Bitsocial. Může začít sledovat opakující se odkazy a test CAPTCHA zadávat jen autorům podezřelých příspěvků. Pravidelní přispěvatelé se tak mohou hned vrátit k diskusi.
 
-## Co se tím změní
-
-Na centralizované platformě se antispamová politika obvykle stává produktovou politikou. Když k tomu dojde, jedna společnost rozhodne, co se počítá jako platný účet, platný příspěvek nebo přijatelný dosah.
-
-Bitsocial přerušuje toto spojení:
-
-- protokol zůstává neutrální
-- komunita si vybírá výzvu
-- aplikace rozhodnou, jak tuto výzvu prezentovat nebo abstrahovat
-
-To se lépe hodí pro síť, která má hostit mnoho druhů sociálních produktů, spíše než jednu globální výchozí hodnotu.
+[Protokol](./layman-protocol-explanation.md) určuje, jak si aplikace a komunita předávají výzvu a odpověď. O podobě výzvy rozhoduje aplikace. Provozovatel může průběžně vylepšovat kód, který rozhoduje, **kdy vyžádat ověření**. Nemusí čekat na aktualizaci protokolu ani žádat další komunity, aby přijaly stejná pravidla.

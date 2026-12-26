@@ -5,9 +5,9 @@ description: "Comparació de Freenet i la seva aplicació de xat River amb Bitso
 
 # Bitsocial i Freenet
 
-[Freenet](https://freenet.org/) és una xarxa entre iguals per executar aplicacions. A la seva aplicació de xat en grup, [River](https://github.com/freenet/river), cada sala té un propietari, membres i regles. Els nodes de Freenet emmagatzemen les dades de la sala i comproven els missatges nous, de manera que els membres poden continuar parlant quan el creador es desconnecta. A Bitsocial també hi pot haver molts nodes que serveixin les publicacions d’una comunitat, però només el node de la comunitat mateixa en pot acceptar una de nova.
+[Freenet](https://freenet.org/) és una xarxa entre iguals per executar aplicacions. A la seva aplicació de xat en grup, [River](https://github.com/freenet/river), cada sala té un propietari, membres i regles. Els nodes de Freenet emmagatzemen les dades de la sala i comproven els missatges nous, de manera que els membres poden continuar parlant quan el creador es desconnecta. A Bitsocial també hi pot haver molts nodes que serveixin les publicacions d’una comunitat, però només el node de la comunitat mateixa en pot acceptar una de nova. **Bitsocial ho fa així perquè cada comunitat pugui aplicar qualsevol control antispam que pugui programar.**
 
-![River · propietari desconnectat — Missatge → Els parells revisen → Sala. Bitsocial — Resposta → Node fora de línia → En espera.](/img/diagrams/freenet.svg)
+![Els nodes de River comproven els missatges quan el propietari és fora de línia. El node de Bitsocial aplica els controls de la comunitat. Si s’atura, no es pot publicar, però els altres nodes poden continuar oferint còpies.](/img/diagrams/freenet.svg)
 
 Dos projectes han fet servir el nom Freenet. Aquesta pàgina tracta de la xarxa que originalment es deia Locutus i va adoptar el nom de Freenet el 2023. L’antiga xarxa de publicació anònima continua amb el nom d’[Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ A Bitsocial, el propietari també pot deixar el portàtil apagat si executa el n
 
 El propietari d’una sala de River pot canviar les opcions que ofereix el contracte, com ara el nombre de missatges recents que cal conservar. Afegir una nova manera d’admetre membres és un canvi més important. Cada node que valida la sala ha de poder comprovar les mateixes proves, de manera que el contracte ha de definir com verificar-les.
 
-A Bitsocial, qui gestiona una comunitat pot canviar la [prova](/custom-challenges/) al seu node sense actualitzar el programari dels qui llegeixen o distribueixen els continguts. Una comunitat pot consultar un servei de detecció de contingut brossa, demanar un captcha o deixar passar els autors d’una llista d’autoritzats. Aquesta flexibilitat es deu al fet que un sol node decideix sobre cada publicació.
+Qui gestiona una comunitat de Bitsocial pot canviar el [repte](/custom-challenges/) al node de la comunitat. Per exemple, [SpamBlocker](../anti-spam/spamblocker.md) pot deixar passar una resposta sense interrompre la conversa i demanar a qui publica el mateix enllaç repetidament que resolgui un CAPTCHA. El servei pot canviar la manera de detectar el contingut brossa sense haver d’ensenyar a cada node a calcular la puntuació de risc.
+
+**Per què s’atura la publicació quan el node es desconnecta?** Un altre node pot verificar la signatura de la publicació d’ahir. No pot determinar si la resposta d’avui supera un control antispam privat. Una aplicació de Freenet podria exigir l’aprovació signada d’un servei, però aleshores aquest servei també hauria d’estar en línia per emetre cada nova aprovació.
+
+Així, les comunitats de Bitsocial poden seguir el ritme del Web2 a mesura que canvien les tàctiques de qui envia contingut brossa. Cada responsable pot millorar els controls i demanar menys passos als autors legítims sense haver d’actualitzar el protocol.
 
 ### Participació i privadesa
 

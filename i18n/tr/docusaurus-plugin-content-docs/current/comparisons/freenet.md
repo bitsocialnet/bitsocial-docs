@@ -5,9 +5,9 @@ description: "Freenet ve sohbet uygulaması River ile Bitsocial'ın barındırma
 
 # Bitsocial ve Freenet
 
-[Freenet](https://freenet.org/), uygulamaları çalıştırmak için kullanılan eşler arası bir ağdır. Grup sohbeti uygulaması [River](https://github.com/freenet/river) içinde her odanın sahibi, üyeleri ve kuralları vardır. Freenet eşleri odayı saklayıp yeni mesajları denetlediği için kurucu çevrimdışıyken de üyeler sohbet edebilir. Bitsocial'da da çok sayıda eş topluluk gönderilerini sunabilir, ancak yeni bir gönderiyi yalnızca topluluğun kendi düğümü kabul edebilir.
+[Freenet](https://freenet.org/), uygulamaları çalıştırmak için kullanılan eşler arası bir ağdır. Grup sohbeti uygulaması [River](https://github.com/freenet/river) içinde her odanın sahibi, üyeleri ve kuralları vardır. Freenet eşleri odayı saklayıp yeni mesajları denetlediği için kurucu çevrimdışıyken de üyeler sohbet edebilir. Bitsocial'da da çok sayıda eş topluluk gönderilerini sunabilir, ancak yeni bir gönderiyi yalnızca topluluğun kendi düğümü kabul edebilir. **Bitsocial bu tasarımı, her topluluk kodla ifade edebildiği her türlü spam denetimini uygulayabilsin diye seçti.**
 
-![River · sahip çevrimdışı — İleti → Eşler denetler → Oda. Bitsocial — Yanıt → Düğüm kapalı → Yanıt bekler.](/img/diagrams/freenet.svg)
+![River eşleri, oda sahibi çevrimdışıyken de mesajları denetler. Bitsocial düğümü topluluğun kendi denetimlerini yürütür. Düğüm durursa yeni gönderi paylaşımı duraklar, ancak eşler kopyaları sunmaya devam edebilir.](/img/diagrams/freenet.svg)
 
 Freenet adını iki proje kullandı. Bu sayfa, 2023'te Freenet adını alan ve daha önce Locutus olarak bilinen ağı inceliyor. Daha eski anonim yayın ağı [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html) adıyla devam ediyor.
 
@@ -30,7 +30,11 @@ Bitsocial'da da topluluğun düğümü başka bir yerde çalışıyorsa sahibi b
 
 River oda sahibi, son mesajlardan kaçının saklanacağı gibi sözleşmenin sunduğu ayarları değiştirebilir. Üye kabulüne yeni bir yöntem eklemek daha büyük bir değişikliktir. Odayı doğrulayan her eş aynı kanıtı denetleyebilmelidir, dolayısıyla sözleşme nasıl doğrulanacağını tanımlamalıdır.
 
-Bitsocial işletmecisi, okurların ya da içeriği dağıtanların yazılımını güncellemeden kendi düğümündeki [doğrulama yöntemini](/custom-challenges/) değiştirebilir. Topluluk spam algılama hizmeti çağırabilir, CAPTCHA isteyebilir veya izin listesindeki yazarları doğrudan geçirebilir. Bu esnekliği her gönderi için tek düğümün karar vermesi sağlar.
+Bitsocial topluluğunun işletmecisi, topluluk düğümündeki [sınamayı](/custom-challenges/) değiştirebilir. Örneğin [SpamBlocker](../anti-spam/spamblocker.md) sohbeti bölmeden bir yanıtı kabul ederken aynı bağlantıyı tekrar tekrar paylaşan birinden CAPTCHA çözmesini isteyebilir. Hizmet, her eşe risk puanının nasıl hesaplandığını öğretmeye gerek kalmadan spam algılama yöntemini değiştirebilir.
+
+**Düğüm çevrimdışı olduğunda neden yeni gönderi kabulü durur?** Bir eş dünkü gönderinin imzasını doğrulayabilir. Ancak bugünkü yanıtın kuralları gizli bir spam denetiminden geçip geçmediğini belirleyemez. Bir Freenet uygulaması da bir hizmetten imzalı onay isteyebilir, ancak bu durumda o hizmetin de her yeni onay için çevrimiçi olması gerekir.
+
+Böylece Bitsocial toplulukları spam taktikleri değiştikçe Web2'ye ayak uydurabilir. Her işletmeci protokolü güncellemeden denetimleri iyileştirebilir ve iyi niyetli yazarların işini kolaylaştırabilir.
 
 ### Üyelik ve gizlilik
 

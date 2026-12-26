@@ -5,9 +5,9 @@ description: "Freenet und seine Chat-App River im Vergleich mit Bitsocial. Wie s
 
 # Bitsocial und Freenet
 
-[Freenet](https://freenet.org/) ist ein Peer-to-Peer-Netzwerk zum Ausführen von Anwendungen. In seiner Gruppenchat-App [River](https://github.com/freenet/river) hat jeder Raum einen Eigentümer, Mitglieder und Regeln. Freenet-Peers speichern den Raum und prüfen neue Nachrichten. So können Mitglieder weiterreden, wenn der Gründer offline ist. Auch bei Bitsocial können viele Peers die Beiträge einer Community bereitstellen, aber nur der eigene Knoten der Community kann einen neuen Beitrag annehmen.
+[Freenet](https://freenet.org/) ist ein Peer-to-Peer-Netzwerk zum Ausführen von Anwendungen. In seiner Gruppenchat-App [River](https://github.com/freenet/river) hat jeder Raum einen Eigentümer, Mitglieder und Regeln. Freenet-Peers speichern den Raum und prüfen neue Nachrichten. So können Mitglieder weiterreden, wenn der Gründer offline ist. Auch bei Bitsocial können viele Peers die Beiträge einer Community bereitstellen, aber nur der eigene Knoten der Community kann einen neuen Beitrag annehmen. **Bitsocial hat das bewusst so gestaltet, damit jede Community jede Spamprüfung einsetzen kann, die sich programmieren lässt.**
 
-![River · Inhaber offline — Nachricht → Peers prüfen → Raum. Bitsocial — Antwort → Knoten offline → Antwort wartet.](/img/diagrams/freenet.svg)
+![River-Peers prüfen Nachrichten, während der Eigentümer offline ist. Der Bitsocial-Knoten führt die eigenen Prüfungen der Community aus. Fällt er aus, pausiert die Veröffentlichung. Peers können weiter Kopien bereitstellen.](/img/diagrams/freenet.svg)
 
 Zwei Projekte haben den Namen Freenet verwendet. Diese Seite behandelt das ursprünglich Locutus genannte Netzwerk, das 2023 den Namen Freenet annahm. Das ältere Netzwerk für anonymes Veröffentlichen besteht unter dem Namen [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html) weiter.
 
@@ -30,7 +30,11 @@ Auch bei Bitsocial kann der Eigentümer seinen Laptop ausgeschaltet lassen, wenn
 
 Der Eigentümer eines River-Raums kann die im Vertrag vorgesehenen Einstellungen ändern, etwa die Zahl der aufzubewahrenden Nachrichten. Eine neue Möglichkeit zum Beitritt einzuführen, ist aufwendiger. Jeder Peer, der die Raumdaten validiert, muss dieselben Nachweise prüfen können. Daher muss der Vertrag festlegen, wie diese Prüfung erfolgt.
 
-Ein Bitsocial-Betreiber kann das [Prüfverfahren](/custom-challenges/) auf seinem eigenen Knoten ändern, ohne dass Leser oder Peers, die Inhalte verteilen, ihre Software aktualisieren müssen. Eine Community kann einen Dienst zur Spamerkennung aufrufen, ein Captcha verlangen oder Autoren auf einer Zulassungsliste passieren lassen. Diese Flexibilität ergibt sich daraus, dass ein einzelner Knoten über jeden Beitrag entscheidet.
+Wer eine Bitsocial-Community betreibt, kann das [Prüfverfahren](/custom-challenges/) auf dem Community-Knoten ändern. Zum Beispiel kann [SpamBlocker](../anti-spam/spamblocker.md) eine Antwort durchlassen, ohne das Gespräch zu unterbrechen, und jemanden, der immer wieder denselben Link postet, zum Lösen eines CAPTCHAs auffordern. Der Dienst kann seine Spamerkennung ändern, ohne dass jeder Peer wissen muss, wie sich der Risikowert berechnet.
+
+**Warum pausiert die Veröffentlichung, wenn der Knoten offline ist?** Ein Peer kann die Signatur eines gestrigen Beitrags prüfen. Ob die heutige Antwort eine interne Spamprüfung besteht, kann er nicht entscheiden. Eine Freenet-App könnte eine signierte Freigabe von einem Dienst verlangen. Dann müsste aber auch dieser Dienst für jede neue Freigabe online sein.
+
+So können Bitsocial-Communitys mit dem Web2 Schritt halten, wenn Spammer ihre Taktik ändern. Betreiber können die Prüfungen verbessern und ehrlichen Nutzern Aufwand ersparen, ohne das Protokoll zu aktualisieren.
 
 ### Mitgliedschaft und Datenschutz
 

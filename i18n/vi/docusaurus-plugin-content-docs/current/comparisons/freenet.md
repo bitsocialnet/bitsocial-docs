@@ -5,9 +5,9 @@ description: "So sánh Freenet và ứng dụng trò chuyện River với Bitsoc
 
 # Bitsocial và Freenet
 
-[Freenet](https://freenet.org/) là mạng ngang hàng để chạy ứng dụng. Trong ứng dụng trò chuyện nhóm [River](https://github.com/freenet/river), mỗi phòng có chủ sở hữu, thành viên và quy tắc riêng. Các nút Freenet lưu phòng và kiểm tra tin nhắn mới nên thành viên vẫn trò chuyện được khi người tạo phòng ngoại tuyến. Nhiều nút cũng có thể cung cấp bài đăng của một cộng đồng Bitsocial, nhưng chỉ nút của chính cộng đồng đó được nhận bài mới.
+[Freenet](https://freenet.org/) là mạng ngang hàng để chạy ứng dụng. Trong ứng dụng trò chuyện nhóm [River](https://github.com/freenet/river), mỗi phòng có chủ sở hữu, thành viên và quy tắc riêng. Các nút Freenet lưu phòng và kiểm tra tin nhắn mới nên thành viên vẫn trò chuyện được khi người tạo phòng ngoại tuyến. Nhiều nút cũng có thể cung cấp bài đăng của một cộng đồng Bitsocial, nhưng chỉ nút của chính cộng đồng đó được nhận bài mới. **Bitsocial chọn cách này để mỗi cộng đồng có thể dùng bất kỳ biện pháp kiểm tra spam nào mà họ có thể lập trình.**
 
-![River · chủ phòng ngoại tuyến — Tin nhắn → Các nút kiểm tra → Phòng. Bitsocial — Phản hồi → Nút ngoại tuyến → Phản hồi chờ.](/img/diagrams/freenet.svg)
+![Trong River, các nút kiểm tra tin nhắn khi chủ phòng ngoại tuyến. Trong Bitsocial, nút của cộng đồng thực hiện các kiểm tra riêng. Khi nút này dừng, việc đăng bài tạm ngưng nhưng các nút khác vẫn có thể cung cấp bản sao.](/img/diagrams/freenet.svg)
 
 Hai dự án từng dùng tên Freenet. Trang này nói về mạng ban đầu có tên Locutus, đổi thành Freenet vào năm 2023. Mạng xuất bản ẩn danh trước đó tiếp tục hoạt động với tên [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ Giả sử người tạo phòng tắt máy tính xách tay vào cuối tuần. 
 
 Chủ phòng River có thể sửa cài đặt do hợp đồng cung cấp, chẳng hạn số tin nhắn gần đây cần giữ. Thêm cách mới để nhận thành viên là thay đổi lớn hơn. Mọi nút xác thực phòng đều phải kiểm tra được cùng một bằng chứng nên hợp đồng cần quy định cách xác minh.
 
-Người vận hành Bitsocial có thể đổi [thử thách](/custom-challenges/) trên nút của mình mà không cần cập nhật phần mềm của người đọc hay người chia sẻ nội dung. Cộng đồng có thể gọi dịch vụ phát hiện bài rác, yêu cầu CAPTCHA hoặc cho tác giả trong danh sách cho phép đăng thẳng. Sự linh hoạt này có được vì một nút quyết định việc nhận từng bài.
+Người vận hành Bitsocial có thể thay đổi [thử thách](/custom-challenges/) trên nút của cộng đồng. Chẳng hạn, [SpamBlocker](../anti-spam/spamblocker.md) có thể cho phép một phản hồi mà không làm gián đoạn cuộc trò chuyện, đồng thời yêu cầu người đăng đi đăng lại cùng một liên kết giải CAPTCHA. Dịch vụ có thể thay đổi cách phát hiện spam mà không cần từng nút biết cách tính điểm rủi ro.
+
+**Vì sao phải tạm ngưng đăng bài khi nút ngoại tuyến?** Một nút khác có thể xác minh chữ ký trên bài đăng hôm qua. Nút đó không thể biết phản hồi hôm nay có vượt qua bước kiểm tra spam nội bộ hay không. Một ứng dụng trên Freenet có thể yêu cầu dịch vụ cấp phép bằng chữ ký, nhưng khi đó dịch vụ cũng phải trực tuyến mỗi lần cấp phép mới.
+
+Nhờ vậy, các cộng đồng Bitsocial có thể theo kịp Web2 ngay cả khi người phát tán spam thay đổi chiến thuật. Mỗi người vận hành đều có thể cải tiến cách kiểm tra và giảm bớt thao tác cho người đăng chân chính mà không cần nâng cấp giao thức.
 
 ### Tư cách thành viên và quyền riêng tư
 

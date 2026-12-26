@@ -1,39 +1,32 @@
 ---
 title: Mukautetut roskapostin torjuntahaasteet
-description: Miksi Bitsocial antaa jokaisen yhteisön määritellä oman roskapostikäytäntönsä.
+description: "Miten Bitsocial-yhteisöt voivat jatkuvasti parantaa roskapostin torjuntaa ja samalla helpottaa kirjoittajien arkea."
 ---
 
 # Mukautetut roskapostin torjuntahaasteet
 
-Bitsocial ei oleta yhtä yleistä roskapostisuojausta. Jokainen yhteisö voi päättää, mitä pätevä viesti tai vastaus vaatii, ja haaste voi olla niin kevyt tai mielikuvituksellinen kuin operaattori haluaa.
+Napautat **Julkaise**, ja vastauksesi menee läpi. Olet saattanut juuri läpäistä roskapostitarkistuksen näkemättä yhtään CAPTCHA-tehtävää.
 
-Lue koko pelkkä englanninkielinen kulku yhteisön osoitteista haasteisiin liittyvään postaukseen [Täydellinen maallikon selitys Bitsocial-protokollasta](./layman-protocol-explanation.md).
+**Haaste** on tarkistus, jonka yhteisö tekee ennen julkaisun, vastauksen tai äänen hyväksymistä. **Kukin yhteisö voi käyttää mitä tahansa tarkistusta, jonka se pystyy ohjelmoimaan.** Sen solmu voi tarkistaa tilin iän, maineen, IP-osoitteen tai kuulumisen sallittujen käyttäjien luetteloon. Se voi pyytää kutsukoodia, tekstiviestivarmennusta, pientä maksua tai todistetta tokenin omistuksesta. Tarkistuksia voi myös yhdistellä.
 
-## Mikä haaste voi olla
+## Miten SpamBlocker voi säästää sinulta yhden vaiheen
 
-- Captcha
-- Tilin iän tai maineen tarkistus
-- SMS-vahvistus
-- Pieni maksu
-- Token- tai NFT-vaatimus
-- IP-pohjaiset säännöt
-- Sallittujen luettelo
-- Mikä tahansa muu käytäntö, joka voidaan ilmaista koodilla
+Oletetaan, että kirjaudut sisään lähettääksesi ensimmäisen vastauksesi yhteisössä, jossa on käytössä [SpamBlocker](./anti-spam/spamblocker.md). Vastaat uudestaan muutaman minuutin kuluttua. SpamBlocker tarkistaa uuden vastauksen ja voi hyödyntää aiempaa kirjautumistasi. Jos se riittää, voit jatkaa keskustelua ilman lisäpyyntöjä.
+
+![SpamBlocker tarkistaa molemmat vastaukset. Kirjaudut sisään ensimmäistä varten, ja seuraava menee läpi ilman lisävaiheita.](/img/diagrams/spamblocker-replies.svg)
+
+Yhteisö päättää, milloin varmennusta pyydetään. Pienen riskin julkaisu voi mennä läpi automaattisesti. Jos joku julkaisee saman linkin monta kertaa peräkkäin, häntä saatetaan pyytää ratkaisemaan CAPTCHA-tehtävä tai kirjautumaan sisään. Yhteisö voi hylätä todennäköisen roskapostin suoraan. Yhteystyyppiä koskevat säännöt voivat edellyttää kirjautumista myös silloin, kun riskipisteitä on vähän.
+
+## Miksi yhteisön solmun on oltava verkossa
+
+Solmut voivat jakaa kopioita hyväksytyistä julkaisuista. Vain yhteisön oma solmu voi hyväksyä uuden julkaisun. Jos se poistuu verkosta, **julkaiseminen keskeytyy**. Keskustelun kopio ei anna toiselle solmulle oikeutta ohittaa tarkistusta tai korvata sitä omallaan.
+
+Näin ylläpitäjä voi käyttää yksityisiä tietoja, kuten viimeaikaisten yritysten historiaa, jakamatta niitä kaikille solmuille. Kukin yhteisö päättää itse, mihin palveluihin se luottaa ja mitä se kirjoittajiltaan vaatii.
 
 ![Sama tekijä — Yhteisö A → Ratkaise captcha, Yhteisö B → Syötä koodi](/img/diagrams/custom-challenges.svg)
 
-## Miksi tällä on väliä
+## Web2:n tahdissa
 
-Roskapostin vastustuskyky pysyy paikallisena yhteisössä sen sijaan, että se olisi ulkoistettu protokollan laajuiselle valvontaviranomaiselle. Yhteisöä isännöivä solmu voi viestiä haasteesta vertaisverkkoon, mikä tarkoittaa, että yhteisöt voivat mukauttaa puolustustaan ​​pakottamatta koko verkkoa yhteen käytäntöön.
+Kun roskapostittajat muuttavat taktiikkaansa, Web2-sivusto voi muuttaa tapaansa tunnistaa heidät. Bitsocial-yhteisöllä on sama vapaus. Se voisi alkaa etsiä toistuvia linkkejä ja pyytää vain epäilyttävien julkaisujen kirjoittajia ratkaisemaan CAPTCHA-tehtävän. Vakio-osallistujat voisivat jatkaa keskustelua suoraan.
 
-## Mitä tämä muuttaa
-
-Keskitetyllä alustalla roskapostin vastaisesta käytännöstä tulee yleensä tuotepolitiikka. Kun näin tapahtuu, yksi yritys päättää, mikä lasketaan kelvolliseksi tiliksi, kelvolliseksi postaukseksi tai hyväksyttäväksi tavoittavuudeksi.
-
-Bitsocial katkaisee tämän kytkennän:
-
-- protokolla pysyy neutraalina
-- yhteisö valitsee haasteen
-- sovellukset päättävät, kuinka haaste esitetään tai abstraktoidaan
-
-Tämä sopii paremmin verkostoon, joka on tarkoitettu isännöimään monenlaisia sosiaalisia tuotteita, kuin yhteen maailmanlaajuiseen oletusarvoon.
+[Protokolla](./layman-protocol-explanation.md) määrittelee, miten sovellus ja yhteisö välittävät haasteen ja vastauksen toisilleen. Sovellus päättää, miten se näyttää haasteen. Ylläpitäjä voi jatkuvasti parantaa koodia, joka ratkaisee, **milloin varmennusta pyydetään**. Protokollan päivitystä ei tarvitse odottaa eikä muita yhteisöjä pyytää ottamaan käyttöön samoja sääntöjä.

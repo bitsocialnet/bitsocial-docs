@@ -5,9 +5,9 @@ description: "Cum se compară Freenet și aplicația sa de chat River cu Bitsoci
 
 # Bitsocial și Freenet
 
-[Freenet](https://freenet.org/) este o rețea peer-to-peer pentru rularea aplicațiilor. În aplicația sa de chat de grup, [River](https://github.com/freenet/river), fiecare cameră are un proprietar, membri și reguli. Nodurile Freenet stochează camera și verifică mesajele noi, astfel încât membrii pot continua conversația când creatorul este deconectat. Și în Bitsocial, multe noduri pot distribui postările unei comunități, dar numai nodul propriu al comunității poate accepta o postare nouă.
+[Freenet](https://freenet.org/) este o rețea peer-to-peer pentru rularea aplicațiilor. În aplicația sa de chat de grup, [River](https://github.com/freenet/river), fiecare cameră are un proprietar, membri și reguli. Nodurile Freenet stochează camera și verifică mesajele noi, astfel încât membrii pot continua conversația când creatorul este deconectat. Și în Bitsocial, multe noduri pot distribui postările unei comunități, dar numai nodul propriu al comunității poate accepta o postare nouă. **Bitsocial a ales acest model pentru ca fiecare comunitate să poată folosi orice verificare antispam pe care o poate programa.**
 
-![River · proprietar offline — Mesaj → Nodurile verifică → Cameră. Bitsocial — Răspuns → Nod offline → În așteptare.](/img/diagrams/freenet.svg)
+![Nodurile River verifică mesajele și când proprietarul e deconectat. Nodul Bitsocial face verificările alese de comunitate. Dacă se oprește, publicarea se suspendă, dar celelalte noduri pot distribui în continuare copii.](/img/diagrams/freenet.svg)
 
 Două proiecte au folosit numele Freenet. Această pagină se referă la rețeaua numită inițial Locutus, care a preluat numele Freenet în 2023. Rețeaua mai veche de publicare anonimă continuă sub numele de [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ Imaginează-ți o cameră al cărei creator își închide laptopul peste weeken
 
 Proprietarul unei camere River poate modifica setările prevăzute de contract, de exemplu câte dintre mesajele recente se păstrează. Adăugarea unei noi metode de admitere a membrilor este o schimbare mai amplă. Fiecare nod care validează camera trebuie să poată verifica aceleași dovezi, așa că procedura de verificare trebuie definită în contract.
 
-Un administrator Bitsocial poate schimba [testul](/custom-challenges/) de pe propriul nod fără să actualizeze programele folosite de cititori sau de cei care distribuie conținutul. O comunitate poate apela un serviciu de detectare a spamului, poate cere un test CAPTCHA sau poate permite trecerea autorilor de pe o listă de persoane autorizate. Această flexibilitate provine din faptul că un singur nod decide asupra fiecărei postări.
+În Bitsocial, administratorul poate schimba [testul](/custom-challenges/) pe nodul comunității. De exemplu, [SpamBlocker](../anti-spam/spamblocker.md) poate accepta un răspuns fără să întrerupă conversația și îi poate cere cuiva care postează repetat același link să rezolve un CAPTCHA. Serviciul își poate schimba metoda de detectare a spamului fără ca fiecare nod să fie nevoit să învețe cum se calculează scorul.
+
+**De ce se suspendă publicarea când nodul se deconectează?** Un alt nod poate verifica semnătura postării de ieri. Nu poate stabili dacă răspunsul de azi trece de un filtru antispam privat. O aplicație Freenet ar putea cere o aprobare semnată de un serviciu, dar și acel serviciu ar trebui să fie online pentru fiecare aprobare nouă.
+
+Așa pot comunitățile Bitsocial să țină pasul cu Web2 pe măsură ce se schimbă tacticile de spam. Fiecare administrator poate îmbunătăți verificările și le poate cere mai puțin autorilor de bună-credință fără să actualizeze protocolul.
 
 ### Calitatea de membru și confidențialitatea
 

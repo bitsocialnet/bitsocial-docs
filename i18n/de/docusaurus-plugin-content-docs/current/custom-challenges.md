@@ -1,39 +1,32 @@
 ---
 title: Benutzerdefinierte Anti-Spam-Herausforderungen
-description: Warum Bitsocial jede Community ihre eigene Anti-Spam-Richtlinie definieren lässt.
+description: "Wie Bitsocial-Communitys ihren Spamschutz laufend verbessern und dabei den Aufwand beim Posten verringern können."
 ---
 
 # Benutzerdefinierte Anti-Spam-Herausforderungen
 
-Bitsocial geht nicht von einer universellen Spam-Abwehr aus. Jede Community kann entscheiden, was ein gültiger Beitrag oder eine gültige Antwort erfordert, und diese Herausforderung kann so leicht oder rechthaberisch sein, wie der Betreiber es wünscht.
+Du tippst auf **Posten** und deine Antwort geht durch. Vielleicht hast du gerade eine Spamprüfung bestanden, ohne ein CAPTCHA zu sehen.
 
-Den vollständigen Ablauf in Klartext von Community-Adressen bis hin zu herausforderungsgesteuerten Beiträgen finden Sie hier [Eine vollständige Erklärung des Bitsocial-Protokolls für Laien](./layman-protocol-explanation.md).
+Eine **Challenge** ist eine Prüfung, die eine Community durchführt, bevor sie einen Beitrag, eine Antwort oder eine Stimme annimmt. **Jede Community kann jede Prüfung einsetzen, die sich programmieren lässt.** Ihr Knoten kann das Alter eines Kontos, den Ruf, die IP-Adresse oder eine Liste zugelassener Nutzer prüfen. Er kann einen Einladungscode, eine SMS-Bestätigung, eine kleine Zahlung oder einen Nachweis über den Besitz eines Tokens verlangen. Auch mehrere Prüfungen lassen sich kombinieren.
 
-## Was für eine Herausforderung kann sein
+## Wie SpamBlocker dir einen Schritt ersparen kann
 
-- Ein Captcha
-- Eine Überprüfung des Kontoalters oder der Reputation
-- SMS-Verifizierung
-- Eine kleine Zahlung
-- Eine Token- oder NFT-Anforderung
-- IP-basierte Regeln
-- Eine Zulassungsliste
-- Jede andere Richtlinie, die im Code ausgedrückt werden kann
+Stell dir vor, du meldest dich an, um deine erste Antwort in einer Community zu posten, die [SpamBlocker](./anti-spam/spamblocker.md) nutzt. Ein paar Minuten später antwortest du erneut. SpamBlocker prüft die neue Antwort und kann deine vorherige Anmeldung anrechnen. Reicht das aus, kannst du ohne weitere Rückfrage weiterschreiben.
+
+![SpamBlocker prüft beide Antworten. Bei der ersten meldest du dich an, die nächste geht ohne Rückfrage durch.](/img/diagrams/spamblocker-replies.svg)
+
+Die Community legt fest, wann sie eine Bestätigung verlangt. Beiträge mit geringem Risiko können automatisch durchgehen. Wer in kurzer Zeit mehrfach denselben Link postet, muss vielleicht ein CAPTCHA lösen oder sich anmelden. Wahrscheinlichen Spam kann die Community direkt ablehnen. Ihre Regeln für bestimmte Verbindungen können auch bei niedrigem Risikowert eine Anmeldung verlangen.
+
+## Warum der Community-Knoten online sein muss
+
+Peers können Kopien angenommener Beiträge verteilen. Nur der Knoten der Community kann neue Beiträge annehmen. Ist er offline, **pausiert die Veröffentlichung**. Ein Peer mit einer Kopie der Diskussion darf die Prüfung weder überspringen noch durch seine eigene ersetzen.
+
+So kann der Betreiber interne Informationen wie den Verlauf der letzten Versuche verwenden, ohne sie mit allen Peers zu teilen. Jede Community entscheidet selbst, welchen Diensten sie vertraut und was sie von ihren Autoren verlangt.
 
 ![Gleicher Autor — Community A → Captcha lösen, Community B → Code eingeben](/img/diagrams/custom-challenges.svg)
 
-## Warum das wichtig ist
+## Mit dem Web2 Schritt halten
 
-Die Spam-Resistenz bleibt lokal in der Community und wird nicht an eine protokollweite Moderationsbehörde ausgelagert. Der Knoten, der die Community hostet, kann die Herausforderung Peer-to-Peer kommunizieren, was bedeutet, dass Communities ihre Abwehrmaßnahmen anpassen können, ohne das gesamte Netzwerk einer Richtlinie zu unterwerfen.
+Wenn Spammer die Taktik wechseln, kann eine Web2-Plattform ihre Erkennung anpassen. Eine Bitsocial-Community hat dieselbe Freiheit. Sie könnte anfangen, auf wiederholte Links zu achten und nur die Verfasser verdächtiger Beiträge um ein CAPTCHA bitten. Stammgäste könnten so direkt weiterdiskutieren.
 
-## Was sich dadurch ändert
-
-Auf einer zentralisierten Plattform wird die Anti-Spam-Richtlinie normalerweise zur Produktrichtlinie. In diesem Fall entscheidet ein Unternehmen, was als gültiger Account, gültiger Beitrag oder akzeptable Reichweite gilt.
-
-Bitsocial bricht diese Kopplung:
-
-- Das Protokoll bleibt neutral
-- Die Community wählt die Herausforderung
-- Apps entscheiden, wie sie diese Herausforderung darstellen oder abstrahieren
-
-Dies passt besser zu einem Netzwerk, das viele Arten sozialer Produkte hosten soll, als zu einem globalen Standard.
+Das [Protokoll](./layman-protocol-explanation.md) legt fest, wie App und Community eine Challenge und die Antwort darauf austauschen. Die App bestimmt, wie sie die Challenge darstellt. Der Betreiber kann den Code laufend verbessern, der entscheidet, **wann eine Rückfrage nötig ist**. Dafür muss er weder auf eine Protokollaktualisierung warten noch andere Communitys zur Übernahme derselben Regeln bewegen.

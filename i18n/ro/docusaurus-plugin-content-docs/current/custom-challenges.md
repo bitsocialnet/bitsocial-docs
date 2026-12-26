@@ -1,39 +1,32 @@
 ---
 title: Provocări personalizate anti-spam
-description: De ce Bitsocial permite fiecărei comunități să-și definească propria politică anti-spam.
+description: "Cum pot comunitățile Bitsocial să îmbunătățească mereu verificările antispam și să le ceară mai puțin celor care postează."
 ---
 
 # Provocări personalizate anti-spam
 
-Bitsocial nu își asumă o singură apărare universală împotriva spamului. Fiecare comunitate poate decide ce necesită o postare sau un răspuns valid, iar această provocare poate fi la fel de ușoară sau de opinie pe cât dorește operatorul.
+Apeși pe **Publică** și răspunsul apare. E posibil să fi trecut deja de o verificare antispam fără să vezi vreun CAPTCHA.
 
-Pentru fluxul complet în limba engleză, de la adresele comunității până la postarea bazată pe provocări, citiți [O explicație completă a protocolului Bitsocial](./layman-protocol-explanation.md).
+O **provocare** este verificarea pe care o face o comunitate înainte să accepte o postare, un răspuns sau un vot. **Fiecare comunitate poate folosi orice verificare pe care o poate programa.** Nodul ei poate verifica vechimea contului, reputația, adresa IP sau o listă de utilizatori autorizați. Poate cere un cod de invitație, o confirmare prin SMS, o plată mică sau dovada că deții un token. Poate și să combine verificările.
 
-## Ce provocare poate fi
+## Cum te poate scuti SpamBlocker de un pas
 
-- Un captcha
-- O verificare a vârstei contului sau a reputației
-- Verificare prin SMS
-- O plată mică
-- O cerință de token sau NFT
-- Reguli bazate pe IP
-- O listă de permise
-- Orice altă politică care poate fi exprimată în cod
+Să presupunem că te autentifici pentru a publica primul răspuns într-o comunitate care folosește [SpamBlocker](./anti-spam/spamblocker.md). Peste câteva minute răspunzi din nou. SpamBlocker verifică noul răspuns și poate refolosi autentificarea anterioară. Dacă e suficientă, poți continua conversația fără să ți se mai ceară nimic.
+
+![SpamBlocker verifică ambele răspunsuri. Te autentifici pentru primul, iar următorul este acceptat fără alte solicitări.](/img/diagrams/spamblocker-replies.svg)
+
+Comunitatea decide când să ceară o confirmare. O postare cu risc mic poate fi acceptată automat. Cine publică același link de mai multe ori într-un interval scurt ar putea fi nevoit să rezolve un CAPTCHA sau să se autentifice. Comunitatea poate respinge direct mesajele care par a fi spam. Regulile de conectare pot impune autentificarea chiar dacă scorul de risc este mic.
+
+## De ce trebuie să fie online nodul comunității
+
+Orice nod poate distribui copii ale postărilor acceptate. Numai nodul comunității poate accepta una nouă. Dacă se deconectează, **publicarea se suspendă**. Un nod care are o copie a discuției nu are dreptul să omită verificarea sau să o înlocuiască cu una proprie.
+
+Astfel, administratorul poate folosi informații private, cum ar fi istoricul încercărilor recente, fără să le comunice tuturor nodurilor. Fiecare comunitate decide în ce servicii are încredere și ce le cere autorilor.
 
 ![Același autor — Comunitatea A → Rezolvă captcha, Comunitatea B → Introdu un cod](/img/diagrams/custom-challenges.svg)
 
-## De ce contează asta
+## În pas cu Web2
 
-Rezistența la spam rămâne locală comunității în loc să fie externalizată către o autoritate de moderare la nivel de protocol. Nodul care găzduiește comunitatea poate comunica provocarea peer-to-peer, ceea ce înseamnă că comunitățile își pot adapta apărarea fără a forța întreaga rețea să adopte o singură politică.
+Când cei care trimit spam schimbă tactica, un site Web2 își poate schimba metoda de detectare. O comunitate Bitsocial are aceeași libertate. Poate începe să detecteze linkurile repetate și să le ceară doar autorilor postărilor suspecte să rezolve un CAPTCHA. Participanții obișnuiți pot reveni imediat la conversație.
 
-## Ce se schimba asta
-
-Pe o platformă centralizată, politica anti-spam devine de obicei o politică de produs. Când se întâmplă acest lucru, o companie decide ce contează drept cont valid, postare validă sau acoperire acceptabilă.
-
-Bitsocial rupe acea cuplare:
-
-- protocolul rămâne neutru
-- comunitatea alege provocarea
-- aplicațiile decid cum să prezinte sau să abstractizeze această provocare
-
-Aceasta se potrivește mai bine pentru o rețea menită să găzduiască mai multe tipuri de produse sociale, mai degrabă decât o singură implicită globală.
+[Protocolul](./layman-protocol-explanation.md) stabilește cum își trimit aplicația și comunitatea provocarea și răspunsul. Aplicația decide cum afișează provocarea. Administratorul poate îmbunătăți continuu codul care stabilește **când să ceară o confirmare**, fără să aștepte o actualizare a protocolului sau să le ceară altor comunități să adopte aceleași reguli.

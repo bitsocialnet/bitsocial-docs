@@ -5,9 +5,9 @@ description: "Paghahambing ng Freenet at ng chat app nitong River sa Bitsocial p
 
 # Bitsocial at Freenet
 
-Ang [Freenet](https://freenet.org/) ay isang peer-to-peer na network para sa pagpapatakbo ng mga app. Sa group chat app nitong [River](https://github.com/freenet/river), may may-ari, mga miyembro at mga patakaran ang bawat silid. Ang mga peer ng Freenet ang nag-iimbak ng silid at sumusuri ng bagong mensahe kaya tuloy ang usapan kahit offline ang gumawa nito. Marami ring peer ang puwedeng magbahagi ng mga post ng komunidad sa Bitsocial, pero sariling node lang ng komunidad ang makakatanggap ng bagong post.
+Ang [Freenet](https://freenet.org/) ay isang peer-to-peer na network para sa pagpapatakbo ng mga app. Sa group chat app nitong [River](https://github.com/freenet/river), may may-ari, mga miyembro at mga patakaran ang bawat silid. Ang mga peer ng Freenet ang nag-iimbak ng silid at sumusuri ng bagong mensahe kaya tuloy ang usapan kahit offline ang gumawa nito. Marami ring peer ang puwedeng magbahagi ng mga post ng komunidad sa Bitsocial, pero sariling node lang ng komunidad ang makakatanggap ng bagong post. **Ganito ang disenyo ng Bitsocial para makagamit ang bawat komunidad ng anumang pagsusuri sa spam na kaya nitong isulat sa code.**
 
-![River · offline ang may-ari — Mensahe → Suri ng mga peer → Silid. Bitsocial — Sagot → Offline ang node → Sagot naantala.](/img/diagrams/freenet.svg)
+![Sinusuri ng mga peer ng River ang mga mensahe kahit offline ang may-ari. Ang node ng Bitsocial ang nagpapatakbo ng mga pagsusuri ng komunidad. Kapag huminto ito, pansamantalang hihinto ang pag-post pero makakapagbahagi pa rin ng mga kopya ang mga peer.](/img/diagrams/freenet.svg)
 
 Dalawang proyekto ang gumamit ng pangalang Freenet. Ang tinatalakay rito ay ang network na dating Locutus na naging Freenet noong 2023. Nagpapatuloy bilang [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html) ang mas lumang network para sa paglalathala nang hindi nagpapakilala.
 
@@ -30,7 +30,11 @@ Sa Bitsocial, puwede ring patayin ng may-ari ang laptop kung nasa ibang lugar an
 
 Puwedeng baguhin ng may-ari sa River ang mga setting na nasa kontrata, gaya ng bilang ng pinakabagong mensaheng itatago. Mas malaking pagbabago ang pagdaragdag ng paraan ng pagtanggap ng miyembro. Kailangang masuri ng bawat peer na nagpapatunay sa silid ang parehong ebidensiya, kaya dapat nakasaad sa kontrata kung paano ito susuriin.
 
-Puwedeng baguhin ng operator ng Bitsocial ang [hamon](/custom-challenges/) sa sariling node nang hindi ina-update ang software ng mga mambabasa o nagse-seed. Puwedeng gumamit ang komunidad ng serbisyong tumutukoy ng spam, magpasagot ng CAPTCHA o papasukin ang mga may-akda sa listahan ng pinapayagan. Posible ito dahil iisang node ang nagpapasya sa bawat post.
+Puwedeng baguhin ng operator ng Bitsocial ang [hamon](/custom-challenges/) sa node ng komunidad. Halimbawa, puwedeng palusutin ng [SpamBlocker](../anti-spam/spamblocker.md) ang isang tugon nang hindi naaantala ang usapan, pero pasagutin ng CAPTCHA ang paulit-ulit na nagpo-post ng parehong link. Puwedeng baguhin ng serbisyo ang paraan ng pagtukoy sa spam nang hindi kailangang malaman ng bawat peer kung paano kinukuwenta ang marka.
+
+**Bakit humihinto ang pag-post kapag offline ang node?** Kayang tiyakin ng isang peer na wasto ang lagda sa post kahapon. Pero hindi nito malalaman kung papasa ang tugon ngayon sa pribadong pagsusuri sa spam. Puwedeng humingi ang isang app sa Freenet ng pag-aprubang may lagda mula sa isang serbisyo, pero kailangan ding online ang serbisyong iyon sa tuwing magbibigay ito ng bagong pag-apruba.
+
+Sa ganitong paraan, makakasabay sa Web2 ang mga komunidad sa Bitsocial kahit magbago ang mga taktika ng spammer. Mapapahusay ng bawat operator ang pagsusuri at mababawasan nito ang hinihingi sa mga lehitimong nagpo-post nang hindi ina-upgrade ang protocol.
 
 ### Pagiging miyembro at pagkapribado
 

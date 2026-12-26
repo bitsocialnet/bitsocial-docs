@@ -1,39 +1,32 @@
 ---
 title: Sfidat e personalizuara kundër spamit
-description: Pse Bitsocial lejon çdo komunitet të përcaktojë politikën e tij anti-spam.
+description: "Si mund t’i përmirësojnë vazhdimisht komunitetet e Bitsocial kontrollet kundër spamit duke kërkuar më pak nga njerëzit që postojnë."
 ---
 
 # Sfidat e personalizuara kundër spamit
 
-Bitsocial nuk supozon një mbrojtje universale të spamit. Secili komunitet mund të vendosë se çfarë kërkon një postim ose përgjigje e vlefshme, dhe kjo sfidë mund të jetë aq e lehtë ose me opinion sa dëshiron operatori.
+Prek **Posto** dhe përgjigjja jote shfaqet. Mund ta kesh kaluar tashmë kontrollin kundër spamit pa parë asnjë CAPTCHA.
 
-Për rrjedhën e plotë të thjeshtë në anglisht nga adresat e komunitetit te postimi i kufizuar nga sfidat, lexoni [Një shpjegim i plotë laik i protokollit Bitsocial](./layman-protocol-explanation.md).
+**Sfida** është kontrolli që kryen komuniteti para se të pranojë një postim, përgjigje ose votë. **Çdo komunitet mund të kryejë çfarëdo kontrolli që mund të shkruajë në kod.** Nyja e tij mund të kontrollojë moshën e llogarisë, reputacionin, adresën IP ose listën e përdoruesve të lejuar. Mund të kërkojë kod ftese, verifikim me SMS, një pagesë të vogël ose dëshmi të zotërimit të një tokeni. Mund edhe t’i kombinojë kontrollet.
 
-## Çfarë sfide mund të jetë
+## Si të kursen një hap SpamBlocker
 
-- Një captcha
-- Një kontroll për moshën ose reputacionin e llogarisë
-- Verifikimi SMS
-- Një pagesë e vogël
-- Një kërkesë shenjë ose NFT
-- Rregullat e bazuara në IP
-- Një listë lejesh
-- Çdo politikë tjetër që mund të shprehet në kod
+Ta zëmë se hyn në llogari për të postuar përgjigjen tënde të parë në një komunitet që përdor [SpamBlocker](./anti-spam/spamblocker.md). Pas pak minutash përgjigjesh sërish. SpamBlocker e kontrollon përgjigjen e re dhe mund ta marrë parasysh hyrjen e mëparshme. Nëse kjo mjafton, vazhdon bisedën pa të kërkuar asgjë tjetër.
+
+![SpamBlocker i kontrollon të dyja përgjigjet. Për të parën hyn në llogari, ndërsa tjetra pranohet pa kërkesa shtesë.](/img/diagrams/spamblocker-replies.svg)
+
+Komuniteti vendos kur të kërkojë verifikim. Një postim me rrezik të ulët mund të pranohet automatikisht. Dikujt që poston të njëjtën lidhje disa herë brenda pak kohe mund t’i kërkohet të zgjidhë një CAPTCHA ose të hyjë në llogari. Komuniteti mund t’i refuzojë menjëherë postimet që duken si spam. Rregullat e lidhjes mund të kërkojnë hyrjen në llogari edhe kur rreziku është i ulët.
+
+## Pse nyja e komunitetit duhet të jetë në linjë
+
+Nyjet mund të shpërndajnë kopje të postimeve të pranuara. Vetëm nyja e komunitetit mund të pranojë një postim të ri. Kur ajo shkëputet nga rrjeti, **postimi pezullohet**. Një nyje që ka një kopje të diskutimit nuk ka të drejtë ta anashkalojë kontrollin apo ta zëvendësojë me kontrollin e vet.
+
+Kjo zgjedhje i lejon administratorit të përdorë të dhëna private, si historiku i përpjekjeve të fundit, pa i ndarë me çdo nyje. Secili komunitet vendos se cilave shërbime t’u besojë dhe çfarë t’u kërkojë autorëve.
 
 ![I njëjti autor — Komuniteti A → Zgjidh captcha, Komuniteti B → Fut kuponin](/img/diagrams/custom-challenges.svg)
 
-## Pse kjo ka rëndësi
+## Në hap me Web2
 
-Rezistenca ndaj mesazheve të padëshiruara mbetet lokale për komunitetin në vend që t'i jepet një autoriteti moderator në të gjithë protokollin. Nyja që pret komunitetin mund të komunikojë sfidën peer-to-peer, që do të thotë se komunitetet mund të përshtatin mbrojtjen e tyre pa e detyruar të gjithë rrjetin në një politikë.
+Kur dërguesit e spamit ndryshojnë taktikë, një faqe Web2 mund të ndryshojë mënyrën si i zbulon. Një komunitet Bitsocial ka të njëjtën liri. Mund të fillojë të kontrollojë nëse përsëriten lidhjet dhe t’u kërkojë vetëm autorëve të postimeve të dyshimta të zgjidhin një CAPTCHA. Pjesëmarrësit e rregullt mund t’i kthehen menjëherë bisedës.
 
-## Çfarë ndryshon kjo
-
-Në një platformë të centralizuar, politika anti-spam zakonisht bëhet politikë produkti. Kur kjo ndodh, një kompani vendos se çfarë llogaritet si një llogari e vlefshme, një postim i vlefshëm ose një shtrirje e pranueshme.
-
-Bitsocial prish atë bashkim:
-
-- protokolli qëndron neutral
-- komuniteti zgjedh sfidën
-- aplikacionet vendosin se si ta paraqesin ose abstragojnë atë sfidë
-
-Ky është një përshtatje më e mirë për një rrjet që synon të presë shumë lloje të produkteve sociale sesa një parazgjedhje globale.
+[Protokolli](./layman-protocol-explanation.md) përcakton si e shkëmbejnë aplikacioni dhe komuniteti sfidën dhe përgjigjen. Aplikacioni vendos si ta shfaqë sfidën. Administratori mund të vazhdojë të përmirësojë kodin që vendos **kur të kërkohet verifikimi**, pa pritur përditësimin e protokollit ose pa u kërkuar komuniteteve të tjera të zbatojnë të njëjtat rregulla.

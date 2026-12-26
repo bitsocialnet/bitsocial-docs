@@ -5,9 +5,9 @@ description: "Porównanie sieci Freenet i jej czatu River z Bitsocial pod kątem
 
 # Bitsocial i Freenet
 
-[Freenet](https://freenet.org/) to sieć peer-to-peer do uruchamiania aplikacji. W jej aplikacji do czatów grupowych [River](https://github.com/freenet/river) każdy pokój ma właściciela, członków i reguły. Węzły Freenet przechowują dane pokoju i sprawdzają nowe wiadomości, więc członkowie mogą rozmawiać dalej, gdy twórca jest offline. W Bitsocial wpisy społeczności też może udostępniać wiele węzłów, ale tylko jej własny węzeł może przyjąć nowy wpis.
+[Freenet](https://freenet.org/) to sieć peer-to-peer do uruchamiania aplikacji. W jej aplikacji do czatów grupowych [River](https://github.com/freenet/river) każdy pokój ma właściciela, członków i reguły. Węzły Freenet przechowują dane pokoju i sprawdzają nowe wiadomości, więc członkowie mogą rozmawiać dalej, gdy twórca jest offline. W Bitsocial wpisy społeczności też może udostępniać wiele węzłów, ale tylko jej własny węzeł może przyjąć nowy wpis. **Bitsocial przyjął takie rozwiązanie, aby każda społeczność mogła stosować dowolne zabezpieczenia przed spamem, jakie potrafi zaprogramować.**
 
-![River · właściciel offline — Wiadomość → Węzły sprawdzają → Pokój. Bitsocial — Odpowiedź → Węzeł offline → Odpowiedź czeka.](/img/diagrams/freenet.svg)
+![Węzły River sprawdzają wiadomości, gdy właściciel jest offline. W Bitsocial węzeł społeczności stosuje jej własne testy. Gdy przestaje działać, publikowanie zostaje wstrzymane, ale inne węzły mogą dalej udostępniać kopie.](/img/diagrams/freenet.svg)
 
 Nazwy Freenet używały dwa projekty. Ta strona dotyczy sieci znanej pierwotnie jako Locutus, która w 2023 r. przyjęła nazwę Freenet. Starsza sieć anonimowych publikacji działa dalej jako [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html).
 
@@ -30,7 +30,11 @@ W Bitsocial właściciel również może wyłączyć laptop, jeśli uruchomił w
 
 Właściciel pokoju River może zmieniać ustawienia przewidziane w kontrakcie, na przykład liczbę przechowywanych ostatnich wiadomości. Dodanie nowego sposobu przyjmowania członków to większa zmiana. Każdy węzeł weryfikujący pokój musi umieć sprawdzić te same dowody, więc kontrakt musi określać sposób ich weryfikacji.
 
-Operator Bitsocial może zmienić [mechanizm weryfikacji](/custom-challenges/) na własnym węźle bez aktualizowania oprogramowania czytelników ani osób udostępniających treść. Społeczność może odpytać usługę wykrywania spamu, poprosić o rozwiązanie testu CAPTCHA lub przepuszczać autorów z listy uprawnionych. Taka elastyczność wynika z powierzenia decyzji o każdym wpisie jednemu węzłowi.
+Operator społeczności Bitsocial może zmienić [mechanizm weryfikacji](/custom-challenges/) w jej węźle. Na przykład [SpamBlocker](../anti-spam/spamblocker.md) może przepuścić odpowiedź bez przerywania rozmowy, a osobę, która wielokrotnie publikuje ten sam link, poprosić o rozwiązanie testu CAPTCHA. Usługa może zmienić sposób wykrywania spamu bez konieczności wdrażania w każdym węźle metody obliczania ryzyka.
+
+**Dlaczego publikowanie zostaje wstrzymane, gdy węzeł jest offline?** Inny węzeł może zweryfikować podpis pod wczorajszym wpisem. Nie może rozstrzygnąć, czy dzisiejsza odpowiedź przejdzie wewnętrzny test antyspamowy. Aplikacja w sieci Freenet mogłaby wymagać podpisanej zgody zewnętrznej usługi, ale wtedy ta usługa też musiałaby być dostępna przy wydawaniu każdej nowej zgody.
+
+W ten sposób społeczności Bitsocial mogą dotrzymać kroku serwisom Web2, gdy spamerzy zmieniają taktykę. Każdy operator może ulepszać testy i ułatwiać publikowanie uczciwym autorom bez aktualizacji protokołu.
 
 ### Członkostwo i prywatność
 

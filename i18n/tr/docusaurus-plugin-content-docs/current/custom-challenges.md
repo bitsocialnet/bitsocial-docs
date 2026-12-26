@@ -1,39 +1,32 @@
 ---
 title: Özel Spam Önleme Sınamaları
-description: Bitsocial neden her topluluğun kendi anti-spam politikasını tanımlamasına izin veriyor?
+description: "Bitsocial toplulukları gönderi paylaşanlardan daha az şey isterken spam denetimlerini nasıl sürekli iyileştirebilir?"
 ---
 
 # Özel Spam Önleme Sınamaları
 
-Bitsocial tek bir evrensel spam savunması üstlenmez. Her topluluk, geçerli bir gönderinin veya yanıtın neyi gerektirdiğine karar verebilir ve bu zorluk, operatörün istediği kadar hafif veya fikir odaklı olabilir.
+**Gönder** düğmesine dokundunuz ve yanıtınız yayımlandı. CAPTCHA görmeden bir spam denetiminden geçmiş olabilirsiniz.
 
-Topluluk adreslerinden sorgulamaya yönelik gönderilere kadar tam bir sade İngilizce akışı için şu adresi okuyun: [Bitsocial protokolünün tam bir meslekten olmayan açıklaması](./layman-protocol-explanation.md).
+**Sınama**, bir topluluğun gönderi, yanıt veya oy kabul etmeden önce yaptığı denetimdir. **Her topluluk kodla ifade edebildiği her türlü denetimi uygulayabilir.** Topluluk düğümü hesabın yaşını, itibarını, IP adresini veya izin listesini kontrol edebilir. Davet kodu, SMS doğrulaması, küçük bir ödeme ya da token sahibi olduğunuzu gösteren bir kanıt isteyebilir. Birden çok denetimi birlikte de kullanabilir.
 
-## Ne gibi bir zorluk olabilir
+## SpamBlocker bir adımı nasıl atlamanızı sağlayabilir?
 
-- Bir captcha
-- Hesap yaşı veya itibar kontrolü
-- SMS doğrulaması
-- Küçük bir ödeme
-- Token veya NFT gereksinimi
-- IP tabanlı kurallar
-- İzin verilenler listesi
-- Kodla ifade edilebilecek diğer herhangi bir politika
+[SpamBlocker](./anti-spam/spamblocker.md) kullanan bir toplulukta ilk yanıtınızı paylaşmak için oturum açtığınızı düşünün. Birkaç dakika sonra tekrar yanıt veriyorsunuz. SpamBlocker yeni yanıtı denetlerken önceki oturum açma işleminizi dikkate alabilir. Bu yeterliyse başka bir işlem yapmadan sohbete devam edebilirsiniz.
+
+![SpamBlocker iki yanıtı da denetler. İlk yanıt için oturum açarsınız, sonraki yanıt başka bir istek olmadan kabul edilir.](/img/diagrams/spamblocker-replies.svg)
+
+Ne zaman doğrulama isteneceğine topluluk karar verir. Düşük riskli bir gönderi otomatik olarak kabul edilebilir. Aynı bağlantıyı kısa aralıklarla paylaşan birinin CAPTCHA çözmesi veya oturum açması gerekebilir. Topluluk, spam olma olasılığı yüksek gönderileri doğrudan reddedebilir. Bağlantı kuralları, risk puanı düşükken bile oturum açmayı gerektirebilir.
+
+## Topluluk düğümü neden çevrimiçi olmalı?
+
+Eşler kabul edilen gönderilerin kopyalarını paylaşabilir. Yeni bir gönderiyi yalnızca topluluğun kendi düğümü kabul edebilir. Düğüm çevrimdışı olursa **yeni gönderi kabulü duraklar**. Tartışmanın bir kopyasını tutan eş, denetimi atlama veya kendi denetimini onun yerine koyma yetkisine sahip değildir.
+
+Bu tercih, işletmecinin son denemelerin geçmişi gibi özel bilgileri her eşle paylaşmadan kullanabilmesini sağlar. Her topluluk hangi hizmetlere güveneceğine ve yazarlardan ne isteyeceğine kendisi karar verir.
 
 ![Aynı yazar — Topluluk A → Captcha çöz, Topluluk B → Kupon gir](/img/diagrams/custom-challenges.svg)
 
-## Bu neden önemli?
+## Web2'ye ayak uydurmak
 
-Spam direnci, protokol çapında bir denetleme otoritesine devredilmek yerine topluluk için yerel olarak kalır. Topluluğu barındıran düğüm, zorluğu eşler arası iletebilir; bu, toplulukların, tüm ağı tek bir politikaya zorlamadan savunmalarını uyarlayabilecekleri anlamına gelir.
+Spam gönderenler taktik değiştirdiğinde bir Web2 sitesi onları saptama yöntemini değiştirebilir. Bir Bitsocial topluluğu da aynı özgürlüğe sahiptir. Örneğin tekrarlanan bağlantıları denetlemeye başlayıp yalnızca şüpheli gönderilerin yazarlarından CAPTCHA çözmelerini isteyebilir. Düzenli katılımcılar hemen sohbete dönebilir.
 
-## Bu neyi değiştirir?
-
-Merkezi bir platformda anti-spam politikası genellikle ürün politikası haline gelir. Bu gerçekleştiğinde neyin geçerli bir hesap, geçerli bir gönderi veya kabul edilebilir erişim olarak sayılacağına bir şirket karar verir.
-
-Bitsocial bu bağlantıyı bozuyor:
-
-- protokol tarafsız kalıyor
-- topluluk mücadeleyi seçer
-- uygulamalar bu zorluğun nasıl sunulacağına veya soyutlanacağına karar verir
-
-Bu, tek bir küresel varsayılan yerine birçok türde sosyal ürünü barındırmayı amaçlayan bir ağ için daha uygun bir seçimdir.
+[Protokol](./layman-protocol-explanation.md), uygulama ile topluluğun sınamayı ve yanıtı birbirine nasıl ileteceğini belirler. Sınamanın nasıl gösterileceğine uygulama karar verir. İşletmeci, protokolün güncellenmesini beklemeden ve diğer topluluklardan aynı kuralları benimsemelerini istemeden **ne zaman doğrulama isteneceğini** belirleyen kodu sürekli iyileştirebilir.

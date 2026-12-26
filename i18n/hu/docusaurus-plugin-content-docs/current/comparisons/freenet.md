@@ -5,9 +5,9 @@ description: "A Freenet és a River csevegőalkalmazás összevetése a Bitsocia
 
 # Bitsocial és Freenet
 
-A [Freenet](https://freenet.org/) alkalmazások futtatására szolgáló peer-to-peer hálózat. Csoportos csevegőalkalmazásában, a [River](https://github.com/freenet/river) alkalmazásban minden szobának saját tulajdonosa, tagjai és szabályai vannak. A Freenet csomópontjai tárolják a szobát és ellenőrzik az új üzeneteket, így a tagok a létrehozó távollétében is beszélgethetnek. Egy Bitsocial-közösség bejegyzéseit is sok csomópont megoszthatja, de új bejegyzést csak a közösség saját csomópontja fogadhat el.
+A [Freenet](https://freenet.org/) alkalmazások futtatására szolgáló peer-to-peer hálózat. Csoportos csevegőalkalmazásában, a [River](https://github.com/freenet/river) alkalmazásban minden szobának saját tulajdonosa, tagjai és szabályai vannak. A Freenet csomópontjai tárolják a szobát és ellenőrzik az új üzeneteket, így a tagok a létrehozó távollétében is beszélgethetnek. Egy Bitsocial-közösség bejegyzéseit is sok csomópont megoszthatja, de új bejegyzést csak a közösség saját csomópontja fogadhat el. **A Bitsocial azért működik így, hogy minden közösség bármilyen, kódban megfogalmazható spamszűrési eljárást használhasson.**
 
-![River · a tulajdonos offline — Üzenet → Társak ellenőrzik → Szoba. Bitsocial — Válasz → Csomópont offline → Válasz várakozik.](/img/diagrams/freenet.svg)
+![A River csomópontjai a tulajdonos távollétében is ellenőrzik az üzeneteket. A Bitsocialban a közösség saját csomópontja végzi az ellenőrzést. Ha leáll, a közzététel szünetel, de a többi csomópont továbbra is megoszthatja a másolatokat.](/img/diagrams/freenet.svg)
 
 Két projekt is használta a Freenet nevet. Ez az oldal az eredetileg Locutus néven ismert hálózatról szól, amely 2023-ban vette fel a Freenet nevet. A régebbi, névtelen közzétételt szolgáló hálózat [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html) néven működik tovább.
 
@@ -30,7 +30,11 @@ A Bitsocialban is kikapcsolva maradhat a tulajdonos laptopja, ha a közösség c
 
 A River-szoba tulajdonosa változtathat a szerződésben szereplő beállításokon, például azon, hány üzenetet őrizzen meg a szoba a legutóbbiak közül. Új felvételi mód bevezetése már nagyobb változás. Minden, a szobát ellenőrző csomópontnak tudnia kell ugyanazokat a bizonyítékokat ellenőrizni, ezért az ellenőrzés módját a szerződésnek kell meghatároznia.
 
-A Bitsocial-közösség üzemeltetője saját csomópontján módosíthatja az [ellenőrzési feladatot](/custom-challenges/) anélkül, hogy az olvasók vagy a tartalmat megosztók szoftverét frissíteni kellene. A közösség igénybe vehet spamszűrő szolgáltatást, kérheti CAPTCHA megoldását, vagy átengedheti az engedélyezett listán szereplő szerzőket. Ezt a rugalmasságot az teszi lehetővé, hogy minden bejegyzésről egyetlen csomópont dönt.
+A Bitsocial-közösség üzemeltetője a közösség csomópontján módosíthatja az [ellenőrzést](/custom-challenges/). A [SpamBlocker](../anti-spam/spamblocker.md) például a beszélgetés megszakítása nélkül átengedhet egy választ, miközben CAPTCHA megoldását kérheti attól, aki ugyanazt a hivatkozást küldi be újra meg újra. A szolgáltatás változtathat a spamszűrés módján anélkül, hogy minden csomópontnak ismernie kellene a pontszám kiszámításának módját.
+
+**Miért szünetel a közzététel, ha a csomópont leáll?** Egy másik csomópont ellenőrizheti a tegnapi bejegyzés aláírását. Azt viszont nem tudja eldönteni, hogy a mai válasz átmegy-e egy nem nyilvános spamszűrőn. Egy Freenet-alkalmazás is kérhet aláírt jóváhagyást egy szolgáltatástól, de akkor annak minden új jóváhagyáskor elérhetőnek kell lennie.
+
+Így a Bitsocial-közösségek a spammódszerek változásával is lépést tarthatnak a Web2-vel. Minden üzemeltető a protokoll frissítése nélkül javíthat a szűrésen és könnyítheti meg a jóhiszemű szerzők dolgát.
 
 ### Tagság és adatvédelem
 

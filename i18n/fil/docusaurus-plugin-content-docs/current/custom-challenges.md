@@ -1,39 +1,32 @@
 ---
 title: Mga Pasadyang Anti-Spam na Hamon
-description: Bakit hinahayaan ng Bitsocial ang bawat komunidad na tukuyin ang sarili nitong patakaran laban sa spam.
+description: "Paano mapapahusay ng mga komunidad sa Bitsocial ang pagsusuri sa spam habang binabawasan ang hinihingi sa mga nagpo-post."
 ---
 
 # Mga Pasadyang Anti-Spam na Hamon
 
-Hindi ipinapalagay ng Bitsocial ang isang unibersal na pagtatanggol sa spam. Ang bawat komunidad ay maaaring magpasya kung ano ang kinakailangan ng isang wastong post o tugon, at ang hamon na iyon ay maaaring maging kasing-gaan o opinyon ayon sa gusto ng operator.
+Pinindot mo ang **I-post** at lumabas ang tugon mo. Posibleng nakapasa ka na sa pagsusuri sa spam nang walang nakitang CAPTCHA.
 
-Para sa buong plain-English na daloy mula sa mga address ng komunidad hanggang sa pag-post na may hamon, basahin [Isang kumpletong paliwanag ng karaniwang tao sa Bitsocial protocol](./layman-protocol-explanation.md).
+Ang **hamon** ay pagsusuring ginagawa ng komunidad bago tanggapin ang isang post, tugon o boto. **Puwedeng gamitin ng bawat komunidad ang anumang pagsusuri na kaya nitong isulat sa code.** Puwedeng tingnan ng node nito ang tagal ng account, reputasyon, IP address o listahan ng mga pinapayagan. Puwede itong humingi ng code ng imbitasyon, pagpapatunay sa SMS, maliit na bayad o patunay ng pagmamay-ari ng token. Puwede rin nitong pagsamahin ang mga pagsusuri.
 
-## Ano ang maaaring maging hamon
+## Paano ka matutulungan ng SpamBlocker na makalaktaw ng isang hakbang
 
-- Isang captcha
-- Isang pagsusuri sa edad ng account o reputasyon
-- SMS verification
-- Isang maliit na bayad
-- Isang token o NFT na kinakailangan
-- Mga panuntunang nakabatay sa IP
-- Isang allowlist
-- Anumang iba pang patakaran na maaaring ipahayag sa code
+Halimbawang nag-sign in ka para makapagpadala ng unang tugon sa komunidad na gumagamit ng [SpamBlocker](./anti-spam/spamblocker.md). Pagkalipas ng ilang minuto, tumugon ka ulit. Susuriin ng SpamBlocker ang bagong tugon at puwede nitong gamitin ang nauna mong pag-sign in. Kung sapat na iyon para pumasa, tuloy ang usapan nang walang hinihinging iba.
+
+![Sinusuri ng SpamBlocker ang parehong tugon. Mag-sign in ka para sa una at lulusot ang kasunod nang walang karagdagang tanong.](/img/diagrams/spamblocker-replies.svg)
+
+Ang komunidad ang nagpapasya kung kailan hihingi ng pagpapatunay. Puwedeng awtomatikong pumasa ang post na mababa ang panganib. Ang sunod-sunod na nagpo-post ng parehong link ay maaaring kailanganing sumagot ng CAPTCHA o mag-sign in. Puwedeng tanggihan agad ng komunidad ang mukhang spam. Maaari ding kailanganin ang pag-sign in dahil sa mga patakaran sa koneksyon kahit mababa ang marka ng panganib.
+
+## Bakit kailangang online ang node ng komunidad
+
+Puwedeng magbahagi ang mga peer ng mga kopya ng tinanggap nang mga post. Ang node lang ng komunidad ang puwedeng tumanggap ng bago. Kapag offline ito, **pansamantalang hihinto ang pag-post**. Walang awtoridad ang peer na may kopya ng usapan na laktawan ang pagsusuri o palitan ito ng sarili niyang paraan.
+
+Dahil dito, magagamit ng operator ang pribadong impormasyon, gaya ng tala ng mga kamakailang pagtatangkang mag-post, nang hindi ito ibinabahagi sa bawat peer. Ang bawat komunidad ang nagpapasya kung aling mga serbisyo ang pagkakatiwalaan at kung ano ang hihingin sa mga nagpo-post.
 
 ![Iisang may-akda — Komunidad A → Lutasin ang captcha, Komunidad B → Ilagay ang code](/img/diagrams/custom-challenges.svg)
 
-## Bakit ito mahalaga
+## Pagsabay sa Web2
 
-Ang paglaban sa spam ay nananatiling lokal sa komunidad sa halip na i-outsource sa isang awtoridad sa pagmo-moderate sa buong protocol. Ang node na nagho-host sa komunidad ay maaaring makipag-usap sa hamon ng peer-to-peer, na nangangahulugan na ang mga komunidad ay maaaring iakma ang kanilang mga depensa nang hindi pinipilit ang buong network sa isang patakaran.
+Kapag nagbago ng taktika ang mga spammer, puwedeng baguhin ng isang Web2 site ang paraan ng pagtukoy sa kanila. Ganoon din ang isang komunidad sa Bitsocial. Puwede nitong simulang bantayan ang mga paulit-ulit na link at pasagutin lang ng CAPTCHA ang may kahina-hinalang post. Makakabalik agad sa usapan ang mga suki.
 
-## Ano ang pagbabago nito
-
-Sa isang sentralisadong platform, ang patakarang anti-spam ay karaniwang nagiging patakaran sa produkto. Kapag nangyari iyon, magpapasya ang isang kumpanya kung ano ang maituturing na valid na account, valid na post, o katanggap-tanggap na abot.
-
-Ang bitsocial break na pagsasama:
-
-- ang protocol ay nananatiling neutral
-- pinipili ng komunidad ang hamon
-- nagpapasya ang mga app kung paano ipakita o i-abstract ang hamon na iyon
-
-Ito ay mas angkop para sa isang network na nilalayong mag-host ng maraming uri ng mga social na produkto kaysa sa isang pandaigdigang default.
+Itinatakda ng [protocol](./layman-protocol-explanation.md) kung paano nagpapalitan ng hamon at sagot ang app at komunidad. Ang app ang nagpapasya kung paano ito ipapakita. Patuloy na mapapahusay ng operator ang code na nagpapasya **kung kailan magtatanong** nang hindi naghihintay ng upgrade sa protocol o nakikiusap sa ibang komunidad na sundin ang parehong patakaran.

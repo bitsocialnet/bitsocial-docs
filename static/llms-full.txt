@@ -36,7 +36,7 @@ The content is biased toward inference-time lookup, not formal API reference gen
 ## Protocol notes
 
 - [Browser Peer-to-Peer](https://docs.bitsocial.net/browser-p2p/): How a Bitsocial web app runs a real libp2p node in the browser tab, which transports it uses, and the 2026 upstream fix that made publishing from a tab work.
-- [Custom Anti-Spam Challenges](https://docs.bitsocial.net/custom-challenges/): Why Bitsocial lets each community define its own anti-spam policy.
+- [Custom Anti-Spam Challenges](https://docs.bitsocial.net/custom-challenges/): How Bitsocial communities can keep improving their spam checks while asking less of the people who post.
 - [Identity and Community Ownership](https://docs.bitsocial.net/identity-and-ownership/): How Bitsocial treats profiles and communities as key-controlled property instead of revocable platform accounts.
 - [Local Moderation, Not Global Bans](https://docs.bitsocial.net/local-moderation/): What Bitsocial means when it says moderation stays local.
 - [Peer-to-Peer Protocol](https://docs.bitsocial.net/peer-to-peer-protocol/): How Bitsocial uses IPFS/libp2p, public-key addressing, peer-to-peer pubsub, and browser P2P nodes to deliver serverless social media.
@@ -585,49 +585,55 @@ bottleneck.
 
 Source: https://docs.bitsocial.net/custom-challenges/
 Path: docs/custom-challenges.md
-Description: Why Bitsocial lets each community define its own anti-spam policy.
+Description: How Bitsocial communities can keep improving their spam checks while asking less of the people who post.
 
 # Custom Anti-Spam Challenges
 
-Bitsocial does not assume one universal spam defense. Each community can decide what a valid post
-or reply requires, and that challenge can be as lightweight or opinionated as the operator wants.
+You tap **Post** and your reply goes through. You may have just passed a spam check without
+seeing a CAPTCHA.
 
-For the full plain-English flow from community addresses to challenge-gated posting, read
-[A complete layman explanation of the Bitsocial protocol](https://docs.bitsocial.net/layman-protocol-explanation/).
+A **challenge** is the check a community runs before it accepts a post, reply or vote.
+**Each community can run any check it can express in code.** Its node can check account
+age, reputation, IP address or an allowlist. It can ask for an invite code, SMS verification,
+a small payment or proof of token ownership. It can also combine checks.
 
-## What a challenge can be
+## How SpamBlocker can save you a step
 
-- A captcha
-- An account-age or reputation check
-- SMS verification
-- A small payment
-- A token or NFT requirement
-- IP-based rules
-- An allowlist
-- Any other policy that can be expressed in code
+Suppose you sign in to post your first reply in a community that uses
+[SpamBlocker](https://docs.bitsocial.net/anti-spam/spamblocker/). A few minutes later, you reply again.
+SpamBlocker checks the new reply and can reuse your earlier sign-in. If that's enough to
+pass, you can keep talking without another prompt.
+
+![SpamBlocker checks both replies. You sign in for the first and the next one passes without a prompt.](https://docs.bitsocial.net/img/diagrams/spamblocker-replies.svg)
+
+The community chooses when to ask for verification. A low-risk post can pass automatically.
+Someone posting the same link in rapid succession might have to solve a CAPTCHA or sign in.
+The community can reject likely spam outright. Its connection rules can also require a sign-in
+even when the risk score is low.
+
+## Why the community node needs to be online
+
+Peers can share copies of accepted posts. Only the community's node can accept a new one.
+If it goes offline, **posting pauses**. A peer with a copy of the discussion has no authority
+to skip the check or substitute its own.
+
+That choice lets the operator use private information, such as a history of recent attempts,
+without sharing it with every peer. Each community decides which services to trust and
+what to ask of its authors.
 
 ![The same author can face a captcha in one community and an invite code in another.](https://docs.bitsocial.net/img/diagrams/custom-challenges.svg)
 
-## Why this matters
+## Keeping up with Web2
 
-Spam resistance stays local to the community instead of being outsourced to a protocol-wide
-moderation authority. The node that hosts the community can communicate the challenge
-peer-to-peer, which means communities can adapt their defenses without forcing the entire network
-into one policy.
+When spammers change tactics, a Web2 site can change how it spots them.
+A Bitsocial community has the same freedom. It could start checking for repeated links and
+ask only the authors of suspicious posts to solve a CAPTCHA. Regulars could go straight
+back to the conversation.
 
-## What this changes
-
-On a centralized platform, anti-spam policy usually becomes product policy. When that happens, one
-company decides what counts as a valid account, a valid post, or acceptable reach.
-
-Bitsocial breaks that coupling:
-
-- the protocol stays neutral
-- the community chooses the challenge
-- apps decide how to present or abstract that challenge
-
-This is a better fit for a network meant to host many kinds of social products rather than one
-global default.
+The [protocol](https://docs.bitsocial.net/layman-protocol-explanation/) defines how the app and the community
+exchange a challenge and its answer. The app decides how to present it. The operator can
+keep improving the code that decides **when to ask**, without waiting for a protocol upgrade
+or asking other communities to adopt the same rules.
 
 ### Identity and Community Ownership
 
@@ -3357,9 +3363,10 @@ Description: How Freenet and its River chat app compare with Bitsocial on hostin
 chat app, [River](https://github.com/freenet/river), gives each room an owner, members and rules.
 Freenet peers store the room and check new messages, so members can keep talking while the
 creator is offline. A Bitsocial community can also have many peers serving its posts, but only
-the community's own node can accept a new one.
+the community's own node can accept a new one. **Bitsocial makes that choice so each community
+can run any spam check it can express in code.**
 
-![With the owner offline, River peers can check new messages. Bitsocial replies wait for the community node to return.](https://docs.bitsocial.net/img/diagrams/freenet.svg)
+![River peers check messages while the owner is offline. The Bitsocial community node runs custom checks. If it stops, posting pauses and peers can still serve copies.](https://docs.bitsocial.net/img/diagrams/freenet.svg)
 
 Two projects have used the name Freenet. This page covers the network originally called Locutus,
 which took the Freenet name in 2023. The older anonymous publishing network continues as
@@ -3403,10 +3410,18 @@ A River owner can change settings the contract provides, such as the number of r
 retain. Adding a new way to admit members is a bigger change. Every peer validating the room
 needs to be able to check the same evidence, so the contract must define how to verify it.
 
-A Bitsocial operator can change the [challenge](https://docs.bitsocial.net/custom-challenges/) on their own node without
-updating the software that readers or seeders run. A community can call a spam detection service,
-ask for a captcha or let authors on an allowlist through. That flexibility comes from giving one
-node the decision on each post.
+A Bitsocial operator can change the [challenge](https://docs.bitsocial.net/custom-challenges/) on the community node.
+For example, [SpamBlocker](https://docs.bitsocial.net/anti-spam/spamblocker/) can let a low-risk reply through
+immediately and ask someone posting the same link repeatedly to solve a CAPTCHA. The service
+can change how it scores posts without requiring every peer to run the new code.
+
+**Why pause posting when the node goes offline?** A peer can verify the signature on yesterday's
+post. It can't decide whether today's reply passes a private spam check. A Freenet app could
+require a signed approval from a service, but that service would then need to be online for
+each new approval too.
+
+This is how Bitsocial communities can keep up with Web2 as spam tactics change. Each operator
+can improve the checks and ask less of genuine authors without a protocol upgrade.
 
 ### Membership and privacy
 

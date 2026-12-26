@@ -5,9 +5,9 @@ description: "对比 Freenet 及其聊天应用 River 与 Bitsocial 的托管、
 
 # Bitsocial 与 Freenet
 
-[Freenet](https://freenet.org/) 是运行应用的点对点网络。它的群聊应用 [River](https://github.com/freenet/river) 为每个房间设置所有者、成员和规则。Freenet 节点保存房间数据并检查新消息，所以即使创建者离线，成员仍可继续讨论。Bitsocial 社区也可以有多个节点提供帖子，但只有社区自己的节点能接受新帖。
+[Freenet](https://freenet.org/) 是运行应用的点对点网络。它的群聊应用 [River](https://github.com/freenet/river) 为每个房间设置所有者、成员和规则。Freenet 节点保存房间数据并检查新消息，所以即使创建者离线，成员仍可继续讨论。Bitsocial 社区也可以有多个节点提供帖子，但只有社区自己的节点能接受新帖。 **Bitsocial 这样设计，是为了让每个社区都能采用任何可以用代码实现的反垃圾信息措施。**
 
-![River · 所有者离线 — 消息 → 节点检查 → 聊天室. Bitsocial — 回复 → 节点离线 → 回复待发.](/img/diagrams/freenet.svg)
+![在 River 中，即使所有者离线，节点也能检查消息。在 Bitsocial 中，社区自己的节点执行自定义检查。这个节点离线时，发帖暂停，其他节点仍可提供已有帖子的副本。](/img/diagrams/freenet.svg)
 
 有两个项目曾使用 Freenet 这个名字。本文讨论的网络原名 Locutus，2023 年更名为 Freenet。较早的匿名发布网络现以 [Hyphanet](https://www.hyphanet.org/freenet-renamed-to-hyphanet.html) 的名称继续发展。
 
@@ -30,7 +30,11 @@ description: "对比 Freenet 及其聊天应用 River 与 Bitsocial 的托管、
 
 River 房间所有者可调整合约提供的设置，例如保留多少条近期消息。新增一种接纳成员的方式需要更大的改动。所有验证房间数据的节点都要能检查相同的凭据，因此合约必须定义验证方法。
 
-Bitsocial 运营者可以在自己的节点上更改[验证方式](/custom-challenges/)，读者和做种者无须更新软件。社区可以调用垃圾信息检测服务、要求填写验证码或直接放行允许名单上的作者。由一个节点逐帖决定是否接受，带来了这种灵活性。
+Bitsocial 社区的运营者可以在自己的节点上更改[验证方式](/custom-challenges/)。例如，[SpamBlocker](../anti-spam/spamblocker.md) 可以直接放行一条回复，让对话继续，同时要求反复发布同一链接的人完成 CAPTCHA 验证。服务可以改进识别垃圾信息的方法，无需让每个节点都掌握评分算法。
+
+**社区节点离线时为什么要暂停发帖？** 其他节点可以验证昨天那篇帖子的签名，却无法判断今天的回复能否通过不公开的检查。Freenet 应用也可以要求某项服务签名批准，但每次有新的请求需要批准时，该服务都得在线。
+
+即使垃圾信息的发送手法不断变化，Bitsocial 社区也能跟上 Web2 的步伐。运营者可以改进检查方式，减少正常用户发帖时要做的操作，无需升级协议。
 
 ### 成员资格和隐私
 

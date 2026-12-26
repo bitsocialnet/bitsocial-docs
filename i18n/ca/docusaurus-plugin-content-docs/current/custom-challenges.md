@@ -1,39 +1,32 @@
 ---
 title: Reptes antispam personalitzats
-description: Per què Bitsocial permet a cada comunitat definir la seva pròpia política anti-spam.
+description: "Com les comunitats de Bitsocial poden continuar millorant els controls antispam i estalviar passos a qui publica."
 ---
 
 # Reptes antispam personalitzats
 
-Bitsocial no assumeix una defensa universal contra el correu brossa. Cada comunitat pot decidir què requereix una publicació o resposta vàlida, i aquest repte pot ser tan lleuger o opinió com vulgui l'operador.
+Toques **Publica** i s’envia la resposta. Potser acabes de superar un control antispam sense veure cap CAPTCHA.
 
-Per obtenir el flux complet en anglès senzill, des de les adreces de la comunitat fins a la publicació limitada per desafiaments, llegiu [Una explicació completa del protocol Bitsocial](./layman-protocol-explanation.md).
+Un **repte** és la comprovació que fa una comunitat abans d’acceptar una publicació, una resposta o un vot. **Cada comunitat pot aplicar qualsevol control que pugui programar.** El seu node pot comprovar l’antiguitat del compte, la reputació, l’adreça IP o una llista d’autoritzats. Pot demanar un codi d’invitació, una verificació per SMS, un petit pagament o una prova que tens un token. També pot combinar diversos controls.
 
-## Quin repte pot ser
+## Com et pot estalviar un pas SpamBlocker
 
-- Un captcha
-- Una comprovació de l'edat del compte o de la reputació
-- Verificació per SMS
-- Un petit pagament
-- Un requisit de testimoni o NFT
-- Regles basades en IP
-- Una llista de permisos
-- Qualsevol altra política que es pugui expressar en codi
+Imagina que inicies la sessió per publicar la primera resposta en una comunitat que fa servir [SpamBlocker](./anti-spam/spamblocker.md). Al cap d’uns minuts tornes a respondre. SpamBlocker comprova la nova resposta i pot aprofitar l’inici de sessió anterior. Si amb això n’hi ha prou, pots continuar parlant sense que et demani res més.
+
+![SpamBlocker comprova totes dues respostes. Inicies la sessió per a la primera i la següent passa sense que et demani res més.](/img/diagrams/spamblocker-replies.svg)
+
+La comunitat decideix quan demana una verificació. Una publicació de baix risc pot passar automàticament. Si algú publica el mateix enllaç moltes vegades en poc temps, pot ser que hagi de resoldre un CAPTCHA o iniciar la sessió. La comunitat pot rebutjar directament el contingut que probablement sigui brossa. Les regles de connexió també poden exigir que iniciïs la sessió encara que la puntuació de risc sigui baixa.
+
+## Per què el node de la comunitat ha d’estar en línia
+
+Els nodes poden compartir còpies de les publicacions acceptades. Només el node de la comunitat en pot acceptar una de nova. Si es desconnecta, **no es pot publicar fins que torni**. Un node amb una còpia del debat no té permís per saltar-se el control ni per substituir-lo pel seu.
+
+Això permet a qui gestiona la comunitat fer servir informació privada, com ara l’historial dels intents recents, sense compartir-la amb tots els nodes. Cada comunitat tria en quins serveis confia i què demana als autors.
 
 ![Mateix autor — Comunitat A → Resol un captcha, Comunitat B → Introdueix un codi](/img/diagrams/custom-challenges.svg)
 
-## Per què això importa
+## Seguir el ritme del Web2
 
-La resistència al correu brossa es manté local a la comunitat en lloc de subcontractar-se a una autoritat de moderació de tot el protocol. El node que allotja la comunitat pot comunicar el repte peer-to-peer, el que significa que les comunitats poden adaptar les seves defenses sense forçar tota la xarxa a una sola política.
+Quan canvien les tàctiques de qui envia contingut brossa, un lloc del Web2 pot canviar la manera de detectar-lo. Les comunitats de Bitsocial tenen la mateixa llibertat. Poden començar a detectar enllaços repetits i demanar només als autors de publicacions sospitoses que resolguin un CAPTCHA. Els participants habituals poden continuar la conversa de seguida.
 
-## Què canvia això
-
-En una plataforma centralitzada, la política anti-spam normalment es converteix en política de producte. Quan això passa, una empresa decideix què es considera un compte vàlid, una publicació vàlida o un abast acceptable.
-
-Bitsocial trenca aquest acoblament:
-
-- el protocol es manté neutral
-- la comunitat tria el repte
-- les aplicacions decideixen com presentar o abstraure aquest repte
-
-Això s'adapta millor a una xarxa destinada a allotjar molts tipus de productes socials en lloc d'un predeterminat global.
+El [protocol](./layman-protocol-explanation.md) defineix com s’intercanvien el repte i la resposta entre l’aplicació i la comunitat. L’aplicació decideix com presentar el repte. Qui gestiona la comunitat pot continuar millorant el codi que decideix **quan cal demanar una verificació**, sense esperar cap actualització del protocol ni demanar a les altres comunitats que adoptin les mateixes regles.
