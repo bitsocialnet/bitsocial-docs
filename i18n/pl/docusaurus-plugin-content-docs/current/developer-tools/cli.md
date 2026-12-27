@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Zbudowano je na wspólnej warstwie klienta protokołu Bitsocial, a korzystają z niego [5chan](/apps/5chan/) i [Seedit](/apps/seedit/) przy tworzeniu społeczności i zarządzaniu węzłami.
 
+[Wymagania sprzętowe do prowadzenia społeczności](/hardware-requirements/)
+
 ## Instalacja
 
 Gotowe pliki binarne są dostępne dla systemów Windows, macOS i Linux. Pobierz najnowsze wydanie dla swojej platformy z GitHub:

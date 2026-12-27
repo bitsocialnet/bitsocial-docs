@@ -367,7 +367,7 @@ sentralisasi, tetapi tetap punya keterbatasan struktural:
 - **Biaya** — ada pihak yang harus membayar hosting, dan itu menciptakan tekanan ke arah konsolidasi
 
 Pendekatan peer-to-peer Bitsocial menghilangkan server dari persamaan sama sekali. Node komunitas
-bisa berjalan di laptop, Raspberry Pi, atau VPS murah. Operator mengendalikan kebijakan moderasi,
+bisa berjalan di laptop, [Raspberry Pi](/hardware-requirements/), atau VPS murah. Operator mengendalikan kebijakan moderasi,
 tetapi tidak bisa merampas identitas pengguna, karena identitas dikendalikan pasangan kunci, bukan
 diberikan server.
 

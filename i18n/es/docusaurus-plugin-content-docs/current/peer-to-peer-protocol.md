@@ -384,7 +384,7 @@ la centralización, pero siguen teniendo limitaciones estructurales:
 - **Coste** — alguien tiene que pagar el alojamiento, lo que genera presión hacia la consolidación
 
 El enfoque peer-to-peer de Bitsocial elimina el servidor de la ecuación por completo. Un nodo de
-comunidad puede ejecutarse en un portátil, en una Raspberry Pi o en un VPS barato. El operador
+comunidad puede ejecutarse en un portátil, en una [Raspberry Pi](/hardware-requirements/) o en un VPS barato. El operador
 controla la política de moderación, pero no puede apropiarse de las identidades de los usuarios,
 porque las identidades las controla un par de claves y no las concede un servidor.
 

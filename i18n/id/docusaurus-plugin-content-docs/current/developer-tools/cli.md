@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Perkakas ini dibangun di atas lapisan klien protokol Bitsocial bersama, dan dipakai oleh [5chan](/apps/5chan/) dan [Seedit](/apps/seedit/) untuk pembuatan komunitas dan pengelolaan node.
 
+[Persyaratan perangkat keras untuk menghosting komunitas](/hardware-requirements/)
+
 ## Instalasi
 
 Biner siap pakai tersedia untuk Windows, macOS, dan Linux. Unduh rilis terbaru untuk platform Anda dari GitHub:

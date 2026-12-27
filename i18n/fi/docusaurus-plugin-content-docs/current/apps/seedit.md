@@ -38,6 +38,8 @@ On kaksi tapaa luoda uusi yhteisö:
 1. **Työpöytäasiakas** — Käytä työpöytäsovelluksen sisäänrakennettua käyttöliittymää yhteisön määrittämiseen ja määrittämiseen.
 2. **bitsocial-cli** — Suorita CLI-työkalu luodaksesi ja hallitaksesi yhteisöjä komentoriviltä.
 
+[Yhteisön ylläpidon laitteistovaatimukset](/hardware-requirements/)
+
 ### Oletusyhteisöluettelo
 
 Uudet tilit tilaavat oletusluettelon yhteisöt, jotka on määritetty tarkkoina osoitteina `seedit-default-subscriptions.json`-tiedostossa [bitsocialnet/lists](https://github.com/bitsocialnet/lists)-repositoriossa. Hakemistojen ehdokkaat luetellaan samassa repositoriossa olevissa `seedit-directories/seedit-<code>-directory.json`-tiedostoissa. Jos haluat lisätä yhteisösi jompaankumpaan luetteloon, lähetä vetopyyntö, joka sisältää yhteisön tiedot.

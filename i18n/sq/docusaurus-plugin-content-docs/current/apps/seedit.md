@@ -38,6 +38,8 @@ Ka dy mënyra për të krijuar një komunitet të ri:
 1. **Klienti i desktopit** — Përdorni GUI-në e integruar në aplikacionin e desktopit për të konfiguruar dhe konfiguruar komunitetin tuaj.
 2. **bitsocial-cli** — Ekzekutoni mjetin CLI për të krijuar dhe menaxhuar komunitete nga linja e komandës.
 
+[Kërkesat e pajisjeve për të pritur një komunitet](/hardware-requirements/)
+
 ### Lista e parazgjedhur e komunitetit
 
 Llogaritë e reja abonohen te një listë e paracaktuar komunitetesh të caktuara, e përcaktuar në `seedit-default-subscriptions.json` në depon [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Kandidatët e drejtorive renditen në skedarët `seedit-directories/seedit-<code>-directory.json` në të njëjtën depo. Për të shtuar komunitetin tuaj në cilëndo nga listat, paraqisni një kërkesë tërheqëse me detajet e komunitetit tuaj.

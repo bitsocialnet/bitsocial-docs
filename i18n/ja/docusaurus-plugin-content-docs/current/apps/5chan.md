@@ -35,6 +35,8 @@ sidebar_position: 1
 
 新しい板を作成するには、`bitsocial-cli` をピアツーピアノードとして実行する必要があります。これにより、板は中央サーバーに頼ることなく、分散した形でホストされます。
 
+[コミュニティの運営に必要なハードウェア](/hardware-requirements/)
+
 ### ディレクトリの割り当て
 
 各ディレクトリの候補となる板は、[bitsocialnet/lists](https://github.com/bitsocialnet/lists) リポジトリ内の `5chan-directories/5chan-<code>-directory.json` ファイルに掲載されており、板はそのファイルへのプルリクエストによってディレクトリに参加します。また 5chan は、[`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) を使ってディレクトリごとに投票コンテストを実施しています。5chan Pass の保有者は 1 人 1 票を持ち、まだリストにない板に投票すると、その板を候補として推薦したことになります。コンテストは現在 Base Sepolia テストネット上で行われており、集計結果は表示されますが、リストの順序は変わりません。

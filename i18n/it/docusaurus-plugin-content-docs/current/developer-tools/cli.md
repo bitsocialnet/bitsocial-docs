@@ -10,6 +10,8 @@ sidebar_position: 2
 
 È costruito sopra il livello client condiviso del protocollo Bitsocial ed è usato da [5chan](/apps/5chan/) e [Seedit](/apps/seedit/) per la creazione delle comunità e la gestione dei nodi.
 
+[Requisiti hardware per ospitare una comunità](/hardware-requirements/)
+
 ## Installazione
 
 Sono disponibili binari precompilati per Windows, macOS e Linux. Scarica l'ultima release per la tua piattaforma da GitHub:

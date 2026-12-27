@@ -38,6 +38,8 @@ Yeni bir topluluk oluşturmanın iki yolu vardır:
 1. **Masaüstü istemcisi** — Topluluğunuzu kurmak ve yapılandırmak için masaüstü uygulamasındaki yerleşik GUI'yi kullanın.
 2. **bitsocial-cli** — Komut satırından topluluklar oluşturmak ve yönetmek için CLI aracını çalıştırın.
 
+[Topluluk barındırmak için donanım gereksinimleri](/hardware-requirements/)
+
 ### Varsayılan topluluk listesi
 
 Yeni hesaplar, [bitsocialnet/lists](https://github.com/bitsocialnet/lists) deposundaki `seedit-default-subscriptions.json` dosyasında tanımlanan ve belirli topluluklardan oluşan varsayılan bir listeye abone olur. Dizin adayları aynı depodaki `seedit-directories/seedit-<code>-directory.json` dosyalarında listelenir. Topluluğunuzu bu listelerden birine eklemek için topluluğunuzun ayrıntılarını içeren bir çekme isteği gönderin.

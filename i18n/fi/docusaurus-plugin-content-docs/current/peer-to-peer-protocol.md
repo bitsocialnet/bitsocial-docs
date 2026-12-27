@@ -369,7 +369,7 @@ malliin, mutta niissä on silti rakenteellisia rajoitteita:
 - **Kustannukset** — jonkun on maksettava ylläpidosta, mikä luo painetta keskittymiseen
 
 Bitsocialin vertaisverkkomalli poistaa palvelimen yhtälöstä kokonaan. Yhteisösolmu voi pyöriä
-kannettavalla, Raspberry Pi:llä tai halvalla VPS:llä. Ylläpitäjä hallitsee moderointikäytäntöä,
+kannettavalla, [Raspberry Pi](/hardware-requirements/):llä tai halvalla VPS:llä. Ylläpitäjä hallitsee moderointikäytäntöä,
 mutta ei voi ottaa haltuunsa käyttäjien identiteettejä, koska identiteettejä hallitaan avainpareilla
 eikä niitä myönnetä palvelimelta.
 

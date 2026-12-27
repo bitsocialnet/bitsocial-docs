@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Està construïda sobre la capa compartida de client del protocol Bitsocial i la fan servir [5chan](/apps/5chan/) i [Seedit](/apps/seedit/) per crear comunitats i gestionar nodes.
 
+[Requisits de maquinari per allotjar una comunitat](/hardware-requirements/)
+
 ## Instal·lació
 
 Hi ha binaris precompilats per a Windows, macOS i Linux. Baixeu la versió més recent per a la vostra plataforma des de GitHub:

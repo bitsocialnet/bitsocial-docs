@@ -38,6 +38,8 @@ Existují dva způsoby, jak vytvořit novou komunitu:
 1. **Klient pro stolní počítače** — K nastavení a konfiguraci komunity použijte vestavěné grafické uživatelské rozhraní v desktopové aplikaci.
 2. **bitsocial-cli** — Spusťte nástroj CLI pro vytváření a správu komunit z příkazového řádku.
 
+[Hardwarové požadavky pro hostování komunity](/hardware-requirements/)
+
 ### Výchozí seznam komunit
 
 Nové účty se automaticky přihlásí k odběru výchozího seznamu konkrétních komunit, který je definován v `seedit-default-subscriptions.json` v repozitáři [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Kandidáti adresářů jsou uvedeni v souborech `seedit-directories/seedit-<code>-directory.json` ve stejném repozitáři. Chcete-li přidat svou komunitu do některého z těchto seznamů, odešlete pull request s podrobnostmi o své komunitě.

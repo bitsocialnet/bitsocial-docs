@@ -10,6 +10,8 @@ sidebar_position: 2
 
 공용 Bitsocial 프로토콜 클라이언트 계층 위에 구축되었으며, [5chan](/apps/5chan/)과 [Seedit](/apps/seedit/)이 커뮤니티 생성과 노드 관리에 사용합니다.
 
+[커뮤니티 호스팅에 필요한 하드웨어](/hardware-requirements/)
+
 ## 설치
 
 Windows, macOS, Linux용 사전 빌드된 바이너리가 제공됩니다. 사용하는 플랫폼에 맞는 최신 릴리스를 GitHub에서 내려받으세요.

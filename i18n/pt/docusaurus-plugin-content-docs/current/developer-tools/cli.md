@@ -10,6 +10,8 @@ O `bitsocial-cli` é uma ferramenta de linha de comando para interagir com o bac
 
 Ela é construída sobre a camada compartilhada de cliente do protocolo Bitsocial e é usada pelo [5chan](/apps/5chan/) e pelo [Seedit](/apps/seedit/) para criar comunidades e gerenciar nós.
 
+[Requisitos de hardware para hospedar uma comunidade](/hardware-requirements/)
+
 ## Instalação
 
 Há binários prontos para Windows, macOS e Linux. Baixe a versão mais recente para a sua plataforma no GitHub:

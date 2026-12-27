@@ -355,7 +355,7 @@ vpřed, ale pořád mají strukturální omezení:
 - **Náklady** — někdo musí platit hosting, což vytváří tlak na konsolidaci
 
 Peer-to-peer přístup, který volí Bitsocial, odstraňuje server z rovnice úplně. Komunitní uzel může
-běžet na notebooku, na Raspberry Pi nebo na levném VPS. Provozovatel řídí pravidla moderování, ale
+běžet na notebooku, na [Raspberry Pi](/hardware-requirements/) nebo na levném VPS. Provozovatel řídí pravidla moderování, ale
 nemůže zabavit identity uživatelů, protože identity jsou řízené párem klíčů, ne udělené serverem.
 
 ## A co Nostr?

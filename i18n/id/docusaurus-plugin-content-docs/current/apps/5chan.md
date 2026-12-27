@@ -35,6 +35,8 @@ sidebar_position: 1
 
 Untuk membuat papan baru, Anda perlu menjalankan `bitsocial-cli` sebagai node peer-to-peer. Dengan begitu papan Anda dihosting secara terdesentralisasi tanpa bergantung pada server pusat mana pun.
 
+[Persyaratan perangkat keras untuk menghosting komunitas](/hardware-requirements/)
+
 ### Penetapan direktori
 
 Papan kandidat untuk setiap direktori dicantumkan dalam berkas `5chan-directories/5chan-<code>-directory.json` di repositori [bitsocialnet/lists](https://github.com/bitsocialnet/lists), dan sebuah papan bergabung ke direktori melalui pull request ke berkas tersebut. 5chan juga menjalankan kontes pemungutan suara untuk setiap direktori dengan [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): setiap pemegang 5chan Pass mendapat satu suara, dan memberikan suara untuk papan yang belum terdaftar berarti menominasikannya. Kontes saat ini berjalan di testnet Base Sepolia, tempat hasil penghitungan ditampilkan tetapi tidak mengubah urutan daftar.

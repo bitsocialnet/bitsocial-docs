@@ -21,6 +21,34 @@ Se un'app ti filtra, un'altra app può comunque scegliere di mostrartelo. Se una
 
 ![Un post pubblicato — App A → Post filtrato, App B → Post visibile](/img/diagrams/local-moderation.svg)
 
+## Ruoli e permessi della comunità
+
+I valori `owner`, `admin` e `moderator` in `community.roles` concedono permessi effettivi nella singola comunità. In pkc-js 0.0.101 il nodo verifica così le pubblicazioni firmate ricevute via pubsub.
+
+| Azione                                                                                            | Moderatore | Amministratore | Proprietario |
+| ------------------------------------------------------------------------------------------------- | ---------- | -------------- | ------------ |
+| Moderare i contenuti, ad esempio rimuovere post, bloccare discussioni e approvare post in sospeso | Sì         | Sì             | Sì           |
+| Modificare proprietà pubbliche come titolo, descrizione, regole e funzionalità                    | No         | Sì             | Sì           |
+| Cambiare `community.roles`                                                                        | No         | No             | Sì           |
+| Modificare il vecchio campo `address`                                                             | No         | No             | Sì           |
+| Modificare le impostazioni private `community.settings`, inclusa la configurazione delle sfide    | No         | No             | No           |
+
+Per la moderazione si usa `createCommentModeration()`, per le modifiche pubbliche alla comunità `createCommunityEdit()`. Entrambe sono pubblicazioni firmate e seguono lo scambio di sfide della comunità. Il ruolo non esenta automaticamente dalle sfide, ma il gestore del nodo può configurare eccezioni per ruoli specifici.
+
+Si autentica chi firma la pubblicazione. Il ruolo può essere associato a un indirizzo dell’autore derivato dalla chiave o a un dominio. Il dominio deve corrispondere al nome dichiarato dall’autore e risolversi nella chiave di firma. Dichiarare un indirizzo non basta per ottenerne i permessi.
+
+### Ruoli pubblici e controllo dell’hosting
+
+Le impostazioni private `community.settings` si modificano con `community.edit()` sul nodo ospitante, in locale o tramite accesso RPC privilegiato al nodo. Includono la configurazione effettiva delle sfide. Il record pubblico `community.challenges` descrive solo le sfide configurate. Nemmeno un account `owner` può pubblicare via pubsub una modifica alle impostazioni private.
+
+Il ruolo `owner` da solo non fornisce la chiave privata della comunità né accesso al nodo ospitante. Anche avviare, arrestare o eliminare la comunità ospitata compete alla gestione del nodo. I poteri di modifica locale del gestore sono indipendenti dalla voce dell’account selezionato in `community.roles`. Per il controllo delle chiavi vedi [Identità e proprietà della comunità](./identity-and-ownership.md).
+
+La restrizione al proprietario riguarda campi specifici, non tutte le modifiche potenzialmente distruttive. In 0.0.101 il controllo esplicito copre `roles` e il vecchio `address`, ma non il più recente campo pubblico `name`. Non garantisce che ogni proprietà relativa all’identità sia riservata al proprietario.
+
+### Implementazione e storia
+
+I [controlli dei permessi di pkc-js](https://github.com/pkcprotocol/pkc-js/blob/d7bf2e0a8fd5f26e1d4ead27bbccea0085ea5873/src/runtime/node/community/local-community/publication-validation.ts#L490-L542) e i [test di modifica della comunità](https://github.com/pkcprotocol/pkc-js/blob/d7bf2e0a8fd5f26e1d4ead27bbccea0085ea5873/test/node-and-browser/publications/community-edit/community.edit.publication.test.ts#L105-L265) definiscono questi limiti. I [test di dicembre 2024](https://github.com/pkcprotocol/pkc-js/commit/4cb3008ee8215e37bafec9717bf616b08d085d8f) di Rinse12 distinguevano già i tre ruoli. Rinse12 ha confermato nell’[issue n. 39](https://github.com/pkcprotocol/pkc-js/issues/39#issuecomment-2681874445) di aver implementato le modifiche da remoto.
+
 ## Cosa evita Bitsocial
 
 Bitsocial evita il familiare punto di strozzatura della piattaforma in cui un'azienda controlla:

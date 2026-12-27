@@ -372,7 +372,7 @@ gegenüber der Zentralisierung, haben aber weiterhin strukturelle Grenzen:
 - **Kosten** — jemand muss das Hosting bezahlen, und das erzeugt Druck in Richtung Konsolidierung
 
 Der Peer-to-Peer-Ansatz von Bitsocial nimmt den Server vollständig aus der Gleichung. Ein
-Community-Node läuft auf einem Laptop, einem Raspberry Pi oder einem günstigen VPS. Der Betreiber
+Community-Node läuft auf einem Laptop, einem [Raspberry Pi](/hardware-requirements/) oder einem günstigen VPS. Der Betreiber
 bestimmt die Moderationsrichtlinie, kann aber keine Nutzeridentitäten an sich reißen, denn
 Identitäten werden über Schlüsselpaare kontrolliert und nicht vom Server vergeben.
 

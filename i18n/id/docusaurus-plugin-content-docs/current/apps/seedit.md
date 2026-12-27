@@ -38,6 +38,8 @@ Ada dua cara untuk membuat komunitas baru:
 1. **Klien desktop** — Gunakan GUI bawaan di aplikasi desktop untuk menyiapkan dan mengonfigurasi komunitas Anda.
 2. **bitsocial-cli** — Jalankan alat CLI untuk membuat dan mengelola komunitas dari baris perintah.
 
+[Persyaratan perangkat keras untuk menghosting komunitas](/hardware-requirements/)
+
 ### Daftar komunitas default
 
 Akun baru otomatis berlangganan ke daftar default berisi komunitas tertentu yang ditetapkan di `seedit-default-subscriptions.json` dalam repositori [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Kandidat direktori dicantumkan dalam berkas `seedit-directories/seedit-<code>-directory.json` di repositori yang sama. Untuk menambahkan komunitas Anda ke salah satu daftar tersebut, kirimkan pull request dengan detail komunitas Anda.

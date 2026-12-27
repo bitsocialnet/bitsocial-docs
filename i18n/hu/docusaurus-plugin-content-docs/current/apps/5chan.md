@@ -35,6 +35,8 @@ Az 5chan klasszikus könyvtárelrendezés szerint (például `/b/`, `/g/`) rende
 
 Új tábla létrehozásához a `bitsocial-cli` eszközt peer-to-peer csomópontként kell futtatnia. Így a tábla decentralizált módon érhető el, anélkül hogy bármilyen központi szerverre támaszkodna.
 
+[Közösség üzemeltetésének hardverkövetelményei](/hardware-requirements/)
+
 ### Címtár-hozzárendelések
 
 Az egyes címtárak jelölt tábláit a [bitsocialnet/lists](https://github.com/bitsocialnet/lists) tároló egy-egy `5chan-directories/5chan-<code>-directory.json` fájlja sorolja fel, és egy tábla az adott fájlhoz beküldött pull requesttel csatlakozik egy címtárhoz. Az 5chan emellett minden címtárhoz szavazási versenyt is futtat a [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) segítségével: minden 5chan Pass-birtokos egy szavazattal rendelkezik, és egy nem listázott táblára leadott szavazat jelöli az adott táblát. A versenyek jelenleg a Base Sepolia tesztneten futnak, ahol az eredmények megjelennek, de nem változtatják meg a lista sorrendjét.

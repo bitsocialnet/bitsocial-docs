@@ -38,6 +38,8 @@ Hi ha dues maneres de crear una nova comunitat:
 1. **Client d'escriptori**: utilitzeu la GUI integrada a l'aplicació d'escriptori per configurar i configurar la vostra comunitat.
 2. **bitsocial-cli** — Executeu l'eina CLI per crear i gestionar comunitats des de la línia d'ordres.
 
+[Requisits de maquinari per allotjar una comunitat](/hardware-requirements/)
+
 ### Llista de comunitats per defecte
 
 Els comptes nous se subscriuen a una llista predeterminada d'adreces exactes de comunitats, definida a `seedit-default-subscriptions.json` al repositori [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Les comunitats candidates dels directoris figuren als fitxers `seedit-directories/seedit-<code>-directory.json` del mateix repositori. Per afegir la vostra comunitat a qualsevol de les dues llistes, envieu una pull request amb els detalls de la vostra comunitat.

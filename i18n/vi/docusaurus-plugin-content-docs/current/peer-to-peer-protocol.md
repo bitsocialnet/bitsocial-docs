@@ -366,7 +366,7 @@ nhưng vẫn còn những hạn chế mang tính cấu trúc:
 - **Chi phí** — ai đó phải trả tiền lưu trữ, và điều này tạo sức ép dồn về phía hợp nhất
 
 Cách tiếp cận ngang hàng của Bitsocial loại bỏ hoàn toàn máy chủ khỏi phương trình. Một node cộng
-đồng có thể chạy trên laptop, Raspberry Pi hay một VPS giá rẻ. Người vận hành kiểm soát chính sách
+đồng có thể chạy trên laptop, [Raspberry Pi](/hardware-requirements/) hay một VPS giá rẻ. Người vận hành kiểm soát chính sách
 kiểm duyệt nhưng không thể chiếm đoạt danh tính người dùng, vì danh tính do cặp khóa kiểm soát chứ
 không phải do máy chủ cấp.
 

@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Det er bygget på det delte klientlaget for Bitsocial-protokollen og brukes av [5chan](/apps/5chan/) og [Seedit](/apps/seedit/) til å opprette fellesskap og administrere noder.
 
+[Maskinvarekrav for å drifte et fellesskap](/hardware-requirements/)
+
 ## Installasjon
 
 Ferdigbygde binærfiler finnes for Windows, macOS og Linux. Last ned den nyeste utgivelsen for plattformen din fra GitHub:

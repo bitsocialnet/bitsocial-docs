@@ -10,6 +10,8 @@ A `bitsocial-cli` egy parancssori eszköz a Bitsocial protokoll háttérrétegé
 
 A megosztott Bitsocial protokoll-kliensrétegre épül, és az [5chan](/apps/5chan/), valamint a [Seedit](/apps/seedit/) is ezt használja közösségek létrehozásához és a csomópontok kezeléséhez.
 
+[Közösség üzemeltetésének hardverkövetelményei](/hardware-requirements/)
+
 ## Telepítés
 
 Előre elkészített binárisok érhetők el Windows, macOS és Linux rendszerre. Töltse le a platformjához tartozó legfrissebb kiadást a GitHubról:

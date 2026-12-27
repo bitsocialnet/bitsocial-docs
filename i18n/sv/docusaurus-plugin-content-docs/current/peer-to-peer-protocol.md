@@ -366,7 +366,7 @@ centralisering, men har fortfarande strukturella begränsningar:
 - **Kostnad** — någon måste betala för driften, vilket skapar tryck mot konsolidering
 
 Bitsocials peer-to-peer-modell tar bort servern ur ekvationen helt. En community-nod kan köras på en
-bärbar dator, en Raspberry Pi eller en billig VPS. Operatören bestämmer modereringspolicyn men kan
+bärbar dator, en [Raspberry Pi](/hardware-requirements/) eller en billig VPS. Operatören bestämmer modereringspolicyn men kan
 inte beslagta användaridentiteter, eftersom identiteter styrs av nyckelpar och inte delas ut av en
 server.
 

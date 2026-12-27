@@ -365,7 +365,7 @@ ama yine de yapısal sınırları vardır:
 - **Maliyet** — barındırmanın parasını birinin ödemesi gerekir, bu da yoğunlaşma yönünde baskı yaratır
 
 Bitsocial'ın eşler arası yaklaşımı sunucuyu denklemden tamamen çıkarır. Bir topluluk düğümü dizüstü
-bilgisayarda, Raspberry Pi'de veya ucuz bir VPS üzerinde çalışabilir. İşletmeci moderasyon
+bilgisayarda, [Raspberry Pi](/hardware-requirements/)'de veya ucuz bir VPS üzerinde çalışabilir. İşletmeci moderasyon
 politikasını belirler ama kullanıcı kimliklerine el koyamaz, çünkü kimlikler sunucu tarafından
 verilmez, anahtar çiftiyle denetlenir.
 

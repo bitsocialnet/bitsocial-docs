@@ -379,7 +379,7 @@ centralisation, mais conservent des limites structurelles :
 - **Coût** — quelqu'un doit payer l'hébergement, ce qui pousse à la consolidation
 
 L'approche peer-to-peer de Bitsocial retire complètement le serveur de l'équation. Un nœud de
-communauté peut tourner sur un ordinateur portable, un Raspberry Pi ou un VPS bon marché.
+communauté peut tourner sur un ordinateur portable, un [Raspberry Pi](/hardware-requirements/) ou un VPS bon marché.
 L'opérateur contrôle la politique de modération mais ne peut pas s'approprier les identités des
 utilisateurs, car celles-ci sont contrôlées par des paires de clés et non octroyées par un serveur.
 

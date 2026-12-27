@@ -38,6 +38,8 @@ Der er to måder at oprette et nyt fællesskab på:
 1. **Desktop-klient** — Brug den indbyggede GUI i desktopapplikationen til at konfigurere og konfigurere dit fællesskab.
 2. **bitsocial-cli** — Kør CLI-værktøjet for at oprette og administrere fællesskaber fra kommandolinjen.
 
+[Hardwarekrav til drift af et fællesskab](/hardware-requirements/)
+
 ### Standard fællesskabsliste
 
 Nye konti abonnerer på en standardliste med præcise fællesskabsadresser, der er defineret i `seedit-default-subscriptions.json` i repositoriet [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Katalogkandidater står i filerne `seedit-directories/seedit-<code>-directory.json` i samme repository. For at tilføje dit fællesskab til en af listerne skal du indsende en pull request med dit fællesskabs detaljer.

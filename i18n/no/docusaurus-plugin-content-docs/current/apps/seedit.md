@@ -38,6 +38,8 @@ Det er to måter å opprette et nytt fellesskap på:
 1. **Skrivebordsklient** — Bruk den innebygde GUI i skrivebordsapplikasjonen for å sette opp og konfigurere fellesskapet ditt.
 2. **bitsocial-cli** — Kjør CLI-verktøyet for å opprette og administrere fellesskap fra kommandolinjen.
 
+[Maskinvarekrav for å drifte et fellesskap](/hardware-requirements/)
+
 ### Standard fellesskapsliste
 
 Nye kontoer abonnerer på en standardliste med eksakte fellesskap, definert i `seedit-default-subscriptions.json` i depotet [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Katalogkandidater står i filene `seedit-directories/seedit-<code>-directory.json` i det samme depotet. For å legge til fellesskapet ditt i en av listene, send inn en pull-forespørsel med fellesskapets detaljer.

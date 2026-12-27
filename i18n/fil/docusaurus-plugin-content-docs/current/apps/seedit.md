@@ -38,6 +38,8 @@ Mayroong dalawang paraan upang lumikha ng bagong komunidad:
 1. **Desktop client** — Gamitin ang built-in na GUI sa desktop application para i-set up at i-configure ang iyong komunidad.
 2. **bitsocial-cli** — Patakbuhin ang CLI tool upang lumikha at pamahalaan ang mga komunidad mula sa command line.
 
+[Mga kinakailangan sa hardware para mag-host ng komunidad](/hardware-requirements/)
+
 ### Default na listahan ng komunidad
 
 Awtomatikong naka-subscribe ang mga bagong account sa isang default na listahan ng mga eksaktong komunidad na tinukoy sa `seedit-default-subscriptions.json` sa repository na [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Nakalista ang mga kandidato ng direktoryo sa mga file na `seedit-directories/seedit-<code>-directory.json` sa parehong repository. Upang idagdag ang iyong komunidad sa alinmang listahan, magsumite ng pull request kasama ang mga detalye ng iyong komunidad.

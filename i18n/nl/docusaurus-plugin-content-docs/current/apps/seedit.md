@@ -38,6 +38,8 @@ Er zijn twee manieren om een nieuwe community te maken:
 1. **Desktopclient** — Gebruik de ingebouwde GUI in de desktoptoepassing om uw community in te stellen en te configureren.
 2. **bitsocial-cli** — Voer de app uit. CLI-tool om community's te maken en te beheren vanaf de opdrachtregel.
 
+[Hardwarevereisten voor het hosten van een community](/hardware-requirements/)
+
 ### Standaard communitylijst
 
 Nieuwe accounts abonneren zich op een standaardlijst van exacte community's, gedefinieerd in `seedit-default-subscriptions.json` in de repository [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Kandidaten voor directory's staan in de bestanden `seedit-directories/seedit-<code>-directory.json` in dezelfde repository. Om uw community aan een van beide lijsten toe te voegen, dient u een pull-verzoek in met de details van uw community.

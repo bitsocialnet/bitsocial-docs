@@ -10,6 +10,8 @@ De `bitsocial-cli` is een commandoregeltool om met de protocolbackend van Bitsoc
 
 De tool is gebouwd op de gedeelde clientlaag van het Bitsocial-protocol en wordt door [5chan](/apps/5chan/) en [Seedit](/apps/seedit/) gebruikt om communities aan te maken en nodes te beheren.
 
+[Hardwarevereisten voor het hosten van een community](/hardware-requirements/)
+
 ## Installatie
 
 Er zijn kant-en-klare binaries voor Windows, macOS en Linux. Download de nieuwste release voor jouw platform van GitHub:

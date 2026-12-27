@@ -35,6 +35,8 @@ sidebar_position: 1
 
 要创建新板块，你需要把 `bitsocial-cli` 作为点对点节点运行。这样可以确保你的板块以去中心化的方式托管，而不依赖任何中心服务器。
 
+[托管社区的硬件要求](/hardware-requirements/)
+
 ### 目录位置分配
 
 每个目录的候选板块都列在 [bitsocialnet/lists](https://github.com/bitsocialnet/lists) 仓库中的 `5chan-directories/5chan-<code>-directory.json` 文件里，板块通过向该文件提交 pull request 来加入目录。5chan 还使用 [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) 为每个目录举行投票竞赛：每位 5chan Pass 持有者有一票，为未列入的板块投票即可提名它。这些竞赛目前在 Base Sepolia 测试网上运行，票数会显示出来，但不会改变列表的排序。

@@ -376,7 +376,7 @@ központosításhoz képest, de szerkezeti korlátaik továbbra is vannak:
 - **Költség** — valakinek fizetnie kell a tárhelyet, ami a koncentráció felé tolja a hálózatot
 
 A Bitsocial peer-to-peer megközelítése teljesen kiveszi a szervert a képletből. Egy közösségi
-csomópont futhat laptopon, Raspberry Pi-n vagy olcsó VPS-en. Az üzemeltető a moderálási szabályzat
+csomópont futhat laptopon, [Raspberry Pi](/hardware-requirements/)-n vagy olcsó VPS-en. Az üzemeltető a moderálási szabályzat
 felett rendelkezik, de a felhasználói identitásokat nem tudja elvenni, mert az identitásokat
 kulcspárok vezérlik, nem a szerver osztja ki őket.
 

@@ -38,6 +38,8 @@ Seedit は、次のようなコミュニティにコンテンツを編成しま�
 1. **デスクトップ クライアント** - デスクトップ アプリケーションの組み込み GUI を使用して、コミュニティをセットアップおよび構成します。
 2. **bitsocial-cli** — CLI ツールを実行して、コマンド ラインからコミュニティを作成および管理します。
 
+[コミュニティの運営に必要なハードウェア](/hardware-requirements/)
+
 ### デフォルト コミュニティ リスト
 
 新しいアカウントは、[bitsocialnet/lists](https://github.com/bitsocialnet/lists) リポジトリの `seedit-default-subscriptions.json` で定義された、特定のコミュニティからなるデフォルトリストを購読します。ディレクトリの候補は、同じリポジトリ内の `seedit-directories/seedit-<code>-directory.json` ファイルに掲載されています。どちらかのリストにコミュニティを追加するには、コミュニティの詳細を含むプルリクエストを送信します。

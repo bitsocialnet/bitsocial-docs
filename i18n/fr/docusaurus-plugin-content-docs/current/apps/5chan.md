@@ -35,6 +35,8 @@ sidebar_position: 1
 
 Pour créer un board, vous devez exécuter `bitsocial-cli` en tant que nœud peer-to-peer. Cela garantit que votre board est hébergé de manière décentralisée, sans dépendre d'un serveur central.
 
+[Configuration matérielle requise pour héberger une communauté](/hardware-requirements/)
+
 ### Attribution des répertoires
 
 Les boards candidats de chaque répertoire sont listés dans un fichier `5chan-directories/5chan-<code>-directory.json` du dépôt [bitsocialnet/lists](https://github.com/bitsocialnet/lists), et un board rejoint un répertoire via une pull request sur ce fichier. 5chan organise aussi un scrutin pour chaque répertoire avec [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) : chaque détenteur d'un 5chan Pass dispose d'une voix, et voter pour un board non listé revient à le proposer comme candidat. Les scrutins se déroulent actuellement sur le testnet Base Sepolia, où les décomptes sont affichés mais ne modifient pas l'ordre de la liste.

@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Se on rakennettu jaetun Bitsocial-protokollan asiakaskerroksen päälle, ja [5chan](/apps/5chan/) sekä [Seedit](/apps/seedit/) käyttävät sitä yhteisöjen luomiseen ja solmujen hallintaan.
 
+[Yhteisön ylläpidon laitteistovaatimukset](/hardware-requirements/)
+
 ## Asennus
 
 Valmiit binäärit ovat saatavilla Windowsille, macOS:lle ja Linuxille. Lataa alustallesi uusin julkaisu GitHubista:

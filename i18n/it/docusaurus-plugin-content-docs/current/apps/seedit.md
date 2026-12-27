@@ -38,6 +38,8 @@ Esistono due modi per creare una nuova comunità:
 1. **Client desktop** — Utilizza la GUI integrata nell'applicazione desktop per impostare e configurare la tua comunità.
 2. **bitsocial-cli** — Esegui lo strumento CLI per creare e gestire le comunità. dalla riga di comando.
 
+[Requisiti hardware per ospitare una comunità](/hardware-requirements/)
+
 ### Elenco delle comunità predefinite
 
 I nuovi account vengono iscritti a un elenco predefinito di comunità specifiche, definito in `seedit-default-subscriptions.json` nel repository [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Le candidate delle directory sono elencate nei file `seedit-directories/seedit-<code>-directory.json` dello stesso repository. Per aggiungere la tua comunità a uno dei due elenchi, invia una pull request con i dettagli della tua comunità.

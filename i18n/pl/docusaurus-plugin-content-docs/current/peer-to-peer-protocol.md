@@ -368,7 +368,7 @@ centralizacji, ale wciąż mają ograniczenia strukturalne:
 - **Koszt** — ktoś musi płacić za hosting, co wywołuje presję na konsolidację
 
 Podejście peer-to-peer Bitsocial całkowicie usuwa serwer z równania. Węzeł społeczności może działać
-na laptopie, Raspberry Pi albo tanim VPS. Operator kontroluje politykę moderacji, ale nie może
+na laptopie, [Raspberry Pi](/hardware-requirements/) albo tanim VPS. Operator kontroluje politykę moderacji, ale nie może
 przejąć tożsamości użytkowników, bo są one kontrolowane parą kluczy, a nie przyznawane przez serwer.
 
 ## A co z Nostr?

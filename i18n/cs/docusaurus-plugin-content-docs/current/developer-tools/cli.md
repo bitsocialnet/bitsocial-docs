@@ -10,6 +10,8 @@ sidebar_position: 2
 
 Staví na sdílené klientské vrstvě protokolu Bitsocial a používají ho [5chan](/apps/5chan/) a [Seedit](/apps/seedit/) k vytváření komunit a správě uzlů.
 
+[Hardwarové požadavky pro hostování komunity](/hardware-requirements/)
+
 ## Instalace
 
 Předpřipravené binárky jsou k dispozici pro Windows, macOS a Linux. Nejnovější vydání pro svou platformu si stáhněte z GitHubu:

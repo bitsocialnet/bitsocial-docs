@@ -374,7 +374,7 @@ centralização, mas ainda têm limitações estruturais:
 - **Custo** — alguém precisa pagar pela hospedagem, o que gera pressão por consolidação
 
 A abordagem ponto a ponto do Bitsocial tira o servidor da equação por completo. Um nó de comunidade
-pode rodar em um laptop, em um Raspberry Pi ou em um VPS barato. O operador controla a política de
+pode rodar em um laptop, em um [Raspberry Pi](/hardware-requirements/) ou em um VPS barato. O operador controla a política de
 moderação, mas não pode tomar as identidades dos usuários, porque as identidades são controladas por
 pares de chaves, e não concedidas por um servidor.
 

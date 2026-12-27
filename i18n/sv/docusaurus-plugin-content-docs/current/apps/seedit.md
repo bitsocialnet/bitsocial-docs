@@ -38,6 +38,8 @@ Det finns två sätt att skapa en ny gemenskap:
 1. **Skrivbordsklient** — Använd det inbyggda gränssnittet i skrivbordsapplikationen för att konfigurera och konfigurera din community.
 2. **bitsocial-cli** — Kör CLI-verktyget för att skapa och hantera gemenskaper från kommandoraden.
 
+[Maskinvarukrav för att driva en gemenskap](/hardware-requirements/)
+
 ### Standardgrupplista
 
 Nya konton prenumererar på en standardlista med specifika gemenskaper som definieras i `seedit-default-subscriptions.json` i repositoriet [bitsocialnet/lists](https://github.com/bitsocialnet/lists). Katalogkandidater listas i `seedit-directories/seedit-<code>-directory.json`-filer i samma repositorium. För att lägga till din gemenskap i någon av listorna skickar du en pull request med din gemenskaps uppgifter.
