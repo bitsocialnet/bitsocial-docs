@@ -21,8 +21,8 @@
   --ifm-color-emphasis-700: #46515f;
   --ifm-color-emphasis-800: #2c3440;
   --ifm-color-emphasis-900: #131924;
-  --ifm-heading-color: #152137;
-  --ifm-font-color-base: #303e52;
+  --ifm-heading-color: #191a1c;
+  --ifm-font-color-base: #3a3c40;
   --ifm-font-family-base: "Inter Variable", system-ui, sans-serif;
   --ifm-heading-font-family: "Exo Variable", var(--ifm-font-family-base);
   --ifm-navbar-background-color: rgba(255, 255, 255, 0.94);
@@ -33,7 +33,7 @@
   --ifm-global-radius: 0.75rem;
   --ifm-heading-line-height: 1.2;
   --ifm-toc-border-color: rgb(46 69 105 / 0.15);
-  --ifm-menu-color: #42516a;
+  --ifm-menu-color: #4e5156;
   --ifm-menu-color-active: var(--ifm-color-primary);
   --ifm-menu-color-background-active: rgb(26 79 208 / 0.1);
   --ifm-menu-color-background-hover: rgb(26 79 208 / 0.08);
@@ -42,7 +42,7 @@
   --bitsocial-selected-border: rgb(26 79 208 / 0.38);
   --bitsocial-blue-core: #1a4fd0;
   --bitsocial-blue-glow: #2563eb;
-  --bitsocial-muted: #52637b;
+  --bitsocial-muted: #4e5156;
   --bitsocial-glass-border: rgb(46 69 105 / 0.15);
   --bitsocial-glass-fill: linear-gradient(
     rgba(170, 182, 200, 0.1),
@@ -79,18 +79,18 @@
   --ifm-color-emphasis-700: #b8c1d3;
   --ifm-color-emphasis-800: #d9e0ed;
   --ifm-color-emphasis-900: #f5f8ff;
-  --ifm-heading-color: #e8edf8;
-  --ifm-font-color-base: #cad5e5;
+  --ifm-heading-color: #ececee;
+  --ifm-font-color-base: #d4d5d7;
   --ifm-navbar-background-color: rgba(16, 21, 32, 0.94);
   --ifm-toc-border-color: rgb(187 210 255 / 0.15);
-  --ifm-menu-color: #b8c6dc;
+  --ifm-menu-color: #c4c5c9;
   --ifm-menu-color-active: var(--ifm-color-primary);
   --ifm-menu-color-background-active: rgb(37 99 235 / 0.23);
   --ifm-menu-color-background-hover: rgb(26 79 208 / 0.16);
   --bitsocial-surface: #171f2e;
   --bitsocial-rail: #131b29;
   --bitsocial-selected-border: rgb(75 137 255 / 0.52);
-  --bitsocial-muted: #a6b7cf;
+  --bitsocial-muted: #b8babe;
   --bitsocial-glass-border: rgb(187 210 255 / 0.15);
   --bitsocial-glass-fill: linear-gradient(
     rgba(222, 244, 255, 0.05),
