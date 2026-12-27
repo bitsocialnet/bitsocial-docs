@@ -140,5 +140,12 @@
   "Public seeder": "Публичный сид",
   "Owner’s node": "Узел владельца",
   "Crawler": "Робот",
-  "Search API": "API поиска"
+  "Search API": "API поиска",
+  "Default list": "По умолчанию",
+  "Community’s settings": "Настройки сообщества",
+  "Fits": "Подходит",
+  "Doesn’t fit": "Не подходит",
+  "Unknown": "Неизвестно",
+  "No warning": "Без сигнала",
+  "Warning": ["Предупреждение", 136]
 }

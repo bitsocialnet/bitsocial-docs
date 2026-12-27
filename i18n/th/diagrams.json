@@ -140,5 +140,12 @@
   "Public seeder": "ซีดเดอร์สาธารณะ",
   "Owner’s node": "โหนดเจ้าของ",
   "Crawler": "ตัวเก็บข้อมูล",
-  "Search API": "API ค้นหา"
+  "Search API": "API ค้นหา",
+  "Default list": "รายการเริ่มต้น",
+  "Community’s settings": "การตั้งค่าของชุมชน",
+  "Fits": "เข้ากันได้",
+  "Doesn’t fit": "เข้ากันไม่ได้",
+  "Unknown": "ไม่ทราบ",
+  "No warning": "ไม่มีคำเตือน",
+  "Warning": "คำเตือน"
 }

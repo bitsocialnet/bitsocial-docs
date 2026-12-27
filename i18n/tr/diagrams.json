@@ -140,5 +140,12 @@
   "Public seeder": "Açık paylaşım düğümü",
   "Owner’s node": "Sahibin düğümü",
   "Crawler": "Tarayıcı bot",
-  "Search API": "Arama API’si"
+  "Search API": "Arama API’si",
+  "Default list": "Varsayılan liste",
+  "Community’s settings": "Topluluğun ayarları",
+  "Fits": "Uygun",
+  "Doesn’t fit": "Uygun değil",
+  "Unknown": "Bilinmiyor",
+  "No warning": "Uyarı yok",
+  "Warning": "Uyarı"
 }

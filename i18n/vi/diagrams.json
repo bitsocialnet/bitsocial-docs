@@ -140,5 +140,12 @@
   "Public seeder": "Nút chia sẻ công cộng",
   "Owner’s node": "Nút chủ sở hữu",
   "Crawler": ["Trình thu thập", 108],
-  "Search API": "API tìm kiếm"
+  "Search API": "API tìm kiếm",
+  "Default list": "Mặc định",
+  "Community’s settings": "Cài đặt của cộng đồng",
+  "Fits": "Phù hợp",
+  "Doesn’t fit": "Không phù hợp",
+  "Unknown": "Không rõ",
+  "No warning": "Không cảnh báo",
+  "Warning": "Cảnh báo"
 }

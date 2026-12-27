@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="359" viewBox="0 0 440 276">
+  <title>Each app lists its own communities, and can open the others by address</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="274" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <defs>
+      <g id="window">
+        <rect x="-36" width="72" height="46" rx="8" fill="var(--face)"/>
+        <path d="M-36 14h72M-28 7h.1m6 0h.1m6 0h.1M-22 25h44m-44 10h28"/>
+      </g>
+    </defs>
+    <text x="112" y="32">App A</text>
+    <text x="328" y="32">App B</text>
+    <path d="M124 100 312 148M316 100 128 148" stroke-dasharray="5 7"/>
+    <path d="M112 100v44M328 100v44" class="link" stroke-width="3"/>
+    <use href="#window" x="112" y="46"/>
+    <use href="#window" x="328" y="46"/>
+    <circle cx="112" cy="165" r="19" fill="var(--tint)" class="link"/>
+    <circle cx="328" cy="165" r="19" fill="var(--tint)" class="link"/>
+    <text x="112" y="171" class="accent">A</text>
+    <text x="328" y="171" class="accent">B</text>
+    <text x="112" y="209">Community A</text>
+    <text x="328" y="209">Community B</text>
+    <path d="M20 226h400" stroke-opacity=".3"/>
+    <path d="M22 250h24" class="link" stroke-width="3"/>
+    <text x="128" y="256">Default list</text>
+    <path d="M238 250h24" stroke-dasharray="5 7"/>
+    <text x="344" y="256">Open address</text>
+  </g>
+</svg>

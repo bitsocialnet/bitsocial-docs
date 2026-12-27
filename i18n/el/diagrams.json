@@ -140,5 +140,12 @@
   "Public seeder": "Δημόσιος seeder",
   "Owner’s node": "Κόμβος κατόχου",
   "Crawler": "Ρομπότ",
-  "Search API": ["API αναζήτησης", 122]
+  "Search API": ["API αναζήτησης", 122],
+  "Default list": "Προεπιλογές",
+  "Community’s settings": "Ρυθμίσεις κοινότητας",
+  "Fits": "Ταιριάζει",
+  "Doesn’t fit": "Δεν ταιριάζει",
+  "Unknown": "Άγνωστο",
+  "No warning": ["Χωρίς ειδοποίηση", 136],
+  "Warning": "Προειδοποίηση"
 }

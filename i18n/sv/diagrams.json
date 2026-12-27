@@ -140,5 +140,12 @@
   "Public seeder": "Offentlig seeder",
   "Owner’s node": "Ägarens nod",
   "Crawler": "Sökrobot",
-  "Search API": "Sök-API"
+  "Search API": "Sök-API",
+  "Default list": "Standardlista",
+  "Community’s settings": "Gruppens inställningar",
+  "Fits": "Passar",
+  "Doesn’t fit": "Passar inte",
+  "Unknown": "Okänt",
+  "No warning": "Ingen varning",
+  "Warning": "Varning"
 }

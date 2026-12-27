@@ -140,5 +140,12 @@
   "Public seeder": "Offentlig seeder",
   "Owner’s node": "Eierens node",
   "Crawler": "Søkerobot",
-  "Search API": "Søke-API"
+  "Search API": "Søke-API",
+  "Default list": "Standardliste",
+  "Community’s settings": "Fellesskapets innstillinger",
+  "Fits": "Passer",
+  "Doesn’t fit": "Passer ikke",
+  "Unknown": "Ukjent",
+  "No warning": "Ingen advarsel",
+  "Warning": "Advarsel"
 }

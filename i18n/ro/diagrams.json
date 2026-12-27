@@ -140,5 +140,12 @@
   "Public seeder": "Seeder public",
   "Owner’s node": "Nodul titularului",
   "Crawler": "Robot",
-  "Search API": ["API de căutare", 122]
+  "Search API": ["API de căutare", 122],
+  "Default list": "Listă implicită",
+  "Community’s settings": "Setările comunității",
+  "Fits": "Se potrivește",
+  "Doesn’t fit": ["Nu se potrivește", 136],
+  "Unknown": "Necunoscut",
+  "No warning": ["Fără avertisment", 136],
+  "Warning": "Avertisment"
 }

@@ -140,5 +140,12 @@
   "Public seeder": "Seeder público",
   "Owner’s node": "Nodo del dueño",
   "Crawler": "Rastreador",
-  "Search API": ["API de búsqueda", 122]
+  "Search API": ["API de búsqueda", 122],
+  "Default list": "Lista inicial",
+  "Community’s settings": "Ajustes de la comunidad",
+  "Fits": "Compatible",
+  "Doesn’t fit": "No compatible",
+  "Unknown": "Desconocido",
+  "No warning": "Sin aviso",
+  "Warning": "Aviso"
 }

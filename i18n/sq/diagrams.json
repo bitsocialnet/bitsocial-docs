@@ -140,5 +140,12 @@
   "Public seeder": "Shpërndarës publik",
   "Owner’s node": "Nyja e pronarit",
   "Crawler": ["Robot kërkimi", 108],
-  "Search API": "API kërkimi"
+  "Search API": "API kërkimi",
+  "Default list": "Lista bazë",
+  "Community’s settings": "Cilësimet e komunitetit",
+  "Fits": "Përshtatet",
+  "Doesn’t fit": "Nuk përshtatet",
+  "Unknown": "E panjohur",
+  "No warning": "Pa paralajmërim",
+  "Warning": "Paralajmërim"
 }

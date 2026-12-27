@@ -140,5 +140,12 @@
   "Public seeder": "Seeder pubblico",
   "Owner’s node": "Nodo del titolare",
   "Crawler": "Crawler",
-  "Search API": "API di ricerca"
+  "Search API": "API di ricerca",
+  "Default list": ["Lista predefinita", 136],
+  "Community’s settings": "Impostazioni della comunità",
+  "Fits": "Adatta",
+  "Doesn’t fit": "Non adatta",
+  "Unknown": "Sconosciuto",
+  "No warning": "Nessun avviso",
+  "Warning": "Avviso"
 }

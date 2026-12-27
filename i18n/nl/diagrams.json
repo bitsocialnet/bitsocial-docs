@@ -140,5 +140,12 @@
   "Public seeder": "Openbare seeder",
   "Owner’s node": "Eigenaarsnode",
   "Crawler": "Crawler",
-  "Search API": "Zoek-API"
+  "Search API": "Zoek-API",
+  "Default list": "Standaardlijst",
+  "Community’s settings": "Instellingen van de groep",
+  "Fits": "Past",
+  "Doesn’t fit": "Past niet",
+  "Unknown": "Onbekend",
+  "No warning": "Geen melding",
+  "Warning": "Waarschuwing"
 }

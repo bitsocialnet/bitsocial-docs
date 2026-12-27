@@ -140,5 +140,12 @@
   "Public seeder": "عوامی سیڈر",
   "Owner’s node": "مالک کا نوڈ",
   "Crawler": "کرالر",
-  "Search API": "تلاش API"
+  "Search API": "تلاش API",
+  "Default list": "طے شدہ فہرست",
+  "Community’s settings": "کمیونٹی کی ترتیبات",
+  "Fits": "موزوں",
+  "Doesn’t fit": "غیر موزوں",
+  "Unknown": "نامعلوم",
+  "No warning": "کوئی انتباہ نہیں",
+  "Warning": "انتباہ"
 }

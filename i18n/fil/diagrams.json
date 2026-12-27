@@ -140,5 +140,12 @@
   "Public seeder": "Pampublikong seeder",
   "Owner’s node": "Node ng may-ari",
   "Crawler": "Crawler",
-  "Search API": ["API sa paghahanap", 122]
+  "Search API": ["API sa paghahanap", 122],
+  "Default list": ["Default na listahan", 136],
+  "Community’s settings": "Mga setting ng komunidad",
+  "Fits": "Tugma",
+  "Doesn’t fit": "Hindi tugma",
+  "Unknown": "Hindi alam",
+  "No warning": "Walang babala",
+  "Warning": "Babala"
 }

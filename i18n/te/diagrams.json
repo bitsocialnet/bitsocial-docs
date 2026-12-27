@@ -140,5 +140,12 @@
   "Public seeder": "పబ్లిక్ సీడర్",
   "Owner’s node": "యజమాని నోడ్",
   "Crawler": "క్రాలర్",
-  "Search API": "శోధన API"
+  "Search API": "శోధన API",
+  "Default list": "డిఫాల్ట్ జాబితా",
+  "Community’s settings": "కమ్యూనిటీ సెట్టింగ్‌లు",
+  "Fits": "సరిపోతుంది",
+  "Doesn’t fit": "సరిపోదు",
+  "Unknown": "తెలియదు",
+  "No warning": "హెచ్చరిక లేదు",
+  "Warning": "హెచ్చరిక"
 }

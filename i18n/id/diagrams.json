@@ -140,5 +140,12 @@
   "Public seeder": "Seeder publik",
   "Owner’s node": "Node pemilik",
   "Crawler": "Perayap",
-  "Search API": "API pencarian"
+  "Search API": "API pencarian",
+  "Default list": "Daftar bawaan",
+  "Community’s settings": "Pengaturan komunitas",
+  "Fits": "Cocok",
+  "Doesn’t fit": "Tidak cocok",
+  "Unknown": "Tidak diketahui",
+  "No warning": ["Tanpa peringatan", 136],
+  "Warning": "Peringatan"
 }

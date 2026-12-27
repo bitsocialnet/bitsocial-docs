@@ -140,5 +140,12 @@
   "Public seeder": "Julkinen jakaja",
   "Owner’s node": "Omistajan solmu",
   "Crawler": "Hakurobotti",
-  "Search API": ["Hakurajapinta", 122]
+  "Search API": ["Hakurajapinta", 122],
+  "Default list": "Oletusluettelo",
+  "Community’s settings": "Yhteisön asetukset",
+  "Fits": "Sopii",
+  "Doesn’t fit": "Ei sovi",
+  "Unknown": "Ei tiedossa",
+  "No warning": "Ei varoitusta",
+  "Warning": "Varoitus"
 }

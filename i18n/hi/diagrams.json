@@ -140,5 +140,12 @@
   "Public seeder": "सार्वजनिक सीडर",
   "Owner’s node": "मालिक का नोड",
   "Crawler": "क्रॉलर",
-  "Search API": "खोज API"
+  "Search API": "खोज API",
+  "Default list": "डिफ़ॉल्ट सूची",
+  "Community’s settings": "समुदाय की सेटिंग",
+  "Fits": "अनुकूल",
+  "Doesn’t fit": "अनुकूल नहीं",
+  "Unknown": "अज्ञात",
+  "No warning": "कोई चेतावनी नहीं",
+  "Warning": "चेतावनी"
 }

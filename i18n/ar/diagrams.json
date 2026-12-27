@@ -140,5 +140,12 @@
   "Public seeder": "موزّع عام",
   "Owner’s node": "عقدة المالك",
   "Crawler": "الزاحف",
-  "Search API": "واجهة البحث"
+  "Search API": "واجهة البحث",
+  "Default list": "القائمة الافتراضية",
+  "Community’s settings": "إعدادات المجتمع",
+  "Fits": "متوافق",
+  "Doesn’t fit": "غير متوافق",
+  "Unknown": "غير معروف",
+  "No warning": "بلا تحذير",
+  "Warning": "تحذير"
 }

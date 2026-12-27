@@ -29,8 +29,8 @@ clients open but distinct, and adds recommendations of its own.
 
 In a federated network, anyone can run a server, but an account or community usually lives on one
 server, and that server's admins have power over it. A Bitsocial client has no such role. See
-[Identity and Community Ownership](./identity-and-ownership.md) and
-[Bitsocial vs ActivityPub](./comparisons/activitypub.md).
+[Identity and Community Ownership](/identity-and-ownership/) and
+[Bitsocial vs ActivityPub](/comparisons/activitypub/).
 
 ## What can go wrong
 
@@ -48,12 +48,14 @@ server, and that server's admins have power over it. A Bitsocial client has no s
   the communities that another app promotes.
 
 Community owners still set the rules, challenges and moderation of their own space, whichever
-client a visitor uses. See [Local Moderation](./local-moderation.md).
+client a visitor uses. See [Local Moderation](/local-moderation/).
 
 ## Separate defaults, open addresses
 
 The guiding rule is that **each client promotes the communities made for it, and never uses a list to
 decide which others may open**.
+
+![Each app has its own default list of communities. Its users can open communities made for the other app by address.](/img/diagrams/communities-across-clients.svg)
 
 BSIP-23 sets the limits:
 
@@ -73,7 +75,7 @@ BSIP-23 sets the limits:
 | Voting rights                 | Its own pass, if the client uses one      | The voting library                 |
 | Expectations                  | Its own requirements, labels and warnings | The community's published settings |
 
-[dirs]: ./directories.md
+[dirs]: /directories/
 
 In BSIP-19, each family of clients has its own **namespace** of directories, so `/biz/` in one is
 unrelated to `biz` in another. Each namespace also decides whether its winners are voted, and who may
@@ -85,6 +87,8 @@ another client's, so that its directories are more likely to be decided by its o
 
 A community can open in a client and still not work the way its users expect. A client should detect
 that and say so. It can sort communities into three groups:
+
+![An app reads the community's settings. It gives no warning when they fit, and warns when they don't fit or are unknown.](/img/diagrams/community-fit.svg)
 
 | Result          | Meaning                                              | What the client should do                       |
 | --------------- | ---------------------------------------------------- | ----------------------------------------------- |
@@ -132,4 +136,4 @@ names that all clients share.
 7. When you decline or block a community, say so and say why.
 8. Let users export their key and choose their own node, so that they can leave.
 
-For more on designing a client, read [Build your own Bitsocial client](./build-your-own-client.md).
+For more on designing a client, read [Build your own Bitsocial client](/build-your-own-client/).

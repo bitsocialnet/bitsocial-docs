@@ -140,5 +140,12 @@
   "Public seeder": "公開シーダー",
   "Owner’s node": "所有者ノード",
   "Crawler": "クローラー",
-  "Search API": "検索 API"
+  "Search API": "検索 API",
+  "Default list": "既定のリスト",
+  "Community’s settings": "コミュニティの設定",
+  "Fits": "適合",
+  "Doesn’t fit": "不適合",
+  "Unknown": "不明",
+  "No warning": "警告なし",
+  "Warning": "警告"
 }

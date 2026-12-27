@@ -140,5 +140,12 @@
   "Public seeder": "Seeder public",
   "Owner’s node": ["Nœud du propriétaire", 184],
   "Crawler": "Robot",
-  "Search API": ["API de recherche", 122]
+  "Search API": ["API de recherche", 122],
+  "Default list": "Liste par défaut",
+  "Community’s settings": "Paramètres de la communauté",
+  "Fits": "Compatible",
+  "Doesn’t fit": "Incompatible",
+  "Unknown": "Inconnu",
+  "No warning": "Aucune alerte",
+  "Warning": "Alerte"
 }

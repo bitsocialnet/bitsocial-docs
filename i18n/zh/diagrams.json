@@ -140,5 +140,12 @@
   "Public seeder": "公共做种节点",
   "Owner’s node": "所有者节点",
   "Crawler": "爬虫",
-  "Search API": "搜索 API"
+  "Search API": "搜索 API",
+  "Default list": "默认列表",
+  "Community’s settings": "社区设置",
+  "Fits": "适合",
+  "Doesn’t fit": "不适合",
+  "Unknown": "未知",
+  "No warning": "无警告",
+  "Warning": "警告"
 }

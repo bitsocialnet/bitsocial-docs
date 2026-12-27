@@ -140,5 +140,12 @@
   "Public seeder": "توزیعگر عمومی",
   "Owner’s node": "گره مالک",
   "Crawler": "خزنده",
-  "Search API": "API جستجو"
+  "Search API": "API جستجو",
+  "Default list": "فهرست پیش‌فرض",
+  "Community’s settings": "تنظیمات انجمن",
+  "Fits": "سازگار",
+  "Doesn’t fit": "ناسازگار",
+  "Unknown": "نامشخص",
+  "No warning": "بدون هشدار",
+  "Warning": "هشدار"
 }

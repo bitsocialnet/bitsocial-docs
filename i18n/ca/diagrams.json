@@ -140,5 +140,12 @@
   "Public seeder": "Seeder públic",
   "Owner’s node": "Node del titular",
   "Crawler": "Rastrejador",
-  "Search API": "API de cerca"
+  "Search API": "API de cerca",
+  "Default list": ["Llista per defecte", 136],
+  "Community’s settings": "Configuració de la comunitat",
+  "Fits": "Compatible",
+  "Doesn’t fit": "No compatible",
+  "Unknown": "Desconegut",
+  "No warning": "Sense avís",
+  "Warning": "Avís"
 }

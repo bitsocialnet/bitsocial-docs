@@ -140,5 +140,12 @@
   "Public seeder": "পাবলিক সিডার",
   "Owner’s node": "মালিকের নোড",
   "Crawler": "ক্রলার",
-  "Search API": "সার্চ API"
+  "Search API": "সার্চ API",
+  "Default list": "ডিফল্ট তালিকা",
+  "Community’s settings": "কমিউনিটির সেটিংস",
+  "Fits": "মানানসই",
+  "Doesn’t fit": "মানানসই নয়",
+  "Unknown": "অজানা",
+  "No warning": "সতর্কতা নেই",
+  "Warning": "সতর্কতা"
 }

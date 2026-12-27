@@ -140,5 +140,12 @@
   "Public seeder": "Veřejný seeder",
   "Owner’s node": "Uzel vlastníka",
   "Crawler": "Robot",
-  "Search API": "API hledání"
+  "Search API": "API hledání",
+  "Default list": ["Výchozí seznam", 136],
+  "Community’s settings": "Nastavení komunity",
+  "Fits": "Vyhovuje",
+  "Doesn’t fit": "Nevyhovuje",
+  "Unknown": "Neznámé",
+  "No warning": "Bez varování",
+  "Warning": "Varování"
 }
