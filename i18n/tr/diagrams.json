@@ -55,7 +55,12 @@
   "Room": "Oda",
   "Reply": "Yanıt",
   "Node offline": "Düğüm kapalı",
-  "Reply waits": "Yanıt bekler",
+  "Custom check": "Özel denetim",
+  "First reply": "İlk yanıt",
+  "Next reply": "Sonraki yanıt",
+  "Sign in": "Oturum aç",
+  "No prompt": "Ek istek yok",
+  "Both replies checked": "İki yanıt da denetlendi",
   "Peak memory on first publish": "İlk yayında en yüksek bellek kullanımı",
   "62,298 comments": "62.298 yorum",
   "1,020,719 comments": "1.020.719 yorum",
@@ -135,5 +140,12 @@
   "Public seeder": "Açık paylaşım düğümü",
   "Owner’s node": "Sahibin düğümü",
   "Crawler": "Tarayıcı bot",
-  "Search API": "Arama API’si"
+  "Search API": "Arama API’si",
+  "Default list": "Varsayılan liste",
+  "Community’s settings": "Topluluğun ayarları",
+  "Fits": "Uygun",
+  "Doesn’t fit": "Uygun değil",
+  "Unknown": "Bilinmiyor",
+  "No warning": "Uyarı yok",
+  "Warning": "Uyarı"
 }

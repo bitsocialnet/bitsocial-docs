@@ -24,6 +24,10 @@ Der Client sollte beweisen, dass ein profilbasiertes soziales Netzwerk vermeiden
 
 Ziel ist es, den stärksten möglichen Client für öffentliche Gespräche zu bauen und zu zeigen, wie weit das Protokoll reichen kann.
 
+## Dein Profil, deine Regeln für Antworten
+
+Stell dir vor, du findest heute einen besseren Spamfilter und setzt ihn morgen schon für die Antworten auf deine Beiträge ein. Andere könnten ihre bisherigen Filter behalten, sogar in derselben App. Mit [eigenen Challenges](/custom-challenges/) soll jeder Profilinhaber diese Wahl haben.
+
 ## Im Zweck vertraut, im Design austauschbar
 
 Das Standarderlebnis sollte mit dem Kern von Twitter/X konkurrieren: ein schneller Startseiten-Feed, Textbeiträge, Follows, Antworten, Verbreitung über Reposts, Communities, Benachrichtigungen, Suche und eine gerankte For You-Ansicht, die sofort funktioniert.
@@ -60,11 +64,9 @@ Diese Funktionen sollten wählbare Dienste und keine Protokollanforderungen sein
 
 ## Nicht verwahrender RPC {#non-custodial-rpc}
 
-Jeder Nutzer sollte über RPC als vollständiger Peer-to-Peer-Knoten teilnehmen können, ohne dem RPC-Anbieter das Eigentum an seiner Identität oder seinem Profil zu übertragen.
+Laut dem Entwurf von [BSIP-14](https://bsips.bitsocial.net/bsip-14/) behältst du deinen Signaturschlüssel. Du könntest selbst einen vollständigen Knoten betreiben oder einen Anbieter wie Forge RPC nutzen. Ein Knoten kann viele Profile mit unterschiedlichen Regeln hosten.
 
-Der gehostete Weg ist wichtig, weil die meisten Nutzer nicht damit beginnen werden, einen Server zu betreiben. Der Ausstieg ist ebenso wichtig: Nutzer sollten jederzeit auf einen eigenen Profilknoten mit einfacher Hardware, einschließlich eines [Raspberry Pi](/hardware-requirements/), wechseln können.
-
-Das ist der Unterschied zwischen Bequemlichkeit und Verwahrung.
+Ein Hoster kann eine Antwort ablehnen oder dein Profil nicht mehr bereitstellen. Er kann nicht in deinem Namen signieren. Will er die gewünschten Prüfungen nicht ausführen, kannst du dieselbe Profiladresse auf einen anderen Hoster oder auf deinen eigenen Knoten auf [einem Raspberry Pi](/hardware-requirements/) verweisen lassen.
 
 ## Öffentliche Gespräche, gestärkt durch Bitsocial Chain
 

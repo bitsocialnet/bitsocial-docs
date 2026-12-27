@@ -24,6 +24,10 @@ A kliensnek bizonyítania kell, hogy egy profilalapú közösségi hálózat elk
 
 A cél a lehető legerősebb nyilvános beszélgetési kliens megépítése és annak bemutatása, milyen messzire terjedhet a protokoll.
 
+## A te profilod, te szabod meg a válaszadás feltételeit
+
+Képzeld el, hogy ma találsz egy jobb spamszűrőt, és holnap már azzal szűröd a saját bejegyzéseidre érkező válaszokat. Mások megtarthatják a saját szűrőiket, akár ugyanabban az alkalmazásban is. A cél az, hogy az [egyéni kihívások](/custom-challenges/) révén minden profiltulajdonos szabadon választhasson.
+
 ## Ismerős cél, cserélhető felépítés
 
 Az alapértelmezett élménynek a Twitter/X alapjaival kell versenyeznie: gyors kezdőlapi hírfolyam, szöveges bejegyzések, követések, válaszok, újraközléses terjesztés, közösségek, értesítések, keresés és azonnal működő, rangsorolt For You nézet.
@@ -60,11 +64,9 @@ Ezeknek szolgáltatási választásoknak, nem pedig protokollkövetelményeknek 
 
 ## Nem letétkezelő RPC {#non-custodial-rpc}
 
-Minden felhasználónak teljes értékű peer-to-peer csomópontként kell tudnia részt venni RPC-n keresztül anélkül, hogy az RPC-szolgáltatónak adná identitása vagy profilja tulajdonjogát.
+A [BSIP-14](https://bsips.bitsocial.net/bsip-14/) tervezete szerint az aláírókulcsod nálad marad. Üzemeltethetsz saját teljes csomópontot, vagy igénybe vehetsz egy szolgáltatót, például a Forge RPC-t. Egyetlen csomópont sok, különböző szabályok szerint működő profilt kiszolgálhat.
 
-Az üzemeltetett út azért fontos, mert a legtöbb felhasználó nem saját szerver futtatásával kezdi. A kilépési út ugyanilyen fontos: a felhasználónak bármikor át kell tudnia állni saját profilcsomópontjára alacsony teljesítményű hardveren, akár egy [Raspberry Pi](/hardware-requirements/) eszközön.
-
-Ez a kényelem és a letétkezelés közötti különbség.
+A tárhelyszolgáltató elutasíthat egy választ, vagy leállíthatja a profilod kiszolgálását. A nevedben viszont nem írhat alá. Ha nem hajlandó elvégezni az általad választott ellenőrzéseket, ugyanazt a profilcímet átirányíthatod másik szolgáltatóhoz vagy a [Raspberry Pi-n](/hardware-requirements/) futó saját csomópontodra.
 
 ## A Bitsocial Chain által erősített nyilvános beszélgetés
 

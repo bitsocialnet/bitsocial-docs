@@ -24,6 +24,10 @@ Klienten bør bevise, at et profilbaseret socialt netværk kan undgå at blive e
 
 Målet er at bygge den stærkeste mulige klient til offentlig samtale og vise, hvor langt protokollen kan række.
 
+## Din profil, dine regler for svar
+
+Forestil dig, at du finder et bedre spamfilter i dag og allerede i morgen bruger det til svar på dine indlæg. Andre kunne beholde deres egne filtre, selv i den samme app. Målet er at give alle profilejere det valg gennem [brugerdefinerede udfordringer](/custom-challenges/).
+
 ## Velkendt i formålet, udskiftelig i designet
 
 Standardoplevelsen bør konkurrere med kernen i Twitter/X: et hurtigt startfeed, tekstopslag, følgere, svar, distribution via genopslag, fællesskaber, notifikationer, søgning og en rangeret For You-visning, der virker med det samme.
@@ -60,11 +64,9 @@ Funktionerne bør være servicevalg, ikke protokolkrav. En standard-RPC kan konk
 
 ## RPC uden forvaring {#non-custodial-rpc}
 
-Hver bruger bør kunne deltage som en fuld peer-to-peer-node via RPC uden at give RPC-udbyderen ejerskab over sin identitet eller profil.
+Ifølge udkastet til [BSIP-14](https://bsips.bitsocial.net/bsip-14/) beholder du din signeringsnøgle. Du kunne selv køre en fuld node eller bruge en udbyder som Forge RPC. En enkelt node kan være vært for mange profiler med forskellige regler.
 
-Den hostede vej er vigtig, fordi de fleste brugere ikke begynder med at køre en server. Udvejen er lige så vigtig: En bruger bør kunne flytte til sin egen profilnode på beskedent hardware, herunder en [Raspberry Pi](/hardware-requirements/), når som helst.
-
-Det er forskellen mellem bekvemmelighed og forvaring.
+En udbyder kan afvise et svar eller holde op med at gøre din profil tilgængelig. Udbyderen kan ikke signere på dine vegne. Hvis udbyderen ikke vil udføre de kontroller, du ønsker, kan du lade den samme profiladresse pege på en anden udbyder eller på din egen node på [en Raspberry Pi](/hardware-requirements/).
 
 ## Offentlig samtale, styrket af Bitsocial Chain
 

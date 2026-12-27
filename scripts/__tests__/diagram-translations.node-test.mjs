@@ -49,3 +49,7 @@ test("missing translations fail the build instead of leaking English labels", ()
     /Missing it diagram label: Reader/,
   );
 });
+
+test("the live dev server without a locale uses the English diagrams", () => {
+  assert.deepEqual(diagramOptions(root, "undefined"), {});
+});

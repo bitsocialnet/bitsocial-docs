@@ -24,6 +24,10 @@ Klien seharusnya membuktikan bahwa jejaring sosial berbasis profil dapat menghin
 
 Tujuannya adalah membangun klien percakapan publik sekuat mungkin dan menunjukkan sejauh mana protokol dapat berkembang.
 
+## Profil Anda, aturan balasan Anda
+
+Bayangkan Anda menemukan penyaring spam yang lebih baik hari ini dan besok sudah bisa memakainya untuk menyaring balasan pada kiriman Anda. Orang lain bisa tetap memakai penyaring mereka sendiri, bahkan di aplikasi yang sama. Tujuannya adalah memberi setiap pemilik profil pilihan itu melalui [tantangan khusus](/custom-challenges/).
+
 ## Akrab dalam tujuan, dapat diganti sejak desain
 
 Pengalaman bawaan seharusnya bersaing dengan inti Twitter/X: feed beranda yang cepat, posting teks, mengikuti akun, balasan, distribusi melalui repost, komunitas, notifikasi, pencarian, dan tampilan For You berperingkat yang langsung berfungsi.
@@ -60,11 +64,9 @@ Fitur tersebut seharusnya menjadi pilihan layanan, bukan persyaratan protokol. R
 
 ## RPC nonkustodial {#non-custodial-rpc}
 
-Setiap pengguna seharusnya dapat berpartisipasi sebagai node peer-to-peer penuh melalui RPC tanpa memberikan kepemilikan identitas atau profil mereka kepada penyedia RPC.
+Menurut draf [BSIP-14](https://bsips.bitsocial.net/bsip-14/), Anda sendiri yang menyimpan kunci penandatanganan Anda. Anda bisa menjalankan node penuh sendiri atau memakai penyedia seperti Forge RPC. Satu node dapat menampung banyak profil dengan aturan yang berbeda-beda.
 
-Jalur yang di-host penting karena sebagian besar pengguna tidak akan memulai dengan menjalankan server. Jalur keluar sama pentingnya: pengguna seharusnya dapat berpindah ke node profil mereka sendiri pada perangkat berspesifikasi rendah, termasuk [Raspberry Pi](/hardware-requirements/), kapan pun mereka mau.
-
-Itulah perbedaan antara kemudahan dan kustodi.
+Penyedia hosting bisa menolak balasan atau berhenti menyajikan profil Anda. Penyedia tidak bisa menandatangani apa pun atas nama Anda. Jika penyedia enggan menjalankan pemeriksaan yang Anda inginkan, Anda bisa mengarahkan alamat profil yang sama ke penyedia lain atau ke node yang Anda jalankan sendiri di [Raspberry Pi](/hardware-requirements/).
 
 ## Percakapan publik, diperkuat oleh Bitsocial Chain
 

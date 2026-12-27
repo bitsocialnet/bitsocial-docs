@@ -55,7 +55,12 @@
   "Room": "Δωμάτιο",
   "Reply": "Απάντηση",
   "Node offline": "Κόμβος εκτός",
-  "Reply waits": "Σε αναμονή",
+  "Custom check": "Τοπικό τεστ",
+  "First reply": "Πρώτη απάντηση",
+  "Next reply": "Επόμενη απάντηση",
+  "Sign in": "Σύνδεση",
+  "No prompt": "Χωρίς προτροπή",
+  "Both replies checked": "Ελέγχθηκαν και οι δύο απαντήσεις",
   "Peak memory on first publish": "Μέγιστη μνήμη στην πρώτη δημοσίευση",
   "62,298 comments": "62.298 σχόλια",
   "1,020,719 comments": "1.020.719 σχόλια",
@@ -135,5 +140,12 @@
   "Public seeder": "Δημόσιος seeder",
   "Owner’s node": "Κόμβος κατόχου",
   "Crawler": "Ρομπότ",
-  "Search API": ["API αναζήτησης", 122]
+  "Search API": ["API αναζήτησης", 122],
+  "Default list": "Προεπιλογές",
+  "Community’s settings": "Ρυθμίσεις κοινότητας",
+  "Fits": "Ταιριάζει",
+  "Doesn’t fit": "Δεν ταιριάζει",
+  "Unknown": "Άγνωστο",
+  "No warning": ["Χωρίς ειδοποίηση", 136],
+  "Warning": "Προειδοποίηση"
 }

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="341" viewBox="0 0 440 262">
+  <title>An app checks a community’s settings and warns when they differ or are unknown</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .link { stroke: var(--blue) }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="260" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <g transform="translate(220 36)" stroke="var(--blue)" fill="var(--tint)"><rect x="-17" y="-20" width="34" height="40" rx="5"/><path d="M-9-9H9M-9 0H9M-9 9H2"/></g>
+    <text x="220" y="82">Community’s settings</text>
+    <path class="link" d="M220 96v32M220 110H77v18m143-18h143v18"/>
+    <g class="link" fill="var(--tint)">
+      <circle cx="77" cy="156" r="20"/>
+      <circle cx="220" cy="156" r="20"/>
+      <circle cx="363" cy="156" r="20"/>
+    </g>
+    <path class="link" d="m68 156 6 7 12-14M220 146v12m0 8v.1M357 151q0-6 6-6t6 6q0 4-6 7v1m0 7v.1" stroke-width="3"/>
+    <text x="77" y="204">Fits</text>
+    <text x="220" y="204">Doesn’t fit</text>
+    <text x="363" y="204">Unknown</text>
+    <text x="77" y="234" class="accent">No warning</text>
+    <text x="220" y="234" class="accent">Warning</text>
+    <text x="363" y="234" class="accent">Warning</text>
+  </g>
+</svg>

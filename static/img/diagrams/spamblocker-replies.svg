@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="572" height="325" viewBox="0 0 440 250">
+  <title>SpamBlocker checks both replies. You sign in for the first and the next one passes without a prompt.</title>
+  <style>
+    :root { --ink: #233451; --edge: #758caf; --face: white; --blue: #1a4fd0; --tint: #e6efff; --paper: #f6f9ff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e4edff; --edge: #889ec1; --face: #171f2e; --blue: #8db8ff; --tint: #203960; --paper: #141d2d }
+    }
+    text { font: 600 18px system-ui, sans-serif; text-anchor: middle; fill: var(--ink); stroke: none }
+    .accent { fill: var(--blue) }
+  </style>
+  <g fill="none" stroke="var(--edge)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="1" width="438" height="248" rx="16" fill="var(--paper)" stroke-opacity=".3" stroke-width="1"/>
+    <text x="108" y="33">First reply</text>
+    <text x="332" y="33">Next reply</text>
+    <g transform="translate(36 51)" stroke="var(--ink)">
+      <rect width="144" height="96" rx="9" fill="var(--face)"/>
+      <path d="M0 19h144M12 10h.2m7 0h.2m7 0h.2"/>
+      <circle cx="72" cy="40" r="8" fill="var(--paper)"/>
+      <path d="M56 62q0-12 16-12t16 12z" fill="var(--paper)"/>
+      <rect x="36" y="70" width="72" height="16" rx="5" fill="var(--tint)" stroke="var(--blue)"/>
+      <path d="M62 78h20" stroke="var(--blue)" stroke-width="3"/>
+      <path d="M89 77l5 22 5-9 10-3z" fill="var(--face)"/>
+    </g>
+    <path d="M198 99h44m-8-8 8 8-8 8" stroke="var(--blue)" stroke-width="2.5"/>
+    <g transform="translate(260 51)" stroke="var(--ink)">
+      <rect width="144" height="96" rx="9" fill="var(--face)"/>
+      <path d="M0 19h144M12 10h.2m7 0h.2m7 0h.2"/>
+      <path d="M14 30h76v23H29l-9 6v-6h-6z" fill="var(--paper)"/>
+      <path d="M23 39h54m-54 6h32"/>
+      <g stroke="var(--blue)">
+        <path d="M46 59h84v22h-6v7l-10-7H46z" fill="var(--tint)"/>
+        <path d="M55 67h40m-40 6h24m29-3 4 4 8-9" stroke-width="2.5"/>
+      </g>
+    </g>
+    <text x="108" y="177">Sign in</text>
+    <text x="332" y="177" class="accent">No prompt</text>
+    <path d="M20 194h400" stroke-opacity=".35"/>
+    <g transform="translate(34 221)" stroke="var(--blue)" fill="var(--tint)">
+      <path d="M0-15q5 4 13 5v8q0 11-13 18Q-13 9-13-2v-8q8-1 13-5z"/>
+      <path d="m-6 0 4 4 8-9" stroke-width="2.5"/>
+    </g>
+    <text x="232" y="227">Both replies checked</text>
+  </g>
+</svg>

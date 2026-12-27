@@ -16,9 +16,11 @@ const sidebars: SidebarsConfig = {
         "hardware-requirements",
         "content-discovery",
         "directories",
+        "communities-across-clients",
         "custom-challenges",
         "local-moderation",
         "identity-and-ownership",
+        "changing-community-address",
       ],
     },
     {

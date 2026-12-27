@@ -55,7 +55,12 @@
   "Room": "חדר",
   "Reply": "תגובה",
   "Node offline": "הצומת מנותק",
-  "Reply waits": "תגובה ממתינה",
+  "Custom check": "בדיקה מותאמת",
+  "First reply": "תגובה ראשונה",
+  "Next reply": "תגובה נוספת",
+  "Sign in": "כניסה לחשבון",
+  "No prompt": "בלי בקשה נוספת",
+  "Both replies checked": "שתי התגובות נבדקו",
   "Peak memory on first publish": "שיא צריכת הזיכרון בפרסום הראשון",
   "62,298 comments": "62,298 תגובות",
   "1,020,719 comments": "1,020,719 תגובות",
@@ -135,5 +140,12 @@
   "Public seeder": "מפיץ ציבורי",
   "Owner’s node": "צומת הבעלים",
   "Crawler": "סורק",
-  "Search API": "API לחיפוש"
+  "Search API": "API לחיפוש",
+  "Default list": ["רשימת ברירת מחדל", 136],
+  "Community’s settings": "הגדרות הקהילה",
+  "Fits": "מתאים",
+  "Doesn’t fit": "לא מתאים",
+  "Unknown": "לא ידוע",
+  "No warning": "בלי אזהרה",
+  "Warning": "אזהרה"
 }

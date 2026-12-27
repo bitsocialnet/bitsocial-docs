@@ -55,7 +55,12 @@
   "Room": "Szoba",
   "Reply": "Válasz",
   "Node offline": ["Csomópont offline", 136],
-  "Reply waits": ["Válasz várakozik", 136],
+  "Custom check": "Saját szűrés",
+  "First reply": "Első válasz",
+  "Next reply": "Újabb válasz",
+  "Sign in": "Belépés",
+  "No prompt": "Nincs kérdés",
+  "Both replies checked": "Mindkét válasz ellenőrizve",
   "Peak memory on first publish": "Csúcs RAM-igény az első közzétételkor",
   "62,298 comments": "62 298 hozzászólás",
   "1,020,719 comments": "1 020 719 hozzászólás",
@@ -135,5 +140,12 @@
   "Public seeder": "Nyilvános seeder",
   "Owner’s node": "Gazda csomópontja",
   "Crawler": ["Keresőrobot", 108],
-  "Search API": "Keresési API"
+  "Search API": "Keresési API",
+  "Default list": "Alaplista",
+  "Community’s settings": "A közösség beállításai",
+  "Fits": "Megfelel",
+  "Doesn’t fit": "Nem felel meg",
+  "Unknown": "Ismeretlen",
+  "No warning": "Nincs jelzés",
+  "Warning": "Figyelmeztetés"
 }

@@ -24,6 +24,10 @@ Clientul ar trebui să demonstreze că o rețea socială bazată pe profiluri po
 
 Scopul este construirea celui mai bun client posibil pentru conversații publice și demonstrarea capacității de extindere a protocolului.
 
+## Profilul tău, regulile tale pentru răspunsuri
+
+Imaginează-ți că azi găsești un filtru antispam mai bun și mâine îl folosești deja pentru răspunsurile la postările tale. Ceilalți și-ar putea păstra propriile filtre, chiar și în aceeași aplicație. Scopul este ca fiecare proprietar de profil să aibă această opțiune prin [provocări personalizate](/custom-challenges/).
+
 ## Familiar ca scop, înlocuibil prin design
 
 Experiența implicită ar trebui să concureze cu funcția de bază a Twitter/X: un flux principal rapid, postări text, urmăriri, răspunsuri, distribuire prin republicări, comunități, notificări, căutare și o vizualizare For You ordonată care funcționează imediat.
@@ -60,11 +64,9 @@ Aceste caracteristici ar trebui să fie opțiuni de serviciu, nu cerințe de pro
 
 ## RPC fără custodie {#non-custodial-rpc}
 
-Fiecare utilizator ar trebui să poată participa ca un nod peer-to-peer complet prin RPC fără a acorda furnizorului RPC dreptul de proprietate asupra identității sau profilului său.
+Conform propunerii [BSIP-14](https://bsips.bitsocial.net/bsip-14/), cheia de semnare rămâne la tine. Poți rula un nod complet pe cont propriu sau poți apela la un furnizor precum Forge RPC. Un singur nod poate găzdui multe profiluri cu reguli diferite.
 
-Calea găzduită contează deoarece majoritatea utilizatorilor nu vor începe prin a rula un server. Calea de ieșire contează la fel de mult: un utilizator ar trebui să poată trece la propriul nod de profil pe hardware cu specificații reduse, inclusiv un [Raspberry Pi](/hardware-requirements/), oricând dorește.
-
-Aceasta este diferența dintre comoditate și custodie.
+Furnizorul de găzduire poate refuza un răspuns sau poate înceta să îți pună profilul la dispoziția publicului. Nu poate semna în numele tău. Dacă refuză să facă verificările pe care le dorești, poți îndrepta aceeași adresă de profil către alt furnizor sau către propriul nod pe [un Raspberry Pi](/hardware-requirements/).
 
 ## Conversația publică, consolidată de Bitsocial Chain
 

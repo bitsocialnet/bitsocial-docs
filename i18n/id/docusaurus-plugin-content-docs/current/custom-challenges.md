@@ -1,39 +1,40 @@
 ---
 title: Tantangan Anti-Spam Khusus
-description: Mengapa Bitsocial membiarkan setiap komunitas menentukan kebijakan anti-spamnya sendiri.
+description: "Cara komunitas Bitsocial terus menyempurnakan pemeriksaan spam sambil mengurangi beban orang yang mengirim tulisan."
 ---
 
 # Tantangan Anti-Spam Khusus
 
-Bitsocial tidak mengasumsikan satu pertahanan spam universal. Setiap komunitas dapat memutuskan apa yang dibutuhkan oleh postingan atau balasan yang valid, dan tantangan tersebut dapat dibuat ringan atau beropini sesuai keinginan operator.
+Anda mengetuk **Kirim** dan balasan pun muncul. Bisa jadi Anda baru saja lolos pemeriksaan spam tanpa melihat CAPTCHA.
 
-Untuk mengetahui alur bahasa Inggris lengkap mulai dari alamat komunitas hingga postingan yang menantang, bacalah [Penjelasan awam lengkap tentang protokol Bitsocial](./layman-protocol-explanation.md).
+**Tantangan** adalah pemeriksaan yang dilakukan komunitas sebelum menerima kiriman, balasan, atau suara. **Setiap komunitas dapat menjalankan pemeriksaan apa pun yang bisa ditulis dalam kode.** Simpulnya dapat memeriksa usia akun, reputasi, alamat IP, atau daftar izin. Simpul juga dapat meminta kode undangan, verifikasi SMS, pembayaran kecil, atau bukti kepemilikan token, serta menggabungkan beberapa pemeriksaan.
 
-## Tantangan yang luar biasa
+## Cara SpamBlocker menghemat satu langkah
 
-- Sebuah captcha
-- Pemeriksaan usia akun atau reputasi
-- Verifikasi SMS
-- Pembayaran kecil
-- Persyaratan token atau NFT
-- Aturan berbasis IP
-- Daftar yang diizinkan
-- Kebijakan lain apa pun yang dapat dinyatakan dalam kode
+Misalnya, Anda masuk untuk mengirim balasan pertama di komunitas yang memakai [SpamBlocker](./anti-spam/spamblocker.md). Beberapa menit kemudian, Anda membalas lagi. SpamBlocker memeriksa balasan baru dan bisa menggunakan kembali hasil verifikasi saat Anda masuk tadi. Jika itu sudah cukup, Anda dapat melanjutkan percakapan tanpa diminta melakukan apa pun lagi.
+
+![SpamBlocker memeriksa kedua balasan. Anda masuk untuk balasan pertama dan balasan berikutnya lolos tanpa permintaan tambahan.](/img/diagrams/spamblocker-replies.svg)
+
+Komunitas menentukan kapan verifikasi diperlukan. Kiriman berisiko rendah bisa lolos otomatis. Orang yang mengirim tautan yang sama berkali-kali dalam waktu singkat mungkin perlu menyelesaikan CAPTCHA atau masuk. Komunitas dapat langsung menolak kiriman yang kemungkinan besar spam. Aturan koneksi juga bisa mewajibkan Anda masuk meski skor risikonya rendah.
+
+## Siapa yang bisa membalas kiriman Anda?
+
+Menurut draf [BSIP-14](https://bsips.bitsocial.net/bsip-14/), profil Anda adalah komunitas tempat hanya Anda yang bisa memulai utas. Secara bawaan, orang lain tidak bisa membalas di sana. Jika Anda mengaktifkan balasan, **Anda yang memilih cara profil Anda memeriksa balasan tersebut**.
+
+Saat ini, Seedit membuat profil yang hanya mengizinkan pemiliknya mengirim konten. Bayangkan dua orang memakai aplikasi yang sama dan aplikasi itu mendukung balasan di profil. Maya memakai SpamBlocker agar orang yang rutin berdiskusi bisa membalas tanpa perlu masuk lagi. Leo hanya menerima balasan dari orang yang ada dalam daftar izinnya. Keduanya bisa mengubah aturan masing-masing tanpa memengaruhi satu sama lain.
+
+Aturan ini berlaku untuk diskusi di profil Anda. Jika Anda membagikan salinan kiriman forum di sana, utas aslinya tetap mengikuti aturan forum.
+
+## Mengapa simpul komunitas harus daring
+
+Simpul dapat membagikan salinan kiriman yang sudah diterima. Hanya simpul komunitas yang bisa menerima kiriman baru. Saat simpul luring, **pengiriman berhenti sementara**. Simpul yang menyimpan salinan diskusi tidak berwenang melewati pemeriksaan atau menggantinya dengan pemeriksaan sendiri.
+
+Dengan cara ini, pengelola bisa memakai informasi privat seperti riwayat percobaan terakhir tanpa membagikannya kepada semua simpul. Setiap komunitas memilih layanan yang dipercaya dan menentukan persyaratan bagi penulis.
 
 ![Penulis sama — Komunitas A → Isi captcha, Komunitas B → Masukkan kode](/img/diagrams/custom-challenges.svg)
 
-## Mengapa ini penting
+## Mengimbangi Web2
 
-Resistensi terhadap spam tetap bersifat lokal bagi komunitas dan tidak diserahkan kepada otoritas moderasi di seluruh protokol. Node yang menampung komunitas dapat mengomunikasikan tantangan tersebut secara peer-to-peer, yang berarti komunitas dapat menyesuaikan pertahanan mereka tanpa memaksa seluruh jaringan menjadi satu kebijakan.
+Saat penyebar spam berganti taktik, situs Web2 bisa mengubah cara mendeteksi mereka. Komunitas Bitsocial punya kebebasan yang sama. Misalnya, komunitas bisa mulai mendeteksi tautan yang berulang dan meminta hanya penulis kiriman yang mencurigakan untuk menyelesaikan CAPTCHA. Pengguna tetap bisa langsung melanjutkan percakapan.
 
-## Apa yang berubah ini
-
-Pada platform terpusat, kebijakan anti-spam biasanya menjadi kebijakan produk. Ketika hal itu terjadi, satu perusahaan memutuskan apa yang dianggap sebagai akun yang valid, postingan yang valid, atau jangkauan yang dapat diterima.
-
-Bitsocial mematahkan hubungan itu:
-
-- protokolnya tetap netral
-- masyarakat memilih tantangan tersebut
-- aplikasi memutuskan bagaimana menyajikan atau mengabstraksi tantangan tersebut
-
-Ini lebih cocok untuk jaringan yang dimaksudkan untuk menampung berbagai jenis produk sosial daripada satu default global.
+[Protokol](./layman-protocol-explanation.md) menentukan cara aplikasi dan komunitas bertukar tantangan dan jawaban. Aplikasi menentukan cara menampilkannya. Pengelola bisa terus menyempurnakan kode yang menentukan **kapan perlu meminta verifikasi** tanpa menunggu pembaruan protokol atau meminta komunitas lain menerapkan aturan yang sama.

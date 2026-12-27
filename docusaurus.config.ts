@@ -117,6 +117,8 @@ const config: Config = {
     ],
   ],
   themeConfig: {
+    // Default link preview (og:image, twitter:image); a page can override it with `image` front matter.
+    image: "img/social-card.png",
     colorMode: {
       respectPrefersColorScheme: true,
     },

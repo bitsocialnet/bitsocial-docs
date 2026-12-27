@@ -44,7 +44,8 @@ const invariant = new Set([
 // Pass the inputs as plugin options so Docusaurus invalidates its MDX cache
 // when either a shared drawing or this locale's labels change.
 export function diagramOptions(root, locale) {
-  if (!locale || locale === "en") return {};
+  // `docusaurus start` without --locale sets the variable to the string "undefined".
+  if (!locale || locale === "undefined" || locale === "en") return {};
   const directory = path.join(root, "static/img/diagrams");
   const drawings = Object.fromEntries(
     readdirSync(directory)

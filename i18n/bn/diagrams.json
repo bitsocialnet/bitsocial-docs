@@ -55,7 +55,12 @@
   "Room": "চ্যাট রুম",
   "Reply": "উত্তর",
   "Node offline": "নোড অফলাইন",
-  "Reply waits": "উত্তর অপেক্ষায়",
+  "Custom check": "নিজস্ব যাচাই",
+  "First reply": "প্রথম উত্তর",
+  "Next reply": "পরের উত্তর",
+  "Sign in": "সাইন ইন",
+  "No prompt": "আর কিছু করতে হয় না",
+  "Both replies checked": "দুটো উত্তরই যাচাই করা হয়েছে",
   "Peak memory on first publish": "প্রথম প্রকাশে সর্বোচ্চ মেমরি ব্যবহার",
   "62,298 comments": "৬২,২৯৮টি মন্তব্য",
   "1,020,719 comments": "১০,২০,৭১৯টি মন্তব্য",
@@ -135,5 +140,12 @@
   "Public seeder": "পাবলিক সিডার",
   "Owner’s node": "মালিকের নোড",
   "Crawler": "ক্রলার",
-  "Search API": "সার্চ API"
+  "Search API": "সার্চ API",
+  "Default list": "ডিফল্ট তালিকা",
+  "Community’s settings": "কমিউনিটির সেটিংস",
+  "Fits": "মানানসই",
+  "Doesn’t fit": "মানানসই নয়",
+  "Unknown": "অজানা",
+  "No warning": "সতর্কতা নেই",
+  "Warning": "সতর্কতা"
 }

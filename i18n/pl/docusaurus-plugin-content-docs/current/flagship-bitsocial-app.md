@@ -24,6 +24,10 @@ Klient powinien dowieść, że sieć społecznościowa oparta na profilach może
 
 Chodzi o zbudowanie możliwie najlepszego klienta do publicznej rozmowy i pokazanie, jak daleko może sięgnąć protokół.
 
+## Twój profil, Twoje zasady odpowiadania
+
+Wyobraź sobie, że dziś znajdujesz lepszy filtr antyspamowy, a jutro już filtrujesz nim odpowiedzi pod swoimi postami. Inni mogliby zachować własne filtry, nawet w tej samej aplikacji. Chcemy dzięki [niestandardowym wyzwaniom](/custom-challenges/) dać taki wybór każdemu właścicielowi profilu.
+
 ## Znajomy cel, wymienna konstrukcja
 
 Domyślne doświadczenie powinno konkurować z tym, co najważniejsze w Twitter/X: szybkim kanałem głównym, postami tekstowymi, obserwowaniem, odpowiedziami, dystrybucją przez reposty, społecznościami, powiadomieniami, wyszukiwaniem i gotowym od razu rankingowym widokiem For You.
@@ -60,11 +64,9 @@ Funkcje te powinny dotyczyć wyboru usług, a nie wymagań protokołu. Domyślny
 
 ## RPC bez przejmowania kontroli {#non-custodial-rpc}
 
-Każdy użytkownik powinien mieć możliwość uczestniczenia jako pełny węzeł peer-to-peer za pośrednictwem RPC bez przekazywania dostawcy RPC własności swojej tożsamości lub profilu.
+Zgodnie z projektem [BSIP-14](https://bsips.bitsocial.net/bsip-14/) zachowujesz swój klucz do podpisywania. Możesz samodzielnie prowadzić pełny węzeł albo skorzystać z usług dostawcy takiego jak Forge RPC. Jeden węzeł może obsługiwać wiele profili o różnych zasadach.
 
-Ścieżka hostowana ma znaczenie, ponieważ większość użytkowników nie zacznie od uruchomienia serwera. Ścieżka wyjścia ma równie duże znaczenie: użytkownik powinien mieć możliwość przejścia do własnego węzła profilu na sprzęcie o niskiej specyfikacji, w tym [Raspberry Pi](/hardware-requirements/), kiedy tylko chce.
-
-Na tym polega różnica między wygodą a przekazaniem kontroli.
+Dostawca hostingu może odrzucić odpowiedź lub przestać udostępniać Twój profil. Nie może składać podpisów w Twoim imieniu. Jeśli nie zgadza się na wybrane przez Ciebie testy, możesz skierować ten sam adres profilu do innego dostawcy lub na własny węzeł działający na [Raspberry Pi](/hardware-requirements/).
 
 ## Publiczna rozmowa wzmocniona przez Bitsocial Chain
 

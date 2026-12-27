@@ -55,7 +55,12 @@
   "Room": "Кімната",
   "Reply": "Відповідь",
   "Node offline": "Вузол офлайн",
-  "Reply waits": ["Відповідь чекає", 136],
+  "Custom check": "Своя перевірка",
+  "First reply": "Перша відповідь",
+  "Next reply": "Наступна відповідь",
+  "Sign in": "Увійти",
+  "No prompt": "Без запиту",
+  "Both replies checked": "Обидві відповіді перевірено",
   "Peak memory on first publish": "Пік ОЗП за першої публікації",
   "62,298 comments": "62 298 коментарів",
   "1,020,719 comments": "1 020 719 коментарів",
@@ -135,5 +140,12 @@
   "Public seeder": "Публічний сідер",
   "Owner’s node": "Вузол власника",
   "Crawler": "Краулер",
-  "Search API": "API пошуку"
+  "Search API": "API пошуку",
+  "Default list": ["Типовий список", 136],
+  "Community’s settings": "Налаштування спільноти",
+  "Fits": "Підходить",
+  "Doesn’t fit": "Не підходить",
+  "Unknown": "Невідомо",
+  "No warning": "Без сигналу",
+  "Warning": "Попередження"
 }

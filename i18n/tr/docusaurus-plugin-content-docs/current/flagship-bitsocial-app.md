@@ -24,6 +24,10 @@ Bu sayfa sabitlenmiş bir sürüm tanımını değil, ürün yönünü açıklar
 
 Amaç, mümkün olan en güçlü kamusal konuşma istemcisini oluşturmak ve protokolün ne kadar genişleyebileceğini göstermektir.
 
+## Profilinizde yanıt kurallarını siz belirlersiniz
+
+Bugün daha iyi bir spam filtresi bulduğunuzu ve yarın kendi gönderilerinizin altındaki yanıtlarda kullanmaya başladığınızı düşünün. Başkaları aynı uygulamada bile kendi filtrelerini kullanmaya devam edebilir. Amaç, [özel sınamalar](/custom-challenges/) sayesinde her profil sahibine bu seçeneği sunmak.
+
 ## Amacı tanıdık, tasarımı değiştirilebilir
 
 Varsayılan deneyim Twitter/X'in özüyle rekabet etmelidir: hızlı bir ana akış, metin gönderileri, takipler, yanıtlar, yeniden paylaşım yoluyla dağıtım, topluluklar, bildirimler, arama ve hemen çalışan sıralanmış bir For You görünümü.
@@ -60,11 +64,9 @@ Bu özellikler protokol gereklilikleri değil, hizmet seçimleri olmalıdır. Va
 
 ## Kullanıcı kontrolünü devralmayan RPC {#non-custodial-rpc}
 
-Her kullanıcı, RPC sağlayıcısına kendi kimliğinin veya profilinin sahipliğini vermeden, RPC aracılığıyla tam eşler arası düğüm olarak katılabilmelidir.
+[BSIP-14](https://bsips.bitsocial.net/bsip-14/) taslağına göre imzalama anahtarınız sizde kalır. Kendiniz tam bir düğüm çalıştırabilir veya Forge RPC gibi bir sağlayıcıdan hizmet alabilirsiniz. Tek bir düğüm, farklı kurallara sahip birçok profili barındırabilir.
 
-Barındırılan yol önemlidir çünkü çoğu kullanıcı bir sunucu çalıştırarak başlamayacaktır. Çıkış yolu da aynı derecede önemlidir: Bir kullanıcı, [Raspberry Pi](/hardware-requirements/) de dahil olmak üzere düşük özellikli donanımda, istediği zaman kendi profil düğümüne geçebilmelidir.
-
-Kolaylık ile kontrolü devretmek arasındaki fark budur.
+Barındırma sağlayıcısı bir yanıtı reddedebilir veya profilinizi erişime kapatabilir. Sizin adınıza imza atamaz. İstediğiniz denetimleri yapmayı kabul etmezse aynı profil adresini başka bir sağlayıcıya veya [Raspberry Pi](/hardware-requirements/) üzerinde çalışan kendi düğümünüze yönlendirebilirsiniz.
 
 ## Bitsocial Chain ile güçlendirilen kamusal konuşma
 

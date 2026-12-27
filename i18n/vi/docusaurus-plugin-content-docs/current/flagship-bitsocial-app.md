@@ -24,6 +24,10 @@ Trang này mô tả hướng đi của sản phẩm, không phải đặc tả p
 
 Mục tiêu là xây dựng ứng dụng khách đối thoại công khai mạnh nhất có thể và cho thấy giao thức có thể mở rộng đến đâu.
 
+## Hồ sơ của bạn, quy tắc phản hồi do bạn đặt ra
+
+Hãy tưởng tượng hôm nay bạn tìm thấy một bộ lọc thư rác tốt hơn và ngay ngày mai đã có thể dùng nó để lọc phản hồi dưới bài đăng của mình. Những người khác vẫn có thể giữ nguyên bộ lọc của họ dù cùng dùng một ứng dụng. Mục tiêu là để mọi chủ hồ sơ đều có lựa chọn đó nhờ [các thử thách tùy chỉnh](/custom-challenges/).
+
 ## Quen thuộc về mục đích, có thể thay thế theo thiết kế
 
 Trải nghiệm mặc định nên cạnh tranh với phần cốt lõi của Twitter/X: nguồn cấp dữ liệu trang chủ nhanh, bài đăng văn bản, theo dõi, phản hồi, phân phối qua đăng lại, cộng đồng, thông báo, tìm kiếm và chế độ xem For You được xếp hạng có thể dùng ngay.
@@ -60,11 +64,9 @@ Những tính năng đó phải là lựa chọn dịch vụ chứ không phải
 
 ## RPC không kiểm soát danh tính hoặc hồ sơ của người dùng {#non-custodial-rpc}
 
-Mỗi người dùng sẽ có thể tham gia với tư cách là một nút ngang hàng đầy đủ thông qua RPC mà không cấp cho nhà cung cấp RPC quyền sở hữu đối với danh tính hoặc hồ sơ của họ.
+Theo dự thảo [BSIP-14](https://bsips.bitsocial.net/bsip-14/), bạn tự giữ khóa ký của mình. Bạn có thể tự chạy một nút đầy đủ hoặc dùng dịch vụ của một nhà cung cấp như Forge RPC. Một nút có thể lưu trữ nhiều hồ sơ với các quy tắc khác nhau.
 
-Đường dẫn được lưu trữ quan trọng vì hầu hết người dùng sẽ không bắt đầu bằng cách chạy máy chủ. Đường dẫn thoát cũng quan trọng không kém: người dùng có thể di chuyển đến nút hồ sơ của riêng họ trên phần cứng có thông số kỹ thuật thấp, bao gồm [Raspberry Pi](/hardware-requirements/), bất cứ khi nào họ muốn.
-
-Đó là sự khác biệt giữa sự thuận tiện và việc trao quyền kiểm soát cho nhà cung cấp.
+Nhà cung cấp dịch vụ lưu trữ có thể từ chối một phản hồi hoặc ngừng cung cấp hồ sơ của bạn. Họ không thể ký thay bạn. Nếu họ không chịu thực hiện các bước kiểm tra bạn muốn, bạn có thể trỏ chính địa chỉ hồ sơ đó đến một nhà cung cấp khác hoặc đến nút bạn tự chạy trên [Raspberry Pi](/hardware-requirements/).
 
 ## Đối thoại công khai được Bitsocial Chain củng cố
 
