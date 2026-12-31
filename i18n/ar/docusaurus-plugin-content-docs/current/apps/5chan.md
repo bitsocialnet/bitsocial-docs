@@ -39,7 +39,7 @@ sidebar_position: 1
 
 ### تخصيص الأدلة
 
-تُدرج اللوحات المرشحة لكل دليل في ملف `5chan-directories/5chan-<code>-directory.json` ضمن مستودع [bitsocialnet/lists](https://github.com/bitsocialnet/lists)، وتنضم اللوحة إلى دليل ما عبر طلب سحب على ذلك الملف. ويجري 5chan أيضًا مسابقة تصويت لكل دليل باستخدام [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): لكل حامل 5chan Pass صوت واحد، والتصويت للوحة غير مدرجة يرشّحها. وتجري المسابقات حاليًا على شبكة الاختبار Base Sepolia، حيث تُعرض نتائج الفرز لكنها لا تعيد ترتيب القائمة.
+تُدرج اللوحات المرشحة لكل دليل في ملف `5chan-directories/5chan-<code>-directory.json` ضمن مستودع [bitsocialnet/lists](https://github.com/bitsocialnet/lists)، وتنضم اللوحة إلى دليل ما عبر طلب سحب على ذلك الملف. ويجري 5chan أيضًا مسابقة تصويت لكل دليل باستخدام [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): لكل حامل 5chan Pass صوت واحد، والتصويت للوحة غير مدرجة يرشّحها. وتجري المسابقات على شبكة Ethereum الرئيسية. وتفوز بالدليل اللوحة الحاصلة على أكبر عدد من الأصوات، ما دامت متصلة وتستوفي متطلبات الدليل. وإلى أن يصوّت أحد في دليل ما، يحسم الترتيب المنشور في ملفه.
 
 ## التفاصيل الداخلية
 

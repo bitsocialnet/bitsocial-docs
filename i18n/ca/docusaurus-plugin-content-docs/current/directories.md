@@ -24,23 +24,25 @@ Un codi de directori és només una ruta de descobriment. Tot allò que perdura 
 
 - Subscriure's des de `/s/funny` subscriu a l'adreça exacta de la guanyadora actual. El codi de directori en si mai no es desa com a subscripció.
 - Els enllaços a publicacions sempre fan servir l'adreça exacta de la comunitat, de manera que un enllaç antic no pot començar a apuntar a una altra comunitat quan canvia la guanyadora.
-- Quan canvia la guanyadora, Seedit deixa intactes les subscripcions existents i pregunta a cada subscriptor si vol passar a la nova guanyadora, mantenir-les totes dues o quedar-se amb la comunitat actual. El canvi automàtic és una opció que s'activa per a cada directori, i cada canvi automàtic mostra un avís amb l'opció de desfer-lo.
+- Quan canvia la guanyadora, Seedit deixa intactes les subscripcions existents i pregunta a cada subscriptor si vol passar a la nova guanyadora, mantenir-les totes dues o quedar-se amb la comunitat actual. El canvi automàtic és una opció que s'activa per a cada directori, i cada canvi automàtic mostra un avís amb l'opció de desfer-lo. Aquestes propostes segueixen l'ordre publicat que es descriu més avall, no els vots.
 
-Per tant, una comunitat rival no pren les subscripcions de ningú. Guanya el nom: els visitants nous hi arriben i els subscriptors existents poden triar amb un sol clic. Qui preferia la comunitat anterior la conserva.
+Per tant, una comunitat rival no pren les subscripcions de ningú. Guanya el nom: els visitants nous hi arriben. Qui preferia la comunitat anterior la conserva.
 
 ## Per què no noms per ordre d'arribada
 
 - **Res d'acaparar noms.** Tenir un bon nom no és suficient. Una comunitat ha de continuar sent-ne la millor candidata.
 - **Cap administrador no assigna noms.** Que un administrador repartís els noms tornaria a crear el veto central que Bitsocial s'ha construït per eliminar.
 - **Els competidors conserven un camí cap al públic.** Una comunitat rival apunta al mateix nom en lloc de tornar a començar amb un de pitjor.
-- **Els clients coincideixen en la guanyadora.** Seedit classifica les candidates de manera determinista, així que tots els clients que llegeixen la mateixa instantània finalitzada del directori mostren la mateixa guanyadora. Seedit no posa una altra candidata al seu lloc perquè la guanyadora sigui temporalment inaccessible des de la connexió d'un usuari.
+- **Els clients coincideixen en la guanyadora.** Seedit aplica les mateixes regles a tot arreu, així que els clients que han comptat els mateixos vots mostren la mateixa guanyadora. Poden diferir breument mentre es propaguen els vots nous. Seedit no posa una altra candidata al seu lloc perquè la guanyadora sigui temporalment inaccessible des de la connexió d'un usuari. Una aplicació que no compta els vots fa servir l'ordre publicat.
 
 ## Com es trien avui les guanyadores
 
-Les candidates es publiquen com a fitxers JSON al repositori [bitsocialnet/lists](https://github.com/bitsocialnet/lists), un fitxer per directori, i una comunitat s'uneix a un directori mitjançant una pull request al seu fitxer. És un pas provisional per arrencar. L'objectiu és que la votació substitueixi les pull requests com a manera de decidir les guanyadores.
+Les candidates es publiquen com a fitxers JSON al repositori [bitsocialnet/lists](https://github.com/bitsocialnet/lists), un fitxer per directori, i una comunitat s'uneix a un directori mitjançant una pull request al seu fitxer. Després, els vots decideixen la guanyadora. Fins que algú no vota en un directori, decideix l'ordre publicat al seu fitxer.
 
-- **Seedit** ordena les candidates d'un directori per puntuació, després pel moment en què es van afegir i després per adreça. Cada fitxer de directori porta un número de revisió, i qualsevol canvi en les candidates o en la guanyadora publica una revisió nova.
-- **5chan** fa una votació per directori amb [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting). Els clients s'intercanvien paperetes signades per libp2p gossipsub i calculen ells mateixos el recompte, sense cap servidor que compti vots. Per votar cal tenir un 5chan Pass, un token intransferible, i cada titular té un vot. Votar per un tauler que encara no és a la llista el nomina. Ara per ara les votacions es fan a la xarxa de proves Base Sepolia i, fins que no en surtin, els recomptes es mostren però no reordenen la llista.
+- **5chan** fa una votació per directori amb [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting). Els clients s'intercanvien paperetes signades per libp2p gossipsub i calculen ells mateixos el recompte, sense cap servidor que compti vots. Per votar cal tenir un 5chan Pass, un token intransferible, i cada titular té un vot. Votar per un tauler que encara no és a la llista el nomina. Les votacions es fan a la xarxa principal d'Ethereum. El tauler amb més vots guanya el directori, sempre que estigui en línia i compleixi els requisits del directori.
+- **Seedit** ordena les candidates d'un directori per puntuació, després pel moment en què es van afegir i després per adreça. Cada fitxer de directori porta un número de revisió, i qualsevol canvi en les candidates o en la guanyadora publica una revisió nova. Aquest ordre publicat només decideix la ruta curta fins que algú vota al directori. A partir de llavors, guanya la comunitat més votada. Les subscripcions per defecte i les propostes de canvi de comunitat segueixen sempre l'ordre publicat. La votació funciona com a 5chan, però cal tenir Seedit Gold, un altre token intransferible.
+
+Per comptar vots, una aplicació ha d'executar el seu propi node d'igual a igual. Si en canvi es connecta a un node separat, com fan per defecte les aplicacions d'escriptori, utilitza l'ordre publicat.
 
 ## Protocol o aplicació?
 

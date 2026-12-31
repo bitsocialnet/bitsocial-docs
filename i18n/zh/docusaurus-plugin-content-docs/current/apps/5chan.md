@@ -39,7 +39,7 @@ sidebar_position: 1
 
 ### 目录位置分配
 
-每个目录的候选板块都列在 [bitsocialnet/lists](https://github.com/bitsocialnet/lists) 仓库中的 `5chan-directories/5chan-<code>-directory.json` 文件里，板块通过向该文件提交 pull request 来加入目录。5chan 还使用 [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) 为每个目录举行投票竞赛：每位 5chan Pass 持有者有一票，为未列入的板块投票即可提名它。这些竞赛目前在 Base Sepolia 测试网上运行，票数会显示出来，但不会改变列表的排序。
+每个目录的候选板块都列在 [bitsocialnet/lists](https://github.com/bitsocialnet/lists) 仓库中的 `5chan-directories/5chan-<code>-directory.json` 文件里，板块通过向该文件提交 pull request 来加入目录。5chan 还使用 [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) 为每个目录举行投票竞赛：每位 5chan Pass 持有者有一票，为未列入的板块投票即可提名它。这些竞赛在 Ethereum 主网上运行。得票最多的板块赢得该目录，前提是它在线并符合该目录的要求。在某个目录还没有人投票之前，由其文件中公布的顺序决定。
 
 ## 内部实现
 

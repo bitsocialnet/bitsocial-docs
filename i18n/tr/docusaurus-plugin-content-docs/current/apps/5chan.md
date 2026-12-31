@@ -39,7 +39,7 @@ Yeni bir pano oluşturmak için `bitsocial-cli` aracını eşler arası bir dü�
 
 ### Dizin atamaları
 
-Her dizinin aday panoları [bitsocialnet/lists](https://github.com/bitsocialnet/lists) deposundaki bir `5chan-directories/5chan-<code>-directory.json` dosyasında listelenir ve bir pano, bu dosyaya gönderilen bir çekme isteğiyle dizine katılır. 5chan ayrıca [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) ile her dizin için bir oylama yarışması yürütür: her 5chan Pass sahibinin bir oyu vardır ve listede olmayan bir panoya oy vermek onu aday gösterir. Yarışmalar şu anda Base Sepolia test ağında çalışıyor; burada sonuçlar gösterilir ancak listenin sırasını değiştirmez.
+Her dizinin aday panoları [bitsocialnet/lists](https://github.com/bitsocialnet/lists) deposundaki bir `5chan-directories/5chan-<code>-directory.json` dosyasında listelenir ve bir pano, bu dosyaya gönderilen bir çekme isteğiyle dizine katılır. 5chan ayrıca [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) ile her dizin için bir oylama yarışması yürütür: her 5chan Pass sahibinin bir oyu vardır ve listede olmayan bir panoya oy vermek onu aday gösterir. Yarışmalar Ethereum ana ağında çalışır. En çok oyu alan pano, çevrimiçi olduğu ve dizinin gereksinimlerini karşıladığı sürece dizini kazanır. Bir dizinde biri oy verene kadar, dosyasında yayımlanan sıralama belirleyicidir.
 
 ## İç yapı
 

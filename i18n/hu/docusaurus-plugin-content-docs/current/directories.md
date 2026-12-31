@@ -24,23 +24,25 @@ A címtárkód csupán felfedezési útvonal. Minden tartós dolog egy pontosan 
 
 - A `/s/funny` útvonalon keresztül indított feliratkozás az aktuális győztes pontos címére szól. Magát a címtárkódot a rendszer soha nem tárolja feliratkozásként.
 - A bejegyzéslinkek mindig a közösség pontos címét használják, így egy régi link nem kezdhet el egy másik közösségre mutatni, miután a győztes megváltozott.
-- Amikor a győztes megváltozik, a Seedit érintetlenül hagyja a meglévő feliratkozásokat, és minden feliratkozót megkérdez, hogy átváltson-e az új győztesre, megtartsa-e mindkettőt, vagy maradjon-e a jelenlegi közösségnél. Az automatikus váltás címtáranként külön bekapcsolható beállítás, és minden automatikus váltáskor visszavonási lehetőséget kínáló értesítés jelenik meg.
+- Amikor a győztes megváltozik, a Seedit érintetlenül hagyja a meglévő feliratkozásokat, és minden feliratkozót megkérdez, hogy átváltson-e az új győztesre, megtartsa-e mindkettőt, vagy maradjon-e a jelenlegi közösségnél. Az automatikus váltás címtáranként külön bekapcsolható beállítás, és minden automatikus váltáskor visszavonási lehetőséget kínáló értesítés jelenik meg. Ezek az ajánlatok a lentebb leírt közzétett sorrendet követik, nem a szavazatokat.
 
-Egy versengő közösség tehát senkitől sem veszi el a feliratkozásait. A nevet nyeri meg: az új látogatók hozzá érkeznek, a meglévő feliratkozók pedig egyetlen kattintással dönthetnek. Akik a régi közösséget kedvelték jobban, megtarthatják azt.
+Egy versengő közösség tehát senkitől sem veszi el a feliratkozásait. A nevet nyeri meg: az új látogatók hozzá érkeznek. Akik a régi közösséget kedvelték jobban, megtarthatják azt.
 
 ## Miért nem az kapja a nevet, aki előbb jön
 
 - **Nincs névfoglalás.** Nem elég birtokolni egy jó nevet. A közösségnek továbbra is a legjobb jelöltnek kell maradnia rá.
 - **Nincs adminisztrátor, aki neveket osztana ki.** Az adminisztrátori kiosztás újrateremtené azt a központi vétójogot, amelynek megszüntetésére a Bitsocial épült.
 - **A versenytársaknak megmarad az út a közönséghez.** Egy rivális közösség ugyanazt a nevet célozza meg, ahelyett hogy egy rosszabb név alatt kezdené újra.
-- **A kliensek egyetértenek abban, ki a győztes.** A Seedit determinisztikusan rangsorolja a jelölteket, így minden kliens, amely ugyanazt a véglegesített címtár-pillanatképet olvassa, ugyanazt a győztest mutatja. A Seedit nem cseréli le a győztest egy másik jelöltre csak azért, mert az egy felhasználó kapcsolatán átmenetileg nem érhető el.
+- **A kliensek egyetértenek abban, ki a győztes.** A Seedit mindenhol ugyanazokat a szabályokat alkalmazza, így azok a kliensek, amelyek ugyanazokat a szavazatokat számolták össze, ugyanazt a győztest mutatják. Az új szavazatok terjedése közben rövid ideig eltérhetnek egymástól. A Seedit nem cseréli le a győztest egy másik jelöltre csak azért, mert az egy felhasználó kapcsolatán átmenetileg nem érhető el. Az az alkalmazás, amelyik nem számolja a szavazatokat, a közzétett sorrendet használja.
 
 ## Hogyan választják ki ma a győzteseket
 
-A jelölteket JSON-fájlokként teszik közzé a [bitsocialnet/lists](https://github.com/bitsocialnet/lists) tárolóban, címtáranként egy fájlban, és egy közösség a fájljához beküldött pull requesttel csatlakozik egy címtárhoz. Ez csak a kezdeti lépés. A cél az, hogy a győztesekről a pull requestek helyett szavazás döntsön.
+A jelölteket JSON-fájlokként teszik közzé a [bitsocialnet/lists](https://github.com/bitsocialnet/lists) tárolóban, címtáranként egy fájlban, és egy közösség a fájljához beküldött pull requesttel csatlakozik egy címtárhoz. Ezután a szavazatok döntenek a győztesről. Amíg egy címtárban senki sem szavaz, a fájljában közzétett sorrend dönt.
 
-- A **Seedit** egy címtár jelöltjeit először pontszám, majd a hozzáadásuk időpontja, végül cím szerint rangsorolja. Minden címtárfájl tartalmaz egy revíziószámot, és a jelöltjeit vagy a győztesét érintő bármilyen változás új revíziót tesz közzé.
-- Az **5chan** címtáranként egy szavazási versenyt futtat a [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) segítségével. A kliensek aláírt szavazólapokat cserélnek a libp2p gossipsub protokollon keresztül, és maguk számolják össze az eredményt, a szavazatokat egyetlen szerver sem számlálja. A szavazáshoz 5chan Pass szükséges, amely egy át nem ruházható token, és minden birtokosa egy szavazattal rendelkezik. Aki egy még nem listázott táblára szavaz, azzal jelöli azt. A versenyek jelenleg a Base Sepolia tesztneten futnak, és amíg nem kerülnek le a tesztnetről, az eredmények megjelennek, de nem változtatják meg a lista sorrendjét.
+- Az **5chan** címtáranként egy szavazási versenyt futtat a [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) segítségével. A kliensek aláírt szavazólapokat cserélnek a libp2p gossipsub protokollon keresztül, és maguk számolják össze az eredményt, a szavazatokat egyetlen szerver sem számlálja. A szavazáshoz 5chan Pass szükséges, amely egy át nem ruházható token, és minden birtokosa egy szavazattal rendelkezik. Aki egy még nem listázott táblára szavaz, azzal jelöli azt. A versenyek az Ethereum főhálózatán futnak. A legtöbb szavazatot kapott tábla nyeri el a címtárat, feltéve, hogy online van, és megfelel a címtár követelményeinek.
+- A **Seedit** egy címtár jelöltjeit először pontszám, majd a hozzáadásuk időpontja, végül cím szerint rangsorolja. Minden címtárfájl tartalmaz egy revíziószámot, és a jelöltjeit vagy a győztesét érintő bármilyen változás új revíziót tesz közzé. Ez a közzétett sorrend csak addig dönt a rövid útvonalról, amíg valaki nem szavaz a címtárban. Onnantól a legtöbb szavazatot kapott közösség nyer. Az alapértelmezett feliratkozások és a közösségváltási ajánlatok mindig a közzétett sorrendet követik. A szavazás úgy működik, mint az 5chanen, de Seedit Gold szükséges hozzá, amely szintén át nem ruházható token.
+
+A szavazatok számlálásához az alkalmazásnak saját peer-to-peer csomópontot kell futtatnia. Ha ehelyett egy különálló csomóponthoz csatlakozik, ahogy az asztali alkalmazások alapértelmezés szerint teszik, a közzétett sorrendet használja.
 
 ## Protokoll vagy alkalmazás?
 

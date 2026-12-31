@@ -24,23 +24,25 @@ Hakemistokoodi on vain löytämisen reitti. Kaikki pysyvä viittaa tarkasti yksi
 
 - Kun tilaat `/s/funny`-reitin kautta, tilaus kohdistuu nykyisen voittajan tarkkaan osoitteeseen. Itse hakemistokoodia ei koskaan tallenneta tilaukseksi.
 - Viestilinkit käyttävät aina yhteisön tarkkaa osoitetta, joten vanha linkki ei voi alkaa osoittaa eri yhteisöön voittajan vaihduttua.
-- Kun voittaja vaihtuu, Seedit jättää olemassa olevat tilaukset ennalleen ja kysyy jokaiselta tilaajalta, vaihdetaanko uuteen voittajaan, pidetäänkö molemmat vai säilytetäänkö nykyinen yhteisö. Automaattinen vaihto on hakemistokohtainen asetus, joka on otettava erikseen käyttöön, ja automaattisen vaihdon yhteydessä näytetään ilmoitus, josta vaihdon voi perua.
+- Kun voittaja vaihtuu, Seedit jättää olemassa olevat tilaukset ennalleen ja kysyy jokaiselta tilaajalta, vaihdetaanko uuteen voittajaan, pidetäänkö molemmat vai säilytetäänkö nykyinen yhteisö. Automaattinen vaihto on hakemistokohtainen asetus, joka on otettava erikseen käyttöön, ja automaattisen vaihdon yhteydessä näytetään ilmoitus, josta vaihdon voi perua. Nämä ehdotukset noudattavat alla kuvattua julkaistua järjestystä, eivät ääniä.
 
-Kilpaileva yhteisö ei siis vie keneltäkään tilauksia. Se voittaa nimen: uudet kävijät päätyvät sen luo, ja nykyiset tilaajat saavat valita yhdellä napsautuksella. Ne, jotka pitivät vanhasta yhteisöstä enemmän, voivat pitää sen.
+Kilpaileva yhteisö ei siis vie keneltäkään tilauksia. Se voittaa nimen: uudet kävijät päätyvät sen luo. Ne, jotka pitivät vanhasta yhteisöstä enemmän, voivat pitää sen.
 
 ## Miksi nimet eivät mene ensimmäiselle varaajalle
 
 - **Ei nimien valtaamista.** Hyvän nimen hallussapito ei riitä. Yhteisön on pysyttävä nimen parhaana ehdokkaana.
 - **Mikään ylläpitäjä ei jaa nimiä.** Ylläpitäjän tekemä jako loisi uudelleen sen keskitetyn veto-oikeuden, jonka poistamiseksi Bitsocial on rakennettu.
 - **Kilpailijoilla säilyy reitti yleisön luo.** Kilpaileva yhteisö tavoittelee samaa nimeä sen sijaan, että aloittaisi alusta huonomman nimen alla.
-- **Asiakasohjelmat ovat yksimielisiä voittajasta.** Seedit järjestää ehdokkaat deterministisesti, joten jokainen asiakasohjelma, joka lukee saman lopullisen hakemiston tilannevedoksen, näyttää saman voittajan. Seedit ei vaihda tilalle toista ehdokasta vain siksi, että voittaja on tilapäisesti tavoittamattomissa yhden käyttäjän yhteydellä.
+- **Asiakasohjelmat ovat yksimielisiä voittajasta.** Seedit soveltaa kaikkialla samoja sääntöjä, joten samat äänet laskeneet asiakasohjelmat näyttävät saman voittajan. Ne voivat poiketa toisistaan hetken aikaa, kun uudet äänet leviävät. Seedit ei vaihda tilalle toista ehdokasta vain siksi, että voittaja on tilapäisesti tavoittamattomissa yhden käyttäjän yhteydellä. Sovellus, joka ei laske ääniä, käyttää sen sijaan julkaistua järjestystä.
 
 ## Miten voittajat valitaan nykyään
 
-Ehdokkaat julkaistaan JSON-tiedostoina [bitsocialnet/lists](https://github.com/bitsocialnet/lists)-repositoriossa, yksi tiedosto hakemistoa kohden, ja yhteisö liittyy hakemistoon tekemällä pull requestin sen tiedostoon. Tämä on käynnistysvaihe. Tavoitteena on, että äänestys korvaa pull requestit tapana ratkaista voittajat.
+Ehdokkaat julkaistaan JSON-tiedostoina [bitsocialnet/lists](https://github.com/bitsocialnet/lists)-repositoriossa, yksi tiedosto hakemistoa kohden, ja yhteisö liittyy hakemistoon tekemällä pull requestin sen tiedostoon. Sen jälkeen äänet ratkaisevat voittajan. Kunnes joku äänestää hakemistossa, ratkaisee sen tiedostossa julkaistu järjestys.
 
-- **Seedit** järjestää hakemiston ehdokkaat ensin pisteiden, sitten lisäysajankohdan ja lopuksi osoitteen mukaan. Jokaisessa hakemistotiedostossa on versionumero, ja mikä tahansa muutos sen ehdokkaisiin tai voittajaan julkaisee uuden version.
-- **5chan** järjestää jokaiselle hakemistolle yhden äänestyskilpailun [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting)-kirjaston avulla. Asiakasohjelmat vaihtavat allekirjoitettuja äänestyslippuja libp2p gossipsub -protokollan kautta ja laskevat tuloksen itse, eikä mikään palvelin laske ääniä. Äänestäminen edellyttää 5chan Passia, joka on siirtokelvoton tokeni, ja jokainen haltija saa yhden äänen. Ääni laudalle, jota ei vielä ole luettelossa, asettaa sen ehdolle. Kilpailut käydään tällä hetkellä Base Sepolia -testiverkossa, ja niin kauan kuin ne ovat testiverkossa, tulokset näytetään, mutta ne eivät muuta luettelon järjestystä.
+- **5chan** järjestää jokaiselle hakemistolle yhden äänestyskilpailun [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting)-kirjaston avulla. Asiakasohjelmat vaihtavat allekirjoitettuja äänestyslippuja libp2p gossipsub -protokollan kautta ja laskevat tuloksen itse, eikä mikään palvelin laske ääniä. Äänestäminen edellyttää 5chan Passia, joka on siirtokelvoton tokeni, ja jokainen haltija saa yhden äänen. Ääni laudalle, jota ei vielä ole luettelossa, asettaa sen ehdolle. Kilpailut käydään Ethereumin pääverkossa. Eniten ääniä saanut lauta voittaa hakemiston, kunhan se on verkossa ja täyttää hakemiston vaatimukset.
+- **Seedit** järjestää hakemiston ehdokkaat ensin pisteiden, sitten lisäysajankohdan ja lopuksi osoitteen mukaan. Jokaisessa hakemistotiedostossa on versionumero, ja mikä tahansa muutos sen ehdokkaisiin tai voittajaan julkaisee uuden version. Tämä julkaistu järjestys ratkaisee lyhyen reitin vain siihen asti, kunnes joku äänestää hakemistossa. Sen jälkeen voittaa eniten ääniä saanut yhteisö. Oletustilaukset ja ehdotukset yhteisön vaihtamisesta noudattavat aina julkaistua järjestystä. Äänestys toimii kuten 5chanissa, mutta se edellyttää Seedit Goldia, joka on sekin siirtokelvoton tokeni.
+
+Äänten laskemiseen sovellus tarvitsee oman vertaisverkkosolmun. Jos se sen sijaan yhdistää erilliseen solmuun, kuten työpöytäsovellukset oletuksena tekevät, se käyttää julkaistua järjestystä.
 
 ## Protokolla vai sovellus?
 

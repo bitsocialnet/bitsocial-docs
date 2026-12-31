@@ -38,7 +38,7 @@ Az alkalmazások indexelhetnek, rangsorolhatnak, szűrhetnek vagy kiemelhetnek k
 
 ## Jelenlegi alkalmazások
 
-Az 5chan és a Seedit egyaránt [címtárakat](./directories.md) használ: olyan rövid útvonalakat, mint a `/g/` vagy a `/s/funny`, amelyekért a közösségek versenyeznek. A jelöltek ma egy nyilvános tárolóban szerepelnek, az 5chan pedig szavazási versenyeket tesztel a győztesek eldöntésére.
+Az 5chan és a Seedit egyaránt [címtárakat](./directories.md) használ: olyan rövid útvonalakat, mint a `/g/` vagy a `/s/funny`, amelyekért a közösségek versenyeznek. A jelöltek egy nyilvános tárolóban szerepelnek, a győztesekről pedig szavazatok döntenek.
 
 A Seedit emellett az új fiókokat pontosan megadott közösségek alapértelmezett listájára iratkoztatja fel. A közösségek továbbra is létrehozhatók és megoszthatók ezeken a listákon kívül is.
 

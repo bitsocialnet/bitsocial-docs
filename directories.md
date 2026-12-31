@@ -37,10 +37,10 @@ A directory code is only a discovery route. Everything durable points at an exac
 - When the winner changes, Seedit leaves existing subscriptions alone and asks each subscriber
   whether to switch to the new winner, keep both, or keep the current community. Automatic
   switching is an opt-in setting per directory, and an automatic switch shows a notice with undo.
+  These offers follow the published order described below, not votes.
 
 A competing community therefore does not take anyone's subscriptions. It wins the name: new visitors
-land on it, and existing subscribers get a one-click choice. People who preferred the old community
-keep it.
+land on it. People who preferred the old community keep it.
 
 ## Why not first-come names
 
@@ -50,27 +50,36 @@ keep it.
   Bitsocial is built to remove.
 - **Competitors keep a path to the audience.** A rival community targets the same name instead of
   starting over under a worse one.
-- **Clients agree on the winner.** Seedit ranks candidates deterministically, so every client
-  reading the same finalized directory snapshot shows the same winner. Seedit does not swap in
-  another candidate because the winner is temporarily unreachable on one user's connection.
+- **Clients agree on the winner.** Seedit applies the same rules everywhere, so clients that have
+  counted the same votes show the same winner. They can differ briefly while new votes spread.
+  An app that does not count votes uses the published order instead.
+  Seedit does not swap in another candidate because the winner is temporarily unreachable on one
+  user's connection.
 
 ## How winners are chosen today
 
 Candidates are published as JSON files in the
 [bitsocialnet/lists](https://github.com/bitsocialnet/lists) repository, one file per directory, and
-a community joins a directory through a pull request to its file. This is a bootstrap step. The goal
-is for voting to replace pull requests as the way winners are decided.
+a community joins a directory through a pull request to its file. Votes then decide the winner. Until
+somebody votes in a directory, the order published in its file decides.
 
-- **Seedit** ranks a directory's candidates by score, then by the time they were added, then by
-  address. Each directory file carries a revision number, and any change to its candidates or
-  winner publishes a new revision.
 - **5chan** runs one vote contest per directory with
   [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting). Clients exchange
   signed ballots over libp2p gossipsub and compute the tally themselves, with no server counting
   votes. Voting requires holding a 5chan Pass, a non-transferable token, and each holder gets one
   vote.
-  Voting for a board that is not yet listed nominates it. The contests currently run on the Base
-  Sepolia testnet, and until they move off testnet, tallies are shown but do not reorder the list.
+  Voting for a board that is not yet listed nominates it. The contests run on Ethereum mainnet. The
+  board with the most votes wins the directory, as long as it is online and meets the directory's
+  requirements.
+- **Seedit** ranks a directory's candidates by score, then by the time they were added, then by
+  address. Each directory file carries a revision number, and any change to its candidates or
+  winner publishes a new revision. This published order decides the short route only until somebody
+  votes in the directory. After that, the community with the most votes wins. Default subscriptions
+  and offers to switch communities always follow the published order. Voting works as on 5chan but
+  requires Seedit Gold, another non-transferable token.
+
+An app has to run its own peer-to-peer node to count votes. One that connects to a separate node
+instead, as the desktop apps do by default, uses the published order.
 
 ## Protocol or app?
 

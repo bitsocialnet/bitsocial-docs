@@ -38,7 +38,7 @@ Apps können verschiedene Dinge indizieren, bewerten, filtern oder hervorheben, 
 
 ## Aktuelle Apps
 
-5chan und Seedit nutzen beide [Verzeichnisse](./directories.md): kurze Routen wie `/g/` oder `/s/funny`, um die Communities konkurrieren. Die Kandidaten werden derzeit in einem öffentlichen Repository geführt, und 5chan testet Abstimmungen, um die Gewinner zu bestimmen.
+5chan und Seedit nutzen beide [Verzeichnisse](./directories.md): kurze Routen wie `/g/` oder `/s/funny`, um die Communities konkurrieren. Die Kandidaten werden in einem öffentlichen Repository geführt, und Stimmen entscheiden über die Gewinner.
 
 Außerdem abonniert Seedit für neue Konten eine Standardliste mit exakten Community-Adressen. Communitys können weiterhin außerhalb dieser Listen erstellt und geteilt werden.
 

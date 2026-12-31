@@ -38,7 +38,7 @@ Os aplicativos podem indexar, classificar, filtrar ou destacar coisas diferentes
 
 ## Aplicativos atuais
 
-O 5chan e o Seedit usam [diretórios](./directories.md): rotas curtas como `/g/` ou `/s/funny` que as comunidades disputam. Hoje as candidatas são listadas em um repositório público, e o 5chan está testando votações para decidir as vencedoras.
+O 5chan e o Seedit usam [diretórios](./directories.md): rotas curtas como `/g/` ou `/s/funny` que as comunidades disputam. As candidatas são listadas em um repositório público, e os votos decidem as vencedoras.
 
 O Seedit também inscreve novas contas em uma lista padrão de comunidades específicas. As comunidades ainda podem ser criadas e compartilhadas fora dessas listas.
 

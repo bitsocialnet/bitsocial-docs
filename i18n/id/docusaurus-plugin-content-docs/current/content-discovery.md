@@ -38,7 +38,7 @@ Aplikasi dapat mengindeks, memberi peringkat, memfilter, atau menyorot berbagai 
 
 ## Aplikasi saat ini
 
-5chan dan Seedit sama-sama menggunakan [direktori](./directories.md): rute pendek seperti `/g/` atau `/s/funny` yang diperebutkan komunitas. Saat ini kandidat dicantumkan di repositori publik, dan 5chan sedang menguji kontes pemungutan suara untuk menentukan pemenangnya.
+5chan dan Seedit sama-sama menggunakan [direktori](./directories.md): rute pendek seperti `/g/` atau `/s/funny` yang diperebutkan komunitas. Kandidat dicantumkan di repositori publik, dan suara menentukan pemenangnya.
 
 Seedit juga membuat akun baru otomatis berlangganan ke daftar default berisi komunitas-komunitas tertentu. Komunitas masih dapat dibuat dan dibagikan di luar daftar-daftar ini.
 

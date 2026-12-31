@@ -38,7 +38,7 @@ Appar kan indexera, rangordna, filtrera eller markera olika saker utan att göra
 
 ## Aktuella appar
 
-Både 5chan och Seedit använder [kataloger](./directories.md): korta sökvägar som `/g/` eller `/s/funny` som gemenskaper konkurrerar om. Kandidaterna listas i dag i ett offentligt repositorium, och 5chan testar omröstningar för att avgöra vinnarna.
+Både 5chan och Seedit använder [kataloger](./directories.md): korta sökvägar som `/g/` eller `/s/funny` som gemenskaper konkurrerar om. Kandidaterna listas i ett offentligt repositorium, och röster avgör vinnarna.
 
 Seedit prenumererar dessutom nya konton på en standardlista med specifika gemenskaper. Gemenskaper kan fortfarande skapas och delas utanför dessa listor.
 

@@ -38,7 +38,7 @@ Apps kan indeksere, rangere, filtrere eller fremhæve forskellige ting uden at o
 
 ## Aktuelle apps
 
-Både 5chan og Seedit bruger [kataloger](./directories.md): korte ruter som `/g/` eller `/s/funny`, som fællesskaber konkurrerer om. Kandidaterne står i dag i et offentligt repository, og 5chan tester afstemninger, der skal afgøre vinderne.
+Både 5chan og Seedit bruger [kataloger](./directories.md): korte ruter som `/g/` eller `/s/funny`, som fællesskaber konkurrerer om. Kandidaterne står i et offentligt repository, og stemmer afgør vinderne.
 
 Seedit abonnerer desuden nye konti på en standardliste med præcise fællesskabsadresser. Fællesskaber kan stadig oprettes og deles uden for disse lister.
 

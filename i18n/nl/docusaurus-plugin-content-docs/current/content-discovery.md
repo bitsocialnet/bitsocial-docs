@@ -38,7 +38,7 @@ Apps kunnen verschillende dingen indexeren, rangschikken, filteren of benadrukke
 
 ## Huidige apps
 
-5chan en Seedit gebruiken allebei [directory's](./directories.md): korte routes zoals `/g/` of `/s/funny` waar community's om strijden. Kandidaten staan momenteel in een openbare repository, en 5chan test stemrondes om de winnaars te bepalen.
+5chan en Seedit gebruiken allebei [directory's](./directories.md): korte routes zoals `/g/` of `/s/funny` waar community's om strijden. Kandidaten staan in een openbare repository, en stemmen bepalen de winnaars.
 
 Seedit abonneert nieuwe accounts daarnaast op een standaardlijst van exacte community's. Community's kunnen nog steeds buiten deze lijsten worden gemaakt en gedeeld.
 

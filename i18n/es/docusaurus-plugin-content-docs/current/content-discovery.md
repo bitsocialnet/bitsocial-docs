@@ -38,7 +38,7 @@ Apps can index, rank, filter, or highlight different things without turning thos
 
 ## Aplicaciones actuales
 
-5chan y Seedit usan [directorios](./directories.md): rutas cortas como `/g/` o `/s/funny` por las que compiten las comunidades. Hoy las comunidades candidatas figuran en un repositorio público, y 5chan está probando votaciones para decidir las ganadoras.
+5chan y Seedit usan [directorios](./directories.md): rutas cortas como `/g/` o `/s/funny` por las que compiten las comunidades. Las comunidades candidatas figuran en un repositorio público, y los votos deciden las ganadoras.
 
 Además, Seedit suscribe a las cuentas nuevas a una lista predeterminada de direcciones exactas de comunidades. Las comunidades se pueden seguir creando y compartiendo fuera de estas listas.
 

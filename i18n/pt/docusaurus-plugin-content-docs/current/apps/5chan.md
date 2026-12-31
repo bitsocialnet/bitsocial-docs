@@ -39,7 +39,7 @@ Para criar um novo board, você precisa executar o `bitsocial-cli` como um nó p
 
 ### Atribuições de diretório
 
-Os boards candidatos de cada diretório ficam listados em um arquivo `5chan-directories/5chan-<code>-directory.json` no repositório [bitsocialnet/lists](https://github.com/bitsocialnet/lists), e um board entra em um diretório por meio de um pull request para esse arquivo. O 5chan também realiza uma votação para cada diretório com [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): cada titular de um 5chan Pass tem direito a um voto, e votar em um board que não está na lista o indica como candidato. As votações rodam atualmente na testnet Base Sepolia, onde as apurações são exibidas, mas não reordenam a lista.
+Os boards candidatos de cada diretório ficam listados em um arquivo `5chan-directories/5chan-<code>-directory.json` no repositório [bitsocialnet/lists](https://github.com/bitsocialnet/lists), e um board entra em um diretório por meio de um pull request para esse arquivo. O 5chan também realiza uma votação para cada diretório com [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): cada titular de um 5chan Pass tem direito a um voto, e votar em um board que não está na lista o indica como candidato. As votações rodam na mainnet do Ethereum. O board com mais votos vence o diretório, desde que esteja online e atenda aos requisitos do diretório. Até que alguém vote em um diretório, a ordem publicada no arquivo dele decide.
 
 ## Detalhes internos
 

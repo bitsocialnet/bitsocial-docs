@@ -38,7 +38,7 @@ Bitsocial để việc đó cho các ứng dụng, danh sách và người dùng
 
 ## Ứng dụng hiện tại
 
-Cả 5chan và Seedit đều dùng [thư mục](./directories.md): các đường dẫn ngắn như `/g/` hoặc `/s/funny` mà các cộng đồng cạnh tranh để giành lấy. Hiện nay các ứng viên được liệt kê trong một kho mã công khai, và 5chan đang thử nghiệm các cuộc bỏ phiếu để quyết định bên thắng.
+Cả 5chan và Seedit đều dùng [thư mục](./directories.md): các đường dẫn ngắn như `/g/` hoặc `/s/funny` mà các cộng đồng cạnh tranh để giành lấy. Các ứng viên được liệt kê trong một kho mã công khai, và phiếu bầu quyết định bên thắng.
 
 Seedit cũng tự động đăng ký cho tài khoản mới một danh sách mặc định gồm các cộng đồng cụ thể. Các cộng đồng vẫn có thể được tạo và chia sẻ bên ngoài các danh sách này.
 

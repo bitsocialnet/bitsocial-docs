@@ -39,7 +39,7 @@ Pentru a crea un board nou, trebuie să rulezi `bitsocial-cli` ca nod peer-to-pe
 
 ### Atribuirea directoarelor
 
-Board-urile candidate ale fiecărui director sunt listate într-un fișier `5chan-directories/5chan-<code>-directory.json` din depozitul [bitsocialnet/lists](https://github.com/bitsocialnet/lists), iar un board intră într-un director printr-un pull request către acel fișier. 5chan organizează și câte un vot pentru fiecare director cu [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): fiecare deținător al unui 5chan Pass are un vot, iar votul pentru un board care nu este pe listă îl nominalizează. Voturile rulează în prezent pe testnetul Base Sepolia, unde rezultatele sunt afișate, dar nu reordonează lista.
+Board-urile candidate ale fiecărui director sunt listate într-un fișier `5chan-directories/5chan-<code>-directory.json` din depozitul [bitsocialnet/lists](https://github.com/bitsocialnet/lists), iar un board intră într-un director printr-un pull request către acel fișier. 5chan organizează și câte un vot pentru fiecare director cu [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): fiecare deținător al unui 5chan Pass are un vot, iar votul pentru un board care nu este pe listă îl nominalizează. Voturile rulează pe rețeaua principală Ethereum. Board-ul cu cele mai multe voturi câștigă directorul, cu condiția să fie online și să îndeplinească cerințele directorului. Până când votează cineva într-un director, decide ordinea publicată în fișierul acestuia.
 
 ## Funcționare internă
 

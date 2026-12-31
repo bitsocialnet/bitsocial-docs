@@ -38,7 +38,7 @@ Aplikacje mogą indeksować, oceniać, filtrować i wyróżniać różne rzeczy 
 
 ## Aktualne aplikacje
 
-5chan i Seedit korzystają z [katalogów](./directories.md): krótkich ścieżek, takich jak `/g/` lub `/s/funny`, o które rywalizują społeczności. Kandydaci są obecnie wymienieni w publicznym repozytorium, a 5chan testuje głosowania, które mają wyłaniać zwycięzców.
+5chan i Seedit korzystają z [katalogów](./directories.md): krótkich ścieżek, takich jak `/g/` lub `/s/funny`, o które rywalizują społeczności. Kandydaci są wymienieni w publicznym repozytorium, a o zwycięzcach decydują głosy.
 
 Nowe konta w Seedit automatycznie subskrybują też domyślną listę konkretnych społeczności. Społeczności można nadal tworzyć i udostępniać poza tymi listami.
 

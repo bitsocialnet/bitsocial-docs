@@ -39,7 +39,7 @@ Om een nieuw board aan te maken, moet je `bitsocial-cli` als peer-to-peer node d
 
 ### Toewijzing van directoryplekken
 
-De kandidaat-boards van elke directory staan in een bestand `5chan-directories/5chan-<code>-directory.json` in de repository [bitsocialnet/lists](https://github.com/bitsocialnet/lists), en een board sluit zich bij een directory aan via een pull request op dat bestand. Daarnaast houdt 5chan voor elke directory een stemronde met [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): elke houder van een 5chan Pass krijgt één stem, en een stem op een board dat niet op de lijst staat, nomineert dat board. De stemrondes draaien momenteel op het Base Sepolia-testnet, waar de tellingen wel worden getoond maar de volgorde van de lijst niet veranderen.
+De kandidaat-boards van elke directory staan in een bestand `5chan-directories/5chan-<code>-directory.json` in de repository [bitsocialnet/lists](https://github.com/bitsocialnet/lists), en een board sluit zich bij een directory aan via een pull request op dat bestand. Daarnaast houdt 5chan voor elke directory een stemronde met [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): elke houder van een 5chan Pass krijgt één stem, en een stem op een board dat niet op de lijst staat, nomineert dat board. De stemrondes draaien op het Ethereum-mainnet. Het board met de meeste stemmen wint de directory, zolang het online is en aan de vereisten van de directory voldoet. Zolang niemand in een directory heeft gestemd, bepaalt de volgorde die in het bestand is gepubliceerd de winnaar.
 
 ## Onder de motorkap
 

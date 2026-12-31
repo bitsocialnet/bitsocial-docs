@@ -39,7 +39,7 @@ För att skapa en ny board behöver du köra `bitsocial-cli` som en peer-to-peer
 
 ### Katalogtilldelningar
 
-Varje katalogs kandidatboards listas i en `5chan-directories/5chan-<code>-directory.json`-fil i repositoriet [bitsocialnet/lists](https://github.com/bitsocialnet/lists), och en board går med i en katalog genom en pull request till den filen. 5chan kör också en omröstning för varje katalog med [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): varje innehavare av ett 5chan Pass får en röst, och en röst på en board som inte finns på listan nominerar den. Omröstningarna körs för närvarande på testnätet Base Sepolia, där resultaten visas men inte ändrar listans ordning.
+Varje katalogs kandidatboards listas i en `5chan-directories/5chan-<code>-directory.json`-fil i repositoriet [bitsocialnet/lists](https://github.com/bitsocialnet/lists), och en board går med i en katalog genom en pull request till den filen. 5chan kör också en omröstning för varje katalog med [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): varje innehavare av ett 5chan Pass får en röst, och en röst på en board som inte finns på listan nominerar den. Omröstningarna körs på Ethereums huvudnät. Den board som har flest röster vinner katalogen, så länge den är online och uppfyller katalogens krav. Tills någon röstar i en katalog avgör ordningen som publicerats i dess fil.
 
 ## Interna detaljer
 

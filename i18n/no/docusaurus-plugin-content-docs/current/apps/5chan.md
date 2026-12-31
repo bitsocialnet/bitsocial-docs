@@ -39,7 +39,7 @@ For å opprette en ny tavle må du kjøre `bitsocial-cli` som en peer-to-peer-no
 
 ### Katalogtildelinger
 
-Kandidattavlene for hver katalog står i en fil `5chan-directories/5chan-<code>-directory.json` i depotet [bitsocialnet/lists](https://github.com/bitsocialnet/lists), og en tavle blir med i en katalog gjennom en pull request til den filen. 5chan kjører også en avstemning for hver katalog med [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): hver innehaver av et 5chan Pass får én stemme, og en stemme på en tavle som ikke står på listen, nominerer den. Avstemningene kjører foreløpig på testnettet Base Sepolia, der opptellingene vises, men ikke endrer rekkefølgen på listen.
+Kandidattavlene for hver katalog står i en fil `5chan-directories/5chan-<code>-directory.json` i depotet [bitsocialnet/lists](https://github.com/bitsocialnet/lists), og en tavle blir med i en katalog gjennom en pull request til den filen. 5chan kjører også en avstemning for hver katalog med [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): hver innehaver av et 5chan Pass får én stemme, og en stemme på en tavle som ikke står på listen, nominerer den. Avstemningene kjører på Ethereums hovednett. Tavlen med flest stemmer vinner katalogen, så lenge den er på nett og oppfyller katalogens krav. Inntil noen stemmer i en katalog, er det rekkefølgen publisert i katalogens fil som avgjør.
 
 ## Under panseret
 

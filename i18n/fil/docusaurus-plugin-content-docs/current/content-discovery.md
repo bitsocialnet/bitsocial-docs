@@ -38,7 +38,7 @@ Maaaring i-index, i-rank, i-filter, o i-highlight ng mga app ang iba't ibang bag
 
 ## Mga kasalukuyang app
 
-Parehong gumagamit ang 5chan at Seedit ng [mga direktoryo](./directories.md): mga maikling route tulad ng `/g/` o `/s/funny` na pinagpapaligsahan ng mga komunidad. Nakalista ngayon ang mga kandidato sa isang pampublikong repository, at sinusubukan ng 5chan ang mga paligsahan sa botohan upang mapagpasyahan ang mga panalo.
+Parehong gumagamit ang 5chan at Seedit ng [mga direktoryo](./directories.md): mga maikling route tulad ng `/g/` o `/s/funny` na pinagpapaligsahan ng mga komunidad. Nakalista ang mga kandidato sa isang pampublikong repository, at ang mga boto ang nagpapasya sa mga panalo.
 
 Bukod dito, awtomatikong isinasa-subscribe ng Seedit ang mga bagong account sa isang default na listahan ng mga eksaktong komunidad. Maaari pa ring gawin at ibahagi ang mga komunidad sa labas ng mga listahang ito.
 

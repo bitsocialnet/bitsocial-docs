@@ -79,9 +79,10 @@ BSIP-23 sets the limits:
 
 In BSIP-19, each family of clients has its own **namespace** of directories, so `/biz/` in one is
 unrelated to `biz` in another. Each namespace also decides whether its winners are voted, and who may
-vote. 5chan and Seedit already have separate namespaces. 5chan's vote contests, still on a test network,
-require a 5chan Pass. A new client that wants voting should define its own pass instead of accepting
-another client's, so that its directories are more likely to be decided by its own users.
+vote. 5chan and Seedit already have separate namespaces. 5chan's vote contests require a 5chan Pass,
+and Seedit's require Seedit Gold. A new client that wants voting should define its own pass instead
+of accepting another client's, so that its directories are more likely to be decided by its own
+users.
 
 ## Detect and warn
 

@@ -24,23 +24,25 @@ Ein Verzeichniscode ist nur eine Route zum Entdecken. Alles Dauerhafte verweist 
 
 - Wer über `/s/funny` abonniert, abonniert die exakte Adresse des aktuellen Gewinners. Der Verzeichniscode selbst wird nie als Abonnement gespeichert.
 - Beitragslinks verwenden immer die exakte Adresse der Community, sodass ein alter Link nach einem Gewinnerwechsel nicht plötzlich auf eine andere Community zeigen kann.
-- Wechselt der Gewinner, lässt Seedit bestehende Abonnements unangetastet und fragt jeden Abonnenten, ob er zum neuen Gewinner wechseln, beide behalten oder bei der aktuellen Community bleiben möchte. Automatisches Wechseln lässt sich pro Verzeichnis optional aktivieren, und ein automatischer Wechsel zeigt einen Hinweis mit Rückgängig-Option an.
+- Wechselt der Gewinner, lässt Seedit bestehende Abonnements unangetastet und fragt jeden Abonnenten, ob er zum neuen Gewinner wechseln, beide behalten oder bei der aktuellen Community bleiben möchte. Automatisches Wechseln lässt sich pro Verzeichnis optional aktivieren, und ein automatischer Wechsel zeigt einen Hinweis mit Rückgängig-Option an. Diese Angebote folgen der unten beschriebenen veröffentlichten Reihenfolge, nicht den Stimmen.
 
-Eine konkurrierende Community nimmt also niemandem Abonnements weg. Sie gewinnt den Namen: Neue Besucher landen bei ihr, und bestehende Abonnenten bekommen eine Auswahl mit einem Klick. Wer die alte Community bevorzugt, behält sie.
+Eine konkurrierende Community nimmt also niemandem Abonnements weg. Sie gewinnt den Namen: Neue Besucher landen bei ihr. Wer die alte Community bevorzugt, behält sie.
 
 ## Warum keine Namensvergabe nach dem Windhundprinzip
 
 - **Kein Squatting.** Einen guten Namen zu besetzen reicht nicht. Eine Community muss der beste Kandidat dafür bleiben.
 - **Kein Admin vergibt Namen.** Eine Vergabe durch einen Administrator würde das zentrale Veto wiederherstellen, das Bitsocial gerade abschaffen soll.
 - **Konkurrenten behalten einen Weg zum Publikum.** Eine rivalisierende Community zielt auf denselben Namen, statt unter einem schlechteren von vorn anzufangen.
-- **Clients sind sich über den Gewinner einig.** Seedit ordnet Kandidaten deterministisch, sodass jeder Client, der denselben finalisierten Snapshot des Verzeichnisses liest, denselben Gewinner anzeigt. Seedit setzt keinen anderen Kandidaten ein, nur weil der Gewinner über die Verbindung eines einzelnen Nutzers vorübergehend nicht erreichbar ist.
+- **Clients sind sich über den Gewinner einig.** Seedit wendet überall dieselben Regeln an, sodass Clients, die dieselben Stimmen gezählt haben, denselben Gewinner anzeigen. Während sich neue Stimmen verbreiten, können sie kurzzeitig voneinander abweichen. Seedit setzt keinen anderen Kandidaten ein, nur weil der Gewinner über die Verbindung eines einzelnen Nutzers vorübergehend nicht erreichbar ist. Eine App, die keine Stimmen zählt, verwendet stattdessen die veröffentlichte Reihenfolge.
 
 ## Wie Gewinner heute bestimmt werden
 
-Kandidaten werden als JSON-Dateien im Repository [bitsocialnet/lists](https://github.com/bitsocialnet/lists) veröffentlicht, eine Datei pro Verzeichnis, und eine Community tritt einem Verzeichnis per Pull-Request an dessen Datei bei. Das ist eine Übergangslösung für den Anfang. Ziel ist, dass Abstimmungen die Pull-Requests als Verfahren zur Bestimmung der Gewinner ablösen.
+Kandidaten werden als JSON-Dateien im Repository [bitsocialnet/lists](https://github.com/bitsocialnet/lists) veröffentlicht, eine Datei pro Verzeichnis, und eine Community tritt einem Verzeichnis per Pull-Request an dessen Datei bei. Danach entscheiden die Stimmen über den Gewinner. Solange in einem Verzeichnis niemand abgestimmt hat, entscheidet die in seiner Datei veröffentlichte Reihenfolge.
 
-- **Seedit** ordnet die Kandidaten eines Verzeichnisses nach Punktzahl, dann nach dem Zeitpunkt ihrer Aufnahme und dann nach Adresse. Jede Verzeichnisdatei trägt eine Revisionsnummer, und jede Änderung an ihren Kandidaten oder ihrem Gewinner veröffentlicht eine neue Revision.
-- **5chan** führt pro Verzeichnis eine Abstimmung mit [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) durch. Clients tauschen signierte Stimmzettel über libp2p gossipsub aus und berechnen das Ergebnis selbst, ohne dass ein Server Stimmen zählt. Zum Abstimmen braucht man einen 5chan Pass, ein nicht übertragbares Token, und jeder Inhaber hat eine Stimme. Wer für ein noch nicht gelistetes Board stimmt, nominiert es damit. Die Abstimmungen laufen derzeit im Testnet Base Sepolia, und solange sie das Testnet nicht verlassen haben, werden die Ergebnisse zwar angezeigt, verändern aber nicht die Reihenfolge der Liste.
+- **5chan** führt pro Verzeichnis eine Abstimmung mit [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) durch. Clients tauschen signierte Stimmzettel über libp2p gossipsub aus und berechnen das Ergebnis selbst, ohne dass ein Server Stimmen zählt. Zum Abstimmen braucht man einen 5chan Pass, ein nicht übertragbares Token, und jeder Inhaber hat eine Stimme. Wer für ein noch nicht gelistetes Board stimmt, nominiert es damit. Die Abstimmungen laufen im Ethereum-Mainnet. Das Board mit den meisten Stimmen gewinnt das Verzeichnis, sofern es online ist und die Anforderungen des Verzeichnisses erfüllt.
+- **Seedit** ordnet die Kandidaten eines Verzeichnisses nach Punktzahl, dann nach dem Zeitpunkt ihrer Aufnahme und dann nach Adresse. Jede Verzeichnisdatei trägt eine Revisionsnummer, und jede Änderung an ihren Kandidaten oder ihrem Gewinner veröffentlicht eine neue Revision. Diese veröffentlichte Reihenfolge entscheidet nur so lange über die kurze Route, bis jemand im Verzeichnis abstimmt. Danach gewinnt die Community mit den meisten Stimmen. Standardabonnements und Angebote zum Wechsel der Community folgen immer der veröffentlichten Reihenfolge. Die Abstimmung funktioniert wie bei 5chan, erfordert aber Seedit Gold, ebenfalls ein nicht übertragbares Token.
+
+Um Stimmen zu zählen, muss eine App einen eigenen Peer-to-Peer-Knoten betreiben. Verbindet sie sich stattdessen mit einem separaten Knoten, wie es die Desktop-Apps standardmäßig tun, verwendet sie die veröffentlichte Reihenfolge.
 
 ## Protokoll oder App?
 

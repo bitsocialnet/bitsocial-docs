@@ -38,7 +38,7 @@ Apper kan indeksere, rangere, filtrere eller fremheve forskjellige ting uten å 
 
 ## Nåværende apper
 
-5chan og Seedit bruker begge [kataloger](./directories.md): korte ruter som `/g/` eller `/s/funny` som fellesskap konkurrerer om. Kandidatene står foreløpig i et offentlig depot, og 5chan tester avstemninger for å avgjøre vinnerne.
+5chan og Seedit bruker begge [kataloger](./directories.md): korte ruter som `/g/` eller `/s/funny` som fellesskap konkurrerer om. Kandidatene står i et offentlig depot, og stemmer avgjør vinnerne.
 
 Seedit abonnerer også nye kontoer på en standardliste med eksakte fellesskap. Fellesskap kan fortsatt opprettes og deles utenfor disse listene.
 

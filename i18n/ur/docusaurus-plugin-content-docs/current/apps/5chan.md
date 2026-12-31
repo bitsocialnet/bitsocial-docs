@@ -39,7 +39,7 @@ sidebar_position: 1
 
 ### ڈائریکٹری تفویض
 
-ہر ڈائریکٹری کے امیدوار بورڈز [bitsocialnet/lists](https://github.com/bitsocialnet/lists) ریپوزٹری میں ایک `5chan-directories/5chan-<code>-directory.json` فائل میں درج ہوتے ہیں، اور کوئی بورڈ اس فائل پر pull request کے ذریعے ڈائریکٹری میں شامل ہوتا ہے۔ 5chan ہر ڈائریکٹری کے لیے [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) کے ذریعے ایک ووٹنگ مقابلہ بھی چلاتا ہے: ہر 5chan Pass ہولڈر کو ایک ووٹ ملتا ہے، اور کسی غیر درج شدہ بورڈ کو ووٹ دینا اسے نامزد کر دیتا ہے۔ یہ مقابلے فی الحال Base Sepolia ٹیسٹ نیٹ پر چل رہے ہیں، جہاں نتائج دکھائے جاتے ہیں لیکن فہرست کی ترتیب نہیں بدلتے۔
+ہر ڈائریکٹری کے امیدوار بورڈز [bitsocialnet/lists](https://github.com/bitsocialnet/lists) ریپوزٹری میں ایک `5chan-directories/5chan-<code>-directory.json` فائل میں درج ہوتے ہیں، اور کوئی بورڈ اس فائل پر pull request کے ذریعے ڈائریکٹری میں شامل ہوتا ہے۔ 5chan ہر ڈائریکٹری کے لیے [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) کے ذریعے ایک ووٹنگ مقابلہ بھی چلاتا ہے: ہر 5chan Pass ہولڈر کو ایک ووٹ ملتا ہے، اور کسی غیر درج شدہ بورڈ کو ووٹ دینا اسے نامزد کر دیتا ہے۔ یہ مقابلے Ethereum مین نیٹ پر چلتے ہیں۔ سب سے زیادہ ووٹ پانے والا بورڈ ڈائریکٹری جیتتا ہے، بشرطیکہ وہ آن لائن ہو اور ڈائریکٹری کی شرائط پوری کرتا ہو۔ جب تک کسی ڈائریکٹری میں کوئی ووٹ نہیں دیتا، اس کی فائل میں شائع شدہ ترتیب فیصلہ کرتی ہے۔
 
 ## اندرونی ساخت
 

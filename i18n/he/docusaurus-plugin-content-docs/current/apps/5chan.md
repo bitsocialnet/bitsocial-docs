@@ -39,7 +39,7 @@ sidebar_position: 1
 
 ### הקצאת משבצות ספרייה
 
-הלוחות המועמדים של כל ספרייה מופיעים בקובץ `5chan-directories/5chan-<code>-directory.json` במאגר [bitsocialnet/lists](https://github.com/bitsocialnet/lists), ולוח מצטרף לספרייה באמצעות pull request לקובץ הזה. בנוסף, 5chan מקיים תחרות הצבעה לכל ספרייה באמצעות [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): כל מחזיק 5chan Pass מקבל קול אחד, והצבעה בעד לוח שאינו ברשימה מעמידה אותו כמועמד. התחרויות רצות כרגע ברשת הבדיקה Base Sepolia, שבה תוצאות הספירה מוצגות אך אינן משנות את סדר הרשימה.
+הלוחות המועמדים של כל ספרייה מופיעים בקובץ `5chan-directories/5chan-<code>-directory.json` במאגר [bitsocialnet/lists](https://github.com/bitsocialnet/lists), ולוח מצטרף לספרייה באמצעות pull request לקובץ הזה. בנוסף, 5chan מקיים תחרות הצבעה לכל ספרייה באמצעות [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): כל מחזיק 5chan Pass מקבל קול אחד, והצבעה בעד לוח שאינו ברשימה מעמידה אותו כמועמד. התחרויות רצות ברשת הראשית של Ethereum. הלוח עם מספר הקולות הגבוה ביותר זוכה בספרייה, כל עוד הוא מקוון ועומד בדרישות הספרייה. עד שמישהו מצביע בספרייה, הסדר שפורסם בקובץ שלה הוא שמכריע.
 
 ## מבנה פנימי
 
