@@ -38,7 +38,7 @@ Les applications peuvent indexer, classer, filtrer ou mettre en évidence diffé
 
 ## Applications actuelles
 
-5chan et Seedit utilisent tous deux des [répertoires](./directories.md) : des routes courtes comme `/g/` ou `/s/funny` que les communautés se disputent. Les candidats sont aujourd'hui listés dans un dépôt public, et 5chan teste des scrutins pour désigner les gagnants.
+5chan et Seedit utilisent tous deux des [répertoires](./directories.md) : des routes courtes comme `/g/` ou `/s/funny` que les communautés se disputent. Les candidats sont listés dans un dépôt public, et les votes désignent les gagnants.
 
 Seedit abonne aussi les nouveaux comptes à une liste par défaut de communautés identifiées par leur adresse exacte. Les communautés peuvent toujours être créées et partagées en dehors de ces listes.
 

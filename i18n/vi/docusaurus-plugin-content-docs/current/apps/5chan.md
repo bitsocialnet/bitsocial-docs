@@ -39,7 +39,7 @@ sidebar_position: 1
 
 ### Gán vị trí thư mục
 
-Các bảng ứng viên của mỗi thư mục được liệt kê trong một tệp `5chan-directories/5chan-<code>-directory.json` thuộc kho mã [bitsocialnet/lists](https://github.com/bitsocialnet/lists), và một bảng tham gia thư mục bằng một pull request vào tệp đó. 5chan cũng tổ chức một cuộc bỏ phiếu cho mỗi thư mục bằng [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): mỗi người nắm giữ 5chan Pass có một phiếu, và bỏ phiếu cho một bảng chưa có trong danh sách sẽ đề cử bảng đó. Các cuộc bỏ phiếu hiện chạy trên mạng thử nghiệm Base Sepolia, nơi kết quả được hiển thị nhưng không sắp xếp lại danh sách.
+Các bảng ứng viên của mỗi thư mục được liệt kê trong một tệp `5chan-directories/5chan-<code>-directory.json` thuộc kho mã [bitsocialnet/lists](https://github.com/bitsocialnet/lists), và một bảng tham gia thư mục bằng một pull request vào tệp đó. 5chan cũng tổ chức một cuộc bỏ phiếu cho mỗi thư mục bằng [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): mỗi người nắm giữ 5chan Pass có một phiếu, và bỏ phiếu cho một bảng chưa có trong danh sách sẽ đề cử bảng đó. Các cuộc bỏ phiếu chạy trên mạng chính Ethereum. Bảng có nhiều phiếu nhất giành được thư mục, miễn là bảng đó đang trực tuyến và đáp ứng các yêu cầu của thư mục. Khi chưa có ai bỏ phiếu trong một thư mục, thứ tự được công bố trong tệp của thư mục đó sẽ quyết định.
 
 ## Bên trong
 

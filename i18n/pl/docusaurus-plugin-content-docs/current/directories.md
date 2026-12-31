@@ -33,14 +33,16 @@ Konkurencyjna społeczność nie odbiera więc nikomu subskrypcji. Wygrywa nazw�
 - **Bez zajmowania nazw na zapas.** Samo posiadanie dobrej nazwy nie wystarczy. Społeczność musi pozostać dla niej najlepszym kandydatem.
 - **Żaden administrator nie przydziela nazw.** Przydział przez administratora odtworzyłby centralne weto, które Bitsocial ma usuwać.
 - **Konkurenci zachowują drogę do odbiorców.** Rywalizująca społeczność celuje w tę samą nazwę, zamiast zaczynać od nowa pod gorszą.
-- **Aplikacje klienckie zgadzają się co do zwycięzcy.** Seedit ustala ranking kandydatów deterministycznie, więc każdy klient odczytujący tę samą sfinalizowaną migawkę katalogu pokazuje tego samego zwycięzcę. Seedit nie podstawia innego kandydata tylko dlatego, że zwycięzca jest chwilowo nieosiągalny przez połączenie jednego użytkownika.
+- **Aplikacje klienckie zgadzają się co do zwycięzcy.** Seedit wszędzie stosuje te same reguły, więc aplikacje klienckie, które policzyły te same głosy, pokazują tego samego zwycięzcę. Mogą się krótko różnić, dopóki nowe głosy się nie rozejdą. Seedit nie podstawia innego kandydata tylko dlatego, że zwycięzca jest chwilowo nieosiągalny przez połączenie jednego użytkownika.
 
 ## Jak obecnie wybiera się zwycięzców
 
-Kandydaci są publikowani jako pliki JSON w repozytorium [bitsocialnet/lists](https://github.com/bitsocialnet/lists), po jednym pliku na katalog, a społeczność dołącza do katalogu przez pull request do jego pliku. To przejściowy etap na start. Celem jest, by o zwycięzcach zamiast pull requestów decydowało głosowanie.
+Kandydaci są publikowani jako pliki JSON w repozytorium [bitsocialnet/lists](https://github.com/bitsocialnet/lists), po jednym pliku na katalog, a społeczność dołącza do katalogu przez pull request do jego pliku. O zwycięzcy decydują potem głosy. Dopóki nikt nie zagłosuje w katalogu, decyduje kolejność opublikowana w jego pliku.
 
-- **Seedit** ustala kolejność kandydatów w katalogu według wyniku, następnie według czasu dodania, a potem według adresu. Każdy plik katalogu ma numer rewizji, a każda zmiana kandydatów lub zwycięzcy publikuje nową rewizję.
-- **5chan** prowadzi jedno głosowanie dla każdego katalogu za pomocą [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting). Aplikacje klienckie wymieniają podpisane karty do głosowania przez libp2p gossipsub i same obliczają wyniki, bez serwera liczącego głosy. Do głosowania potrzebny jest 5chan Pass, niezbywalny token, a każdy posiadacz ma jeden głos. Głos na board, którego jeszcze nie ma na liście, zgłasza go jako kandydata. Głosowania działają obecnie w sieci testowej Base Sepolia i dopóki jej nie opuszczą, wyniki są wyświetlane, ale nie zmieniają kolejności na liście.
+- **5chan** prowadzi jedno głosowanie dla każdego katalogu za pomocą [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting). Aplikacje klienckie wymieniają podpisane karty do głosowania przez libp2p gossipsub i same obliczają wyniki, bez serwera liczącego głosy. Do głosowania potrzebny jest 5chan Pass, niezbywalny token, a każdy posiadacz ma jeden głos. Głos na board, którego jeszcze nie ma na liście, zgłasza go jako kandydata. Głosowania działają w sieci głównej Ethereum. Katalog wygrywa board z największą liczbą głosów, o ile jest online i spełnia wymagania katalogu.
+- **Seedit** ustala kolejność kandydatów w katalogu według wyniku, następnie według czasu dodania, a potem według adresu. Każdy plik katalogu ma numer rewizji, a każda zmiana kandydatów lub zwycięzcy publikuje nową rewizję. Ta opublikowana kolejność decyduje o krótkiej ścieżce tylko do czasu, aż ktoś zagłosuje w katalogu. Potem wygrywa społeczność z największą liczbą głosów. Domyślne subskrypcje i propozycje zmiany społeczności zawsze trzymają się opublikowanej kolejności. Głosowanie działa tak jak na 5chan, ale wymaga Seedit Gold, również niezbywalnego tokena.
+
+Aby liczyć głosy, aplikacja musi uruchamiać własny węzeł peer-to-peer. Aplikacja, która zamiast tego łączy się z osobnym węzłem, jak domyślnie robią aplikacje desktopowe, używa opublikowanej kolejności.
 
 ## Protokół czy aplikacja?
 

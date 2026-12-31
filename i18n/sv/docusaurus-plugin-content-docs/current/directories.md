@@ -33,14 +33,16 @@ En konkurrerande gemenskap tar alltså inte någons prenumerationer. Den vinner 
 - **Ingen namnockupation.** Det räcker inte att inneha ett bra namn. En gemenskap måste fortsätta vara den bästa kandidaten för det.
 - **Ingen administratör delar ut namn.** Om en administratör fördelade namnen skulle det återskapa det centrala veto som Bitsocial är byggt för att ta bort.
 - **Konkurrenter behåller en väg till publiken.** En rivaliserande gemenskap siktar på samma namn i stället för att börja om under ett sämre.
-- **Klienter är överens om vinnaren.** Seedit rankar kandidater deterministiskt, så varje klient som läser samma fastställda ögonblicksbild av katalogen visar samma vinnare. Seedit byter inte till en annan kandidat bara för att vinnaren tillfälligt inte går att nå över en enskild användares anslutning.
+- **Klienter är överens om vinnaren.** Seedit tillämpar samma regler överallt, så klienter som har räknat samma röster visar samma vinnare. De kan skilja sig åt en kort stund medan nya röster sprids. Seedit byter inte till en annan kandidat bara för att vinnaren tillfälligt inte går att nå över en enskild användares anslutning.
 
 ## Hur vinnare utses i dag
 
-Kandidaterna publiceras som JSON-filer i repositoriet [bitsocialnet/lists](https://github.com/bitsocialnet/lists), en fil per katalog, och en gemenskap går med i en katalog genom en pull request till katalogens fil. Detta är ett tillfälligt startsteg. Målet är att röstning ska ersätta pull requests som sättet att avgöra vinnare.
+Kandidaterna publiceras som JSON-filer i repositoriet [bitsocialnet/lists](https://github.com/bitsocialnet/lists), en fil per katalog, och en gemenskap går med i en katalog genom en pull request till katalogens fil. Därefter avgör rösterna vinnaren. Tills någon röstar i en katalog avgör ordningen som publicerats i dess fil.
 
-- **Seedit** rankar en katalogs kandidater efter poäng, sedan efter när de lades till och sist efter adress. Varje katalogfil har ett revisionsnummer, och varje ändring av dess kandidater eller vinnare publicerar en ny revision.
-- **5chan** kör en omröstning per katalog med [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting). Klienterna utbyter signerade röstsedlar över libp2p gossipsub och räknar själva ihop resultatet, utan någon server som räknar rösterna. För att rösta krävs ett 5chan Pass, en token som inte kan överlåtas, och varje innehavare får en röst. En röst på en board som ännu inte finns på listan nominerar den. Omröstningarna körs för närvarande på testnätet Base Sepolia, och tills de flyttas från testnätet visas resultaten men ändrar inte listans ordning.
+- **5chan** kör en omröstning per katalog med [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting). Klienterna utbyter signerade röstsedlar över libp2p gossipsub och räknar själva ihop resultatet, utan någon server som räknar rösterna. För att rösta krävs ett 5chan Pass, en token som inte kan överlåtas, och varje innehavare får en röst. En röst på en board som ännu inte finns på listan nominerar den. Omröstningarna körs på Ethereums huvudnät. Den board som har flest röster vinner katalogen, så länge den är online och uppfyller katalogens krav.
+- **Seedit** rankar en katalogs kandidater efter poäng, sedan efter när de lades till och sist efter adress. Varje katalogfil har ett revisionsnummer, och varje ändring av dess kandidater eller vinnare publicerar en ny revision. Den här publicerade ordningen avgör den korta sökvägen bara tills någon röstar i katalogen. Därefter vinner gemenskapen med flest röster. Standardprenumerationer och erbjudanden om att byta gemenskap följer alltid den publicerade ordningen. Röstningen fungerar som på 5chan men kräver Seedit Gold, också en token som inte kan överlåtas.
+
+En app måste köra en egen peer-to-peer-nod för att räkna röster. En app som i stället ansluter till en separat nod, som skrivbordsapparna gör som standard, använder den publicerade ordningen.
 
 ## Protokoll eller app?
 

@@ -33,14 +33,16 @@ Dolayısıyla rakip bir topluluk kimsenin aboneliklerini almaz. Kazandığı şe
 - **Ad işgali yok.** İyi bir ada sahip olmak yetmez. Bir topluluğun o ad için en iyi aday olmayı sürdürmesi gerekir.
 - **Adları hiçbir yönetici atamaz.** Adların bir yönetici tarafından dağıtılması, Bitsocial'ın ortadan kaldırmak için tasarlandığı merkezi veto yetkisini yeniden yaratırdı.
 - **Rakipler kitleye ulaşma yolunu korur.** Rakip bir topluluk daha kötü bir adla sıfırdan başlamak yerine aynı adı hedefler.
-- **İstemciler kazanan konusunda hemfikirdir.** Seedit adayları deterministik olarak sıralar; böylece aynı kesinleşmiş dizin anlık görüntüsünü okuyan her istemci aynı kazananı gösterir. Kazanan tek bir kullanıcının bağlantısında geçici olarak erişilemiyor diye Seedit onun yerine başka bir adayı göstermez.
+- **İstemciler kazanan konusunda hemfikirdir.** Seedit her yerde aynı kuralları uygular; böylece aynı oyları saymış istemciler aynı kazananı gösterir. Yeni oylar yayılırken kısa süreliğine farklılık gösterebilirler. Kazanan tek bir kullanıcının bağlantısında geçici olarak erişilemiyor diye Seedit onun yerine başka bir adayı göstermez.
 
 ## Kazananlar bugün nasıl belirleniyor
 
-Adaylar [bitsocialnet/lists](https://github.com/bitsocialnet/lists) deposunda, her dizin için bir dosya olacak şekilde JSON dosyaları olarak yayımlanır ve bir topluluk, ilgili dosyaya gönderilen bir çekme isteğiyle dizine katılır. Bu bir başlangıç adımıdır. Amaç, kazananları belirleme yolu olarak çekme isteklerinin yerini oylamanın almasıdır.
+Adaylar [bitsocialnet/lists](https://github.com/bitsocialnet/lists) deposunda, her dizin için bir dosya olacak şekilde JSON dosyaları olarak yayımlanır ve bir topluluk, ilgili dosyaya gönderilen bir çekme isteğiyle dizine katılır. Ardından kazananı oylar belirler. Bir dizinde biri oy verene kadar, dosyasında yayımlanan sıralama belirleyicidir.
 
-- **Seedit** bir dizinin adaylarını önce puana, ardından eklendikleri zamana, son olarak da adrese göre sıralar. Her dizin dosyasında bir revizyon numarası bulunur ve adaylarında ya da kazananında yapılan her değişiklik yeni bir revizyon yayımlar.
-- **5chan**, [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) ile her dizin için bir oylama yarışması yürütür. İstemciler imzalı oy pusulalarını libp2p gossipsub üzerinden paylaşır ve sonucu kendileri hesaplar; oyları sayan bir sunucu yoktur. Oy vermek için devredilemeyen bir token olan 5chan Pass gerekir ve her Pass sahibinin bir oyu vardır. Henüz listede olmayan bir panoya oy vermek onu aday gösterir. Yarışmalar şu anda Base Sepolia test ağında çalışıyor ve test ağından çıkana kadar sonuçlar gösterilir ancak listenin sırasını değiştirmez.
+- **5chan**, [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) ile her dizin için bir oylama yarışması yürütür. İstemciler imzalı oy pusulalarını libp2p gossipsub üzerinden paylaşır ve sonucu kendileri hesaplar; oyları sayan bir sunucu yoktur. Oy vermek için devredilemeyen bir token olan 5chan Pass gerekir ve her Pass sahibinin bir oyu vardır. Henüz listede olmayan bir panoya oy vermek onu aday gösterir. Yarışmalar Ethereum ana ağında çalışır. En çok oyu alan pano, çevrimiçi olduğu ve dizinin gereksinimlerini karşıladığı sürece dizini kazanır.
+- **Seedit** bir dizinin adaylarını önce puana, ardından eklendikleri zamana, son olarak da adrese göre sıralar. Her dizin dosyasında bir revizyon numarası bulunur ve adaylarında ya da kazananında yapılan her değişiklik yeni bir revizyon yayımlar. Yayımlanan bu sıralama, kısa rotayı yalnızca dizinde biri oy verene kadar belirler. Ondan sonra en çok oyu alan topluluk kazanır. Varsayılan abonelikler ve topluluk değiştirme önerileri her zaman yayımlanan sıralamayı izler. Oylama 5chan'daki gibi işler, ancak yine devredilemeyen bir token olan Seedit Gold gerektirir.
+
+Bir uygulamanın oyları sayabilmesi için kendi eşler arası düğümünü çalıştırması gerekir. Bunun yerine ayrı bir düğüme bağlanan uygulama, masaüstü uygulamalarının varsayılan olarak yaptığı gibi, yayımlanan sıralamayı kullanır.
 
 ## Protokol mü, uygulama mı?
 

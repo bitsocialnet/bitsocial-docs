@@ -39,7 +39,7 @@ Për të krijuar një bord të ri, duhet të ekzekutoni `bitsocial-cli` si nyje 
 
 ### Caktimet e drejtorive
 
-Bordet kandidate të çdo drejtorie renditen në një skedar `5chan-directories/5chan-<code>-directory.json` në depon [bitsocialnet/lists](https://github.com/bitsocialnet/lists), dhe një bord hyn në një drejtori përmes një pull request-i te ai skedar. 5chan zhvillon gjithashtu një garë votimi për çdo drejtori me [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): çdo mbajtës i një 5chan Pass ka një votë, dhe votimi për një bord që nuk është në listë e nominon atë. Garat aktualisht zhvillohen në testnet-in Base Sepolia, ku rezultatet shfaqen, por nuk e rirendisin listën.
+Bordet kandidate të çdo drejtorie renditen në një skedar `5chan-directories/5chan-<code>-directory.json` në depon [bitsocialnet/lists](https://github.com/bitsocialnet/lists), dhe një bord hyn në një drejtori përmes një pull request-i te ai skedar. 5chan zhvillon gjithashtu një garë votimi për çdo drejtori me [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): çdo mbajtës i një 5chan Pass ka një votë, dhe votimi për një bord që nuk është në listë e nominon atë. Garat zhvillohen në rrjetin kryesor të Ethereum. Bordi me më shumë vota e fiton drejtorinë, për sa kohë është në linjë dhe i plotëson kërkesat e drejtorisë. Derisa dikush të votojë në një drejtori, vendos renditja e publikuar në skedarin e saj.
 
 ## Nga brenda
 

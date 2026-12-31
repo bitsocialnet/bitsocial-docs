@@ -39,7 +39,7 @@ Per creare una nuova board devi eseguire `bitsocial-cli` come nodo peer-to-peer.
 
 ### Assegnazione delle directory
 
-Le board candidate di ogni directory sono elencate in un file `5chan-directories/5chan-<code>-directory.json` nel repository [bitsocialnet/lists](https://github.com/bitsocialnet/lists), e una board entra in una directory tramite una pull request a quel file. 5chan gestisce anche una votazione per ogni directory con [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): ogni titolare di un 5chan Pass ha diritto a un voto, e votare per una board non in elenco equivale a candidarla. Le votazioni si svolgono attualmente sulla testnet Base Sepolia, dove i conteggi vengono mostrati ma non riordinano l'elenco.
+Le board candidate di ogni directory sono elencate in un file `5chan-directories/5chan-<code>-directory.json` nel repository [bitsocialnet/lists](https://github.com/bitsocialnet/lists), e una board entra in una directory tramite una pull request a quel file. 5chan gestisce anche una votazione per ogni directory con [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): ogni titolare di un 5chan Pass ha diritto a un voto, e votare per una board non in elenco equivale a candidarla. Le votazioni si svolgono sulla mainnet di Ethereum. La board con più voti vince la directory, purché sia online e soddisfi i requisiti della directory. Finché nessuno vota in una directory, decide l'ordine pubblicato nel suo file.
 
 ## Funzionamento interno
 

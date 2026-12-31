@@ -39,7 +39,7 @@ Untuk membuat papan baru, Anda perlu menjalankan `bitsocial-cli` sebagai node pe
 
 ### Penetapan direktori
 
-Papan kandidat untuk setiap direktori dicantumkan dalam berkas `5chan-directories/5chan-<code>-directory.json` di repositori [bitsocialnet/lists](https://github.com/bitsocialnet/lists), dan sebuah papan bergabung ke direktori melalui pull request ke berkas tersebut. 5chan juga menjalankan kontes pemungutan suara untuk setiap direktori dengan [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): setiap pemegang 5chan Pass mendapat satu suara, dan memberikan suara untuk papan yang belum terdaftar berarti menominasikannya. Kontes saat ini berjalan di testnet Base Sepolia, tempat hasil penghitungan ditampilkan tetapi tidak mengubah urutan daftar.
+Papan kandidat untuk setiap direktori dicantumkan dalam berkas `5chan-directories/5chan-<code>-directory.json` di repositori [bitsocialnet/lists](https://github.com/bitsocialnet/lists), dan sebuah papan bergabung ke direktori melalui pull request ke berkas tersebut. 5chan juga menjalankan kontes pemungutan suara untuk setiap direktori dengan [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting): setiap pemegang 5chan Pass mendapat satu suara, dan memberikan suara untuk papan yang belum terdaftar berarti menominasikannya. Kontes berjalan di mainnet Ethereum. Papan dengan suara terbanyak memenangkan direktori, selama papan itu daring dan memenuhi persyaratan direktori. Selama belum ada yang memberikan suara di sebuah direktori, urutan yang dipublikasikan dalam berkasnya yang menentukan.
 
 ## Cara kerja internal
 

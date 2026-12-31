@@ -38,7 +38,7 @@ Aplicațiile pot indexa, clasifica, filtra sau evidenția diferite lucruri făr�
 
 ## Aplicații curente
 
-Atât 5chan, cât și Seedit folosesc [directoare](./directories.md): rute scurte precum `/g/` sau `/s/funny` pentru care concurează comunitățile. În prezent, candidatele sunt listate într-un depozit public, iar 5chan testează voturi pentru a stabili câștigătoarele.
+Atât 5chan, cât și Seedit folosesc [directoare](./directories.md): rute scurte precum `/g/` sau `/s/funny` pentru care concurează comunitățile. Candidatele sunt listate într-un depozit public, iar voturile decid câștigătoarele.
 
 De asemenea, Seedit abonează conturile noi la o listă implicită de comunități specifice. Comunitățile pot fi în continuare create și partajate în afara acestor liste.
 

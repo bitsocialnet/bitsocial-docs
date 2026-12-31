@@ -38,7 +38,7 @@ Uygulamalar, bu seçimleri protokol yasasına dönüştürmeden farklı şeyleri
 
 ## Mevcut uygulamalar
 
-5chan ve Seedit'in ikisi de [dizinleri](./directories.md) kullanır: bunlar, toplulukların uğruna rekabet ettiği `/g/` veya `/s/funny` gibi kısa rotalardır. Adaylar bugün herkese açık bir depoda listeleniyor ve 5chan, kazananları belirlemek için oylama yarışmalarını test ediyor.
+5chan ve Seedit'in ikisi de [dizinleri](./directories.md) kullanır: bunlar, toplulukların uğruna rekabet ettiği `/g/` veya `/s/funny` gibi kısa rotalardır. Adaylar herkese açık bir depoda listelenir ve kazananları oylar belirler.
 
 Seedit ayrıca yeni hesapları, belirli topluluklardan oluşan varsayılan bir listeye abone eder. Topluluklar yine de bu listelerin dışında oluşturulabilir ve paylaşılabilir.
 

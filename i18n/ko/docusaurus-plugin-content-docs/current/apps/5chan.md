@@ -39,7 +39,7 @@ sidebar_position: 1
 
 ### 디렉터리 배정
 
-각 디렉터리의 후보 보드는 [bitsocialnet/lists](https://github.com/bitsocialnet/lists) 저장소의 `5chan-directories/5chan-<code>-directory.json` 파일에 등록되며, 보드는 해당 파일에 풀 리퀘스트를 보내 디렉터리에 참여합니다. 5chan은 또한 [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting)을 사용해 디렉터리마다 투표 경선을 운영합니다. 5chan Pass 보유자는 각자 한 표를 가지며, 목록에 없는 보드에 투표하면 그 보드를 후보로 추천하게 됩니다. 경선은 현재 Base Sepolia 테스트넷에서 진행되며, 집계는 표시되지만 목록 순서를 바꾸지는 않습니다.
+각 디렉터리의 후보 보드는 [bitsocialnet/lists](https://github.com/bitsocialnet/lists) 저장소의 `5chan-directories/5chan-<code>-directory.json` 파일에 등록되며, 보드는 해당 파일에 풀 리퀘스트를 보내 디렉터리에 참여합니다. 5chan은 또한 [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting)을 사용해 디렉터리마다 투표 경선을 운영합니다. 5chan Pass 보유자는 각자 한 표를 가지며, 목록에 없는 보드에 투표하면 그 보드를 후보로 추천하게 됩니다. 경선은 Ethereum 메인넷에서 진행됩니다. 가장 많은 표를 받은 보드가 온라인 상태이고 디렉터리의 요건을 충족하면 그 디렉터리를 차지합니다. 디렉터리에서 아무도 투표하지 않은 동안에는 해당 파일에 게시된 순서로 정해집니다.
 
 ## 내부 구조
 

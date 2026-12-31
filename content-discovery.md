@@ -48,8 +48,8 @@ the same underlying communities.
 ## Current apps
 
 5chan and Seedit both use [directories](./directories.md): short routes such as `/g/` or
-`/s/funny` that communities compete for. Candidates are listed in a public repository today, and
-5chan is testing vote contests to decide the winners.
+`/s/funny` that communities compete for. Candidates are listed in a public repository, and
+votes decide the winners.
 
 Seedit also subscribes new accounts to a default list of exact communities. Communities can still be
 created and shared outside these lists.

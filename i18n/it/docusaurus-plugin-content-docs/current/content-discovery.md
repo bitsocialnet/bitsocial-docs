@@ -38,7 +38,7 @@ Le app possono indicizzare, classificare, filtrare o evidenziare cose diverse se
 
 ## App attuali
 
-5chan e Seedit usano entrambe le [directory](./directories.md): percorsi brevi come `/g/` o `/s/funny` per cui le comunità competono. Oggi le candidate sono elencate in un repository pubblico, e 5chan sta sperimentando votazioni per decidere le vincitrici.
+5chan e Seedit usano entrambe le [directory](./directories.md): percorsi brevi come `/g/` o `/s/funny` per cui le comunità competono. Le candidate sono elencate in un repository pubblico, e i voti decidono le vincitrici.
 
 Seedit, inoltre, iscrive i nuovi account a un elenco predefinito di comunità specifiche. È comunque possibile creare e condividere comunità al di fuori di questi elenchi.
 

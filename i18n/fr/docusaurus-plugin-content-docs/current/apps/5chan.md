@@ -39,7 +39,7 @@ Pour créer un board, vous devez exécuter `bitsocial-cli` en tant que nœud pee
 
 ### Attribution des répertoires
 
-Les boards candidats de chaque répertoire sont listés dans un fichier `5chan-directories/5chan-<code>-directory.json` du dépôt [bitsocialnet/lists](https://github.com/bitsocialnet/lists), et un board rejoint un répertoire via une pull request sur ce fichier. 5chan organise aussi un scrutin pour chaque répertoire avec [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) : chaque détenteur d'un 5chan Pass dispose d'une voix, et voter pour un board non listé revient à le proposer comme candidat. Les scrutins se déroulent actuellement sur le testnet Base Sepolia, où les décomptes sont affichés mais ne modifient pas l'ordre de la liste.
+Les boards candidats de chaque répertoire sont listés dans un fichier `5chan-directories/5chan-<code>-directory.json` du dépôt [bitsocialnet/lists](https://github.com/bitsocialnet/lists), et un board rejoint un répertoire via une pull request sur ce fichier. 5chan organise aussi un scrutin pour chaque répertoire avec [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) : chaque détenteur d'un 5chan Pass dispose d'une voix, et voter pour un board non listé revient à le proposer comme candidat. Les scrutins se déroulent sur le réseau principal d'Ethereum. Le board qui a le plus de votes remporte le répertoire, à condition d'être en ligne et de remplir les exigences du répertoire. Tant que personne n'a voté dans un répertoire, c'est l'ordre publié dans son fichier qui décide.
 
 ## Fonctionnement interne
 

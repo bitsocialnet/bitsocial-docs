@@ -38,7 +38,7 @@ Les aplicacions poden indexar, classificar, filtrar o destacar coses diferents s
 
 ## Aplicacions actuals
 
-Tant 5chan com Seedit fan servir [directoris](./directories.md): rutes curtes com ara `/g/` o `/s/funny` per les quals competeixen les comunitats. Avui les comunitats candidates figuren en un repositori públic, i 5chan està provant votacions per decidir-ne les guanyadores.
+Tant 5chan com Seedit fan servir [directoris](./directories.md): rutes curtes com ara `/g/` o `/s/funny` per les quals competeixen les comunitats. Les comunitats candidates figuren en un repositori públic, i els vots en decideixen les guanyadores.
 
 A més, Seedit subscriu els comptes nous a una llista predeterminada d'adreces exactes de comunitats. Les comunitats encara es poden crear i compartir fora d'aquestes llistes.
 

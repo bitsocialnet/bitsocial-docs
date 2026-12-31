@@ -38,7 +38,7 @@ Sovellukset voivat indeksoida, luokitella, suodattaa tai korostaa erilaisia asio
 
 ## Nykyiset sovellukset
 
-5chan ja Seedit käyttävät molemmat [hakemistoja](./directories.md): lyhyitä reittejä, kuten `/g/` tai `/s/funny`, joista yhteisöt kilpailevat. Ehdokkaat luetellaan nykyään julkisessa repositoriossa, ja 5chan testaa äänestyskilpailuja voittajien ratkaisemiseksi.
+5chan ja Seedit käyttävät molemmat [hakemistoja](./directories.md): lyhyitä reittejä, kuten `/g/` tai `/s/funny`, joista yhteisöt kilpailevat. Ehdokkaat luetellaan julkisessa repositoriossa, ja äänet ratkaisevat voittajat.
 
 Lisäksi Seedit tilaa uusille tileille oletusluettelon yhteisöjä niiden tarkoilla osoitteilla. Yhteisöjä voidaan edelleen luoda ja jakaa näiden luetteloiden ulkopuolella.
 

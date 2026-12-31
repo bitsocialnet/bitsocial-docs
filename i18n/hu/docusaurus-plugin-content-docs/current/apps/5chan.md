@@ -39,7 +39,7 @@ Az 5chan klasszikus könyvtárelrendezés szerint (például `/b/`, `/g/`) rende
 
 ### Címtár-hozzárendelések
 
-Az egyes címtárak jelölt tábláit a [bitsocialnet/lists](https://github.com/bitsocialnet/lists) tároló egy-egy `5chan-directories/5chan-<code>-directory.json` fájlja sorolja fel, és egy tábla az adott fájlhoz beküldött pull requesttel csatlakozik egy címtárhoz. Az 5chan emellett minden címtárhoz szavazási versenyt is futtat a [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) segítségével: minden 5chan Pass-birtokos egy szavazattal rendelkezik, és egy nem listázott táblára leadott szavazat jelöli az adott táblát. A versenyek jelenleg a Base Sepolia tesztneten futnak, ahol az eredmények megjelennek, de nem változtatják meg a lista sorrendjét.
+Az egyes címtárak jelölt tábláit a [bitsocialnet/lists](https://github.com/bitsocialnet/lists) tároló egy-egy `5chan-directories/5chan-<code>-directory.json` fájlja sorolja fel, és egy tábla az adott fájlhoz beküldött pull requesttel csatlakozik egy címtárhoz. Az 5chan emellett minden címtárhoz szavazási versenyt is futtat a [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) segítségével: minden 5chan Pass-birtokos egy szavazattal rendelkezik, és egy nem listázott táblára leadott szavazat jelöli az adott táblát. A versenyek az Ethereum főhálózatán futnak. A legtöbb szavazatot kapott tábla nyeri el a címtárat, feltéve, hogy online van, és megfelel a címtár követelményeinek. Amíg egy címtárban senki sem szavaz, a fájljában közzétett sorrend dönt.
 
 ## Belső működés
 

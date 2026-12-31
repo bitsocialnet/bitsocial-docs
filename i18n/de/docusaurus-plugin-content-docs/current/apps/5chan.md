@@ -39,7 +39,7 @@ Um ein neues Board zu erstellen, müssen Sie `bitsocial-cli` als Peer-to-Peer-Kn
 
 ### Verzeichniszuweisungen
 
-Die Kandidaten-Boards jedes Verzeichnisses sind in einer Datei `5chan-directories/5chan-<code>-directory.json` im Repository [bitsocialnet/lists](https://github.com/bitsocialnet/lists) aufgeführt, und ein Board tritt einem Verzeichnis per Pull-Request an diese Datei bei. Zusätzlich führt 5chan für jedes Verzeichnis eine Abstimmung mit [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) durch: Jeder Inhaber eines 5chan Pass hat eine Stimme, und wer für ein noch nicht gelistetes Board stimmt, nominiert es damit. Die Abstimmungen laufen derzeit im Testnet Base Sepolia, wo die Ergebnisse zwar angezeigt werden, die Reihenfolge der Liste aber nicht verändern.
+Die Kandidaten-Boards jedes Verzeichnisses sind in einer Datei `5chan-directories/5chan-<code>-directory.json` im Repository [bitsocialnet/lists](https://github.com/bitsocialnet/lists) aufgeführt, und ein Board tritt einem Verzeichnis per Pull-Request an diese Datei bei. Zusätzlich führt 5chan für jedes Verzeichnis eine Abstimmung mit [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting) durch: Jeder Inhaber eines 5chan Pass hat eine Stimme, und wer für ein noch nicht gelistetes Board stimmt, nominiert es damit. Die Abstimmungen laufen im Ethereum-Mainnet. Das Board mit den meisten Stimmen gewinnt das Verzeichnis, sofern es online ist und die Anforderungen des Verzeichnisses erfüllt. Solange in einem Verzeichnis niemand abgestimmt hat, entscheidet die in seiner Datei veröffentlichte Reihenfolge.
 
 ## Interna
 

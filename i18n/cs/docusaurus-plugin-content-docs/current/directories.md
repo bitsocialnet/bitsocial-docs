@@ -33,14 +33,16 @@ Konkurenční komunita tedy nikomu nebere odběry. Vyhrává název: noví náv�
 - **Žádné zabírání názvů.** Držet dobrý název nestačí. Komunita pro něj musí zůstat nejlepším kandidátem.
 - **Názvy nepřiděluje žádný administrátor.** Přidělování administrátorem by znovu vytvořilo ústřední právo veta, které má Bitsocial odstranit.
 - **Konkurenti si zachovají cestu k publiku.** Konkurenční komunita míří na stejný název, místo aby začínala znovu pod horším.
-- **Klienti se shodnou na vítězi.** Seedit řadí kandidáty deterministicky, takže každý klient, který čte stejný finalizovaný snímek adresáře, zobrazí stejného vítěze. Seedit nedosadí jiného kandidáta jen proto, že je vítěz z připojení jednoho uživatele dočasně nedostupný.
+- **Klienti se shodnou na vítězi.** Seedit všude používá stejná pravidla, takže klienti, kteří sečetli stejné hlasy, zobrazí stejného vítěze. Krátce se mohou lišit, než se nové hlasy rozšíří. Seedit nedosadí jiného kandidáta jen proto, že je vítěz z připojení jednoho uživatele dočasně nedostupný.
 
 ## Jak se dnes vybírají vítězové
 
-Kandidáti se zveřejňují jako soubory JSON v repozitáři [bitsocialnet/lists](https://github.com/bitsocialnet/lists), jeden soubor na adresář, a komunita se k adresáři připojí pull requestem do jeho souboru. Jde o počáteční, přechodný krok. Cílem je, aby pull requesty jako způsob rozhodování o vítězích nahradilo hlasování.
+Kandidáti se zveřejňují jako soubory JSON v repozitáři [bitsocialnet/lists](https://github.com/bitsocialnet/lists), jeden soubor na adresář, a komunita se k adresáři připojí pull requestem do jeho souboru. O vítězi pak rozhodují hlasy. Dokud v adresáři nikdo nehlasuje, rozhoduje pořadí zveřejněné v jeho souboru.
 
-- **Seedit** řadí kandidáty adresáře podle skóre, poté podle času přidání a nakonec podle adresy. Každý soubor adresáře nese číslo revize a každá změna jeho kandidátů nebo vítěze zveřejní novou revizi.
-- **5chan** pořádá pro každý adresář jedno hlasování pomocí [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting). Klienti si vyměňují podepsané hlasovací lístky přes libp2p gossipsub a výsledek si spočítají sami, bez serveru, který by hlasy sčítal. K hlasování je potřeba vlastnit 5chan Pass, nepřenosný token, a každý držitel má jeden hlas. Hlas pro board, který na seznamu ještě není, jej nominuje. Hlasování zatím probíhají na testnetu Base Sepolia, a dokud se z testnetu nepřesunou, výsledky se zobrazují, ale pořadí seznamu nemění.
+- **5chan** pořádá pro každý adresář jedno hlasování pomocí [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting). Klienti si vyměňují podepsané hlasovací lístky přes libp2p gossipsub a výsledek si spočítají sami, bez serveru, který by hlasy sčítal. K hlasování je potřeba vlastnit 5chan Pass, nepřenosný token, a každý držitel má jeden hlas. Hlas pro board, který na seznamu ještě není, jej nominuje. Hlasování probíhají na hlavní síti Ethereum. Adresář získá board s nejvíce hlasy, pokud je online a splňuje požadavky adresáře.
+- **Seedit** řadí kandidáty adresáře podle skóre, poté podle času přidání a nakonec podle adresy. Každý soubor adresáře nese číslo revize a každá změna jeho kandidátů nebo vítěze zveřejní novou revizi. Toto zveřejněné pořadí rozhoduje o krátké cestě jen do chvíle, než v adresáři někdo hlasuje. Potom vítězí komunita s nejvíce hlasy. Výchozí odběry a nabídky přechodu na jinou komunitu se vždy řídí zveřejněným pořadím. Hlasování funguje jako na 5chanu, ale vyžaduje Seedit Gold, další nepřenosný token.
+
+Aby aplikace mohla sčítat hlasy, musí provozovat vlastní peer-to-peer uzel. Pokud se místo toho připojuje k samostatnému uzlu, jak to ve výchozím nastavení dělají desktopové aplikace, použije zveřejněné pořadí.
 
 ## Protokol, nebo aplikace?
 

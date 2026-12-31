@@ -39,7 +39,7 @@ Uuden laudan luominen edellyttää, että ajat `bitsocial-cli`-ohjelmaa vertaisv
 
 ### Hakemistopaikkojen jako
 
-Kunkin hakemiston ehdokaslaudat luetellaan `5chan-directories/5chan-<code>-directory.json`-tiedostossa [bitsocialnet/lists](https://github.com/bitsocialnet/lists)-repositoriossa, ja lauta liittyy hakemistoon pull requestilla kyseiseen tiedostoon. Lisäksi 5chan järjestää jokaiselle hakemistolle äänestyskilpailun [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting)-kirjaston avulla: jokainen 5chan Passin haltija saa yhden äänen, ja ääni luettelon ulkopuoliselle laudalle asettaa sen ehdolle. Kilpailut käydään tällä hetkellä Base Sepolia -testiverkossa, jossa tulokset näytetään, mutta ne eivät muuta luettelon järjestystä.
+Kunkin hakemiston ehdokaslaudat luetellaan `5chan-directories/5chan-<code>-directory.json`-tiedostossa [bitsocialnet/lists](https://github.com/bitsocialnet/lists)-repositoriossa, ja lauta liittyy hakemistoon pull requestilla kyseiseen tiedostoon. Lisäksi 5chan järjestää jokaiselle hakemistolle äänestyskilpailun [`@bitsocial/pubsub-voting`](https://github.com/bitsocialnet/pubsub-voting)-kirjaston avulla: jokainen 5chan Passin haltija saa yhden äänen, ja ääni luettelon ulkopuoliselle laudalle asettaa sen ehdolle. Kilpailut käydään Ethereumin pääverkossa. Eniten ääniä saanut lauta voittaa hakemiston, kunhan se on verkossa ja täyttää hakemiston vaatimukset. Kunnes joku äänestää hakemistossa, ratkaisee sen tiedostossa julkaistu järjestys.
 
 ## Sisäinen toteutus
 

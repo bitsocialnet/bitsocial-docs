@@ -38,7 +38,7 @@ Aplikacionet mund të indeksojnë, renditin, filtrojnë ose nxjerrin në pah gj�
 
 ## Aplikacionet aktuale
 
-Si 5chan, ashtu edhe Seedit përdorin [drejtori](./directories.md): rrugë të shkurtra si `/g/` ose `/s/funny`, për të cilat konkurrojnë komunitetet. Sot kandidatët renditen në një depo publike, dhe 5chan po teston gara votimi për të vendosur fituesit.
+Si 5chan, ashtu edhe Seedit përdorin [drejtori](./directories.md): rrugë të shkurtra si `/g/` ose `/s/funny`, për të cilat konkurrojnë komunitetet. Kandidatët renditen në një depo publike, dhe votat vendosin fituesit.
 
 Seedit gjithashtu i abonon llogaritë e reja te një listë e paracaktuar komunitetesh të caktuara. Komunitetet ende mund të krijohen dhe të ndahen jashtë këtyre listave.
 

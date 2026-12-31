@@ -38,7 +38,7 @@ Aplikace mohou indexovat, hodnotit, filtrovat nebo zvýrazňovat různé věci, 
 
 ## Aktuální aplikace
 
-5chan i Seedit používají [adresáře](./directories.md): krátké cesty jako `/g/` nebo `/s/funny`, o které komunity soupeří. Kandidáti jsou dnes uvedeni ve veřejném repozitáři a 5chan zkouší hlasování, která o vítězích rozhodnou.
+5chan i Seedit používají [adresáře](./directories.md): krátké cesty jako `/g/` nebo `/s/funny`, o které komunity soupeří. Kandidáti jsou uvedeni ve veřejném repozitáři a o vítězích rozhodují hlasy.
 
 Seedit navíc nové účty přihlašuje k odběru výchozího seznamu konkrétních komunit, určených přesnou adresou. Komunity lze i nadále vytvářet a sdílet mimo tyto seznamy.
 
