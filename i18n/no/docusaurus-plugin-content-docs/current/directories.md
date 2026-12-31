@@ -24,16 +24,16 @@ En katalogkode er bare en rute for å oppdage innhold. Alt som skal vare, peker 
 
 - Å abonnere fra `/s/funny` gir et abonnement på den nåværende vinnerens eksakte adresse. Selve katalogkoden lagres aldri som et abonnement.
 - Lenker til innlegg bruker alltid fellesskapets eksakte adresse, så en gammel lenke kan ikke begynne å peke på et annet fellesskap etter at vinneren har endret seg.
-- Når vinneren endrer seg, lar Seedit eksisterende abonnementer være i fred og spør hver abonnent om de vil bytte til den nye vinneren, beholde begge eller beholde det nåværende fellesskapet. Automatisk bytte er en innstilling per katalog som må slås på aktivt, og et automatisk bytte viser et varsel med mulighet for å angre.
+- Når vinneren endrer seg, lar Seedit eksisterende abonnementer være i fred og spør hver abonnent om de vil bytte til den nye vinneren, beholde begge eller beholde det nåværende fellesskapet. Automatisk bytte er en innstilling per katalog som må slås på aktivt, og et automatisk bytte viser et varsel med mulighet for å angre. Disse tilbudene følger den publiserte rekkefølgen som beskrives nedenfor, ikke stemmene.
 
-Et konkurrerende fellesskap tar dermed ikke noens abonnementer. Det vinner navnet: nye besøkende havner der, og eksisterende abonnenter får et valg med ett klikk. De som foretrakk det gamle fellesskapet, beholder det.
+Et konkurrerende fellesskap tar dermed ikke noens abonnementer. Det vinner navnet: nye besøkende havner der. De som foretrakk det gamle fellesskapet, beholder det.
 
 ## Hvorfor ikke førstemann-til-mølla-navn
 
 - **Ingen navnehamstring.** Å sitte på et godt navn er ikke nok. Et fellesskap må fortsatt være den beste kandidaten for det.
 - **Ingen administrator tildeler navn.** Tildeling fra en administrator ville gjenskapt det sentrale vetoet Bitsocial er bygget for å fjerne.
 - **Konkurrenter beholder en vei til publikum.** Et rivaliserende fellesskap sikter mot det samme navnet i stedet for å begynne på nytt under et dårligere navn.
-- **Klientene er enige om vinneren.** Seedit bruker de samme reglene overalt, så klienter som har talt de samme stemmene, viser samme vinner. De kan avvike fra hverandre en kort stund mens nye stemmer sprer seg. Seedit bytter ikke inn en annen kandidat fordi vinneren midlertidig er utilgjengelig på én brukers tilkobling.
+- **Klientene er enige om vinneren.** Seedit bruker de samme reglene overalt, så klienter som har talt de samme stemmene, viser samme vinner. De kan avvike fra hverandre en kort stund mens nye stemmer sprer seg. Seedit bytter ikke inn en annen kandidat fordi vinneren midlertidig er utilgjengelig på én brukers tilkobling. En app som ikke teller stemmer, bruker i stedet den publiserte rekkefølgen.
 
 ## Slik velges vinnere i dag
 

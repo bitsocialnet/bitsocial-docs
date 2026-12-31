@@ -24,16 +24,16 @@ Hakemistokoodi on vain löytämisen reitti. Kaikki pysyvä viittaa tarkasti yksi
 
 - Kun tilaat `/s/funny`-reitin kautta, tilaus kohdistuu nykyisen voittajan tarkkaan osoitteeseen. Itse hakemistokoodia ei koskaan tallenneta tilaukseksi.
 - Viestilinkit käyttävät aina yhteisön tarkkaa osoitetta, joten vanha linkki ei voi alkaa osoittaa eri yhteisöön voittajan vaihduttua.
-- Kun voittaja vaihtuu, Seedit jättää olemassa olevat tilaukset ennalleen ja kysyy jokaiselta tilaajalta, vaihdetaanko uuteen voittajaan, pidetäänkö molemmat vai säilytetäänkö nykyinen yhteisö. Automaattinen vaihto on hakemistokohtainen asetus, joka on otettava erikseen käyttöön, ja automaattisen vaihdon yhteydessä näytetään ilmoitus, josta vaihdon voi perua.
+- Kun voittaja vaihtuu, Seedit jättää olemassa olevat tilaukset ennalleen ja kysyy jokaiselta tilaajalta, vaihdetaanko uuteen voittajaan, pidetäänkö molemmat vai säilytetäänkö nykyinen yhteisö. Automaattinen vaihto on hakemistokohtainen asetus, joka on otettava erikseen käyttöön, ja automaattisen vaihdon yhteydessä näytetään ilmoitus, josta vaihdon voi perua. Nämä ehdotukset noudattavat alla kuvattua julkaistua järjestystä, eivät ääniä.
 
-Kilpaileva yhteisö ei siis vie keneltäkään tilauksia. Se voittaa nimen: uudet kävijät päätyvät sen luo, ja nykyiset tilaajat saavat valita yhdellä napsautuksella. Ne, jotka pitivät vanhasta yhteisöstä enemmän, voivat pitää sen.
+Kilpaileva yhteisö ei siis vie keneltäkään tilauksia. Se voittaa nimen: uudet kävijät päätyvät sen luo. Ne, jotka pitivät vanhasta yhteisöstä enemmän, voivat pitää sen.
 
 ## Miksi nimet eivät mene ensimmäiselle varaajalle
 
 - **Ei nimien valtaamista.** Hyvän nimen hallussapito ei riitä. Yhteisön on pysyttävä nimen parhaana ehdokkaana.
 - **Mikään ylläpitäjä ei jaa nimiä.** Ylläpitäjän tekemä jako loisi uudelleen sen keskitetyn veto-oikeuden, jonka poistamiseksi Bitsocial on rakennettu.
 - **Kilpailijoilla säilyy reitti yleisön luo.** Kilpaileva yhteisö tavoittelee samaa nimeä sen sijaan, että aloittaisi alusta huonomman nimen alla.
-- **Asiakasohjelmat ovat yksimielisiä voittajasta.** Seedit soveltaa kaikkialla samoja sääntöjä, joten samat äänet laskeneet asiakasohjelmat näyttävät saman voittajan. Ne voivat poiketa toisistaan hetken aikaa, kun uudet äänet leviävät. Seedit ei vaihda tilalle toista ehdokasta vain siksi, että voittaja on tilapäisesti tavoittamattomissa yhden käyttäjän yhteydellä.
+- **Asiakasohjelmat ovat yksimielisiä voittajasta.** Seedit soveltaa kaikkialla samoja sääntöjä, joten samat äänet laskeneet asiakasohjelmat näyttävät saman voittajan. Ne voivat poiketa toisistaan hetken aikaa, kun uudet äänet leviävät. Seedit ei vaihda tilalle toista ehdokasta vain siksi, että voittaja on tilapäisesti tavoittamattomissa yhden käyttäjän yhteydellä. Sovellus, joka ei laske ääniä, käyttää sen sijaan julkaistua järjestystä.
 
 ## Miten voittajat valitaan nykyään
 

@@ -24,16 +24,16 @@ Een directorycode is alleen een route om iets te ontdekken. Alles wat blijvend i
 
 - Wie zich vanaf `/s/funny` abonneert, abonneert zich op het exacte adres van de huidige winnaar. De directorycode zelf wordt nooit als abonnement opgeslagen.
 - Links naar berichten gebruiken altijd het exacte adres van de community, zodat een oude link niet naar een andere community kan gaan verwijzen nadat de winnaar is veranderd.
-- Als de winnaar verandert, laat Seedit bestaande abonnementen ongemoeid en vraagt het elke abonnee of die wil overstappen naar de nieuwe winnaar, beide wil houden of de huidige community wil houden. Automatisch overstappen is een instelling per directory die je zelf moet inschakelen, en een automatische overstap toont een melding waarmee je die ongedaan kunt maken.
+- Als de winnaar verandert, laat Seedit bestaande abonnementen ongemoeid en vraagt het elke abonnee of die wil overstappen naar de nieuwe winnaar, beide wil houden of de huidige community wil houden. Automatisch overstappen is een instelling per directory die je zelf moet inschakelen, en een automatische overstap toont een melding waarmee je die ongedaan kunt maken. Deze voorstellen volgen de hieronder beschreven gepubliceerde volgorde, niet de stemmen.
 
-Een concurrerende community neemt dus niemands abonnementen af. Ze wint de naam: nieuwe bezoekers komen bij haar terecht en bestaande abonnees krijgen een keuze met één klik. Wie de oude community verkoos, houdt die.
+Een concurrerende community neemt dus niemands abonnementen af. Ze wint de naam: nieuwe bezoekers komen bij haar terecht. Wie de oude community verkoos, houdt die.
 
 ## Waarom geen namen voor wie het eerst komt
 
 - **Geen naamkraak.** Een goede naam bezitten is niet genoeg. Een community moet er de beste kandidaat voor blijven.
 - **Geen beheerder die namen toewijst.** Toewijzing door een beheerder zou het centrale veto terugbrengen dat Bitsocial juist moet wegnemen.
 - **Concurrenten houden een weg naar het publiek.** Een rivaliserende community richt zich op dezelfde naam in plaats van opnieuw te beginnen onder een slechtere.
-- **Clients zijn het eens over de winnaar.** Seedit past overal dezelfde regels toe, zodat clients die dezelfde stemmen hebben geteld, dezelfde winnaar tonen. Ze kunnen kort van elkaar verschillen terwijl nieuwe stemmen zich verspreiden. Seedit schakelt niet over op een andere kandidaat omdat de winnaar via de verbinding van één gebruiker tijdelijk onbereikbaar is.
+- **Clients zijn het eens over de winnaar.** Seedit past overal dezelfde regels toe, zodat clients die dezelfde stemmen hebben geteld, dezelfde winnaar tonen. Ze kunnen kort van elkaar verschillen terwijl nieuwe stemmen zich verspreiden. Seedit schakelt niet over op een andere kandidaat omdat de winnaar via de verbinding van één gebruiker tijdelijk onbereikbaar is. Een app die geen stemmen telt, gebruikt in plaats daarvan de gepubliceerde volgorde.
 
 ## Hoe winnaars nu worden gekozen
 

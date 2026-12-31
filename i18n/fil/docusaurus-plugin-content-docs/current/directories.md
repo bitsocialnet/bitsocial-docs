@@ -24,16 +24,16 @@ Ang code ng direktoryo ay isang route lamang para sa pagtuklas. Lahat ng pangmat
 
 - Ang pag-subscribe mula sa `/s/funny` ay pag-subscribe sa eksaktong address ng kasalukuyang panalo. Hindi kailanman iniimbak bilang subscription ang mismong code ng direktoryo.
 - Laging ginagamit ng mga link ng post ang eksaktong address ng komunidad, kaya hindi maaaring biglang tumuro sa ibang komunidad ang isang lumang link pagkatapos magbago ang panalo.
-- Kapag nagbago ang panalo, hindi ginagalaw ng Seedit ang mga umiiral na subscription at tinatanong nito ang bawat subscriber kung lilipat sa bagong panalo, pananatilihin ang dalawa, o pananatilihin ang kasalukuyang komunidad. Ang awtomatikong paglipat ay isang opt-in na setting para sa bawat direktoryo, at bawat awtomatikong paglipat ay nagpapakita ng abiso na may opsyong i-undo.
+- Kapag nagbago ang panalo, hindi ginagalaw ng Seedit ang mga umiiral na subscription at tinatanong nito ang bawat subscriber kung lilipat sa bagong panalo, pananatilihin ang dalawa, o pananatilihin ang kasalukuyang komunidad. Ang awtomatikong paglipat ay isang opt-in na setting para sa bawat direktoryo, at bawat awtomatikong paglipat ay nagpapakita ng abiso na may opsyong i-undo. Ang inilathalang pagkakasunod-sunod na inilalarawan sa ibaba ang sinusunod ng mga alok na ito, hindi ang mga boto.
 
-Kaya hindi inaagaw ng isang naglalabang komunidad ang mga subscription ninuman. Ang napapanalunan nito ay ang pangalan: dito napupunta ang mga bagong bisita, at binibigyan ang mga kasalukuyang subscriber ng pagpipiliang isang click lang. Ang mga mas gusto ang lumang komunidad ay mananatili rito.
+Kaya hindi inaagaw ng isang naglalabang komunidad ang mga subscription ninuman. Ang napapanalunan nito ay ang pangalan: dito napupunta ang mga bagong bisita. Ang mga mas gusto ang lumang komunidad ay mananatili rito.
 
 ## Bakit hindi sa nauna ang pangalan
 
 - **Walang squatting.** Hindi sapat ang paghawak sa magandang pangalan. Kailangang manatiling pinakamahusay na kandidato para rito ang komunidad.
 - **Walang admin na nagtatalaga ng mga pangalan.** Ang paglalaan ng isang administrator ay muling lilikha ng sentral na veto na idinisenyong alisin ng Bitsocial.
 - **Nananatili sa mga kakumpitensya ang daan patungo sa audience.** Tinatarget ng isang karibal na komunidad ang parehong pangalan sa halip na magsimulang muli sa ilalim ng mas mababang uri ng pangalan.
-- **Nagkakasundo ang mga kliyente sa panalo.** Pareho ang mga tuntuning ginagamit ng Seedit saanman, kaya ang mga kliyenteng nakabilang ng parehong mga boto ay nagpapakita ng parehong panalo. Maaari silang magkaiba sandali habang kumakalat ang mga bagong boto. Hindi nagpapalit ang Seedit ng ibang kandidato dahil lang pansamantalang hindi maabot ang panalo sa koneksyon ng isang user.
+- **Nagkakasundo ang mga kliyente sa panalo.** Pareho ang mga tuntuning ginagamit ng Seedit saanman, kaya ang mga kliyenteng nakabilang ng parehong mga boto ay nagpapakita ng parehong panalo. Maaari silang magkaiba sandali habang kumakalat ang mga bagong boto. Hindi nagpapalit ang Seedit ng ibang kandidato dahil lang pansamantalang hindi maabot ang panalo sa koneksyon ng isang user. Ang app na hindi nagbibilang ng mga boto ay gumagamit ng inilathalang pagkakasunod-sunod.
 
 ## Paano pinipili ang mga panalo ngayon
 

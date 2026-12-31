@@ -24,16 +24,16 @@ Mã thư mục chỉ là một đường dẫn để khám phá. Mọi thứ lâ
 
 - Đăng ký từ `/s/funny` nghĩa là đăng ký địa chỉ chính xác của bên thắng hiện tại. Bản thân mã thư mục không bao giờ được lưu thành một lượt đăng ký.
 - Liên kết bài đăng luôn dùng địa chỉ chính xác của cộng đồng, nên một liên kết cũ không thể chuyển sang trỏ tới một cộng đồng khác sau khi bên thắng thay đổi.
-- Khi bên thắng thay đổi, Seedit giữ nguyên các lượt đăng ký hiện có và hỏi từng người đăng ký xem muốn chuyển sang bên thắng mới, giữ cả hai, hay giữ cộng đồng hiện tại. Tự động chuyển là tùy chọn phải chủ động bật cho từng thư mục, và mỗi lần tự động chuyển sẽ hiển thị một thông báo kèm nút hoàn tác.
+- Khi bên thắng thay đổi, Seedit giữ nguyên các lượt đăng ký hiện có và hỏi từng người đăng ký xem muốn chuyển sang bên thắng mới, giữ cả hai, hay giữ cộng đồng hiện tại. Tự động chuyển là tùy chọn phải chủ động bật cho từng thư mục, và mỗi lần tự động chuyển sẽ hiển thị một thông báo kèm nút hoàn tác. Các đề nghị này theo thứ tự được công bố mô tả bên dưới, không theo phiếu bầu.
 
-Vì vậy, một cộng đồng cạnh tranh không lấy đi lượt đăng ký của ai. Nó giành được cái tên: khách truy cập mới sẽ đến với nó, còn người đăng ký hiện tại được lựa chọn chỉ bằng một cú nhấp. Những người thích cộng đồng cũ hơn vẫn giữ nó.
+Vì vậy, một cộng đồng cạnh tranh không lấy đi lượt đăng ký của ai. Nó giành được cái tên: khách truy cập mới sẽ đến với nó. Những người thích cộng đồng cũ hơn vẫn giữ nó.
 
 ## Vì sao không theo kiểu ai đến trước được trước
 
 - **Không chiếm chỗ tên.** Chỉ nắm giữ một cái tên hay là chưa đủ. Một cộng đồng phải tiếp tục là ứng viên tốt nhất cho cái tên đó.
 - **Không có quản trị viên nào cấp tên.** Việc để quản trị viên phân bổ tên sẽ tái tạo quyền phủ quyết tập trung mà Bitsocial được xây dựng để loại bỏ.
 - **Đối thủ vẫn có đường đến với khán giả.** Một cộng đồng đối thủ nhắm vào cùng cái tên thay vì phải làm lại từ đầu dưới một cái tên kém hơn.
-- **Các ứng dụng khách thống nhất về bên thắng.** Seedit áp dụng cùng một bộ quy tắc ở mọi nơi, nên các ứng dụng khách đã đếm cùng những lá phiếu sẽ hiển thị cùng một bên thắng. Chúng có thể khác nhau trong chốc lát khi các phiếu mới đang lan truyền. Seedit không thay bằng ứng viên khác chỉ vì bên thắng tạm thời không truy cập được trên kết nối của một người dùng.
+- **Các ứng dụng khách thống nhất về bên thắng.** Seedit áp dụng cùng một bộ quy tắc ở mọi nơi, nên các ứng dụng khách đã đếm cùng những lá phiếu sẽ hiển thị cùng một bên thắng. Chúng có thể khác nhau trong chốc lát khi các phiếu mới đang lan truyền. Seedit không thay bằng ứng viên khác chỉ vì bên thắng tạm thời không truy cập được trên kết nối của một người dùng. Ứng dụng không đếm phiếu sẽ dùng thứ tự được công bố.
 
 ## Cách chọn bên thắng hiện nay
 

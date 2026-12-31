@@ -24,16 +24,16 @@ Un cod de director este doar o rută de descoperire. Tot ce este durabil indică
 
 - Abonarea din `/s/funny` te abonează la adresa exactă a câștigătoarei actuale. Codul de director în sine nu este stocat niciodată ca abonament.
 - Linkurile către postări folosesc întotdeauna adresa exactă a comunității, astfel încât un link vechi nu poate începe să indice spre o altă comunitate după ce câștigătoarea se schimbă.
-- Când câștigătoarea se schimbă, Seedit lasă neatinse abonamentele existente și îl întreabă pe fiecare abonat dacă vrea să treacă la noua câștigătoare, să le păstreze pe amândouă sau să păstreze comunitatea actuală. Comutarea automată este o setare per director care trebuie activată explicit, iar o comutare automată afișează o notificare cu opțiune de anulare.
+- Când câștigătoarea se schimbă, Seedit lasă neatinse abonamentele existente și îl întreabă pe fiecare abonat dacă vrea să treacă la noua câștigătoare, să le păstreze pe amândouă sau să păstreze comunitatea actuală. Comutarea automată este o setare per director care trebuie activată explicit, iar o comutare automată afișează o notificare cu opțiune de anulare. Aceste propuneri urmează ordinea publicată descrisă mai jos, nu voturile.
 
-Așadar, o comunitate concurentă nu ia abonamentele nimănui. Câștigă numele: vizitatorii noi ajung la ea, iar abonații existenți primesc o alegere dintr-un singur clic. Cei care preferau comunitatea veche o păstrează.
+Așadar, o comunitate concurentă nu ia abonamentele nimănui. Câștigă numele: vizitatorii noi ajung la ea. Cei care preferau comunitatea veche o păstrează.
 
 ## De ce nu nume după principiul „primul venit”
 
 - **Fără ocuparea abuzivă a numelor.** Deținerea unui nume bun nu este suficientă. O comunitate trebuie să rămână cea mai bună candidată pentru el.
 - **Niciun administrator nu atribuie nume.** Alocarea de către un administrator ar recrea dreptul central de veto pe care Bitsocial a fost construit să-l elimine.
 - **Concurenții păstrează o cale către public.** O comunitate rivală țintește același nume în loc să o ia de la capăt sub unul mai slab.
-- **Clienții cad de acord asupra câștigătoarei.** Seedit aplică peste tot aceleași reguli, așa că clienții care au numărat aceleași voturi afișează aceeași câștigătoare. Pot exista diferențe pentru scurt timp, cât se propagă voturile noi. Seedit nu pune o altă candidată în locul câștigătoarei doar pentru că aceasta este temporar inaccesibilă pe conexiunea unui utilizator.
+- **Clienții cad de acord asupra câștigătoarei.** Seedit aplică peste tot aceleași reguli, așa că clienții care au numărat aceleași voturi afișează aceeași câștigătoare. Pot exista diferențe pentru scurt timp, cât se propagă voturile noi. Seedit nu pune o altă candidată în locul câștigătoarei doar pentru că aceasta este temporar inaccesibilă pe conexiunea unui utilizator. O aplicație care nu numără voturile folosește ordinea publicată.
 
 ## Cum sunt alese câștigătoarele în prezent
 

@@ -24,16 +24,16 @@ Un codice di directory è solo un percorso di scoperta. Tutto ciò che è duratu
 
 - Iscriversi da `/s/funny` significa iscriversi all'indirizzo esatto della vincitrice attuale. Il codice di directory in sé non viene mai salvato come iscrizione.
 - I link ai post usano sempre l'indirizzo esatto della comunità, quindi un vecchio link non può iniziare a puntare a una comunità diversa dopo che la vincitrice è cambiata.
-- Quando la vincitrice cambia, Seedit lascia invariate le iscrizioni esistenti e chiede a ogni iscritto se passare alla nuova vincitrice, tenere entrambe o mantenere la comunità attuale. Il passaggio automatico è un'impostazione facoltativa da attivare per ogni directory, e ogni passaggio automatico mostra un avviso con la possibilità di annullarlo.
+- Quando la vincitrice cambia, Seedit lascia invariate le iscrizioni esistenti e chiede a ogni iscritto se passare alla nuova vincitrice, tenere entrambe o mantenere la comunità attuale. Il passaggio automatico è un'impostazione facoltativa da attivare per ogni directory, e ogni passaggio automatico mostra un avviso con la possibilità di annullarlo. Queste proposte seguono l'ordine pubblicato descritto più sotto, non i voti.
 
-Una comunità concorrente, quindi, non sottrae le iscrizioni a nessuno. Vince il nome: i nuovi visitatori approdano su di essa, e gli iscritti esistenti ricevono una scelta da fare con un solo clic. Chi preferiva la vecchia comunità se la tiene.
+Una comunità concorrente, quindi, non sottrae le iscrizioni a nessuno. Vince il nome: i nuovi visitatori approdano su di essa. Chi preferiva la vecchia comunità se la tiene.
 
 ## Perché non assegnare i nomi a chi arriva prima
 
 - **Niente accaparramento dei nomi.** Possedere un buon nome non basta. Una comunità deve restare la migliore candidata per quel nome.
 - **Nessun amministratore assegna i nomi.** Un'assegnazione da parte di un amministratore ricreerebbe il veto centrale che Bitsocial è progettato per eliminare.
 - **I concorrenti mantengono una via verso il pubblico.** Una comunità rivale punta allo stesso nome invece di ricominciare da capo con un nome peggiore.
-- **I client concordano sulla vincitrice.** Seedit applica ovunque le stesse regole, quindi i client che hanno contato gli stessi voti mostrano la stessa vincitrice. Possono differire per breve tempo mentre i nuovi voti si propagano. Seedit non sostituisce la vincitrice con un'altra candidata solo perché è temporaneamente irraggiungibile dalla connessione di un utente.
+- **I client concordano sulla vincitrice.** Seedit applica ovunque le stesse regole, quindi i client che hanno contato gli stessi voti mostrano la stessa vincitrice. Possono differire per breve tempo mentre i nuovi voti si propagano. Seedit non sostituisce la vincitrice con un'altra candidata solo perché è temporaneamente irraggiungibile dalla connessione di un utente. Un'app che non conta i voti usa invece l'ordine pubblicato.
 
 ## Come vengono scelte oggi le vincitrici
 

@@ -24,16 +24,16 @@ Kód adresáře je jen cesta k objevování obsahu. Vše trvalé ukazuje na konk
 
 - Přihlášení k odběru z `/s/funny` přihlásí k odběru přesné adresy aktuálního vítěze. Samotný kód adresáře se jako odběr nikdy neukládá.
 - Odkazy na příspěvky vždy používají přesnou adresu komunity, takže starý odkaz nemůže po změně vítěze začít ukazovat na jinou komunitu.
-- Když se vítěz změní, Seedit stávající odběry ponechá beze změny a každého odběratele se zeptá, zda chce přejít k novému vítězi, ponechat si obě komunity, nebo zůstat u stávající. Automatické přepínání je volitelné nastavení pro každý adresář zvlášť a automatické přepnutí zobrazí oznámení s možností vrátit ho zpět.
+- Když se vítěz změní, Seedit stávající odběry ponechá beze změny a každého odběratele se zeptá, zda chce přejít k novému vítězi, ponechat si obě komunity, nebo zůstat u stávající. Automatické přepínání je volitelné nastavení pro každý adresář zvlášť a automatické přepnutí zobrazí oznámení s možností vrátit ho zpět. Tyto nabídky se řídí níže popsaným zveřejněným pořadím, ne hlasy.
 
-Konkurenční komunita tedy nikomu nebere odběry. Vyhrává název: noví návštěvníci přicházejí k ní a stávající odběratelé dostanou volbu na jedno kliknutí. Kdo dával přednost staré komunitě, ten si ji ponechá.
+Konkurenční komunita tedy nikomu nebere odběry. Vyhrává název: noví návštěvníci přicházejí k ní. Kdo dával přednost staré komunitě, ten si ji ponechá.
 
 ## Proč nepřidělovat názvy podle pořadí
 
 - **Žádné zabírání názvů.** Držet dobrý název nestačí. Komunita pro něj musí zůstat nejlepším kandidátem.
 - **Názvy nepřiděluje žádný administrátor.** Přidělování administrátorem by znovu vytvořilo ústřední právo veta, které má Bitsocial odstranit.
 - **Konkurenti si zachovají cestu k publiku.** Konkurenční komunita míří na stejný název, místo aby začínala znovu pod horším.
-- **Klienti se shodnou na vítězi.** Seedit všude používá stejná pravidla, takže klienti, kteří sečetli stejné hlasy, zobrazí stejného vítěze. Krátce se mohou lišit, než se nové hlasy rozšíří. Seedit nedosadí jiného kandidáta jen proto, že je vítěz z připojení jednoho uživatele dočasně nedostupný.
+- **Klienti se shodnou na vítězi.** Seedit všude používá stejná pravidla, takže klienti, kteří sečetli stejné hlasy, zobrazí stejného vítěze. Krátce se mohou lišit, než se nové hlasy rozšíří. Seedit nedosadí jiného kandidáta jen proto, že je vítěz z připojení jednoho uživatele dočasně nedostupný. Aplikace, která hlasy nesčítá, použije zveřejněné pořadí.
 
 ## Jak se dnes vybírají vítězové
 

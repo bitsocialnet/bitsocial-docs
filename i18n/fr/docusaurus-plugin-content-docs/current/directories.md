@@ -24,16 +24,16 @@ Un code de répertoire n'est qu'une route de découverte. Tout ce qui est durabl
 
 - S'abonner depuis `/s/funny` revient à s'abonner à l'adresse exacte de la gagnante actuelle. Le code de répertoire lui-même n'est jamais enregistré comme abonnement.
 - Les liens vers les publications utilisent toujours l'adresse exacte de la communauté, de sorte qu'un ancien lien ne peut pas se mettre à pointer vers une autre communauté quand la gagnante change.
-- Quand la gagnante change, Seedit ne touche pas aux abonnements existants et demande à chaque abonné s'il veut passer à la nouvelle gagnante, garder les deux ou conserver la communauté actuelle. Le basculement automatique est un réglage facultatif, à activer répertoire par répertoire, et chaque basculement automatique affiche une notification permettant de l'annuler.
+- Quand la gagnante change, Seedit ne touche pas aux abonnements existants et demande à chaque abonné s'il veut passer à la nouvelle gagnante, garder les deux ou conserver la communauté actuelle. Le basculement automatique est un réglage facultatif, à activer répertoire par répertoire, et chaque basculement automatique affiche une notification permettant de l'annuler. Ces propositions suivent l'ordre publié décrit plus bas, et non les votes.
 
-Une communauté concurrente ne prend donc les abonnements de personne. Elle remporte le nom : les nouveaux visiteurs arrivent chez elle, et les abonnés existants se voient proposer un choix en un clic. Ceux qui préféraient l'ancienne communauté la gardent.
+Une communauté concurrente ne prend donc les abonnements de personne. Elle remporte le nom : les nouveaux visiteurs arrivent chez elle. Ceux qui préféraient l'ancienne communauté la gardent.
 
 ## Pourquoi pas le principe du premier arrivé
 
 - **Pas de squat.** Détenir un bon nom ne suffit pas. Une communauté doit rester la meilleure candidate pour ce nom.
 - **Aucun administrateur n'attribue les noms.** Une attribution par un administrateur recréerait le veto central que Bitsocial est conçu pour supprimer.
 - **Les concurrents gardent un accès au public.** Une communauté rivale vise le même nom au lieu de repartir de zéro sous un nom moins bon.
-- **Les clients s'accordent sur la gagnante.** Seedit applique partout les mêmes règles, si bien que les clients qui ont compté les mêmes votes affichent la même gagnante. Ils peuvent diverger brièvement pendant que de nouveaux votes se propagent. Seedit ne remplace pas la gagnante par une autre candidate simplement parce qu'elle est temporairement injoignable depuis la connexion d'un utilisateur.
+- **Les clients s'accordent sur la gagnante.** Seedit applique partout les mêmes règles, si bien que les clients qui ont compté les mêmes votes affichent la même gagnante. Ils peuvent diverger brièvement pendant que de nouveaux votes se propagent. Seedit ne remplace pas la gagnante par une autre candidate simplement parce qu'elle est temporairement injoignable depuis la connexion d'un utilisateur. Une application qui ne compte pas les votes utilise l'ordre publié.
 
 ## Comment les gagnantes sont désignées aujourd'hui
 

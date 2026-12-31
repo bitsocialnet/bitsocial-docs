@@ -24,16 +24,16 @@ Un código de directorio es solo una ruta de descubrimiento. Todo lo que perdura
 
 - Suscribirse desde `/s/funny` suscribe a la dirección exacta de la ganadora actual. El código de directorio en sí nunca se guarda como suscripción.
 - Los enlaces a publicaciones siempre usan la dirección exacta de la comunidad, así que un enlace antiguo no puede empezar a apuntar a otra comunidad cuando cambia la ganadora.
-- Cuando cambia la ganadora, Seedit no toca las suscripciones existentes y pregunta a cada suscriptor si quiere pasarse a la nueva ganadora, conservar ambas o quedarse con la comunidad actual. El cambio automático es una opción que se activa por directorio, y cada cambio automático muestra un aviso con la opción de deshacerlo.
+- Cuando cambia la ganadora, Seedit no toca las suscripciones existentes y pregunta a cada suscriptor si quiere pasarse a la nueva ganadora, conservar ambas o quedarse con la comunidad actual. El cambio automático es una opción que se activa por directorio, y cada cambio automático muestra un aviso con la opción de deshacerlo. Estas propuestas siguen el orden publicado que se describe más abajo, no los votos.
 
-Por tanto, una comunidad rival no se lleva las suscripciones de nadie. Gana el nombre: los nuevos visitantes llegan a ella y los suscriptores existentes pueden elegir con un solo clic. Quienes preferían la comunidad anterior la conservan.
+Por tanto, una comunidad rival no se lleva las suscripciones de nadie. Gana el nombre: los nuevos visitantes llegan a ella. Quienes preferían la comunidad anterior la conservan.
 
 ## Por qué no nombres por orden de llegada
 
 - **Sin acaparamiento.** Tener un buen nombre no basta. Una comunidad tiene que seguir siendo la mejor candidata para él.
 - **Ningún administrador asigna nombres.** Que un administrador repartiera los nombres recrearía el veto central que Bitsocial se diseñó para eliminar.
 - **Los competidores conservan un camino hacia el público.** Una comunidad rival apunta al mismo nombre en lugar de empezar de cero con uno peor.
-- **Los clientes coinciden en la ganadora.** Seedit aplica las mismas reglas en todas partes, así que los clientes que han contado los mismos votos muestran la misma ganadora. Pueden diferir brevemente mientras se propagan los votos nuevos. Seedit no pone a otra candidata en su lugar porque la ganadora sea temporalmente inaccesible desde la conexión de un usuario.
+- **Los clientes coinciden en la ganadora.** Seedit aplica las mismas reglas en todas partes, así que los clientes que han contado los mismos votos muestran la misma ganadora. Pueden diferir brevemente mientras se propagan los votos nuevos. Seedit no pone a otra candidata en su lugar porque la ganadora sea temporalmente inaccesible desde la conexión de un usuario. Una aplicación que no cuenta los votos usa el orden publicado.
 
 ## Cómo se eligen hoy las ganadoras
 

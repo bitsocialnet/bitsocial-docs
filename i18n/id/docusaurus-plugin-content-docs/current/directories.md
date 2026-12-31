@@ -24,16 +24,16 @@ Kode direktori hanyalah rute penemuan. Semua hal yang bersifat tetap mengarah ke
 
 - Berlangganan dari `/s/funny` berarti berlangganan ke alamat persis milik pemenang saat ini. Kode direktori itu sendiri tidak pernah disimpan sebagai langganan.
 - Tautan postingan selalu menggunakan alamat persis komunitas, sehingga tautan lama tidak bisa tiba-tiba mengarah ke komunitas lain setelah pemenangnya berganti.
-- Saat pemenang berganti, Seedit membiarkan langganan yang ada apa adanya dan menanyakan kepada setiap pelanggan apakah ingin beralih ke pemenang baru, mempertahankan keduanya, atau tetap dengan komunitas saat ini. Peralihan otomatis adalah pengaturan opsional per direktori yang harus diaktifkan sendiri, dan setiap peralihan otomatis menampilkan pemberitahuan dengan opsi untuk membatalkannya.
+- Saat pemenang berganti, Seedit membiarkan langganan yang ada apa adanya dan menanyakan kepada setiap pelanggan apakah ingin beralih ke pemenang baru, mempertahankan keduanya, atau tetap dengan komunitas saat ini. Peralihan otomatis adalah pengaturan opsional per direktori yang harus diaktifkan sendiri, dan setiap peralihan otomatis menampilkan pemberitahuan dengan opsi untuk membatalkannya. Tawaran ini mengikuti urutan yang dipublikasikan seperti dijelaskan di bawah, bukan suara.
 
-Jadi, komunitas pesaing tidak mengambil langganan siapa pun. Yang dimenangkannya adalah nama: pengunjung baru akan tiba di komunitas itu, dan pelanggan lama mendapat pilihan dengan sekali klik. Orang yang lebih menyukai komunitas lama tetap bisa mempertahankannya.
+Jadi, komunitas pesaing tidak mengambil langganan siapa pun. Yang dimenangkannya adalah nama: pengunjung baru akan tiba di komunitas itu. Orang yang lebih menyukai komunitas lama tetap bisa mempertahankannya.
 
 ## Mengapa bukan nama siapa cepat dia dapat
 
 - **Tidak ada penyerobotan nama.** Memegang nama yang bagus saja tidak cukup. Sebuah komunitas harus tetap menjadi kandidat terbaik untuk nama itu.
 - **Tidak ada admin yang membagikan nama.** Alokasi oleh administrator akan menghidupkan kembali hak veto terpusat yang ingin dihilangkan oleh Bitsocial.
 - **Pesaing tetap punya jalan menuju audiens.** Komunitas saingan menargetkan nama yang sama alih-alih memulai dari awal dengan nama yang lebih buruk.
-- **Klien sepakat tentang pemenangnya.** Seedit menerapkan aturan yang sama di mana pun, sehingga klien yang telah menghitung suara yang sama menampilkan pemenang yang sama. Hasilnya bisa berbeda sebentar selagi suara baru menyebar. Seedit tidak menggantinya dengan kandidat lain hanya karena pemenang untuk sementara tidak dapat dijangkau dari koneksi seorang pengguna.
+- **Klien sepakat tentang pemenangnya.** Seedit menerapkan aturan yang sama di mana pun, sehingga klien yang telah menghitung suara yang sama menampilkan pemenang yang sama. Hasilnya bisa berbeda sebentar selagi suara baru menyebar. Seedit tidak menggantinya dengan kandidat lain hanya karena pemenang untuk sementara tidak dapat dijangkau dari koneksi seorang pengguna. Aplikasi yang tidak menghitung suara memakai urutan yang dipublikasikan.
 
 ## Cara pemenang dipilih saat ini
 

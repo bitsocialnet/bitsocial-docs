@@ -37,10 +37,10 @@ A directory code is only a discovery route. Everything durable points at an exac
 - When the winner changes, Seedit leaves existing subscriptions alone and asks each subscriber
   whether to switch to the new winner, keep both, or keep the current community. Automatic
   switching is an opt-in setting per directory, and an automatic switch shows a notice with undo.
+  These offers follow the published order described below, not votes.
 
 A competing community therefore does not take anyone's subscriptions. It wins the name: new visitors
-land on it, and existing subscribers get a one-click choice. People who preferred the old community
-keep it.
+land on it. People who preferred the old community keep it.
 
 ## Why not first-come names
 
@@ -52,6 +52,7 @@ keep it.
   starting over under a worse one.
 - **Clients agree on the winner.** Seedit applies the same rules everywhere, so clients that have
   counted the same votes show the same winner. They can differ briefly while new votes spread.
+  An app that does not count votes uses the published order instead.
   Seedit does not swap in another candidate because the winner is temporarily unreachable on one
   user's connection.
 

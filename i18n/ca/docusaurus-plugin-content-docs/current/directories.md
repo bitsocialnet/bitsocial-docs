@@ -24,16 +24,16 @@ Un codi de directori és només una ruta de descobriment. Tot allò que perdura 
 
 - Subscriure's des de `/s/funny` subscriu a l'adreça exacta de la guanyadora actual. El codi de directori en si mai no es desa com a subscripció.
 - Els enllaços a publicacions sempre fan servir l'adreça exacta de la comunitat, de manera que un enllaç antic no pot començar a apuntar a una altra comunitat quan canvia la guanyadora.
-- Quan canvia la guanyadora, Seedit deixa intactes les subscripcions existents i pregunta a cada subscriptor si vol passar a la nova guanyadora, mantenir-les totes dues o quedar-se amb la comunitat actual. El canvi automàtic és una opció que s'activa per a cada directori, i cada canvi automàtic mostra un avís amb l'opció de desfer-lo.
+- Quan canvia la guanyadora, Seedit deixa intactes les subscripcions existents i pregunta a cada subscriptor si vol passar a la nova guanyadora, mantenir-les totes dues o quedar-se amb la comunitat actual. El canvi automàtic és una opció que s'activa per a cada directori, i cada canvi automàtic mostra un avís amb l'opció de desfer-lo. Aquestes propostes segueixen l'ordre publicat que es descriu més avall, no els vots.
 
-Per tant, una comunitat rival no pren les subscripcions de ningú. Guanya el nom: els visitants nous hi arriben i els subscriptors existents poden triar amb un sol clic. Qui preferia la comunitat anterior la conserva.
+Per tant, una comunitat rival no pren les subscripcions de ningú. Guanya el nom: els visitants nous hi arriben. Qui preferia la comunitat anterior la conserva.
 
 ## Per què no noms per ordre d'arribada
 
 - **Res d'acaparar noms.** Tenir un bon nom no és suficient. Una comunitat ha de continuar sent-ne la millor candidata.
 - **Cap administrador no assigna noms.** Que un administrador repartís els noms tornaria a crear el veto central que Bitsocial s'ha construït per eliminar.
 - **Els competidors conserven un camí cap al públic.** Una comunitat rival apunta al mateix nom en lloc de tornar a començar amb un de pitjor.
-- **Els clients coincideixen en la guanyadora.** Seedit aplica les mateixes regles a tot arreu, així que els clients que han comptat els mateixos vots mostren la mateixa guanyadora. Poden diferir breument mentre es propaguen els vots nous. Seedit no posa una altra candidata al seu lloc perquè la guanyadora sigui temporalment inaccessible des de la connexió d'un usuari.
+- **Els clients coincideixen en la guanyadora.** Seedit aplica les mateixes regles a tot arreu, així que els clients que han comptat els mateixos vots mostren la mateixa guanyadora. Poden diferir breument mentre es propaguen els vots nous. Seedit no posa una altra candidata al seu lloc perquè la guanyadora sigui temporalment inaccessible des de la connexió d'un usuari. Una aplicació que no compta els vots fa servir l'ordre publicat.
 
 ## Com es trien avui les guanyadores
 

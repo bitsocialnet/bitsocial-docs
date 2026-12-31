@@ -24,16 +24,16 @@ En katalogkod är bara en väg för att hitta innehåll. Allt som ska bestå pek
 
 - En prenumeration från `/s/funny` gäller den nuvarande vinnarens exakta adress. Själva katalogkoden sparas aldrig som en prenumeration.
 - Inläggslänkar använder alltid gemenskapens exakta adress, så en gammal länk kan inte börja peka på en annan gemenskap när vinnaren byts.
-- När vinnaren byts låter Seedit befintliga prenumerationer vara och frågar varje prenumerant om hen vill byta till den nya vinnaren, behålla båda eller behålla den nuvarande gemenskapen. Automatiskt byte är en inställning som du själv aktiverar per katalog, och ett automatiskt byte visar ett meddelande med möjlighet att ångra.
+- När vinnaren byts låter Seedit befintliga prenumerationer vara och frågar varje prenumerant om hen vill byta till den nya vinnaren, behålla båda eller behålla den nuvarande gemenskapen. Automatiskt byte är en inställning som du själv aktiverar per katalog, och ett automatiskt byte visar ett meddelande med möjlighet att ångra. De här erbjudandena följer den publicerade ordningen som beskrivs nedan, inte rösterna.
 
-En konkurrerande gemenskap tar alltså inte någons prenumerationer. Den vinner namnet: nya besökare hamnar där, och befintliga prenumeranter får välja med ett klick. De som föredrog den gamla gemenskapen behåller den.
+En konkurrerande gemenskap tar alltså inte någons prenumerationer. Den vinner namnet: nya besökare hamnar där. De som föredrog den gamla gemenskapen behåller den.
 
 ## Varför inte först till kvarn
 
 - **Ingen namnockupation.** Det räcker inte att inneha ett bra namn. En gemenskap måste fortsätta vara den bästa kandidaten för det.
 - **Ingen administratör delar ut namn.** Om en administratör fördelade namnen skulle det återskapa det centrala veto som Bitsocial är byggt för att ta bort.
 - **Konkurrenter behåller en väg till publiken.** En rivaliserande gemenskap siktar på samma namn i stället för att börja om under ett sämre.
-- **Klienter är överens om vinnaren.** Seedit tillämpar samma regler överallt, så klienter som har räknat samma röster visar samma vinnare. De kan skilja sig åt en kort stund medan nya röster sprids. Seedit byter inte till en annan kandidat bara för att vinnaren tillfälligt inte går att nå över en enskild användares anslutning.
+- **Klienter är överens om vinnaren.** Seedit tillämpar samma regler överallt, så klienter som har räknat samma röster visar samma vinnare. De kan skilja sig åt en kort stund medan nya röster sprids. Seedit byter inte till en annan kandidat bara för att vinnaren tillfälligt inte går att nå över en enskild användares anslutning. En app som inte räknar röster använder i stället den publicerade ordningen.
 
 ## Hur vinnare utses i dag
 

@@ -24,16 +24,16 @@ Ein Verzeichniscode ist nur eine Route zum Entdecken. Alles Dauerhafte verweist 
 
 - Wer über `/s/funny` abonniert, abonniert die exakte Adresse des aktuellen Gewinners. Der Verzeichniscode selbst wird nie als Abonnement gespeichert.
 - Beitragslinks verwenden immer die exakte Adresse der Community, sodass ein alter Link nach einem Gewinnerwechsel nicht plötzlich auf eine andere Community zeigen kann.
-- Wechselt der Gewinner, lässt Seedit bestehende Abonnements unangetastet und fragt jeden Abonnenten, ob er zum neuen Gewinner wechseln, beide behalten oder bei der aktuellen Community bleiben möchte. Automatisches Wechseln lässt sich pro Verzeichnis optional aktivieren, und ein automatischer Wechsel zeigt einen Hinweis mit Rückgängig-Option an.
+- Wechselt der Gewinner, lässt Seedit bestehende Abonnements unangetastet und fragt jeden Abonnenten, ob er zum neuen Gewinner wechseln, beide behalten oder bei der aktuellen Community bleiben möchte. Automatisches Wechseln lässt sich pro Verzeichnis optional aktivieren, und ein automatischer Wechsel zeigt einen Hinweis mit Rückgängig-Option an. Diese Angebote folgen der unten beschriebenen veröffentlichten Reihenfolge, nicht den Stimmen.
 
-Eine konkurrierende Community nimmt also niemandem Abonnements weg. Sie gewinnt den Namen: Neue Besucher landen bei ihr, und bestehende Abonnenten bekommen eine Auswahl mit einem Klick. Wer die alte Community bevorzugt, behält sie.
+Eine konkurrierende Community nimmt also niemandem Abonnements weg. Sie gewinnt den Namen: Neue Besucher landen bei ihr. Wer die alte Community bevorzugt, behält sie.
 
 ## Warum keine Namensvergabe nach dem Windhundprinzip
 
 - **Kein Squatting.** Einen guten Namen zu besetzen reicht nicht. Eine Community muss der beste Kandidat dafür bleiben.
 - **Kein Admin vergibt Namen.** Eine Vergabe durch einen Administrator würde das zentrale Veto wiederherstellen, das Bitsocial gerade abschaffen soll.
 - **Konkurrenten behalten einen Weg zum Publikum.** Eine rivalisierende Community zielt auf denselben Namen, statt unter einem schlechteren von vorn anzufangen.
-- **Clients sind sich über den Gewinner einig.** Seedit wendet überall dieselben Regeln an, sodass Clients, die dieselben Stimmen gezählt haben, denselben Gewinner anzeigen. Während sich neue Stimmen verbreiten, können sie kurzzeitig voneinander abweichen. Seedit setzt keinen anderen Kandidaten ein, nur weil der Gewinner über die Verbindung eines einzelnen Nutzers vorübergehend nicht erreichbar ist.
+- **Clients sind sich über den Gewinner einig.** Seedit wendet überall dieselben Regeln an, sodass Clients, die dieselben Stimmen gezählt haben, denselben Gewinner anzeigen. Während sich neue Stimmen verbreiten, können sie kurzzeitig voneinander abweichen. Seedit setzt keinen anderen Kandidaten ein, nur weil der Gewinner über die Verbindung eines einzelnen Nutzers vorübergehend nicht erreichbar ist. Eine App, die keine Stimmen zählt, verwendet stattdessen die veröffentlichte Reihenfolge.
 
 ## Wie Gewinner heute bestimmt werden
 

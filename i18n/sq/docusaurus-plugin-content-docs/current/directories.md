@@ -24,16 +24,16 @@ Një kod drejtorie është vetëm një rrugë zbulimi. Çdo gjë e qëndrueshme 
 
 - Abonimi nga `/s/funny` të abonon te adresa e saktë e fituesit aktual. Vetë kodi i drejtorisë nuk ruhet kurrë si abonim.
 - Lidhjet e postimeve përdorin gjithmonë adresën e saktë të komunitetit, kështu që një lidhje e vjetër nuk mund të fillojë të tregojë drejt një komuniteti tjetër pasi ndryshon fituesi.
-- Kur ndryshon fituesi, Seedit i lë të paprekura abonimet ekzistuese dhe e pyet çdo abonent nëse do të kalojë te fituesi i ri, t'i mbajë të dy, apo të mbajë komunitetin aktual. Kalimi automatik është një cilësim për çdo drejtori që duhet aktivizuar vetë, dhe një kalim automatik shfaq një njoftim me mundësi zhbërjeje.
+- Kur ndryshon fituesi, Seedit i lë të paprekura abonimet ekzistuese dhe e pyet çdo abonent nëse do të kalojë te fituesi i ri, t'i mbajë të dy, apo të mbajë komunitetin aktual. Kalimi automatik është një cilësim për çdo drejtori që duhet aktivizuar vetë, dhe një kalim automatik shfaq një njoftim me mundësi zhbërjeje. Këto oferta ndjekin renditjen e publikuar që përshkruhet më poshtë, jo votat.
 
-Pra, një komunitet konkurrues nuk ia merr askujt abonimet. Ai fiton emrin: vizitorët e rinj mbërrijnë te ai, dhe abonentët ekzistues marrin një zgjedhje me një klikim. Ata që preferonin komunitetin e vjetër e mbajnë atë.
+Pra, një komunitet konkurrues nuk ia merr askujt abonimet. Ai fiton emrin: vizitorët e rinj mbërrijnë te ai. Ata që preferonin komunitetin e vjetër e mbajnë atë.
 
 ## Pse jo emra sipas radhës së ardhjes
 
 - **Pa zënie emrash për spekulim.** Të mbash një emër të mirë nuk mjafton. Një komunitet duhet të mbetet kandidati më i mirë për të.
 - **Asnjë administrator nuk cakton emra.** Ndarja nga një administrator do të rikrijonte të drejtën qendrore të vetos që Bitsocial është ndërtuar ta heqë.
 - **Konkurrentët ruajnë një rrugë drejt publikut.** Një komunitet rival synon të njëjtin emër në vend që të nisë nga e para me një emër më të keq.
-- **Klientët bien dakord për fituesin.** Seedit zbaton kudo të njëjtat rregulla, kështu që klientët që kanë numëruar të njëjtat vota shfaqin të njëjtin fitues. Ata mund të ndryshojnë për pak kohë ndërsa përhapen votat e reja. Seedit nuk vendos një kandidat tjetër në vend të fituesit vetëm pse fituesi është përkohësisht i paarritshëm në lidhjen e një përdoruesi.
+- **Klientët bien dakord për fituesin.** Seedit zbaton kudo të njëjtat rregulla, kështu që klientët që kanë numëruar të njëjtat vota shfaqin të njëjtin fitues. Ata mund të ndryshojnë për pak kohë ndërsa përhapen votat e reja. Seedit nuk vendos një kandidat tjetër në vend të fituesit vetëm pse fituesi është përkohësisht i paarritshëm në lidhjen e një përdoruesi. Një aplikacion që nuk i numëron votat përdor renditjen e publikuar.
 
 ## Si zgjidhen fituesit sot
 

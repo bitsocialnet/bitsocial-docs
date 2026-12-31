@@ -24,16 +24,16 @@ Um código de diretório é apenas uma rota de descoberta. Tudo o que é duradou
 
 - Inscrever-se a partir de `/s/funny` inscreve você no endereço exato da vencedora atual. O código de diretório em si nunca é armazenado como inscrição.
 - Links de publicações sempre usam o endereço exato da comunidade, então um link antigo não pode passar a apontar para outra comunidade depois que a vencedora muda.
-- Quando a vencedora muda, o Seedit não mexe nas inscrições existentes e pergunta a cada inscrito se quer mudar para a nova vencedora, manter as duas ou manter a comunidade atual. A troca automática é uma configuração por diretório que precisa ser ativada manualmente, e uma troca automática exibe um aviso com opção de desfazer.
+- Quando a vencedora muda, o Seedit não mexe nas inscrições existentes e pergunta a cada inscrito se quer mudar para a nova vencedora, manter as duas ou manter a comunidade atual. A troca automática é uma configuração por diretório que precisa ser ativada manualmente, e uma troca automática exibe um aviso com opção de desfazer. Essas propostas seguem a ordem publicada descrita abaixo, não os votos.
 
-Portanto, uma comunidade concorrente não toma as inscrições de ninguém. Ela conquista o nome: novos visitantes chegam a ela, e os inscritos existentes recebem uma escolha com um clique. Quem preferia a comunidade antiga continua com ela.
+Portanto, uma comunidade concorrente não toma as inscrições de ninguém. Ela conquista o nome: novos visitantes chegam a ela. Quem preferia a comunidade antiga continua com ela.
 
 ## Por que não nomes por ordem de chegada
 
 - **Sem ocupação especulativa de nomes.** Ter um bom nome não basta. Uma comunidade precisa continuar sendo a melhor candidata para ele.
 - **Nenhum administrador atribui nomes.** A atribuição por um administrador recriaria o veto central que o Bitsocial foi feito para eliminar.
 - **Os concorrentes mantêm um caminho até o público.** Uma comunidade rival mira o mesmo nome em vez de recomeçar com um nome pior.
-- **Os clientes concordam sobre a vencedora.** O Seedit aplica as mesmas regras em todo lugar, então os clientes que contaram os mesmos votos mostram a mesma vencedora. Eles podem divergir por um breve período enquanto novos votos se propagam. O Seedit não coloca outra candidata no lugar só porque a vencedora está temporariamente inacessível na conexão de um usuário.
+- **Os clientes concordam sobre a vencedora.** O Seedit aplica as mesmas regras em todo lugar, então os clientes que contaram os mesmos votos mostram a mesma vencedora. Eles podem divergir por um breve período enquanto novos votos se propagam. O Seedit não coloca outra candidata no lugar só porque a vencedora está temporariamente inacessível na conexão de um usuário. Um aplicativo que não conta os votos usa a ordem publicada.
 
 ## Como as vencedoras são escolhidas hoje
 

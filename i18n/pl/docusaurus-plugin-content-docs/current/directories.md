@@ -24,16 +24,16 @@ Kod katalogu jest tylko ścieżką do odkrywania treści. Wszystko, co trwałe, 
 
 - Subskrypcja z poziomu `/s/funny` dotyczy dokładnego adresu aktualnego zwycięzcy. Sam kod katalogu nigdy nie jest zapisywany jako subskrypcja.
 - Linki do postów zawsze używają dokładnego adresu społeczności, więc stary link nie może zacząć wskazywać innej społeczności po zmianie zwycięzcy.
-- Gdy zwycięzca się zmienia, Seedit nie rusza istniejących subskrypcji i pyta każdego subskrybenta, czy przejść do nowego zwycięzcy, zachować obie społeczności, czy zostać przy obecnej. Automatyczne przełączanie to ustawienie dla każdego katalogu, które trzeba samodzielnie włączyć, a automatyczne przełączenie wyświetla powiadomienie z opcją cofnięcia.
+- Gdy zwycięzca się zmienia, Seedit nie rusza istniejących subskrypcji i pyta każdego subskrybenta, czy przejść do nowego zwycięzcy, zachować obie społeczności, czy zostać przy obecnej. Automatyczne przełączanie to ustawienie dla każdego katalogu, które trzeba samodzielnie włączyć, a automatyczne przełączenie wyświetla powiadomienie z opcją cofnięcia. Te propozycje trzymają się opisanej niżej opublikowanej kolejności, a nie głosów.
 
-Konkurencyjna społeczność nie odbiera więc nikomu subskrypcji. Wygrywa nazwę: nowi odwiedzający trafiają do niej, a dotychczasowi subskrybenci dostają wybór jednym kliknięciem. Ci, którzy woleli starą społeczność, zachowują ją.
+Konkurencyjna społeczność nie odbiera więc nikomu subskrypcji. Wygrywa nazwę: nowi odwiedzający trafiają do niej. Ci, którzy woleli starą społeczność, zachowują ją.
 
 ## Dlaczego nie nazwy według kolejności zgłoszeń
 
 - **Bez zajmowania nazw na zapas.** Samo posiadanie dobrej nazwy nie wystarczy. Społeczność musi pozostać dla niej najlepszym kandydatem.
 - **Żaden administrator nie przydziela nazw.** Przydział przez administratora odtworzyłby centralne weto, które Bitsocial ma usuwać.
 - **Konkurenci zachowują drogę do odbiorców.** Rywalizująca społeczność celuje w tę samą nazwę, zamiast zaczynać od nowa pod gorszą.
-- **Aplikacje klienckie zgadzają się co do zwycięzcy.** Seedit wszędzie stosuje te same reguły, więc aplikacje klienckie, które policzyły te same głosy, pokazują tego samego zwycięzcę. Mogą się krótko różnić, dopóki nowe głosy się nie rozejdą. Seedit nie podstawia innego kandydata tylko dlatego, że zwycięzca jest chwilowo nieosiągalny przez połączenie jednego użytkownika.
+- **Aplikacje klienckie zgadzają się co do zwycięzcy.** Seedit wszędzie stosuje te same reguły, więc aplikacje klienckie, które policzyły te same głosy, pokazują tego samego zwycięzcę. Mogą się krótko różnić, dopóki nowe głosy się nie rozejdą. Seedit nie podstawia innego kandydata tylko dlatego, że zwycięzca jest chwilowo nieosiągalny przez połączenie jednego użytkownika. Aplikacja, która nie liczy głosów, korzysta z opublikowanej kolejności.
 
 ## Jak obecnie wybiera się zwycięzców
 

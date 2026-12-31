@@ -24,16 +24,16 @@ A címtárkód csupán felfedezési útvonal. Minden tartós dolog egy pontosan 
 
 - A `/s/funny` útvonalon keresztül indított feliratkozás az aktuális győztes pontos címére szól. Magát a címtárkódot a rendszer soha nem tárolja feliratkozásként.
 - A bejegyzéslinkek mindig a közösség pontos címét használják, így egy régi link nem kezdhet el egy másik közösségre mutatni, miután a győztes megváltozott.
-- Amikor a győztes megváltozik, a Seedit érintetlenül hagyja a meglévő feliratkozásokat, és minden feliratkozót megkérdez, hogy átváltson-e az új győztesre, megtartsa-e mindkettőt, vagy maradjon-e a jelenlegi közösségnél. Az automatikus váltás címtáranként külön bekapcsolható beállítás, és minden automatikus váltáskor visszavonási lehetőséget kínáló értesítés jelenik meg.
+- Amikor a győztes megváltozik, a Seedit érintetlenül hagyja a meglévő feliratkozásokat, és minden feliratkozót megkérdez, hogy átváltson-e az új győztesre, megtartsa-e mindkettőt, vagy maradjon-e a jelenlegi közösségnél. Az automatikus váltás címtáranként külön bekapcsolható beállítás, és minden automatikus váltáskor visszavonási lehetőséget kínáló értesítés jelenik meg. Ezek az ajánlatok a lentebb leírt közzétett sorrendet követik, nem a szavazatokat.
 
-Egy versengő közösség tehát senkitől sem veszi el a feliratkozásait. A nevet nyeri meg: az új látogatók hozzá érkeznek, a meglévő feliratkozók pedig egyetlen kattintással dönthetnek. Akik a régi közösséget kedvelték jobban, megtarthatják azt.
+Egy versengő közösség tehát senkitől sem veszi el a feliratkozásait. A nevet nyeri meg: az új látogatók hozzá érkeznek. Akik a régi közösséget kedvelték jobban, megtarthatják azt.
 
 ## Miért nem az kapja a nevet, aki előbb jön
 
 - **Nincs névfoglalás.** Nem elég birtokolni egy jó nevet. A közösségnek továbbra is a legjobb jelöltnek kell maradnia rá.
 - **Nincs adminisztrátor, aki neveket osztana ki.** Az adminisztrátori kiosztás újrateremtené azt a központi vétójogot, amelynek megszüntetésére a Bitsocial épült.
 - **A versenytársaknak megmarad az út a közönséghez.** Egy rivális közösség ugyanazt a nevet célozza meg, ahelyett hogy egy rosszabb név alatt kezdené újra.
-- **A kliensek egyetértenek abban, ki a győztes.** A Seedit mindenhol ugyanazokat a szabályokat alkalmazza, így azok a kliensek, amelyek ugyanazokat a szavazatokat számolták össze, ugyanazt a győztest mutatják. Az új szavazatok terjedése közben rövid ideig eltérhetnek egymástól. A Seedit nem cseréli le a győztest egy másik jelöltre csak azért, mert az egy felhasználó kapcsolatán átmenetileg nem érhető el.
+- **A kliensek egyetértenek abban, ki a győztes.** A Seedit mindenhol ugyanazokat a szabályokat alkalmazza, így azok a kliensek, amelyek ugyanazokat a szavazatokat számolták össze, ugyanazt a győztest mutatják. Az új szavazatok terjedése közben rövid ideig eltérhetnek egymástól. A Seedit nem cseréli le a győztest egy másik jelöltre csak azért, mert az egy felhasználó kapcsolatán átmenetileg nem érhető el. Az az alkalmazás, amelyik nem számolja a szavazatokat, a közzétett sorrendet használja.
 
 ## Hogyan választják ki ma a győzteseket
 

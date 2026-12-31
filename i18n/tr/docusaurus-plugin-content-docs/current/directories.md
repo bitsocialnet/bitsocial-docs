@@ -24,16 +24,16 @@ Dizin kodu yalnızca bir keşif rotasıdır. Kalıcı olan her şey belirli bir 
 
 - `/s/funny` üzerinden abone olmak, mevcut kazananın tam adresine abone olmak demektir. Dizin kodunun kendisi hiçbir zaman abonelik olarak saklanmaz.
 - Gönderi bağlantıları her zaman topluluğun tam adresini kullanır; bu nedenle eski bir bağlantı, kazanan değiştikten sonra başka bir topluluğu göstermeye başlayamaz.
-- Kazanan değiştiğinde Seedit mevcut aboneliklere dokunmaz ve her aboneye yeni kazanana geçmek mi, ikisini birden tutmak mı yoksa mevcut topluluğu korumak mı istediğini sorar. Otomatik geçiş, her dizin için ayrı ayrı açılan isteğe bağlı bir ayardır ve otomatik bir geçiş, geri alma seçeneği sunan bir bildirim gösterir.
+- Kazanan değiştiğinde Seedit mevcut aboneliklere dokunmaz ve her aboneye yeni kazanana geçmek mi, ikisini birden tutmak mı yoksa mevcut topluluğu korumak mı istediğini sorar. Otomatik geçiş, her dizin için ayrı ayrı açılan isteğe bağlı bir ayardır ve otomatik bir geçiş, geri alma seçeneği sunan bir bildirim gösterir. Bu öneriler oyları değil, aşağıda açıklanan yayımlanan sıralamayı izler.
 
-Dolayısıyla rakip bir topluluk kimsenin aboneliklerini almaz. Kazandığı şey addır: yeni ziyaretçiler ona ulaşır, mevcut aboneler ise tek tıklamayla seçim yapabilir. Eski topluluğu tercih edenler onunla devam eder.
+Dolayısıyla rakip bir topluluk kimsenin aboneliklerini almaz. Kazandığı şey addır: yeni ziyaretçiler ona ulaşır. Eski topluluğu tercih edenler onunla devam eder.
 
 ## Neden ilk gelenin aldığı adlar değil
 
 - **Ad işgali yok.** İyi bir ada sahip olmak yetmez. Bir topluluğun o ad için en iyi aday olmayı sürdürmesi gerekir.
 - **Adları hiçbir yönetici atamaz.** Adların bir yönetici tarafından dağıtılması, Bitsocial'ın ortadan kaldırmak için tasarlandığı merkezi veto yetkisini yeniden yaratırdı.
 - **Rakipler kitleye ulaşma yolunu korur.** Rakip bir topluluk daha kötü bir adla sıfırdan başlamak yerine aynı adı hedefler.
-- **İstemciler kazanan konusunda hemfikirdir.** Seedit her yerde aynı kuralları uygular; böylece aynı oyları saymış istemciler aynı kazananı gösterir. Yeni oylar yayılırken kısa süreliğine farklılık gösterebilirler. Kazanan tek bir kullanıcının bağlantısında geçici olarak erişilemiyor diye Seedit onun yerine başka bir adayı göstermez.
+- **İstemciler kazanan konusunda hemfikirdir.** Seedit her yerde aynı kuralları uygular; böylece aynı oyları saymış istemciler aynı kazananı gösterir. Yeni oylar yayılırken kısa süreliğine farklılık gösterebilirler. Kazanan tek bir kullanıcının bağlantısında geçici olarak erişilemiyor diye Seedit onun yerine başka bir adayı göstermez. Oyları saymayan bir uygulama bunun yerine yayımlanan sıralamayı kullanır.
 
 ## Kazananlar bugün nasıl belirleniyor
 
